@@ -79,5 +79,8 @@ export const levelWords = (e: { level: string; below: boolean } | null) =>
 /** a productive task's share from the AI band */
 export const BAND_SHARE: Record<string, number> = { CLEAR: 1, BORDERLINE: 0.5, BELOW: 0 };
 
+/** RR-449 (owner): the visible label on every estimated level. */
+export const ESTIMATE_LABEL = "AlmiWorld estimate — not a fide result";
+
 export const ESTIMATE_RULE =
   "How the estimate works: AlmiSwiss reads each part against the level pair you chose. Where a part has tasks at both levels, the upper level needs 60% on its own tasks and 60% overall, the lower level 60% on its own tasks; otherwise 70% overall gives the upper level and 50% the lower one. Writing and speaking count CLEAR as full marks and BORDERLINE as half. fide itself publishes no such table: this is a practice estimate, not a fide result.";

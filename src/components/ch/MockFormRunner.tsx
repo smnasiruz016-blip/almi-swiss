@@ -18,6 +18,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { MockClientItem, MockMark, MockReveal } from "@/lib/ch/mocks";
 import {
   BAND_SHARE,
+  ESTIMATE_LABEL,
   ESTIMATE_RULE,
   LEVEL_PAIRS,
   estimateLevel,
@@ -301,6 +302,9 @@ function Review({
       <div className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-6">
         <p className="font-semibold text-almi-ink">Your estimated level per part · level pair {LEVEL_PAIRS[pair].label}</p>
         <table className="mt-3 w-full text-sm">
+          <caption className="caption-top pb-1 text-left text-xs font-semibold uppercase tracking-wide text-almi-coral-deep">
+            {ESTIMATE_LABEL}
+          </caption>
           <tbody>
             {steps.map((s) => {
               const objective = s.items.some((i) => i.objective);

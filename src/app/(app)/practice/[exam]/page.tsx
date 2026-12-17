@@ -120,7 +120,7 @@ export default async function ExamPage({
                 </span>
               </div>
               <p className="mt-2 max-w-xl text-sm text-almi-text">
-                Four parts in fide order, each on its own countdown ({mockFormOf(exam)?.parts.reduce((n, p) => n + p.minutes, 0)} minutes of
+                Four parts in fide order, each on its own countdown ({mockFormOf(exam)?.parts.reduce((n, p) => n + p.minutes, 0)}{" "}minutes of
                 practice timing). Writing and speaking graded by AI, then an estimated level per part and a model
                 answer for each task — never an official result.
               </p>

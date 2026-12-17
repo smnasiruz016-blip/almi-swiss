@@ -14,6 +14,12 @@
 //   2. payload.stimulus = stimulusToAdd on the 19 fide-german-speaking items that had no task text.
 //   3. The 18 new tasks are appended to their bundle (keyed by title: added once, never twice).
 //   4. Listening audioUrl /audio/ch/<stem>.wav → /audio/ch/<stem>.mp3 (the Edge-voice clips that are now committed).
+//   5. RR-449 (owner, 17 Dec): almiswiss_mockA_titles_fix.json gives the 18 mock-A tasks their display title and final
+//      marking points (in German / French). The marking points replace payload.modelAnswer.markingPoints AND
+//      payload.criteria, which step 3 had copied from the same English list. A task is changed only if it is still
+//      exactly the pack's task. A title that is ALREADY the title of another task in the same bundle is HELD: item ids
+//      are a hash of language|track|exam|skill|title, so it would give two tasks one id. Those tasks keep their code as
+//      title (marking points still applied) until the owner gives another wording.
 // No question text, option, answer, transcript or existing payload field is changed. The edit is made in the TEXT of
 // each bundle (so the diff shows only what was added), and then PROVED: every bundle is parsed again and must equal
 // the original items plus exactly these additions.
@@ -47,11 +53,20 @@ interface PackTask {
 }
 const PACK = read(path.join(RAW, "almiswiss_fide_models_content.json")) as { items: Record<string, PackTask[]> };
 
+// RR-449: the owner's title + marking-point fix for the 18 mock-A tasks, keyed by the pack code (verbatim copy).
+interface TitleFix { code: string; title: string; markingPoints: string[] }
+export const TITLE_FIX = new Map<string, TitleFix>(
+  (read(path.join(RAW, "almiswiss_mockA_titles_fix.json")).items as TitleFix[]).map((x) => [x.code, x]),
+);
+/** Codes whose new title already belongs to another task in the same bundle (an id collision): title held, see step 5. */
+export const HELD_TITLES = new Set(["CH-GE-S-MA-2", "CH-FR-S-MA-2"]);
+
 const DIFFICULTY: Record<string, string> = { A1: "FOUNDATION", A2: "CORE", B1: "STRETCH" };
 /** The level a pack task is pitched at, read from its part ("Schreiben A1–A2" → A1: fide's A1–A2 form starts at A1). */
 const levelOf = (part: string) => (part.match(/\b(A1|A2|B1)\b/) ?? [])[1];
 
-export function newItem(t: PackTask): { bundle: string; item: Item } {
+/** The task as the pack gives it (title = code, English marking points). */
+export function packItem(t: PackTask): { bundle: string; item: Item } {
   const de = t.exam === "FIDE_GERMAN";
   const cefr = levelOf(t.part);
   if (!cefr) throw new Error(`${t.title}: no level in part "${t.part}"`);
@@ -77,7 +92,19 @@ export function newItem(t: PackTask): { bundle: string; item: Item } {
     },
   };
 }
+/** The task as it must be served: the pack's task with the owner's RR-449 fix (title, marking points, criteria). */
+export function newItem(t: PackTask): { bundle: string; code: string; item: Item; original: Item } {
+  const base = packItem(t);
+  const fix = TITLE_FIX.get(t.title);
+  if (!fix) throw new Error(`${t.title}: no entry in almiswiss_mockA_titles_fix.json`);
+  const item = structuredClone(base.item);
+  if (!HELD_TITLES.has(t.title)) item.title = fix.title;
+  const ma = item.payload.modelAnswer as { text: string; markingPoints: string[] };
+  item.payload = { ...item.payload, criteria: [...fix.markingPoints], modelAnswer: { text: ma.text, markingPoints: [...fix.markingPoints] } };
+  return { bundle: base.bundle, code: t.title, item, original: base.item };
+}
 export const NEW_ITEMS = Object.values(PACK.items).flat().map(newItem);
+if (TITLE_FIX.size !== NEW_ITEMS.length || NEW_ITEMS.some((n) => !TITLE_FIX.has(n.code))) throw new Error("the title fix does not name exactly the pack's tasks");
 
 // ── text edits ──
 function insertIntoPayload(text: string, title: string, key: string, value: unknown, eol: string): string {
@@ -94,11 +121,40 @@ function insertIntoPayload(text: string, title: string, key: string, value: unkn
   return text.slice(0, after) + eol + indent + `${JSON.stringify(key)}: ${body},` + text.slice(after);
 }
 
+/** Replace the whole text of the one item whose title is `title` with `item`, in appendItem's format. */
+function replaceItem(text: string, title: string, item: Item, eol: string): string {
+  const needle = `"title": ${JSON.stringify(title)},`;
+  const at = text.indexOf(needle);
+  if (at < 0 || text.indexOf(needle, at + 1) >= 0) throw new Error(`title not found exactly once: ${title}`);
+  const start = text.lastIndexOf(eol + "  {" + eol, at);
+  if (start < 0) throw new Error(`no item start before ${title}`);
+  const open = start + eol.length + 2;
+  let depth = 0, inStr = false, end = -1;
+  for (let i = open; i < text.length; i++) {
+    const c = text[i];
+    if (inStr) { if (c === "\\") i++; else if (c === '"') inStr = false; continue; }
+    if (c === '"') inStr = true;
+    else if (c === "{" || c === "[") depth++;
+    else if (c === "}" || c === "]") { depth--; if (depth === 0) { end = i + 1; break; } }
+  }
+  if (end < 0 || end < at) throw new Error(`no item end after ${title}`);
+  const body = JSON.stringify(item, null, 2).split("\n").map((l) => "  " + l).join(eol);
+  return text.slice(0, start + eol.length) + body + text.slice(end);
+}
+
 function appendItem(text: string, item: Item, eol: string): string {
   const end = text.lastIndexOf("]");
   const head = text.slice(0, end).replace(/\s+$/, "");
   const body = JSON.stringify(item, null, 2).split("\n").map((l) => "  " + l).join(eol);
   return head + "," + eol + body + eol + text.slice(end);
+}
+
+// ── RR-449: a held title must really belong to another task, and no other new title may ──
+for (const n of NEW_ITEMS) {
+  const bundleItems = read(path.join(ITEMS, n.bundle)) as Item[];
+  const fixTitle = TITLE_FIX.get(n.code)!.title;
+  const others = bundleItems.filter((it) => it.title === fixTitle && it.title !== n.code && !(it.payload.mockForm === "A" && it.title === n.item.title));
+  if (HELD_TITLES.has(n.code) !== others.length > 0) throw new Error(`${n.code}: HELD_TITLES is wrong (the title "${fixTitle}" is used by ${others.length} other task(s))`);
 }
 
 // ── plan + apply ──
@@ -109,7 +165,7 @@ const unknownBundles = [...rowsBy.keys()].filter((b) => !files.includes(b));
 if (unknownBundles.length) throw new Error(`packs name bundles that do not exist: ${unknownBundles.join(", ")}`);
 
 let pending = 0;
-const report = { models: 0, stimuli: 0, added: 0, audio: 0, unmatched: [] as string[], alreadyDone: 0 };
+const report = { models: 0, stimuli: 0, added: 0, fixed: 0, audio: 0, unmatched: [] as string[], alreadyDone: 0 };
 for (const f of files) {
   const full = path.join(ITEMS, f);
   const before = fs.readFileSync(full, "utf8");
@@ -117,6 +173,7 @@ for (const f of files) {
   const orig = JSON.parse(before) as Item[];
   const expected = structuredClone(orig);
   let text = before;
+  const fixedIdx = new Set<number>();
 
   for (const r of rowsBy.get(f) ?? []) {
     const idx = orig.findIndex((it) => it.title === r.title);
@@ -138,12 +195,22 @@ for (const f of files) {
   }
 
   for (const n of NEW_ITEMS.filter((x) => x.bundle === f)) {
-    const same = orig.filter((it) => it.title === n.item.title);
-    if (same.length === 0) {
+    const byNew = orig.filter((it) => it.title === n.item.title);
+    if (byNew.length === 1 && isDeepStrictEqual(byNew[0], n.item)) continue; // already applied
+    const byCode = orig.filter((it) => it.title === n.code);
+    if (n.code !== n.item.title && byNew.length > 0) throw new Error(`${n.code}: the title "${n.item.title}" belongs to another task in ${f} (add it to HELD_TITLES)`);
+    if (byCode.length === 0) {
       text = appendItem(text, n.item, eol);
       expected.push(structuredClone(n.item));
       report.added++;
-    } else if (same.length > 1 || !isDeepStrictEqual(same[0], n.item)) throw new Error(`${n.item.title}: present with OTHER content`);
+    } else if (byCode.length === 1 && isDeepStrictEqual(byCode[0], n.original)) {
+      // RR-449: still exactly the pack's task → title, criteria and model-answer marking points from the owner's fix.
+      const idx = orig.indexOf(byCode[0]);
+      text = replaceItem(text, n.code, n.item, eol);
+      expected[idx] = structuredClone(n.item);
+      fixedIdx.add(idx);
+      report.fixed++;
+    } else throw new Error(`${n.code}: present with OTHER content`);
   }
 
   if (f.includes("-listening")) {
@@ -165,6 +232,7 @@ for (const f of files) {
   const after = JSON.parse(text) as Item[];
   if (!isDeepStrictEqual(after, expected)) throw new Error(`${f}: the edited bundle is not the original plus the additions`);
   for (let i = 0; i < orig.length; i++) {
+    if (fixedIdx.has(i)) continue; // proved above: the pre-image is the pack's task, the result is newItem()
     const a = after[i], o = orig[i];
     for (const k of Object.keys(o)) if (k !== "payload" && !isDeepStrictEqual(a[k], o[k])) throw new Error(`${f}: ${o.title}: ${k} changed`);
     for (const k of Object.keys(o.payload)) if (k !== "audioUrl" && !isDeepStrictEqual(a.payload[k], o.payload[k])) throw new Error(`${f}: ${o.title}: payload.${k} changed`);
@@ -173,7 +241,7 @@ for (const f of files) {
   if (!CHECK) fs.writeFileSync(full, text);
 }
 
-const summary = `models attached ${report.models} · stimuli added ${report.stimuli} · new tasks added ${report.added} · audioUrl → mp3 ${report.audio} · already applied ${report.alreadyDone} · unmatched ${report.unmatched.length}`;
+const summary = `models attached ${report.models} · stimuli added ${report.stimuli} · new tasks added ${report.added} · mock-A titles/points fixed ${report.fixed} · audioUrl → mp3 ${report.audio} · already applied ${report.alreadyDone} · unmatched ${report.unmatched.length}`;
 if (report.unmatched.length) {
   console.error(`✗ ${summary}\n  ${report.unmatched.join("\n  ")}`);
   process.exit(1);

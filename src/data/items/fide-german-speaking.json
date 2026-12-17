@@ -3312,13 +3312,13 @@
     "taskType": "SPEAKING_PROMPT",
     "difficulty": "FOUNDATION",
     "cefr": "A1",
-    "title": "CH-GE-S-MA-1",
+    "title": "Ein Bild beschreiben: in der Bäckerei",
     "prompt": "Sprechen Sie mindestens 30 Sekunden.",
     "payload": {
       "stimulus": "Sie sehen ein Bild: eine Bäckerei, eine Frau kauft Brot, ein Kind schaut die Kuchen an. Was sehen Sie?",
       "criteria": [
-        "names people/things",
-        "simple sentences"
+        "Nennt Personen und Dinge",
+        "Einfache, ganze Sätze"
       ],
       "minSeconds": 30,
       "prepSeconds": 0,
@@ -3328,8 +3328,8 @@
       "modelAnswer": {
         "text": "Ich sehe eine Bäckerei. Eine Frau kauft Brot. Sie bezahlt an der Kasse. Ein Kind schaut die Kuchen an. Es möchte vielleicht einen Kuchen.",
         "markingPoints": [
-          "names people/things",
-          "simple sentences"
+          "Nennt Personen und Dinge",
+          "Einfache, ganze Sätze"
         ]
       }
     },
@@ -3349,10 +3349,10 @@
     "payload": {
       "stimulus": "Stellen Sie sich vor: Name, Herkunft, Wohnort, Familie.",
       "criteria": [
-        "name",
-        "origin",
-        "place",
-        "family"
+        "Name",
+        "Herkunft",
+        "Wohnort",
+        "Familie"
       ],
       "minSeconds": 30,
       "prepSeconds": 0,
@@ -3362,10 +3362,10 @@
       "modelAnswer": {
         "text": "Ich heisse Samira. Ich komme aus Eritrea. Ich wohne in Winterthur. Ich bin verheiratet und habe zwei Kinder.",
         "markingPoints": [
-          "name",
-          "origin",
-          "place",
-          "family"
+          "Name",
+          "Herkunft",
+          "Wohnort",
+          "Familie"
         ]
       }
     },
@@ -3380,15 +3380,15 @@
     "taskType": "SPEAKING_PROMPT",
     "difficulty": "CORE",
     "cefr": "A2",
-    "title": "CH-GE-S-MA-3",
+    "title": "Bei der Gemeinde anrufen: Abfallsäcke",
     "prompt": "Sprechen Sie mindestens 45 Sekunden.",
     "payload": {
       "stimulus": "Sie rufen bei der Gemeinde an. Sie möchten wissen, wann die Abfallsäcke abgeholt werden. Was sagen Sie?",
       "criteria": [
-        "greeting",
-        "who",
-        "question",
-        "follow-up question"
+        "Begrüssung",
+        "Sagt, wer man ist",
+        "Stellt die Frage",
+        "Stellt eine Nachfrage"
       ],
       "minSeconds": 45,
       "prepSeconds": 0,
@@ -3398,10 +3398,10 @@
       "modelAnswer": {
         "text": "Grüezi, hier ist Herr Kaya. Ich bin neu in der Gemeinde. Können Sie mir sagen, an welchem Tag die Abfallsäcke abgeholt werden? Und wo kann ich die Gebührensäcke kaufen? Danke vielmals.",
         "markingPoints": [
-          "greeting",
-          "who",
-          "question",
-          "follow-up question"
+          "Begrüssung",
+          "Sagt, wer man ist",
+          "Stellt die Frage",
+          "Stellt eine Nachfrage"
         ]
       }
     },
@@ -3416,14 +3416,14 @@
     "taskType": "SPEAKING_PROMPT",
     "difficulty": "CORE",
     "cefr": "A2",
-    "title": "CH-GE-S-MA-4",
+    "title": "Vom letzten Wochenende erzählen",
     "prompt": "Sprechen Sie mindestens 60 Sekunden.",
     "payload": {
       "stimulus": "Erzählen Sie: Was haben Sie letztes Wochenende gemacht?",
       "criteria": [
-        "past tense (Perfekt)",
-        "time order",
-        "evaluation"
+        "Vergangenheit (Perfekt)",
+        "Zeitliche Reihenfolge",
+        "Bewertung"
       ],
       "minSeconds": 60,
       "prepSeconds": 0,
@@ -3433,9 +3433,9 @@
       "modelAnswer": {
         "text": "Am Samstag habe ich am Morgen eingekauft und dann die Wohnung geputzt. Am Nachmittag sind wir mit den Kindern an den See gegangen. Am Sonntag haben wir Freunde zum Essen eingeladen. Es war ein schönes Wochenende.",
         "markingPoints": [
-          "past tense (Perfekt)",
-          "time order",
-          "evaluation"
+          "Vergangenheit (Perfekt)",
+          "Zeitliche Reihenfolge",
+          "Bewertung"
         ]
       }
     },
@@ -3450,15 +3450,15 @@
     "taskType": "SPEAKING_PROMPT",
     "difficulty": "STRETCH",
     "cefr": "B1",
-    "title": "CH-GE-S-MA-5",
+    "title": "Meinung: zweite Landessprache im Kindergarten",
     "prompt": "Sprechen Sie mindestens 90 Sekunden.",
     "payload": {
       "stimulus": "Sollen Kinder in der Schweiz schon im Kindergarten eine zweite Landessprache lernen? Sagen Sie Ihre Meinung und begründen Sie.",
       "criteria": [
-        "opinion",
-        "reason",
-        "counter-point",
-        "conclusion"
+        "Meinung",
+        "Begründung",
+        "Gegenargument",
+        "Schluss"
       ],
       "minSeconds": 90,
       "prepSeconds": 0,
@@ -3468,10 +3468,10 @@
       "modelAnswer": {
         "text": "Ich finde es gut, wenn Kinder früh eine zweite Sprache lernen, weil sie in diesem Alter sehr schnell lernen. In der Schweiz ist das besonders nützlich, denn man braucht oft Französisch oder Deutsch für die Arbeit. Aber es darf nicht zu viel sein. Für Kinder, die zu Hause eine andere Sprache sprechen, ist schon Deutsch eine neue Sprache. Deshalb sollte man zuerst gut Deutsch lernen und dann die zweite Landessprache.",
         "markingPoints": [
-          "opinion",
-          "reason",
-          "counter-point",
-          "conclusion"
+          "Meinung",
+          "Begründung",
+          "Gegenargument",
+          "Schluss"
         ]
       }
     },
@@ -3486,14 +3486,14 @@
     "taskType": "SPEAKING_PROMPT",
     "difficulty": "STRETCH",
     "cefr": "B1",
-    "title": "CH-GE-S-MA-6",
+    "title": "Gemeinsam planen: ein Abschiedsfest",
     "prompt": "Sprechen Sie mindestens 90 Sekunden.",
     "payload": {
       "stimulus": "Sie und eine Kollegin organisieren ein Abschiedsfest für einen Arbeitskollegen. Machen Sie Vorschläge: wann, wo, Essen, Geschenk.",
       "criteria": [
-        "suggestions for each point",
-        "reasons",
-        "asks the partner"
+        "Vorschlag zu jedem Punkt",
+        "Begründungen",
+        "Fragt die Partnerin"
       ],
       "minSeconds": 90,
       "prepSeconds": 0,
@@ -3503,9 +3503,9 @@
       "modelAnswer": {
         "text": "Ich schlage vor, dass wir das Fest am Freitag nach der Arbeit machen, dann haben alle Zeit. Wir könnten den Pausenraum nehmen, das kostet nichts. Für das Essen kann jeder etwas mitbringen, zum Beispiel einen Salat oder einen Kuchen. Als Geschenk finde ich einen Gutschein gut, weil er dann selber etwas aussuchen kann. Was meinst du?",
         "markingPoints": [
-          "suggestions for each point",
-          "reasons",
-          "asks the partner"
+          "Vorschlag zu jedem Punkt",
+          "Begründungen",
+          "Fragt die Partnerin"
         ]
       }
     },

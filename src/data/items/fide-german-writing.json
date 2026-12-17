@@ -3674,13 +3674,13 @@
     "taskType": "WRITING_PROMPT",
     "difficulty": "FOUNDATION",
     "cefr": "A1",
-    "title": "CH-GE-W-MA-1",
+    "title": "Formular: Kind für den Mittagstisch anmelden",
     "prompt": "Schreiben Sie 15 bis 40 Wörter.",
     "payload": {
       "stimulus": "Sie melden Ihr Kind für den Mittagstisch der Schule an. Füllen Sie die Angaben aus: Name des Kindes, Klasse, Tage, Allergien, Telefonnummer der Eltern.",
       "criteria": [
-        "all fields",
-        "short and clear"
+        "Alle Angaben ausgefüllt",
+        "Kurz und klar"
       ],
       "wordRange": [
         15,
@@ -3692,8 +3692,8 @@
       "modelAnswer": {
         "text": "Name des Kindes: Leyla Demir. Klasse: 2b. Tage: Montag, Dienstag und Donnerstag. Allergien: keine, aber sie isst kein Schweinefleisch. Telefon der Mutter: 079 123 45 67.",
         "markingPoints": [
-          "all fields",
-          "short and clear"
+          "Alle Angaben ausgefüllt",
+          "Kurz und klar"
         ]
       }
     },
@@ -3708,15 +3708,15 @@
     "taskType": "WRITING_PROMPT",
     "difficulty": "CORE",
     "cefr": "A2",
-    "title": "CH-GE-W-MA-2",
+    "title": "Nachricht: Deutschkurs absagen",
     "prompt": "Schreiben Sie 35 bis 60 Wörter.",
     "payload": {
       "stimulus": "Sie können morgen nicht zum Deutschkurs kommen. Schreiben Sie eine kurze Nachricht an Ihre Kursleiterin: Warum nicht? Wann kommen Sie wieder? Bitten Sie um die Hausaufgaben.",
       "criteria": [
-        "greeting/closing",
-        "reason",
-        "when back",
-        "request"
+        "Anrede und Gruss",
+        "Grund genannt",
+        "Wann man wieder kommt",
+        "Bitte um die Hausaufgaben"
       ],
       "wordRange": [
         35,
@@ -3728,10 +3728,10 @@
       "modelAnswer": {
         "text": "Liebe Frau Meier, leider kann ich morgen nicht in den Kurs kommen, weil ich einen Termin beim Arzt habe. Am Donnerstag bin ich wieder da. Können Sie mir bitte die Hausaufgaben per E-Mail schicken? Vielen Dank und freundliche Grüsse, Ahmed",
         "markingPoints": [
-          "greeting/closing",
-          "reason",
-          "when back",
-          "request"
+          "Anrede und Gruss",
+          "Grund genannt",
+          "Wann man wieder kommt",
+          "Bitte um die Hausaufgaben"
         ]
       }
     },
@@ -3746,15 +3746,15 @@
     "taskType": "WRITING_PROMPT",
     "difficulty": "STRETCH",
     "cefr": "B1",
-    "title": "CH-GE-W-MA-3",
+    "title": "E-Mail an die Verwaltung: Waschmaschine defekt",
     "prompt": "Schreiben Sie 80 bis 130 Wörter.",
     "payload": {
       "stimulus": "In Ihrem Wohnhaus funktioniert die Waschmaschine seit zwei Wochen nicht. Schreiben Sie der Hausverwaltung: Beschreiben Sie das Problem, erklären Sie, warum es wichtig ist, und schlagen Sie eine Lösung vor.",
       "criteria": [
-        "formal greeting/closing",
-        "problem described",
-        "why it matters",
-        "clear request / solution"
+        "Formelle Anrede und Gruss",
+        "Problem beschrieben",
+        "Warum es wichtig ist",
+        "Klare Bitte oder Lösung"
       ],
       "wordRange": [
         80,
@@ -3766,10 +3766,10 @@
       "modelAnswer": {
         "text": "Sehr geehrte Damen und Herren, ich wohne an der Bahnhofstrasse 12 im zweiten Stock. Seit zwei Wochen funktioniert die Waschmaschine im Keller nicht mehr. Sie startet, aber nach ein paar Minuten bleibt sie stehen. Das ist für uns ein grosses Problem, weil wir drei kleine Kinder haben und fast jeden Tag waschen müssen. Im Moment gehen wir in den Waschsalon, und das ist teuer. Könnten Sie bitte so schnell wie möglich einen Techniker schicken? Ich bin am Morgen meistens zu Hause. Vielen Dank für Ihre Hilfe. Freundliche Grüsse, Maria Santos",
         "markingPoints": [
-          "formal greeting/closing",
-          "problem described",
-          "why it matters",
-          "clear request / solution"
+          "Formelle Anrede und Gruss",
+          "Problem beschrieben",
+          "Warum es wichtig ist",
+          "Klare Bitte oder Lösung"
         ]
       }
     },
