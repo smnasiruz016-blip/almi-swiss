@@ -3258,13 +3258,13 @@
     "taskType": "SPEAKING_PROMPT",
     "difficulty": "FOUNDATION",
     "cefr": "A1",
-    "title": "CH-FR-S-MA-1",
+    "title": "Décrire une image : à la boulangerie",
     "prompt": "Parlez pendant au moins 30 secondes.",
     "payload": {
       "stimulus": "Vous voyez une image : une boulangerie, une femme achète du pain, un enfant regarde les gâteaux. Que voyez-vous ?",
       "criteria": [
-        "names people/things",
-        "simple sentences"
+        "Nomme les personnes et les choses",
+        "Phrases simples et complètes"
       ],
       "minSeconds": 30,
       "prepSeconds": 0,
@@ -3274,8 +3274,8 @@
       "modelAnswer": {
         "text": "Je vois une boulangerie. Une femme achète du pain. Elle paie à la caisse. Un enfant regarde les gâteaux. Il veut peut-être un gâteau.",
         "markingPoints": [
-          "names people/things",
-          "simple sentences"
+          "Nomme les personnes et les choses",
+          "Phrases simples et complètes"
         ]
       }
     },
@@ -3290,15 +3290,15 @@
     "taskType": "SPEAKING_PROMPT",
     "difficulty": "FOUNDATION",
     "cefr": "A1",
-    "title": "CH-FR-S-MA-2",
+    "title": "Se présenter : nom, origine, famille",
     "prompt": "Parlez pendant au moins 30 secondes.",
     "payload": {
       "stimulus": "Présentez-vous : nom, origine, domicile, famille.",
       "criteria": [
-        "name",
-        "origin",
-        "place",
-        "family"
+        "Nom",
+        "Origine",
+        "Domicile",
+        "Famille"
       ],
       "minSeconds": 30,
       "prepSeconds": 0,
@@ -3308,10 +3308,10 @@
       "modelAnswer": {
         "text": "Je m'appelle Samira. Je viens d'Érythrée. J'habite à Lausanne. Je suis mariée et j'ai deux enfants.",
         "markingPoints": [
-          "name",
-          "origin",
-          "place",
-          "family"
+          "Nom",
+          "Origine",
+          "Domicile",
+          "Famille"
         ]
       }
     },
@@ -3326,15 +3326,15 @@
     "taskType": "SPEAKING_PROMPT",
     "difficulty": "CORE",
     "cefr": "A2",
-    "title": "CH-FR-S-MA-3",
+    "title": "Téléphoner à la commune : sacs poubelles",
     "prompt": "Parlez pendant au moins 45 secondes.",
     "payload": {
       "stimulus": "Vous téléphonez à la commune. Vous voulez savoir quand les sacs poubelles sont ramassés. Que dites-vous ?",
       "criteria": [
-        "greeting",
-        "who",
-        "question",
-        "follow-up question"
+        "Salutation",
+        "Dit qui on est",
+        "Pose la question",
+        "Pose une question de suivi"
       ],
       "minSeconds": 45,
       "prepSeconds": 0,
@@ -3344,10 +3344,10 @@
       "modelAnswer": {
         "text": "Bonjour, ici Monsieur Kaya. Je viens d'arriver dans la commune. Pouvez-vous me dire quel jour les sacs poubelles sont ramassés ? Et où est-ce que je peux acheter les sacs taxés ? Merci beaucoup.",
         "markingPoints": [
-          "greeting",
-          "who",
-          "question",
-          "follow-up question"
+          "Salutation",
+          "Dit qui on est",
+          "Pose la question",
+          "Pose une question de suivi"
         ]
       }
     },
@@ -3362,14 +3362,14 @@
     "taskType": "SPEAKING_PROMPT",
     "difficulty": "CORE",
     "cefr": "A2",
-    "title": "CH-FR-S-MA-4",
+    "title": "Raconter le week-end dernier",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
       "stimulus": "Racontez : qu'avez-vous fait le week-end dernier ?",
       "criteria": [
-        "passé composé",
-        "time order",
-        "evaluation"
+        "Passé composé",
+        "Ordre chronologique",
+        "Appréciation"
       ],
       "minSeconds": 60,
       "prepSeconds": 0,
@@ -3379,9 +3379,9 @@
       "modelAnswer": {
         "text": "Samedi matin, j'ai fait les courses et ensuite j'ai nettoyé l'appartement. L'après-midi, nous sommes allés au lac avec les enfants. Dimanche, nous avons invité des amis à manger. C'était un beau week-end.",
         "markingPoints": [
-          "passé composé",
-          "time order",
-          "evaluation"
+          "Passé composé",
+          "Ordre chronologique",
+          "Appréciation"
         ]
       }
     },
@@ -3396,15 +3396,15 @@
     "taskType": "SPEAKING_PROMPT",
     "difficulty": "STRETCH",
     "cefr": "B1",
-    "title": "CH-FR-S-MA-5",
+    "title": "Opinion : une deuxième langue nationale à l'école enfantine",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
       "stimulus": "Faut-il apprendre une deuxième langue nationale dès l'école enfantine ? Donnez votre avis et justifiez-le.",
       "criteria": [
-        "opinion",
-        "reason",
-        "counter-point",
-        "conclusion"
+        "Opinion",
+        "Justification",
+        "Contre-argument",
+        "Conclusion"
       ],
       "minSeconds": 90,
       "prepSeconds": 0,
@@ -3414,10 +3414,10 @@
       "modelAnswer": {
         "text": "Je trouve que c'est une bonne idée d'apprendre une deuxième langue tôt, parce que les enfants apprennent très vite à cet âge. En Suisse, c'est particulièrement utile, car on a souvent besoin de l'allemand ou du français pour le travail. Mais il ne faut pas que ce soit trop. Pour les enfants qui parlent une autre langue à la maison, le français est déjà une nouvelle langue. C'est pourquoi il faudrait d'abord bien apprendre le français, puis la deuxième langue nationale.",
         "markingPoints": [
-          "opinion",
-          "reason",
-          "counter-point",
-          "conclusion"
+          "Opinion",
+          "Justification",
+          "Contre-argument",
+          "Conclusion"
         ]
       }
     },
@@ -3432,14 +3432,14 @@
     "taskType": "SPEAKING_PROMPT",
     "difficulty": "STRETCH",
     "cefr": "B1",
-    "title": "CH-FR-S-MA-6",
+    "title": "Organiser ensemble : une fête d'adieu",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
       "stimulus": "Avec une collègue, vous organisez une fête d'adieu pour un collègue. Faites des propositions : quand, où, repas, cadeau.",
       "criteria": [
-        "suggestions for each point",
-        "reasons",
-        "asks the partner"
+        "Proposition pour chaque point",
+        "Justifications",
+        "Demande l'avis du partenaire"
       ],
       "minSeconds": 90,
       "prepSeconds": 0,
@@ -3449,9 +3449,9 @@
       "modelAnswer": {
         "text": "Je propose qu'on fasse la fête vendredi après le travail, comme ça tout le monde est libre. On pourrait utiliser la salle de pause, c'est gratuit. Pour le repas, chacun peut apporter quelque chose, par exemple une salade ou un gâteau. Comme cadeau, je trouve qu'un bon d'achat est bien, parce qu'il peut choisir lui-même. Qu'est-ce que tu en penses ?",
         "markingPoints": [
-          "suggestions for each point",
-          "reasons",
-          "asks the partner"
+          "Proposition pour chaque point",
+          "Justifications",
+          "Demande l'avis du partenaire"
         ]
       }
     },

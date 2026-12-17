@@ -6,7 +6,9 @@
 //
 // A1 AUDIO     all 340 listening items point at /audio/ch/<stem>.mp3; every file exists in public/, is an MP3 and is not
 //              gitignored (so it ships in the deploy). No browser speech (speechSynthesis) anywhere in src.
-// C1 PACK      the 18 fide mock-A tasks are each present ONCE, verbatim (task text = stimulus, model answer, marking points)
+// C1 PACK      the 18 fide mock-A tasks are each present ONCE, verbatim (task text = stimulus, model answer), with the
+//              owner's RR-449 title and marking points (payload.criteria AND modelAnswer.markingPoints). A title that
+//              another task in the bundle already has is held: the task keeps its code (two equal titles = one item id).
 // C2 MODELS    every active writing/speaking task in every bundle has a model answer, verbatim from the owner's packs
 // C3 STIMULUS  every active writing/speaking task has a non-empty stimulus (19 fide-german-speaking tasks had none)
 // C4 UNIQUE    no title twice in a bundle
@@ -39,7 +41,7 @@ interface World {
   raw: Raw[];
   audio: Map<string, { exists: boolean; mp3: boolean; ignored: boolean }>;
   files: Map<string, string>;
-  packTasks: { bundle: string; title: string; task: string; model: string; points: string[] }[];
+  packTasks: { bundle: string; code: string; title: string; held: boolean; task: string; model: string; points: string[] }[];
   packModels: { bundle: string; title: string; text: string; stimulusToAdd?: string }[];
   sittings: Sit[];
   practiceClient: unknown[];
@@ -78,10 +80,18 @@ function load(): World {
   for (const f of [...walk("src"), ".gitignore"]) files.set(f, rd(f));
   const RAW = "scripts/items/raw/rr447/";
   const pack = JSON.parse(rd(RAW + "almiswiss_fide_models_content.json")) as { items: Record<string, { title: string; exam: string; skill: string; payload: { task: string; modelAnswer: { text: string; markingPoints: string[] } } }[]> };
-  const packTasks = Object.values(pack.items).flat().map((t) => ({
-    bundle: `fide-${t.exam === "FIDE_GERMAN" ? "german" : "french"}-${t.skill.toLowerCase()}`,
-    title: t.title, task: t.payload.task, model: t.payload.modelAnswer.text, points: t.payload.modelAnswer.markingPoints,
-  }));
+  const overrides = new Map((JSON.parse(rd(RAW + "almiswiss_mockA_titles_rr449.json")).items as { code: string; title: string }[]).map((x) => [x.code, x.title]));
+  const fixes = new Map((JSON.parse(rd(RAW + "almiswiss_mockA_titles_fix.json")).items as { code: string; title: string; markingPoints: string[] }[]).map((x) => [x.code, x]));
+  const packTasks = Object.values(pack.items).flat().map((t) => {
+    const bundle = `fide-${t.exam === "FIDE_GERMAN" ? "german" : "french"}-${t.skill.toLowerCase()}`;
+    const fx = fixes.get(t.title);
+    if (!fx) throw new Error(`${t.title}: not in almiswiss_mockA_titles_fix.json`);
+    // held: the owner's title already belongs to a task that is not a pack task (no mockForm)
+    const held = raw.some((r) => r.bundle === bundle && r.item.title === fx.title && (r.item.payload as { mockForm?: string }).mockForm === undefined);
+    // RR-449 B: a held task takes the owner's own title from almiswiss_mockA_titles_rr449.json
+    return { bundle, code: t.title, title: held ? overrides.get(t.title) ?? t.title : fx.title, held, task: t.payload.task, model: t.payload.modelAnswer.text, points: fx.markingPoints };
+  });
+  if (fixes.size !== packTasks.length) throw new Error("the title fix does not name exactly the pack's tasks");
   const packModels = ["almiswiss_models_fide_german_writing.json", "almiswiss_models_fide_german_speaking.json", "almiswiss_models_fide_french_writing.json", "almiswiss_models_fide_french_speaking.json", "almiswiss_models_other_bundles.json"]
     .flatMap((f) => (JSON.parse(rd(RAW + f)).items as { bundle: string; title: string; modelAnswer: string; stimulusToAdd?: string }[]).map((r) => ({ bundle: r.bundle, title: r.title, text: r.modelAnswer, stimulusToAdd: r.stimulusToAdd })));
   const sittings: Sit[] = [];
@@ -123,8 +133,9 @@ function check(w: World): Fail[] {
   for (const t of w.packTasks) {
     const hits = w.raw.filter((r) => r.bundle === t.bundle && r.item.title === t.title);
     if (hits.length !== 1) { fail("C1", `${t.title}: ${hits.length} copies in ${t.bundle}`); continue; }
-    const p = hits[0].item.payload as { stimulus?: string; modelAnswer?: { text?: string; markingPoints?: string[] } };
+    const p = hits[0].item.payload as { stimulus?: string; criteria?: string[]; modelAnswer?: { text?: string; markingPoints?: string[] } };
     if (p.stimulus !== t.task) fail("C1", `${t.title}: the task text is not the pack's`);
+    if (JSON.stringify(p.criteria) !== JSON.stringify(t.points)) fail("C1", `${t.title}: the criteria are not the owner's marking points`);
     if (p.modelAnswer?.text !== t.model || JSON.stringify(p.modelAnswer?.markingPoints) !== JSON.stringify(t.points)) fail("C1", `${t.title}: the model answer is not the pack's`);
   }
   // ── C2 models · C3 stimulus · C4 unique ──
@@ -190,6 +201,13 @@ function check(w: World): Fail[] {
   const pf = words.match(/\b(pass(ed)?|fail(ed)?)\b/i);
   if (pf) fail("M4", `the mock speaks of "${pf[0]}"`);
   if (!/Estimated level/.test(runner)) fail("M4", "the review shows no estimated level per part");
+  // RR-449: the owner's label, exactly, in the shared module, and rendered as the caption of the estimate table
+  const sharedMod = w.files.get("src/lib/ch/mock-shared.ts") ?? "";
+  if (!sharedMod.includes('ESTIMATE_LABEL = "AlmiWorld estimate — not a fide result"') || !/<caption[^>]*>\s*\{ESTIMATE_LABEL\}\s*<\/caption>/.test(runner))
+    fail("M4", 'the estimated levels are not labelled "AlmiWorld estimate — not a fide result"');
+  // RR-449: live showed "90minutes": the server render dropped the space after {total}. Every "{…} minutes" in a page
+  // must carry an explicit {" "}.
+  for (const [p, t] of w.files) if (p.startsWith("src/app/") && p.endsWith(".tsx") && /\}[ \t]+minutes\b/.test(t)) fail("M3", `${p}: "{…} minutes" without {" "} renders as "90minutes"`);
   const e = w.estimate;
   const all = (n: number, share: number, level?: string) => Array.from({ length: n }, () => ({ share, level }));
   const cases: [string, ReturnType<typeof estimateLevel>, string][] = [
@@ -235,6 +253,9 @@ const FAULTS: Record<string, Fault> = {
   "gitignored": ["A1", (w) => { for (const [u, a] of w.audio) w.audio.set(u, { ...a, ignored: true }); }],
   "speech-api": ["A1", (w) => setFile(w, "src/components/ch/PracticeAudio.tsx", (s) => s + "\nconst u = new SpeechSynthesisUtterance('x');\n")],
   "pack-task-missing": ["C1", (w) => { const t = w.packTasks[0]; w.raw = w.raw.filter((r) => !(r.bundle === t.bundle && r.item.title === t.title)); }],
+  "title-still-code": ["C1", (w) => { const t = w.packTasks.find((x) => !x.held)!; const r = w.raw.find((x) => x.bundle === t.bundle && x.item.title === t.title)!; r.item = { ...r.item, title: t.code }; }],
+  "held-title-code": ["C1", (w) => { const t = w.packTasks.find((x) => x.held)!; const r = w.raw.find((x) => x.bundle === t.bundle && x.item.title === t.title)!; r.item = { ...r.item, title: t.code }; }],
+  "points-english": ["C1", (w) => { const t = w.packTasks[0]; const r = w.raw.find((x) => x.bundle === t.bundle && x.item.title === t.title)!; r.item = { ...r.item, payload: { ...(r.item.payload as object), criteria: ["all fields", "short and clear"] } }; }],
   "pack-task-edited": ["C1", (w) => { const t = w.packTasks[0]; const r = w.raw.find((x) => x.item.title === t.title)!; r.item = { ...r.item, payload: { ...(r.item.payload as object), stimulus: t.task + " " } }; }],
   "model-missing": ["C2", (w) => { const r = firstProductive(w, "telc-goethe-german-writing"); const { modelAnswer, ...rest } = r.item.payload as Record<string, unknown>; void modelAnswer; r.item = { ...r.item, payload: rest }; }],
   "model-edited": ["C2", (w) => { const r = firstProductive(w, "fide-french-speaking"); r.item = { ...r.item, payload: { ...(r.item.payload as object), modelAnswer: { text: "Bonjour." } } }; }],
@@ -251,6 +272,8 @@ const FAULTS: Record<string, Fault> = {
   "no-timer": ["M3", (w) => setFile(w, "src/components/ch/MockFormRunner.tsx", (s) => s.replace("setInterval(", "setTimeout("))],
   "no-move-on": ["M3", (w) => setFile(w, "src/components/ch/MockFormRunner.tsx", (s) => s.replace("now >= endsAt) endStep()", "now >= endsAt) setPhase(\"done\")"))],
   "old-runner": ["M3", (w) => { w.files.set("src/components/ch/MockRunner.tsx", "export {}"); }],
+  "minutes-run-together": ["M3", (w) => setFile(w, "src/app/(app)/practice/[exam]/mock/page.tsx", (s) => s.replace('{total}{" "}minutes', "{total} minutes"))],
+  "no-estimate-label": ["M4", (w) => setFile(w, "src/components/ch/MockFormRunner.tsx", (s) => s.replace("{ESTIMATE_LABEL}", "Your result"))],
   "pass-fail": ["M4", (w) => setFile(w, "src/components/ch/MockFormRunner.tsx", (s) => s.replace("Estimated level: ${levelWords(est)}", "${est ? \"Passed\" : \"Failed\"}"))],
   "bad-estimate": ["M4", (w) => { w.estimate = () => ({ level: "B1", below: false }); }],
   "self-rating": ["M5", (w) => setFile(w, "src/components/ch/MockFormRunner.tsx", (s) => s + "\nconst RATINGS = [\"CLEAR\"];\n")],

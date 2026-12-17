@@ -45,7 +45,7 @@ export default async function MockPage({
       </p>
       <h1 className="mt-1 text-3xl font-semibold text-almi-ink">{exam.name}: timed practice mock</h1>
       <p className="mt-2 max-w-2xl text-sm text-almi-text">
-        Four parts in the order of the fide test: {form.parts.map((p) => p.name[language]).join(", ")}. {total} minutes of
+        Four parts in the order of the fide test: {form.parts.map((p) => p.name[language]).join(", ")}. {total}{" "}minutes of
         practice timing, with a countdown per part (not the real test&apos;s minutes). Listening clips play once. Writing and
         speaking are graded by AI (speaking answers are typed and graded as text). At the end you get an estimated level
         per part, never a pass or a fail: a practice estimate, not a fide result.

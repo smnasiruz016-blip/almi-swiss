@@ -3668,13 +3668,13 @@
     "taskType": "WRITING_PROMPT",
     "difficulty": "FOUNDATION",
     "cefr": "A1",
-    "title": "CH-FR-W-MA-1",
+    "title": "Formulaire : inscrire son enfant à l'accueil de midi",
     "prompt": "Écrivez 15 à 40 mots.",
     "payload": {
       "stimulus": "Vous inscrivez votre enfant à l'accueil de midi de l'école. Remplissez : nom de l'enfant, classe, jours, allergies, téléphone des parents.",
       "criteria": [
-        "all fields",
-        "short and clear"
+        "Toutes les informations remplies",
+        "Court et clair"
       ],
       "wordRange": [
         15,
@@ -3686,8 +3686,8 @@
       "modelAnswer": {
         "text": "Nom de l'enfant : Leyla Demir. Classe : 4P. Jours : lundi, mardi et jeudi. Allergies : aucune, mais elle ne mange pas de porc. Téléphone de la mère : 079 123 45 67.",
         "markingPoints": [
-          "all fields",
-          "short and clear"
+          "Toutes les informations remplies",
+          "Court et clair"
         ]
       }
     },
@@ -3702,15 +3702,15 @@
     "taskType": "WRITING_PROMPT",
     "difficulty": "CORE",
     "cefr": "A2",
-    "title": "CH-FR-W-MA-2",
+    "title": "Message : annuler le cours de français",
     "prompt": "Écrivez 35 à 60 mots.",
     "payload": {
       "stimulus": "Demain, vous ne pouvez pas venir au cours de français. Écrivez un court message à votre enseignante : pourquoi ? quand revenez-vous ? Demandez les devoirs.",
       "criteria": [
-        "greeting/closing",
-        "reason",
-        "when back",
-        "request"
+        "Salutation et formule finale",
+        "Raison donnée",
+        "Quand on revient",
+        "Demande des devoirs"
       ],
       "wordRange": [
         35,
@@ -3722,10 +3722,10 @@
       "modelAnswer": {
         "text": "Bonjour Madame Favre, malheureusement je ne peux pas venir au cours demain, parce que j'ai un rendez-vous chez le médecin. Je serai là jeudi. Est-ce que vous pouvez m'envoyer les devoirs par e-mail, s'il vous plaît ? Merci beaucoup et meilleures salutations, Ahmed",
         "markingPoints": [
-          "greeting/closing",
-          "reason",
-          "when back",
-          "request"
+          "Salutation et formule finale",
+          "Raison donnée",
+          "Quand on revient",
+          "Demande des devoirs"
         ]
       }
     },
@@ -3740,15 +3740,15 @@
     "taskType": "WRITING_PROMPT",
     "difficulty": "STRETCH",
     "cefr": "B1",
-    "title": "CH-FR-W-MA-3",
+    "title": "Courriel à la gérance : machine à laver en panne",
     "prompt": "Écrivez 80 à 130 mots.",
     "payload": {
       "stimulus": "Dans votre immeuble, la machine à laver ne fonctionne plus depuis deux semaines. Écrivez à la gérance : décrivez le problème, expliquez pourquoi c'est important et proposez une solution.",
       "criteria": [
-        "formal greeting/closing",
-        "problem described",
-        "why it matters",
-        "clear request / solution"
+        "Salutation et formule finale formelles",
+        "Problème décrit",
+        "Pourquoi c'est important",
+        "Demande ou solution claire"
       ],
       "wordRange": [
         80,
@@ -3760,10 +3760,10 @@
       "modelAnswer": {
         "text": "Madame, Monsieur, j'habite au deuxième étage de la rue de la Gare 12. Depuis deux semaines, la machine à laver de la buanderie ne fonctionne plus. Elle démarre, mais après quelques minutes elle s'arrête. C'est un gros problème pour nous, parce que nous avons trois petits enfants et nous devons laver presque tous les jours. En ce moment, nous allons à la laverie, et cela coûte cher. Pourriez-vous envoyer un technicien le plus vite possible ? Je suis souvent à la maison le matin. Je vous remercie de votre aide. Meilleures salutations, Maria Santos",
         "markingPoints": [
-          "formal greeting/closing",
-          "problem described",
-          "why it matters",
-          "clear request / solution"
+          "Salutation et formule finale formelles",
+          "Problème décrit",
+          "Pourquoi c'est important",
+          "Demande ou solution claire"
         ]
       }
     },

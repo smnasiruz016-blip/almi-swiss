@@ -1,0 +1,173 @@
+{
+ "note": "Replace title and modelAnswer.markingPoints for the 18 fide mock-A items. Wording final.",
+ "items": [
+  {
+   "code": "CH-GE-W-MA-1",
+   "title": "Formular: Kind für den Mittagstisch anmelden",
+   "markingPoints": [
+    "Alle Angaben ausgefüllt",
+    "Kurz und klar"
+   ]
+  },
+  {
+   "code": "CH-GE-W-MA-2",
+   "title": "Nachricht: Deutschkurs absagen",
+   "markingPoints": [
+    "Anrede und Gruss",
+    "Grund genannt",
+    "Wann man wieder kommt",
+    "Bitte um die Hausaufgaben"
+   ]
+  },
+  {
+   "code": "CH-GE-W-MA-3",
+   "title": "E-Mail an die Verwaltung: Waschmaschine defekt",
+   "markingPoints": [
+    "Formelle Anrede und Gruss",
+    "Problem beschrieben",
+    "Warum es wichtig ist",
+    "Klare Bitte oder Lösung"
+   ]
+  },
+  {
+   "code": "CH-GE-S-MA-1",
+   "title": "Ein Bild beschreiben: in der Bäckerei",
+   "markingPoints": [
+    "Nennt Personen und Dinge",
+    "Einfache, ganze Sätze"
+   ]
+  },
+  {
+   "code": "CH-GE-S-MA-2",
+   "title": "Sich vorstellen",
+   "markingPoints": [
+    "Name",
+    "Herkunft",
+    "Wohnort",
+    "Familie"
+   ]
+  },
+  {
+   "code": "CH-GE-S-MA-3",
+   "title": "Bei der Gemeinde anrufen: Abfallsäcke",
+   "markingPoints": [
+    "Begrüssung",
+    "Sagt, wer man ist",
+    "Stellt die Frage",
+    "Stellt eine Nachfrage"
+   ]
+  },
+  {
+   "code": "CH-GE-S-MA-4",
+   "title": "Vom letzten Wochenende erzählen",
+   "markingPoints": [
+    "Vergangenheit (Perfekt)",
+    "Zeitliche Reihenfolge",
+    "Bewertung"
+   ]
+  },
+  {
+   "code": "CH-GE-S-MA-5",
+   "title": "Meinung: zweite Landessprache im Kindergarten",
+   "markingPoints": [
+    "Meinung",
+    "Begründung",
+    "Gegenargument",
+    "Schluss"
+   ]
+  },
+  {
+   "code": "CH-GE-S-MA-6",
+   "title": "Gemeinsam planen: ein Abschiedsfest",
+   "markingPoints": [
+    "Vorschlag zu jedem Punkt",
+    "Begründungen",
+    "Fragt die Partnerin"
+   ]
+  },
+  {
+   "code": "CH-FR-W-MA-1",
+   "title": "Formulaire : inscrire son enfant à l'accueil de midi",
+   "markingPoints": [
+    "Toutes les informations remplies",
+    "Court et clair"
+   ]
+  },
+  {
+   "code": "CH-FR-W-MA-2",
+   "title": "Message : annuler le cours de français",
+   "markingPoints": [
+    "Salutation et formule finale",
+    "Raison donnée",
+    "Quand on revient",
+    "Demande des devoirs"
+   ]
+  },
+  {
+   "code": "CH-FR-W-MA-3",
+   "title": "Courriel à la gérance : machine à laver en panne",
+   "markingPoints": [
+    "Salutation et formule finale formelles",
+    "Problème décrit",
+    "Pourquoi c'est important",
+    "Demande ou solution claire"
+   ]
+  },
+  {
+   "code": "CH-FR-S-MA-1",
+   "title": "Décrire une image : à la boulangerie",
+   "markingPoints": [
+    "Nomme les personnes et les choses",
+    "Phrases simples et complètes"
+   ]
+  },
+  {
+   "code": "CH-FR-S-MA-2",
+   "title": "Se présenter",
+   "markingPoints": [
+    "Nom",
+    "Origine",
+    "Domicile",
+    "Famille"
+   ]
+  },
+  {
+   "code": "CH-FR-S-MA-3",
+   "title": "Téléphoner à la commune : sacs poubelles",
+   "markingPoints": [
+    "Salutation",
+    "Dit qui on est",
+    "Pose la question",
+    "Pose une question de suivi"
+   ]
+  },
+  {
+   "code": "CH-FR-S-MA-4",
+   "title": "Raconter le week-end dernier",
+   "markingPoints": [
+    "Passé composé",
+    "Ordre chronologique",
+    "Appréciation"
+   ]
+  },
+  {
+   "code": "CH-FR-S-MA-5",
+   "title": "Opinion : une deuxième langue nationale à l'école enfantine",
+   "markingPoints": [
+    "Opinion",
+    "Justification",
+    "Contre-argument",
+    "Conclusion"
+   ]
+  },
+  {
+   "code": "CH-FR-S-MA-6",
+   "title": "Organiser ensemble : une fête d'adieu",
+   "markingPoints": [
+    "Proposition pour chaque point",
+    "Justifications",
+    "Demande l'avis du partenaire"
+   ]
+  }
+ ]
+}
