@@ -1,0 +1,7 @@
+{
+  "note": "Owner decision RR-449 (17 Dec 2026, 16:35 PKT), verbatim from C:\\Projects\\_handoffs\\RR-449_after_inventory.md, B: the two mock-A titles that were held (their almiswiss_mockA_titles_fix.json titles were already titles of other tasks in the same bundles).",
+  "items": [
+    { "code": "CH-GE-S-MA-2", "title": "Sich vorstellen: Name, Herkunft, Familie" },
+    { "code": "CH-FR-S-MA-2", "title": "Se présenter : nom, origine, famille" }
+  ]
+}

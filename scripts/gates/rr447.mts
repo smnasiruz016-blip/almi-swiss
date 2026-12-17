@@ -80,6 +80,7 @@ function load(): World {
   for (const f of [...walk("src"), ".gitignore"]) files.set(f, rd(f));
   const RAW = "scripts/items/raw/rr447/";
   const pack = JSON.parse(rd(RAW + "almiswiss_fide_models_content.json")) as { items: Record<string, { title: string; exam: string; skill: string; payload: { task: string; modelAnswer: { text: string; markingPoints: string[] } } }[]> };
+  const overrides = new Map((JSON.parse(rd(RAW + "almiswiss_mockA_titles_rr449.json")).items as { code: string; title: string }[]).map((x) => [x.code, x.title]));
   const fixes = new Map((JSON.parse(rd(RAW + "almiswiss_mockA_titles_fix.json")).items as { code: string; title: string; markingPoints: string[] }[]).map((x) => [x.code, x]));
   const packTasks = Object.values(pack.items).flat().map((t) => {
     const bundle = `fide-${t.exam === "FIDE_GERMAN" ? "german" : "french"}-${t.skill.toLowerCase()}`;
@@ -87,7 +88,8 @@ function load(): World {
     if (!fx) throw new Error(`${t.title}: not in almiswiss_mockA_titles_fix.json`);
     // held: the owner's title already belongs to a task that is not a pack task (no mockForm)
     const held = raw.some((r) => r.bundle === bundle && r.item.title === fx.title && (r.item.payload as { mockForm?: string }).mockForm === undefined);
-    return { bundle, code: t.title, title: held ? t.title : fx.title, held, task: t.payload.task, model: t.payload.modelAnswer.text, points: fx.markingPoints };
+    // RR-449 B: a held task takes the owner's own title from almiswiss_mockA_titles_rr449.json
+    return { bundle, code: t.title, title: held ? overrides.get(t.title) ?? t.title : fx.title, held, task: t.payload.task, model: t.payload.modelAnswer.text, points: fx.markingPoints };
   });
   if (fixes.size !== packTasks.length) throw new Error("the title fix does not name exactly the pack's tasks");
   const packModels = ["almiswiss_models_fide_german_writing.json", "almiswiss_models_fide_german_speaking.json", "almiswiss_models_fide_french_writing.json", "almiswiss_models_fide_french_speaking.json", "almiswiss_models_other_bundles.json"]
@@ -252,6 +254,7 @@ const FAULTS: Record<string, Fault> = {
   "speech-api": ["A1", (w) => setFile(w, "src/components/ch/PracticeAudio.tsx", (s) => s + "\nconst u = new SpeechSynthesisUtterance('x');\n")],
   "pack-task-missing": ["C1", (w) => { const t = w.packTasks[0]; w.raw = w.raw.filter((r) => !(r.bundle === t.bundle && r.item.title === t.title)); }],
   "title-still-code": ["C1", (w) => { const t = w.packTasks.find((x) => !x.held)!; const r = w.raw.find((x) => x.bundle === t.bundle && x.item.title === t.title)!; r.item = { ...r.item, title: t.code }; }],
+  "held-title-code": ["C1", (w) => { const t = w.packTasks.find((x) => x.held)!; const r = w.raw.find((x) => x.bundle === t.bundle && x.item.title === t.title)!; r.item = { ...r.item, title: t.code }; }],
   "points-english": ["C1", (w) => { const t = w.packTasks[0]; const r = w.raw.find((x) => x.bundle === t.bundle && x.item.title === t.title)!; r.item = { ...r.item, payload: { ...(r.item.payload as object), criteria: ["all fields", "short and clear"] } }; }],
   "pack-task-edited": ["C1", (w) => { const t = w.packTasks[0]; const r = w.raw.find((x) => x.item.title === t.title)!; r.item = { ...r.item, payload: { ...(r.item.payload as object), stimulus: t.task + " " } }; }],
   "model-missing": ["C2", (w) => { const r = firstProductive(w, "telc-goethe-german-writing"); const { modelAnswer, ...rest } = r.item.payload as Record<string, unknown>; void modelAnswer; r.item = { ...r.item, payload: rest }; }],

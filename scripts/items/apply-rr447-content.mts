@@ -20,6 +20,7 @@
 //      exactly the pack's task. A title that is ALREADY the title of another task in the same bundle is HELD: item ids
 //      are a hash of language|track|exam|skill|title, so it would give two tasks one id. Those tasks keep their code as
 //      title (marking points still applied) until the owner gives another wording.
+//   6. RR-449 B (owner, 17 Dec 16:35): almiswiss_mockA_titles_rr449.json gives the two held tasks their own titles.
 // No question text, option, answer, transcript or existing payload field is changed. The edit is made in the TEXT of
 // each bundle (so the diff shows only what was added), and then PROVED: every bundle is parsed again and must equal
 // the original items plus exactly these additions.
@@ -60,6 +61,11 @@ export const TITLE_FIX = new Map<string, TitleFix>(
 );
 /** Codes whose new title already belongs to another task in the same bundle (an id collision): title held, see step 5. */
 export const HELD_TITLES = new Set(["CH-GE-S-MA-2", "CH-FR-S-MA-2"]);
+/** The owner's own wording for the held tasks (step 6). */
+export const HELD_OVERRIDE = new Map<string, string>(
+  (read(path.join(RAW, "almiswiss_mockA_titles_rr449.json")).items as { code: string; title: string }[]).map((x) => [x.code, x.title]),
+);
+if ([...HELD_OVERRIDE.keys()].some((c) => !HELD_TITLES.has(c))) throw new Error("an RR-449 override names a task that is not held");
 
 const DIFFICULTY: Record<string, string> = { A1: "FOUNDATION", A2: "CORE", B1: "STRETCH" };
 /** The level a pack task is pitched at, read from its part ("Schreiben A1–A2" → A1: fide's A1–A2 form starts at A1). */
@@ -98,7 +104,7 @@ export function newItem(t: PackTask): { bundle: string; code: string; item: Item
   const fix = TITLE_FIX.get(t.title);
   if (!fix) throw new Error(`${t.title}: no entry in almiswiss_mockA_titles_fix.json`);
   const item = structuredClone(base.item);
-  if (!HELD_TITLES.has(t.title)) item.title = fix.title;
+  item.title = HELD_TITLES.has(t.title) ? HELD_OVERRIDE.get(t.title) ?? t.title : fix.title;
   const ma = item.payload.modelAnswer as { text: string; markingPoints: string[] };
   item.payload = { ...item.payload, criteria: [...fix.markingPoints], modelAnswer: { text: ma.text, markingPoints: [...fix.markingPoints] } };
   return { bundle: base.bundle, code: t.title, item, original: base.item };
@@ -155,6 +161,8 @@ for (const n of NEW_ITEMS) {
   const fixTitle = TITLE_FIX.get(n.code)!.title;
   const others = bundleItems.filter((it) => it.title === fixTitle && it.title !== n.code && !(it.payload.mockForm === "A" && it.title === n.item.title));
   if (HELD_TITLES.has(n.code) !== others.length > 0) throw new Error(`${n.code}: HELD_TITLES is wrong (the title "${fixTitle}" is used by ${others.length} other task(s))`);
+  const ov = HELD_OVERRIDE.get(n.code);
+  if (ov && bundleItems.some((it) => it.title === ov && it.title !== n.item.title)) throw new Error(`${n.code}: the RR-449 title "${ov}" is already used in ${n.bundle}`);
 }
 
 // ── plan + apply ──
@@ -203,7 +211,8 @@ for (const f of files) {
       text = appendItem(text, n.item, eol);
       expected.push(structuredClone(n.item));
       report.added++;
-    } else if (byCode.length === 1 && isDeepStrictEqual(byCode[0], n.original)) {
+    } else if (byCode.length === 1 && (isDeepStrictEqual(byCode[0], n.original) || isDeepStrictEqual(byCode[0], { ...n.item, title: n.code }))) {
+      // (the second case: a held task that already has the owner's marking points and now gets its RR-449 title)
       // RR-449: still exactly the pack's task → title, criteria and model-answer marking points from the owner's fix.
       const idx = orig.indexOf(byCode[0]);
       text = replaceItem(text, n.code, n.item, eol);

@@ -3290,7 +3290,7 @@
     "taskType": "SPEAKING_PROMPT",
     "difficulty": "FOUNDATION",
     "cefr": "A1",
-    "title": "CH-FR-S-MA-2",
+    "title": "Se présenter : nom, origine, famille",
     "prompt": "Parlez pendant au moins 30 secondes.",
     "payload": {
       "stimulus": "Présentez-vous : nom, origine, domicile, famille.",

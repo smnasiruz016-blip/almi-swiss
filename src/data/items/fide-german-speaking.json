@@ -3344,7 +3344,7 @@
     "taskType": "SPEAKING_PROMPT",
     "difficulty": "FOUNDATION",
     "cefr": "A1",
-    "title": "CH-GE-S-MA-2",
+    "title": "Sich vorstellen: Name, Herkunft, Familie",
     "prompt": "Sprechen Sie mindestens 30 Sekunden.",
     "payload": {
       "stimulus": "Stellen Sie sich vor: Name, Herkunft, Wohnort, Familie.",
