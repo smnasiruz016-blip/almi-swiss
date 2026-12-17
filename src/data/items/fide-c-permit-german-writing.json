@@ -9,6 +9,9 @@
     "title": "Formular: Adresse ändern",
     "prompt": "Schreiben Sie 15–25 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Meine neue Adresse ist Gartenweg 12, 5000 Aarau. Ich wohne dort ab dem 1. Oktober. Bitte schicken Sie meine Post ab dann an diese Adresse."
+      },
       "stimulus": "Sie sind umgezogen. Die Personalabteilung braucht Ihre neue Adresse. Im Formular gibt es ein freies Feld: «Neue Adresse und ab wann?»",
       "criteria": [
         "Nennt die neue Adresse",
@@ -31,6 +34,9 @@
     "title": "SMS: Ich bin krank",
     "prompt": "Schreiben Sie 15–25 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Guten Morgen Herr Meier, ich habe hohes Fieber und kann heute nicht arbeiten. Ich gehe zum Arzt und melde mich am Nachmittag. Gruss, Ana"
+      },
       "stimulus": "Sie sind heute krank und können nicht arbeiten. Schreiben Sie Ihrem Vorgesetzten eine kurze Nachricht.",
       "criteria": [
         "Sagt, dass Sie heute nicht kommen",
@@ -53,6 +59,9 @@
     "title": "Notiz: Paket abholen",
     "prompt": "Schreiben Sie 15–25 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Schatz, bitte hol mein Paket auf der Post am Bahnhof ab, bis Samstag um 12 Uhr. Nimm die gelbe Abholkarte und deinen Ausweis mit. Danke!"
+      },
       "stimulus": "Sie können ein Paket nicht selber abholen. Schreiben Sie Ihrer Partnerin oder Ihrem Partner eine Notiz: wo, bis wann, und was man mitnehmen muss.",
       "criteria": [
         "Sagt, wo das Paket ist",
@@ -75,6 +84,9 @@
     "title": "Formular: Angaben zur Arbeit",
     "prompt": "Schreiben Sie 15–25 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich arbeite bei der Firma Meier Transporte in Olten. Ich arbeite dort seit März 2020. Ich arbeite 42 Stunden pro Woche."
+      },
       "stimulus": "In einem Formular steht: «Wo arbeiten Sie, seit wann, und wie viele Stunden pro Woche?» Antworten Sie in ganzen Sätzen.",
       "criteria": [
         "Nennt den Arbeitsort",
@@ -97,6 +109,9 @@
     "title": "Zettel: Handwerker kommt",
     "prompt": "Schreiben Sie 15–25 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Hallo Lea, am Donnerstag kommt der Elektriker zwischen acht und zehn Uhr. Ich arbeite. Kannst du ihm bitte die Tür öffnen? Danke! Mira"
+      },
       "stimulus": "Am Donnerstag kommt der Elektriker zwischen acht und zehn. Sie arbeiten. Schreiben Sie Ihrer Mitbewohnerin einen Zettel.",
       "criteria": [
         "Nennt Tag und Zeit",
@@ -119,6 +134,9 @@
     "title": "Kurze Mail: Ferien anmelden",
     "prompt": "Schreiben Sie 25–40 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Guten Tag Herr Wyss, ich möchte gerne im Juli zwei Wochen Ferien nehmen, vom 7. bis 18. Juli. Ist das möglich? Ich organisiere meine Arbeit vorher mit dem Team. Vielen Dank und freundliche Grüsse, Tarek Haddad"
+      },
       "stimulus": "Sie möchten im Juli zwei Wochen Ferien. Schreiben Sie Ihrem Vorgesetzten eine kurze Mail.",
       "criteria": [
         "Nennt die genauen Daten",
@@ -142,6 +160,9 @@
     "title": "Mail: Termin verschieben",
     "prompt": "Schreiben Sie 25–40 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich habe am Dienstag um 14 Uhr einen Termin bei Ihnen. Leider muss ich an diesem Tag arbeiten. Können Sie mir bitte einen anderen Termin geben, am liebsten am Morgen? Freundliche Grüsse, Selin Kaya"
+      },
       "stimulus": "Sie haben am Dienstag um 14 Uhr einen Termin beim Amt. Sie müssen arbeiten. Bitten Sie um einen anderen Termin.",
       "criteria": [
         "Nennt den alten Termin",
@@ -165,6 +186,9 @@
     "title": "Kurze Mail an die Kasse",
     "prompt": "Schreiben Sie 25–40 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, vor sechs Wochen habe ich Ihnen eine Arztrechnung über 230 Franken geschickt. Bis jetzt habe ich nichts gehört. Haben Sie die Rechnung erhalten? Versichertennummer: 778812. Freundliche Grüsse, Ivan Horvat"
+      },
       "stimulus": "Sie haben eine Rechnung eingeschickt und seit sechs Wochen nichts gehört. Fragen Sie nach.",
       "criteria": [
         "Sagt, worum es geht",
@@ -188,6 +212,9 @@
     "title": "Nachricht: Schicht tauschen",
     "prompt": "Schreiben Sie 25–40 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Hallo Sandra, ich muss am Freitag um 10 Uhr zum Arzt. Könntest du mit mir die Schicht tauschen? Ich arbeite dann gerne deine Spätschicht am Montag. Das wäre super. Danke dir! Liebe Grüsse, Fatima"
+      },
       "stimulus": "Sie müssen am Freitag zum Arzt. Fragen Sie eine Kollegin, ob sie mit Ihnen die Schicht tauscht.",
       "criteria": [
         "Fragt klar nach dem Tausch",
@@ -211,6 +238,9 @@
     "title": "Mail: Kurs anfragen",
     "prompt": "Schreiben Sie 25–40 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Guten Tag, ich interessiere mich für Ihren Buchhaltungskurs am Abend. An welchen Tagen und um welche Zeit findet der Kurs statt? Wie lange dauert er, und was kostet er? Vielen Dank und freundliche Grüsse, Rui Santos"
+      },
       "stimulus": "Sie interessieren sich für einen Kurs am Abend. Fragen Sie beim Kurszentrum nach Zeiten und Preis.",
       "criteria": [
         "Sagt, für welchen Kurs Sie sich interessieren",
@@ -234,6 +264,9 @@
     "title": "Notiz an das Team",
     "prompt": "Schreiben Sie 25–40 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebes Team, die Lieferung kommt morgen eine Stunde später, also um 9 Uhr statt um 8 Uhr. Bitte fangt zuerst mit dem Auffüllen der Regale an. Danke! Gruss, Marco"
+      },
       "stimulus": "Die Lieferung kommt morgen eine Stunde später. Schreiben Sie eine kurze Notiz für das Team.",
       "criteria": [
         "Sagt, was sich ändert",
@@ -257,6 +290,9 @@
     "title": "Mail: Unterlagen nachreichen",
     "prompt": "Schreiben Sie 40–55 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, in Ihrem Brief vom 3. März schreiben Sie, dass für mein Gesuch der aktuelle Arbeitsvertrag fehlt. Ich schicke ihn Ihnen im Anhang. Jetzt sollten meine Unterlagen vollständig sein. Können Sie mir bitte sagen, wie es weitergeht und wie lange die Bearbeitung ungefähr dauert? Freundliche Grüsse, Kemal Aydın"
+      },
       "stimulus": "Ein Amt hat Ihnen geschrieben, dass ein Dokument fehlt. Sie schicken es nach und möchten wissen, wie es weitergeht.",
       "criteria": [
         "Bezieht sich auf den Brief (Datum oder Referenz)",
@@ -281,6 +317,9 @@
     "title": "Mail: Rechnung ist zu hoch",
     "prompt": "Schreiben Sie 40–55 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, für die Reparatur meines Autos haben Sie mir 480 Franken verrechnet. Bei der Abgabe haben wir ungefähr 300 Franken abgemacht. Sie haben mich nicht informiert, dass es teurer wird. Bitte erklären Sie mir die Mehrkosten und passen Sie die Rechnung an. Freundliche Grüsse, Pedro Alves"
+      },
       "stimulus": "Die Werkstatt hat 480 Franken verrechnet. Abgemacht waren ungefähr 300. Schreiben Sie der Werkstatt.",
       "criteria": [
         "Nennt die Rechnung und den Betrag",
@@ -305,6 +344,9 @@
     "title": "Mail: Neue Stelle, kurze Anfrage",
     "prompt": "Schreiben Sie 40–55 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich habe gesehen, dass Sie Mitarbeitende suchen. Ich heisse Daniel Mensah und habe fünf Jahre als Lagerist gearbeitet, mit Staplerausweis. Ich möchte gerne wissen, welche Stellen offen sind und ob auch Teilzeit möglich ist. Wie kann ich mich bewerben? Freundliche Grüsse, Daniel Mensah"
+      },
       "stimulus": "Ein Betrieb sucht Mitarbeitende. Schreiben Sie eine kurze Anfrage: wer Sie sind, was Sie gemacht haben, was Sie wissen möchten.",
       "criteria": [
         "Sagt, worauf Sie sich melden",
@@ -329,6 +371,9 @@
     "title": "Mail: Schaden melden",
     "prompt": "Schreiben Sie 40–55 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich möchte einen Diebstahl melden. Gestern Nacht wurde mein Velo vor meinem Haus an der Seestrasse 4 gestohlen. Es war abgeschlossen. Es ist ein schwarzes Stadtvelo, Wert etwa 800 Franken. Ich habe Anzeige bei der Polizei gemacht. Policennummer: HR-5512. Freundliche Grüsse, Lena Bauer"
+      },
       "stimulus": "Ihr Velo wurde vor dem Haus gestohlen. Melden Sie den Schaden Ihrer Versicherung.",
       "criteria": [
         "Sagt, was passiert ist",

@@ -11,6 +11,9 @@
     "title": "Goethe B1, Teil 1 — E-Mail an eine Freundin: Umzug in die Schweiz",
     "prompt": "Schreiben Sie eine persönliche E-Mail (Teil 1).",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Mariana, vielen Dank für deine Nachricht! Mir geht es gut. Ich wohne jetzt seit einem Monat in einer kleinen Wohnung in Bern, mit zwei Zimmern und einem Balkon. Vieles ist anders, als ich erwartet habe. Die Leute sind freundlich, aber etwas zurückhaltend, und alles ist sehr pünktlich. Und die Preise sind wirklich hoch! Am Wochenende gehe ich gern an der Aare spazieren oder fahre mit dem Zug in die Berge. Wann besuchst du mich? Liebe Grüsse, Ana"
+      },
       "stimulus": "Sie sind vor einem Monat in die Schweiz gezogen. Eine Freundin in Ihrem Heimatland fragt, wie es Ihnen geht. Schreiben Sie: wie Sie wohnen, was anders ist als erwartet, und was Sie am Wochenende machen.",
       "criteria": [
         "Alle drei Punkte behandelt",
@@ -38,6 +41,9 @@
     "title": "Goethe B1, Teil 1 — E-Mail: Besuch ankündigen",
     "prompt": "Schreiben Sie eine persönliche E-Mail (Teil 1).",
     "payload": {
+      "modelAnswer": {
+        "text": "Lieber Thomas, wie geht es dir? Ich möchte dich gern in Bern besuchen! Passt es dir am Wochenende vom 14. und 15. Juni? Ich komme am Samstagmorgen mit dem Zug aus Lausanne, um 10 Uhr bin ich in Bern. Ich würde gern die Altstadt und den Bärenpark sehen. Vielleicht können wir auch in der Aare schwimmen, wenn das Wetter schön ist. Am Abend lade ich dich zum Essen ein. Schreib mir, ob das geht! Viele Grüsse, Kenan"
+      },
       "stimulus": "Ein Freund wohnt in Bern und Sie möchten ihn besuchen. Schreiben Sie: wann Sie kommen möchten, wie Sie anreisen, und was Sie gerne zusammen unternehmen würden.",
       "criteria": [
         "Alle drei Punkte behandelt",
@@ -65,6 +71,9 @@
     "title": "Goethe B1, Teil 1 — Brief: Dank nach einem Praktikum",
     "prompt": "Schreiben Sie einen persönlichen Brief (Teil 1).",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Steiner, mein Praktikum ist jetzt zu Ende, und ich möchte mich herzlich bei Ihnen bedanken. Sie haben sich immer Zeit für meine Fragen genommen und mir viel erklärt. Ich habe gelernt, wie man Patientinnen und Patienten richtig lagert und wie die Dokumentation funktioniert. Besonders die Arbeit im Team hat mir gefallen. Im August beginne ich eine Ausbildung als Fachfrau Gesundheit, und Ihr Praktikum hat mir sehr geholfen. Herzliche Grüsse, Hana Petrović"
+      },
       "stimulus": "Sie haben ein dreiwöchiges Praktikum beendet. Schreiben Sie Ihrer Betreuerin: wofür Sie sich bedanken, was Sie gelernt haben, und wie es bei Ihnen weitergeht.",
       "criteria": [
         "Alle drei Punkte behandelt",
@@ -92,6 +101,9 @@
     "title": "Goethe B1, Teil 2 — Forum: Sollen Läden am Sonntag öffnen?",
     "prompt": "Schreiben Sie einen Forumsbeitrag mit Ihrer Meinung (Teil 2).",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich verstehe das Argument, dass Berufstätige wenig Zeit haben. Trotzdem bin ich gegen offene Läden am Sonntag. Erstens müssten dann viele Verkäuferinnen und Verkäufer auch am Sonntag arbeiten, und sie haben auch Familien. Zweitens ist der Sonntag ein Tag für Ruhe, Freunde und Familie. Man kann am Abend oder am Samstag einkaufen, viele Läden sind bis 20 Uhr offen. An Bahnhöfen gibt es schon Läden, die am Sonntag geöffnet sind. Das reicht meiner Meinung nach."
+      },
       "stimulus": "In einem Forum wird diskutiert: «Sollen Läden am Sonntag öffnen dürfen?» Ein Nutzer schreibt: «Wer unter der Woche arbeitet, hat sonst keine Zeit zum Einkaufen.» Schreiben Sie Ihre Meinung.",
       "criteria": [
         "Eigene Meinung klar formuliert",
@@ -119,6 +131,9 @@
     "title": "Goethe B1, Teil 2 — Forum: Velo oder öffentlicher Verkehr?",
     "prompt": "Schreiben Sie einen Forumsbeitrag mit Ihrer Meinung (Teil 2).",
     "payload": {
+      "modelAnswer": {
+        "text": "Meiner Meinung nach sollte die Gemeinde mehr Geld in den Busbetrieb investieren. Viele Menschen in unserer Gemeinde können nicht Velo fahren, zum Beispiel ältere Menschen oder Familien mit kleinen Kindern. Für sie ist der Bus sehr wichtig. Ausserdem fährt am Abend und am Sonntag fast kein Bus mehr. Natürlich sind auch sichere Velowege wichtig, besonders für die Schulkinder. Deshalb wäre ein Kompromiss gut: zuerst bessere Busverbindungen, dann ein paar sichere Velowege."
+      },
       "stimulus": "Im Forum Ihrer Gemeinde wird gefragt, ob mehr Geld in Velowege oder in den Busbetrieb fliessen soll. Schreiben Sie Ihre Meinung und begründen Sie sie.",
       "criteria": [
         "Eigene Meinung klar formuliert",
@@ -146,6 +161,9 @@
     "title": "Goethe B1, Teil 2 — Forum: Handy am Familientisch",
     "prompt": "Schreiben Sie einen Forumsbeitrag mit Ihrer Meinung (Teil 2).",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich bin völlig einverstanden. Bei uns zu Hause gibt es eine klare Regel: Beim Essen liegen alle Handys im Korb in der Küche, auch meines und das meines Mannes. Am Anfang war das für die Kinder schwierig, aber jetzt reden wir viel mehr miteinander und hören einander zu. Die Kinder erzählen von der Schule, und wir lachen zusammen. Erwachsene müssen ein Vorbild sein, sonst funktioniert die Regel nicht. Nur bei einem wichtigen Anruf mache ich eine Ausnahme."
+      },
       "stimulus": "Jemand schreibt im Forum: «Beim Essen sollte das Handy weg sein — auch bei Erwachsenen.» Schreiben Sie, was Sie davon halten.",
       "criteria": [
         "Eigene Meinung klar formuliert",
@@ -173,6 +191,9 @@
     "title": "Goethe B1, Teil 3 — Kurze Nachricht: Kurs verschieben",
     "prompt": "Schreiben Sie eine kurze halbformelle Nachricht (Teil 3).",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Kunz, leider kann ich am Donnerstag nicht am Deutschkurs teilnehmen, weil ich einen Arzttermin habe. Könnten Sie mir bitte die Unterlagen per E-Mail schicken? Vielen Dank und freundliche Grüsse, Amina Yusuf"
+      },
       "stimulus": "Sie können am Deutschkurs am Donnerstag nicht teilnehmen. Schreiben Sie der Kursleiterin: Sie sagen ab, nennen den Grund und fragen nach den Unterlagen.",
       "criteria": [
         "Anliegen in einem Satz klar",
@@ -200,6 +221,9 @@
     "title": "Goethe B1, Teil 3 — Kurze Nachricht: Termin bei der Gemeinde",
     "prompt": "Schreiben Sie eine kurze halbformelle Nachricht (Teil 3).",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich habe am Dienstag einen Termin auf der Einwohnerkontrolle, muss aber leider arbeiten. Wäre ein anderer Termin möglich, zum Beispiel am Mittwoch um 8 Uhr oder am Freitag um 16 Uhr? Freundliche Grüsse, Tarek Haddad"
+      },
       "stimulus": "Sie haben am Dienstag einen Termin auf der Einwohnerkontrolle, müssen aber arbeiten. Schreiben Sie kurz: Sie bitten um einen anderen Termin und nennen zwei mögliche Zeiten.",
       "criteria": [
         "Anliegen in einem Satz klar",
@@ -227,6 +251,9 @@
     "title": "Goethe B1, Teil 3 — Kurze Nachricht: Bitte an den Hauswart",
     "prompt": "Schreiben Sie eine kurze halbformelle Nachricht (Teil 3).",
     "payload": {
+      "modelAnswer": {
+        "text": "Guten Tag Herr Frei, das Licht im Treppenhaus im zweiten Stock funktioniert seit einer Woche nicht. Am Abend ist es ganz dunkel. Könnten Sie es bitte bald reparieren? Vielen Dank und freundliche Grüsse, Lena Bauer"
+      },
       "stimulus": "Das Licht im Treppenhaus funktioniert seit einer Woche nicht. Schreiben Sie dem Hauswart: Sie melden das Problem und bitten um Reparatur.",
       "criteria": [
         "Anliegen in einem Satz klar",
@@ -254,6 +281,9 @@
     "title": "telc B1 — Brief: Reklamation nach einem Kurs",
     "prompt": "Schreiben Sie einen Brief und behandeln Sie alle vier Leitpunkte.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich schreibe Ihnen, weil ich mit dem Deutschkurs B1 vom März bis Mai nicht zufrieden war. In Ihrer Broschüre war ein Kurs mit höchstens zwölf Teilnehmenden und viel Sprechtraining angekündigt. Ausserdem sollte am Ende eine Probeprüfung stattfinden. Tatsächlich waren wir zwanzig Personen in der Klasse, und wir haben fast nur Grammatikübungen aus dem Buch gemacht. Die Probeprüfung hat nie stattgefunden, weil die Lehrerin dreimal krank war und es keine Vertretung gab. Ich habe 680 Franken bezahlt. Ich erwarte deshalb, dass Sie mir einen Teil des Kursgeldes zurückerstatten oder mir einen kostenlosen Platz im nächsten Konversationskurs anbieten. Ich freue mich auf Ihre Antwort. Mit freundlichen Grüssen, Nikola Petrović"
+      },
       "stimulus": "Sie haben einen Sprachkurs gebucht, der anders verlief als angekündigt. Schreiben Sie an die Schule. Leitpunkte: (1) Grund des Schreibens, (2) was angekündigt war, (3) was tatsächlich stattfand, (4) was Sie jetzt erwarten.",
       "criteria": [
         "Alle vier Leitpunkte behandelt",
@@ -281,6 +311,9 @@
     "title": "telc B1 — Brief: Anfrage an die Krankenkasse",
     "prompt": "Schreiben Sie einen Brief und behandeln Sie alle vier Leitpunkte.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich möchte die Franchise meiner Grundversicherung ändern. Im Moment habe ich eine Franchise von 2'500 Franken. Ich bin aber chronisch krank geworden und muss jetzt regelmässig zum Arzt und Medikamente nehmen. Deshalb möchte ich eine tiefere Franchise von 300 Franken. Die Änderung soll ab dem 1. Januar gelten. Bis wann muss ich Ihnen das mitteilen? Und welche Unterlagen oder Formulare brauchen Sie von mir? Meine Versichertennummer ist 445210. Vielen Dank für Ihre Antwort. Mit freundlichen Grüssen, Ivana Horvat"
+      },
       "stimulus": "Sie möchten Ihre Franchise ändern. Schreiben Sie der Krankenkasse. Leitpunkte: (1) Ihr Anliegen, (2) Ihre heutige Situation, (3) ab wann die Änderung gelten soll, (4) welche Unterlagen Sie brauchen.",
       "criteria": [
         "Alle vier Leitpunkte behandelt",
@@ -308,6 +341,9 @@
     "title": "telc B1 — Brief: Bewerbung um einen Kursplatz",
     "prompt": "Schreiben Sie einen Brief und behandeln Sie alle vier Leitpunkte.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich möchte mich für einen Platz im Kurs «Sachbearbeitung Buchhaltung» bewerben, der im September beginnt. In meinem Heimatland habe ich Betriebswirtschaft studiert und fünf Jahre als Buchhalterin gearbeitet. In der Schweiz arbeite ich seit zwei Jahren in einem Lebensmittelgeschäft. Ich spreche Deutsch auf Niveau B1 und kenne Excel gut. Der Kurs ist für mich sehr wichtig, weil ich wieder in meinem Beruf arbeiten möchte und dafür ein Schweizer Zertifikat brauche. Ich kann an zwei Abenden pro Woche und am Samstag am Kurs teilnehmen. Über eine positive Antwort würde ich mich sehr freuen. Mit freundlichen Grüssen, Shirin Ahmadi"
+      },
       "stimulus": "Sie möchten einen Platz in einem Weiterbildungskurs. Schreiben Sie an die Kursleitung. Leitpunkte: (1) welcher Kurs, (2) Ihre Vorkenntnisse, (3) warum der Kurs für Sie wichtig ist, (4) Ihre Verfügbarkeit.",
       "criteria": [
         "Alle vier Leitpunkte behandelt",
@@ -335,6 +371,9 @@
     "title": "telc B1 — Brief: Wohnung, Mängel melden",
     "prompt": "Schreiben Sie einen Brief und behandeln Sie alle vier Leitpunkte.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich schreibe Ihnen wegen eines Problems in meiner Wohnung an der Feldstrasse 8, dritter Stock. Seit zwei Wochen tropft der Wasserhahn in der Küche. Auch wenn er ganz zugedreht ist, tropft es ständig, Tag und Nacht. Ich habe schon versucht, den Hahn fester zuzudrehen und das Sieb zu reinigen, aber das hat nicht geholfen. Ich habe dem Hauswart das Problem auch gezeigt, aber er sagt, ein Sanitär muss kommen. Bitte schicken Sie bis Ende nächster Woche einen Handwerker. Ich bin am Morgen meistens zu Hause. Vielen Dank. Mit freundlichen Grüssen, Ahmed Saleh"
+      },
       "stimulus": "In Ihrer Wohnung tropft seit zwei Wochen der Wasserhahn. Schreiben Sie der Verwaltung. Leitpunkte: (1) Anlass, (2) seit wann und was genau, (3) was Sie schon versucht haben, (4) Ihre Bitte mit Frist.",
       "criteria": [
         "Alle vier Leitpunkte behandelt",
@@ -362,6 +401,9 @@
     "title": "telc B1 — Brief: Nachbarschaftsfest vorschlagen",
     "prompt": "Schreiben Sie einen Brief und behandeln Sie alle vier Leitpunkte.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Nachbarinnen und Nachbarn, ich wohne seit einem Jahr in unserem Haus und habe eine Idee: Wie wäre es mit einem kleinen Nachbarschaftsfest? So könnten wir uns besser kennenlernen. Ich schlage Samstag, den 21. Juni, ab 16 Uhr im Hof vor. Wenn es regnet, können wir in den Gemeinschaftsraum gehen. Jede Familie bringt etwas zu essen mit, zum Beispiel einen Salat, einen Kuchen oder ein Gericht aus ihrem Land. Getränke und Teller organisiere ich. Bitte meldet euch bis zum 10. Juni auf der Liste neben dem Briefkasten an. Ich freue mich auf euch! Herzliche Grüsse, Rosa Díaz, 2. Stock"
+      },
       "stimulus": "Sie möchten im Haus ein Nachbarschaftsfest organisieren. Schreiben Sie an alle Mietparteien. Leitpunkte: (1) Ihre Idee, (2) Termin und Ort, (3) wer was mitbringt, (4) wie man sich anmeldet.",
       "criteria": [
         "Alle vier Leitpunkte behandelt",
@@ -389,6 +431,9 @@
     "title": "telc B1 — Brief: Abmeldung beim Verein",
     "prompt": "Schreiben Sie einen Brief und behandeln Sie alle vier Leitpunkte.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, liebe Vorstandsmitglieder, hiermit möchte ich meinen Austritt aus dem Turnverein mitteilen. Leider habe ich eine neue Stelle mit Schichtarbeit, und ich kann deshalb nicht mehr regelmässig am Training teilnehmen. Das tut mir sehr leid, denn ich habe mich im Verein immer wohlgefühlt. Ich möchte auf Ende dieses Jahres austreten, also auf den 31. Dezember. Bitte bestätigen Sie mir den Austritt schriftlich. Vielen Dank für die schöne Zeit. Mit freundlichen Grüssen, Daniela Costa"
+      },
       "stimulus": "Sie treten aus einem Sportverein aus. Schreiben Sie dem Vorstand. Leitpunkte: (1) Ihre Absicht, (2) der Grund, (3) auf welchen Termin, (4) Bitte um Bestätigung.",
       "criteria": [
         "Alle vier Leitpunkte behandelt",

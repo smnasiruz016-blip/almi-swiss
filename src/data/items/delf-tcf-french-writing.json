@@ -10,6 +10,9 @@
     "title": "Carte postale de vacances",
     "prompt": "Écrivez 25 à 40 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère Julie, je t'écris de Nice ! Il fait très beau et chaud, trente degrés. Le matin, je me baigne dans la mer, et l'après-midi, je visite la vieille ville. Je mange beaucoup de glaces ! Bises, Ana"
+      },
       "stimulus": "Vous êtes en vacances. Écrivez une carte postale à une amie : où vous êtes, quel temps il fait, ce que vous faites.",
       "criteria": [
         "Répond aux trois points",
@@ -33,6 +36,9 @@
     "title": "Formulaire : inscription à la bibliothèque",
     "prompt": "Écrivez 25 à 40 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "J'aime lire des romans policiers et des livres de cuisine. Je lis aussi des livres en français facile pour apprendre la langue. Je viens à la bibliothèque environ deux fois par mois, le samedi."
+      },
       "stimulus": "Vous vous inscrivez à la bibliothèque. Le formulaire a un champ libre : « Qu'aimez-vous lire, et à quelle fréquence venez-vous environ ? »",
       "criteria": [
         "Dit ce que vous aimez lire",
@@ -56,6 +62,9 @@
     "title": "SMS : changer le lieu de rendez-vous",
     "prompt": "Écrivez 25 à 40 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Salut Mira, le café de la gare est fermé ce soir pour une fête privée. On se retrouve plutôt au restaurant Le Lac, à côté de la poste ? Toujours à 19h. À ce soir !"
+      },
       "stimulus": "Vous voyez une amie ce soir. Le lieu de rendez-vous ne convient plus. Écrivez-lui.",
       "criteria": [
         "Dit que quelque chose change",
@@ -79,6 +88,9 @@
     "title": "Écrire sur soi",
     "prompt": "Écrivez 25 à 40 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour ! Je m'appelle Tarek, j'ai 29 ans et j'habite à Fribourg. Je parle arabe, anglais et un peu français. J'aime la cuisine, le football et les randonnées. Je cherche quelqu'un pour pratiquer le français."
+      },
       "stimulus": "Pour un site d'échange linguistique, rédigez un court profil : qui vous êtes, quelles langues vous parlez, ce que vous aimez faire.",
       "criteria": [
         "Répond aux trois points",
@@ -102,6 +114,9 @@
     "title": "Note : merci pour le livre",
     "prompt": "Écrivez 25 à 40 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère Sandra, merci beaucoup de m'avoir prêté ce livre ! Je l'ai lu en une semaine, l'histoire m'a vraiment plu. Si tu as d'autres livres à me conseiller, je suis preneuse. Bises, Hoa"
+      },
       "stimulus": "Une collègue vous a prêté un livre. Vous le rendez et vous joignez une note.",
       "criteria": [
         "Remercie",
@@ -125,6 +140,9 @@
     "title": "Courriel : réserver un hôtel",
     "prompt": "Écrivez 50 à 70 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, je souhaite réserver une chambre double pour deux nuits, du vendredi 13 au dimanche 15 juin, pour deux adultes. Si possible, je voudrais une chambre calme, avec vue sur le lac. Le petit-déjeuner est-il compris dans le prix ? Pourriez-vous me confirmer la disponibilité et le tarif ? Je vous remercie d'avance. Meilleures salutations, Karim Benali"
+      },
       "stimulus": "Vous voulez réserver une chambre pour deux nuits. Écrivez à l'hôtel.",
       "criteria": [
         "Donne les dates et le type de chambre",
@@ -149,6 +167,9 @@
     "title": "Courriel : annuler un cours",
     "prompt": "Écrivez 50 à 70 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, je me suis inscrite au cours de photographie du jeudi soir, qui commence le 10 octobre. Malheureusement, je ne peux finalement pas y participer, car mes horaires de travail ont changé. Je vous prie donc d'annuler mon inscription. Est-ce que je peux être remboursée, ou garder un bon pour un prochain cours ? Merci beaucoup. Meilleures salutations, Lena Bauer"
+      },
       "stimulus": "Vous vous êtes inscrit à un cours, mais finalement vous ne pouvez pas y participer. Écrivez au centre de cours.",
       "criteria": [
         "Nomme le cours et la date d'inscription",
@@ -173,6 +194,9 @@
     "title": "Raconter une expérience",
     "prompt": "Écrivez 50 à 70 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Salut Marco ! Mon dernier déménagement, c'était en avril. Nous sommes partis de Renens pour aller à Morges, dans un appartement plus grand. C'était fatigant, parce qu'il a plu toute la journée et que l'ascenseur était en panne ! Heureusement, mes deux frères et mon voisin m'ont aidé. Le soir, nous avons mangé une pizza au milieu des cartons. Maintenant, je suis très content du nouvel appartement. Amitiés, Kenan"
+      },
       "stimulus": "Un ami vous demande comment s'est passé votre dernier déménagement. Racontez : quand, où, comment c'était, qui a aidé.",
       "criteria": [
         "Répond aux quatre points",
@@ -197,6 +221,9 @@
     "title": "Message sur un forum : un conseil",
     "prompt": "Écrivez 50 à 70 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour ! Moi, j'écris chaque jour cinq nouveaux mots sur des petites cartes, avec une phrase d'exemple. Le soir, je les relis, et le week-end, je révise toutes les cartes de la semaine. J'utilise aussi une application sur mon téléphone dans le bus. Mais le plus efficace, c'est d'utiliser les mots en parlant avec des gens. Bon courage !"
+      },
       "stimulus": "Sur un forum, quelqu'un demande : « Comment apprenez-vous le vocabulaire ? » Répondez avec votre conseil.",
       "criteria": [
         "Donne un conseil concret",
@@ -221,6 +248,9 @@
     "title": "Courriel : réclamer",
     "prompt": "Écrivez 50 à 70 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, le 2 mai, j'ai commandé sur votre site une veste bleue en taille M, commande numéro 5520. Aujourd'hui, j'ai reçu la veste, mais en taille XL. Elle est beaucoup trop grande pour moi. Je vous prie de m'envoyer la bonne taille et de m'indiquer comment vous renvoyer la veste. Comme il s'agit de votre erreur, les frais de retour devraient être à votre charge. Meilleures salutations, Elif Şahin"
+      },
       "stimulus": "Vous avez commandé une veste en ligne. On vous a livré la mauvaise taille. Écrivez à la boutique.",
       "criteria": [
         "Nomme la commande (date ou numéro)",
@@ -245,6 +275,9 @@
     "title": "Décliner une invitation",
     "prompt": "Écrivez 50 à 70 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chers Julie et Samuel, merci beaucoup pour votre invitation à votre mariage ! Ça nous touche énormément. Malheureusement, nous ne pourrons pas venir, car nous serons au Portugal pour le baptême de notre neveu ce week-end-là. Nous sommes vraiment désolés. Nous penserons très fort à vous et nous vous souhaitons une journée magnifique. On fête ça ensemble à notre retour ? Bises, Ana et Pedro"
+      },
       "stimulus": "Des amis vous invitent à leur mariage. Vous ne pouvez pas venir. Répondez.",
       "criteria": [
         "Remercie pour l'invitation",
@@ -269,6 +302,9 @@
     "title": "Prise de position : les portables à l'école",
     "prompt": "Écrivez 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je suis plutôt pour l'interdiction des portables à l'école, au moins jusqu'à quatorze ou quinze ans. D'abord, les élèves se concentrent mieux en classe quand leur téléphone n'est pas sur la table. Ensuite, pendant les récréations, ils jouent et parlent ensemble au lieu de regarder un écran. Cela peut aussi réduire le harcèlement sur les réseaux sociaux pendant la journée. Bien sûr, certains parents veulent pouvoir joindre leur enfant en cas d'urgence. Mais l'élève peut garder son téléphone éteint dans son sac, et en cas de problème, on peut toujours appeler l'école. À mon avis, l'école doit aussi apprendre aux jeunes à bien utiliser le numérique, mais pas pendant toute la journée."
+      },
       "stimulus": "Sur un forum, on discute de l'interdiction des portables à l'école. Donnez votre avis.",
       "criteria": [
         "Nomme le sujet et sa position au début",
@@ -294,6 +330,9 @@
     "title": "Lettre : exposer un problème et proposer une solution",
     "prompt": "Écrivez 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, chers membres du comité, je suis membre de la section adultes du club depuis deux ans. Aujourd'hui, il n'y a qu'un seul entraînement pour les adultes, le mardi à 18h. Beaucoup d'entre nous travaillent jusqu'à 18h et ne peuvent donc pas venir. Résultat : nous sommes de moins en moins nombreux. Je propose d'ajouter un deuxième entraînement, par exemple le jeudi à 20h ou le samedi matin. La salle est libre à ces moments-là, je me suis renseigné. Je suis prêt à aider à organiser ou à animer cet entraînement. Je vous remercie de votre attention et j'attends votre réponse. Meilleures salutations, Bekim Krasniqi"
+      },
       "stimulus": "Dans votre club de sport, il y a trop peu d'horaires d'entraînement pour les adultes. Écrivez au comité.",
       "criteria": [
         "Décrit le problème concrètement",
@@ -319,6 +358,9 @@
     "title": "Texte : comparer",
     "prompt": "Écrivez 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Pour voyager en Europe, on peut prendre le train ou l'avion. L'avion est souvent plus rapide, surtout pour les longues distances, et parfois moins cher si on réserve tôt. Mais il faut arriver à l'aéroport en avance, passer les contrôles, et les bagages sont limités. De plus, l'avion pollue beaucoup. Le train, lui, part du centre-ville et arrive au centre-ville. On peut travailler, lire ou regarder le paysage pendant le voyage, et on a plus de place. Il est en revanche plus lent et parfois plus cher. Pour des trajets de moins de six ou sept heures, comme Lausanne-Paris, je choisis toujours le train. Pour aller plus loin, je prends l'avion."
+      },
       "stimulus": "Comparez : voyager en train ou en avion ? Donnez les avantages et les inconvénients, puis dites ce que vous choisissez.",
       "criteria": [
         "Traite réellement les deux côtés",
@@ -344,6 +386,9 @@
     "title": "Courriel : réagir à un refus",
     "prompt": "Écrivez 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame Favre, merci pour votre réponse concernant le poste de collaboratrice administrative. Bien sûr, je suis déçue, car ce poste m'intéressait beaucoup. Pour progresser, j'aimerais beaucoup savoir pourquoi ma candidature n'a pas été retenue. Est-ce que mon niveau de français était insuffisant, ou est-ce qu'il me manquait une expérience particulière ? Votre retour m'aiderait beaucoup pour mes prochaines candidatures. Par ailleurs, votre entreprise me plaît toujours. Si un poste semblable s'ouvre à l'avenir, je serais heureuse de postuler à nouveau. Pourriez-vous garder mon dossier ? Je vous remercie de votre temps. Meilleures salutations, Nadia Amrani"
+      },
       "stimulus": "Vous avez postulé pour un poste et reçu un refus. Vous aimeriez savoir pourquoi et rester en contact pour plus tard. Écrivez.",
       "criteria": [
         "Remercie pour la réponse",

@@ -239,7 +239,7 @@ export function assertNoIdCollisions(): void {
  * Deterministic stable string hash → 32-bit int. Used as a fallback seed so the
  * pick is varied but reproducible without Math.random at module/build scope.
  */
-function hashSeed(s: string): number {
+export function hashSeed(s: string): number {
   let h = 2166136261;
   for (let i = 0; i < s.length; i++) {
     h ^= s.charCodeAt(i);
@@ -260,7 +260,8 @@ function mulberry32(seed: number): () => number {
   };
 }
 
-function stableShuffle<T>(arr: T[], seed: number): T[] {
+/** RR-447 · exported for the timed mock, which draws its tasks with the same seeded shuffle. */
+export function stableShuffle<T>(arr: T[], seed: number): T[] {
   const out = arr.slice();
   const rng = mulberry32(seed);
   for (let i = out.length - 1; i > 0; i--) {

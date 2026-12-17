@@ -10,6 +10,9 @@
     "title": "Sich kurz vorstellen",
     "prompt": "Schreiben Sie 20–30 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich heisse Samira. Ich komme aus Afghanistan. Ich wohne in Winterthur. Ich bin Mutter von zwei Kindern. Ich lerne Deutsch und arbeite ein bisschen in einer Küche."
+      },
       "stimulus": "Im Deutschkurs sollen alle etwas über sich schreiben. Schreiben Sie: Name, Herkunft, wo Sie wohnen, was Sie machen.",
       "criteria": [
         "Nennt alle vier Angaben",
@@ -33,6 +36,9 @@
     "title": "Einkaufszettel mit Sätzen",
     "prompt": "Schreiben Sie 20–30 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Hallo Lea, bitte kauf zwei Liter Milch und ein Brot. Ich brauche auch sechs Eier und ein Kilo Äpfel. Danke! Mira"
+      },
       "stimulus": "Ihre Mitbewohnerin geht einkaufen. Schreiben Sie ihr, was Sie brauchen und wie viel. Schreiben Sie in Sätzen, nicht nur in Wörtern.",
       "criteria": [
         "Nennt mindestens drei Dinge",
@@ -56,6 +62,9 @@
     "title": "SMS: Ich komme später",
     "prompt": "Schreiben Sie 20–30 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Hallo Sara, der Bus hat Verspätung. Ich komme etwa zwanzig Minuten später, um Viertel nach sechs. Wartest du im Café? Bis bald!"
+      },
       "stimulus": "Sie sind mit einer Freundin um 18 Uhr verabredet. Der Bus hat Verspätung. Schreiben Sie ihr eine kurze Nachricht.",
       "criteria": [
         "Sagt, dass Sie später kommen",
@@ -79,6 +88,9 @@
     "title": "Formular: Angaben zur Person",
     "prompt": "Schreiben Sie die Antworten in ganzen Sätzen. 20–30 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich möchte Deutsch lernen, weil ich in der Schweiz arbeiten möchte. Ich möchte auch mit den Lehrern meiner Kinder sprechen. Ich habe sechs Stunden pro Woche Zeit."
+      },
       "stimulus": "Sie melden sich für einen Deutschkurs an. Im Formular steht: «Warum möchten Sie Deutsch lernen? Wie viel Zeit haben Sie pro Woche?»",
       "criteria": [
         "Nennt einen Grund",
@@ -102,6 +114,9 @@
     "title": "Zettel für den Nachbarn",
     "prompt": "Schreiben Sie 20–30 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Hallo Herr Keller, ein Paket für Sie ist gekommen. Ich habe es genommen. Sie können es heute Abend bei mir abholen. Ich wohne im ersten Stock. Gruss, Ali"
+      },
       "stimulus": "Ein Paket für Ihren Nachbarn ist gekommen. Sie haben es genommen. Schreiben Sie ihm einen Zettel.",
       "criteria": [
         "Sagt, dass Sie das Paket haben",
@@ -125,6 +140,9 @@
     "title": "E-Mail: Termin abmachen",
     "prompt": "Schreiben Sie 40–60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Guten Tag, ich möchte gerne einen Termin zum Haare schneiden und färben. Ich habe am Dienstag und Donnerstag am Nachmittag Zeit, ab 14 Uhr. Haben Sie da einen Termin frei? Sie können mich unter 079 123 45 67 anrufen. Vielen Dank! Freundliche Grüsse, Elena Popescu"
+      },
       "stimulus": "Sie möchten einen Termin beim Coiffeur. Schreiben Sie eine kurze E-Mail: Was Sie möchten, wann Sie Zeit haben, und wie man Sie erreicht.",
       "criteria": [
         "Sagt, was Sie möchten",
@@ -149,6 +167,9 @@
     "title": "Eine Einladung schreiben",
     "prompt": "Schreiben Sie 40–60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Sandra, am Samstag, 12. April, mache ich eine kleine Feier bei mir zu Hause. Ich habe Geburtstag! Die Feier beginnt um 18 Uhr. Es gibt Essen aus meinem Land und Musik. Meine Adresse ist Rosenweg 5. Kommst du? Bitte sag mir bis Mittwoch Bescheid. Liebe Grüsse, Hoa"
+      },
       "stimulus": "Sie machen eine kleine Feier bei sich zu Hause. Laden Sie eine Kollegin ein.",
       "criteria": [
         "Sagt, was für eine Feier es ist",
@@ -173,6 +194,9 @@
     "title": "Nachricht an die Lehrerin",
     "prompt": "Schreiben Sie 40–60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Kunz, nächste Woche kann ich leider nicht in den Deutschkurs kommen. Ich muss am Dienstag und am Donnerstag arbeiten. Das tut mir leid. Können Sie mir bitte die Hausaufgaben per E-Mail schicken? Dann kann ich zu Hause lernen. Vielen Dank und freundliche Grüsse, Hamid"
+      },
       "stimulus": "Sie können nächste Woche nicht in den Deutschkurs kommen, weil Sie arbeiten müssen. Schreiben Sie der Lehrerin.",
       "criteria": [
         "Sagt, wann Sie fehlen",
@@ -197,6 +221,9 @@
     "title": "Über das Wochenende schreiben",
     "prompt": "Schreiben Sie 40–60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Hallo Nora, mein Wochenende war schön! Am Samstag habe ich lange geschlafen. Dann bin ich mit meinen Kindern in den Park gegangen. Am Abend haben wir Pizza gegessen. Am Sonntag habe ich meine Schwester besucht. Wir haben zusammen gekocht und Kaffee getrunken. Und du? Was hast du gemacht? Liebe Grüsse, Selma"
+      },
       "stimulus": "Eine Freundin fragt, was Sie am Wochenende gemacht haben. Antworten Sie ihr.",
       "criteria": [
         "Erzählt mindestens zwei Sachen",
@@ -221,6 +248,9 @@
     "title": "Etwas verkaufen",
     "prompt": "Schreiben Sie 40–60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Velo zu verkaufen! Ich verkaufe mein Velo. Es ist rot und drei Jahre alt. Es hat 21 Gänge und ein Licht. Das Velo ist in gutem Zustand. Der Preis ist 150 Franken. Sie können das Velo am Abend anschauen. Rufen Sie mich an: 078 555 66 77. Danke, Tarik"
+      },
       "stimulus": "Sie möchten Ihr Velo verkaufen. Schreiben Sie eine kurze Anzeige.",
       "criteria": [
         "Sagt, was Sie verkaufen",
@@ -245,6 +275,9 @@
     "title": "Sich für Hilfe bedanken",
     "prompt": "Schreiben Sie 40–60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Graf, vielen herzlichen Dank, dass Sie am Montag auf meine Kinder aufgepasst haben! Ich musste dringend zum Arzt, und Sie haben sofort geholfen. Die Kinder hatten viel Spass bei Ihnen. Darf ich Sie am Sonntag zu Kaffee und Kuchen einladen? Herzliche Grüsse, Leyla"
+      },
       "stimulus": "Ihre Nachbarin hat auf Ihre Kinder aufgepasst, als Sie zum Arzt mussten. Schreiben Sie ihr ein paar Zeilen.",
       "criteria": [
         "Bedankt sich klar",
@@ -269,6 +302,9 @@
     "title": "E-Mail an die Verwaltung: eine Lampe ist kaputt",
     "prompt": "Schreiben Sie 60–80 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich wohne an der Bergstrasse 10 im zweiten Stock. Im Treppenhaus ist die Lampe zwischen dem ersten und zweiten Stock seit einer Woche kaputt. Am Abend ist es ganz dunkel, und man sieht die Treppe nicht. Das ist gefährlich, besonders für die Kinder und die älteren Leute im Haus. Bitte reparieren Sie die Lampe bald. Vielen Dank. Freundliche Grüsse, Amir Hosseini"
+      },
       "stimulus": "Im Treppenhaus ist die Lampe seit einer Woche kaputt. Am Abend ist es dunkel. Schreiben Sie der Verwaltung.",
       "criteria": [
         "Beschreibt das Problem",
@@ -294,6 +330,9 @@
     "title": "Auf eine Einladung antworten",
     "prompt": "Schreiben Sie 60–80 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Familie Brunner, vielen Dank für die Einladung zum Fest im Hof! Ich komme sehr gern. Leider muss ich bis 19 Uhr arbeiten, deshalb komme ich erst etwa um halb acht. Ich hoffe, das ist in Ordnung. Soll ich etwas mitbringen? Ich kann gern einen Salat oder einen Kuchen machen. Ich freue mich auf den Abend mit allen Nachbarn! Herzliche Grüsse, Ana Lopes"
+      },
       "stimulus": "Ihre Nachbarn laden Sie zum Fest im Hof ein. Sie kommen gern, aber erst später, weil Sie bis 19 Uhr arbeiten. Antworten Sie.",
       "criteria": [
         "Bedankt sich für die Einladung",
@@ -319,6 +358,9 @@
     "title": "Kurze Bewerbung als Aushilfe",
     "prompt": "Schreiben Sie 60–80 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Guten Tag, ich habe gesehen, dass Sie eine Aushilfe am Wochenende suchen. Ich heisse Mariam Saleh und bin 24 Jahre alt. In meinem Land habe ich zwei Jahre in einem Café gearbeitet. Ich habe Kaffee gemacht und die Gäste bedient. Ich arbeite gern mit Menschen. Ich habe am Samstag und am Sonntag Zeit, den ganzen Tag. Sie erreichen mich unter 076 444 33 22. Freundliche Grüsse, Mariam Saleh"
+      },
       "stimulus": "Ein Café sucht eine Aushilfe am Wochenende. Schreiben Sie eine kurze Nachricht: Wer Sie sind, was Sie schon gemacht haben, wann Sie Zeit haben.",
       "criteria": [
         "Sagt, worauf Sie sich melden",
@@ -344,6 +386,9 @@
     "title": "Einen Ausflug beschreiben",
     "prompt": "Schreiben Sie 60–80 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Lena, letzten Sonntag habe ich einen Ausflug gemacht. Ich bin mit meinem Mann und den Kindern nach Luzern gefahren, mit dem Zug. Zuerst haben wir die alte Holzbrücke angeschaut. Dann sind wir mit dem Schiff auf dem See gefahren. Am Mittag haben wir am See gepicknickt. Das Wetter war sonnig und warm. Es war ein wunderschöner Tag, und die Kinder waren am Abend sehr müde! Liebe Grüsse, Amina"
+      },
       "stimulus": "Schreiben Sie einer Freundin über einen Ausflug: Wohin Sie gefahren sind, mit wem, was Sie gemacht haben und wie es war.",
       "criteria": [
         "Beantwortet alle vier Punkte",

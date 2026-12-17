@@ -1,0 +1,756 @@
+{
+ "version": "AlmiSwiss model answers v1 — fide-french-writing",
+ "count": 125,
+ "items": [
+  {
+   "bundle": "fide-french-writing",
+   "title": "Formulaire : annonce d'arrivée",
+   "modelAnswer": "J'habite dans cet appartement depuis le 1er mars. J'habite ici avec mon mari et nos deux enfants. Notre fille a sept ans et notre fils a quatre ans. Avant, nous habitions à Genève.",
+   "words": 33
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS : annuler un rendez-vous",
+   "modelAnswer": "Bonjour, ici Ana Pereira. J'ai rendez-vous demain à 15h chez la Dre Keller. Malheureusement, je ne peux pas venir parce que je dois travailler. Est-ce que vous pouvez me donner un nouveau rendez-vous, de préférence le matin ? Merci et meilleures salutations",
+   "words": 42
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Mot à l'enseignant",
+   "modelAnswer": "Monsieur Favre, ma fille Lina Haddad, de la classe 5P, était malade hier, le 14 novembre. Elle avait de la fièvre et mal à la gorge, elle est donc restée à la maison. Je vous prie d'excuser son absence. Meilleures salutations, Samira Haddad",
+   "words": 43
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Petite annonce dans l'entrée",
+   "modelAnswer": "À donner ! J'ai une armoire blanche à deux portes, en bon état. Elle mesure environ 1,80 mètre de haut. Elle est gratuite, mais il faut venir la chercher. Si vous êtes intéressé, sonnez chez Silva au 2e étage ou appelez le 079 123 45 67.",
+   "words": 46
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Message à une voisine",
+   "modelAnswer": "Chère Madame Rochat, nous partons en vacances du 12 au 19 juillet. Est-ce que vous pourriez relever notre courrier pendant cette semaine ? Je vous laisse la clé de la boîte aux lettres. Un grand merci ! Amitiés, Famille Rossi",
+   "words": 40
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la régie : le chauffage",
+   "modelAnswer": "Madame, Monsieur, j'habite à la rue du Lac 8, au troisième étage à gauche. Depuis trois jours, le chauffage du salon ne fonctionne plus. Le radiateur reste froid et il fait seulement 16 degrés dans la pièce. Les autres radiateurs marchent. Pourriez-vous envoyer quelqu'un cette semaine ? Je suis à la maison le matin. Merci d'avance. Meilleures salutations, Daniel Okafor",
+   "words": 60
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la commune : demander un document",
+   "modelAnswer": "Madame, Monsieur, mon employeur me demande une attestation de domicile. Voici mes données : Samuel Mensah, né le 4 mai 1990, chemin des Fleurs 21, 1950 Sion. Est-ce que vous pouvez m'envoyer cette attestation par la poste ? Combien coûte-t-elle et comment puis-je payer ? Je travaille la journée et je ne peux pas venir au guichet. Merci beaucoup. Meilleures salutations, Samuel Mensah",
+   "words": 63
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Répondre à une invitation",
+   "modelAnswer": "Salut Marco, merci beaucoup pour ton invitation à ton anniversaire samedi soir ! Ça me fait vraiment plaisir. Malheureusement, je ne peux pas venir : ma belle-mère est chez nous tout le week-end et je dois rester avec elle. Je suis désolé. On pourrait boire un verre ensemble la semaine prochaine pour fêter ça ? Je te souhaite une super soirée ! Amitiés, Tarek",
+   "words": 64
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Mot au secrétariat de l'école",
+   "modelAnswer": "Madame, Monsieur, je suis la mère d'Elif Demir, en classe 3P. Je viendrai avec plaisir à la réunion de parents mardi à 19h30. Je comprends bien le français quand on parle lentement, mais quand cela va vite, j'ai encore des difficultés. Vous avez écrit qu'on peut annoncer un besoin de traduction. Est-ce qu'une traduction en turc serait possible ? Merci beaucoup. Meilleures salutations, Zeynep Demir",
+   "words": 65
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Message à l'employeur : enfant malade",
+   "modelAnswer": "Bonjour Madame Favre, mon fils Noah est malade ce matin. Il a de la fièvre et il ne peut pas aller à la crèche. Je dois donc rester à la maison avec lui aujourd'hui. Je suis désolée pour ce changement de dernière minute. Je vous tiendrai au courant pour demain. Si nécessaire, je peux répondre aux courriels depuis la maison. Meilleures salutations, Elena Popescu",
+   "words": 64
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Résiliation du bail",
+   "modelAnswer": "Madame, Monsieur, par la présente, je résilie le bail de mon appartement de 3 pièces à la rue de la Gare 12, 2000 Neuchâtel, pour le 30 septembre, en respectant le délai de résiliation. Je vous prie de me confirmer la réception de cette lettre et de me proposer une date pour l'état des lieux. Veuillez agréer, Madame, Monsieur, mes salutations distinguées. Ali Hosseini",
+   "words": 64
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Contester une facture",
+   "modelAnswer": "Madame, Monsieur, j'ai reçu le 10 juin votre facture de 49 francs pour l'abonnement Internet du mois de juin. Or, j'ai résilié cet abonnement il y a deux mois, le 3 avril, et vous m'avez confirmé la résiliation par courriel le 5 avril. Je joins une copie de cette confirmation. Je n'ai donc plus aucun contrat avec vous depuis fin avril. Je vous prie d'annuler cette facture et de me le confirmer par écrit. Je vous remercie de votre compréhension. Meilleures salutations, Peter Ivanov",
+   "words": 84
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courrier au journal communal",
+   "modelAnswer": "Madame, Monsieur, j'ai appris que la commune envisage de réduire les horaires de la bibliothèque. Je trouve cela très dommage. La bibliothèque est un lieu important pour les familles : les enfants y découvrent les livres, et c'est gratuit. Pour les personnes qui apprennent le français, comme moi, c'est aussi un endroit pour lire, écouter des livres audio et rencontrer d'autres gens. Si la bibliothèque ferme plus tôt, beaucoup de personnes qui travaillent ne pourront plus y aller. Je comprends que la commune doit faire des économies. Mais je propose plutôt de garder au moins un soir par semaine et le samedi matin. Meilleures salutations, Rahel Tesfaye, Monthey",
+   "words": 108
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Lettre de motivation, court passage",
+   "modelAnswer": "Ce poste d'assistante en soins m'intéresse beaucoup, car j'aime travailler avec les personnes âgées et je veux les aider à garder une bonne qualité de vie. Dans mon pays, j'ai soigné ma grand-mère pendant trois ans, à la maison. En Suisse, j'ai suivi le cours d'auxiliaire de santé de la Croix-Rouge et j'ai fait un stage de deux mois dans un EMS à Lausanne. J'y ai appris à aider pour la toilette, les repas et les déplacements. Je suis patiente, calme et fiable, et je travaille volontiers en équipe. Les horaires irréguliers ne me posent pas de problème.",
+   "words": 98
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Répondre à la régie après l'état des lieux",
+   "modelAnswer": "Madame, Monsieur, vous souhaitez retenir 400 francs sur ma garantie de loyer pour des trous dans les murs de l'appartement de la rue du Midi 7. Je ne suis pas d'accord. Il s'agit de quelques petits trous de chevilles pour des cadres. Après sept ans de location, c'est une usure normale, qui n'est pas à la charge du locataire. De plus, j'ai bouché les trous avant l'état des lieux. Je vous prie donc de me rembourser la garantie complète. Si vous maintenez votre position, merci de m'envoyer un décompte détaillé avec des photos. Meilleures salutations, Jovana Marković",
+   "words": 97
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS à un ami : arriver plus tard",
+   "modelAnswer": "Salut Karim, désolé, je dois rester plus longtemps au travail. J'arrive environ une demi-heure plus tard, vers 15h30. On se retrouve directement au café de la gare ? Comme ça tu peux attendre au chaud. À tout à l'heure ! Yusuf",
+   "words": 41
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Mot au voisin : emprunter une échelle",
+   "modelAnswer": "Bonjour Monsieur Aebi, je voudrais accrocher un tableau dans mon salon et j'ai besoin d'une échelle. Est-ce que je pourrais emprunter la vôtre samedi matin ? Je vous la rends le soir même. Merci beaucoup ! Meilleures salutations, Kenan, 2e étage",
+   "words": 41
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la crèche : jours de vacances",
+   "modelAnswer": "Chère équipe de la crèche, dans deux semaines, nous partons une semaine en vacances. Notre fille Mila ne viendra donc pas du lundi 7 juillet au vendredi 11 juillet. Elle sera de retour le lundi 14 juillet. Est-ce que nous devons quand même payer cette semaine ? Merci d'avance pour votre réponse. Meilleures salutations, Famille Popović",
+   "words": 56
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Petite annonce : meuble à donner",
+   "modelAnswer": "À donner ! J'ai un canapé gris pour trois personnes et une petite table ronde en bois. Les deux sont en bon état, le canapé a seulement une petite tache. Les meubles sont gratuits, il faut juste venir les chercher vous-même. Si vous êtes intéressé, appelez-moi ou envoyez un SMS au 079 222 11 00. Ali, 3e étage",
+   "words": 58
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la régie : réparation non faite",
+   "modelAnswer": "Madame, Monsieur, le 10 octobre, je vous ai signalé par téléphone et par courriel que la fenêtre de ma chambre ne ferme plus correctement. Vous m'avez alors promis une réparation dans la semaine. Malheureusement, rien n'a été fait depuis. Maintenant il commence à faire froid, et de l'air froid entre par la fenêtre. La chambre ne chauffe plus bien et je dois chauffer davantage. Je vous prie donc de me donner d'ici la fin de la semaine une date précise pour la réparation. Je suis généralement à la maison le matin. Je vous remercie de votre réponse rapide. Meilleures salutations, Kofi Asante",
+   "words": 102
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Carte de remerciement à une voisine",
+   "modelAnswer": "Chère Madame Schneider, un grand merci pour votre aide quand j'étais malade ! Vous avez fait mes courses et vous m'avez même apporté de la soupe. C'était très gentil. Maintenant je vais mieux. Est-ce que je peux vous inviter à prendre un café la semaine prochaine ? Amitiés, Leyla",
+   "words": 49
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS au chef : retard à cause du train",
+   "modelAnswer": "Bonjour Monsieur Wyss, je suis désolée, mais mon train a du retard ce matin. J'arriverai au travail environ vingt minutes plus tard, vers 8h20. Je peux rattraper le temps ce soir. Merci de votre compréhension. Fatima",
+   "words": 36
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la bibliothèque : carte perdue",
+   "modelAnswer": "Madame, Monsieur, j'ai malheureusement perdu ma carte de bibliothèque. Je m'appelle Oksana Melnyk et mon numéro de lectrice est le 20451. Pourriez-vous bloquer l'ancienne carte ? Est-ce que je peux obtenir une nouvelle carte ? Et est-ce que cela coûte quelque chose ? J'ai encore deux livres empruntés que je rapporterai la semaine prochaine. Merci d'avance. Meilleures salutations, Oksana Melnyk",
+   "words": 60
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Message à l'école : absence d'un jour",
+   "modelAnswer": "Madame Ammann, vendredi prochain, le 21 mars, notre fils Yanis ne pourra pas venir à l'école, parce que nous partons à une fête de famille à Lyon. Je vous annonce donc son absence pour ce jour-là. Est-ce qu'il devra rattraper quelque chose ? Si oui, il le fera volontiers à la maison pendant le week-end. Merci et meilleures salutations, Samia Benali",
+   "words": 61
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courrier au journal : une place de jeux",
+   "modelAnswer": "Madame, Monsieur, votre journal parle d'une place de jeux dans notre quartier, et j'aimerais donner mon avis. Dans notre quartier vivent beaucoup de familles avec de jeunes enfants, mais la place de jeux la plus proche est à vingt minutes à pied. Beaucoup d'enfants jouent donc sur le parking, ce qui est dangereux. Une place de jeux serait aussi un lieu de rencontre pour les parents de différents pays. Je propose d'utiliser le pré derrière le collège. Il y a de la place pour des balançoires, un bac à sable et quelques bancs. Bien sûr, c'est la commune qui décide, et cela a un coût. J'espère pourtant qu'elle étudiera cette proposition. Meilleures salutations, Ayşe Kaya",
+   "words": 115
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Carte de vœux pour un mariage",
+   "modelAnswer": "Chère Julie, cher Samuel, toutes nos félicitations pour votre mariage ! Nous sommes très heureux pour vous. Nous vous souhaitons beaucoup d'amour, de santé et de bonheur pour votre vie à deux. Nous nous réjouissons déjà de la fête et de danser avec vous ! Bisous, Ana et Pedro",
+   "words": 49
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS à une amie : chercher l'enfant",
+   "modelAnswer": "Salut Sabine, je suis bloquée au travail et je n'arriverai pas à temps. Est-ce que tu peux aller chercher Léo à 15h30 devant l'école des Pâquis ? Il peut attendre chez toi, je passe vers 17h. Je préviens la maîtresse. Mille mercis ! Leila",
+   "words": 44
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel au concierge : ampoule cassée",
+   "modelAnswer": "Bonjour Monsieur Gerber, dans la cage d'escalier de notre immeuble, à la rue des Alpes 5, l'ampoule entre le deuxième et le troisième étage est grillée. Le soir, il fait très sombre et on voit mal les marches. C'est dangereux, surtout pour les personnes âgées et les enfants. Pourriez-vous la remplacer bientôt ? Merci beaucoup et meilleures salutations, Famille Okoro, 3e étage",
+   "words": 62
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Annonce : cherche appartement",
+   "modelAnswer": "Cherche appartement ! Nous sommes une famille avec deux enfants et nous cherchons un appartement de 4,5 pièces dans le quartier. Le loyer ne devrait pas dépasser 2'200 francs, charges comprises. Nous cherchons à partir du 1er octobre ou plus tard. Nous sommes calmes et fiables. Merci de contacter la famille Osman au 079 456 12 30. Merci beaucoup !",
+   "words": 60
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel au service clientèle : facture trop élevée",
+   "modelAnswer": "Madame, Monsieur, j'ai reçu aujourd'hui la facture de mon abonnement de téléphone pour le mois d'octobre. Mon numéro de client est le 5543210. D'habitude, je paie 39 francs par mois. Cette fois, la facture s'élève à 187 francs. J'ai utilisé mon téléphone comme toujours, je n'étais pas à l'étranger et je n'ai commandé aucun service supplémentaire. Sur la facture figure un poste « Services additionnels » de 148 francs que je ne comprends pas. Je vous prie donc de vérifier cette facture et de la corriger. Merci de m'envoyer ensuite une nouvelle facture. En attendant, je paie le montant habituel de 39 francs. Meilleures salutations, Ahmed Benali",
+   "words": 107
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Message de remerciement après une visite",
+   "modelAnswer": "Chère Sandra, cher Michel, merci beaucoup pour ce beau week-end chez vous à Fribourg ! Nous nous sommes sentis comme à la maison. Nous avons surtout adoré la balade dans la vieille ville et votre délicieuse fondue. Maintenant, c'est à vous de venir chez nous à Lausanne ! Bisous, Maria et Luis",
+   "words": 52
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS au propriétaire : enfermé dehors",
+   "modelAnswer": "Bonsoir Monsieur Müller, c'est urgent : j'ai tiré la porte et j'ai oublié la clé à l'intérieur. Je ne peux plus entrer dans l'appartement. Est-ce que vous avez un double de la clé ? Merci de m'appeler au 076 987 12 34. Lena Weiss, appartement 3",
+   "words": 46
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à l'école : payer une sortie",
+   "modelAnswer": "Madame Meier, merci pour l'information sur la sortie de classe. Ma fille Amira se réjouit beaucoup. Comment dois-je payer les 30 francs, et jusqu'à quand ? Est-ce que je peux donner l'argent à Amira dans une enveloppe, ou est-ce que je dois faire un virement ? Merci d'avance pour votre réponse. Meilleures salutations, Rania Saleh",
+   "words": 55
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Note à la famille : consignes",
+   "modelAnswer": "Coucou tout le monde, je rentre seulement à 19h30 aujourd'hui. Il y a des lasagnes dans le frigo. Il faut juste les réchauffer 30 minutes au four, à 180 degrés. S'il vous plaît, achetez encore du lait et du pain, l'argent est sur la table. Et rangez votre chambre ! Merci, à ce soir. Maman",
+   "words": 55
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la régie : ascenseur souvent en panne",
+   "modelAnswer": "Madame, Monsieur, dans notre immeuble à l'avenue des Bois 22, l'ascenseur est tombé en panne au moins cinq fois ces six dernières semaines, la dernière fois du 2 au 5 novembre. Il est réparé à chaque fois, mais quelques jours plus tard il ne fonctionne de nouveau plus. Pour beaucoup d'habitants, c'est un grand problème. Au cinquième étage vit par exemple une dame âgée qui a beaucoup de peine à monter les escaliers. Elle n'a pas pu faire ses courses pendant plusieurs jours. Les familles avec des poussettes ont aussi de grandes difficultés. Je vous prie donc de faire contrôler l'ascenseur à fond et de résoudre ce problème définitivement. Merci d'informer les habitants des mesures prévues. Meilleures salutations, Tomás García",
+   "words": 120
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Carte : bon rétablissement à un collègue",
+   "modelAnswer": "Cher Stéphane, nous avons appris que tu es malade. Nous te souhaitons un très bon rétablissement ! Tu nous manques dans l'équipe, surtout pendant la pause café. Si tu as besoin de quelque chose, par exemple des courses, dis-le-nous. Amitiés, Mirela et toute l'équipe",
+   "words": 44
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS à une amie : aller au cinéma",
+   "modelAnswer": "Salut Mira ! Tu as le temps vendredi soir ? J'aimerais aller au cinéma. Au Rex, il y a le nouveau film de Pixar à 20h. On se retrouve à 19h30 devant le cinéma ? Comme ça on peut encore acheter du pop-corn. Dis-moi ! Bises, Nora",
+   "words": 47
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel au patron : rendez-vous médical",
+   "modelAnswer": "Bonjour Monsieur Lüthi, mardi prochain à 10h, j'ai un rendez-vous médical important. Je dois donc m'absenter du travail environ deux heures, de 9h30 à 11h30. Je peux rattraper ces deux heures mercredi ou jeudi en fin de journée. Est-ce que cela vous convient ? Merci de votre compréhension. Meilleures salutations, Petra Novak",
+   "words": 52
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la crèche : enfant malade",
+   "modelAnswer": "Chère équipe de la crèche, notre fils Luca est malheureusement malade. Il a de la fièvre et de la toux depuis hier soir. Il ne peut donc pas venir à la crèche aujourd'hui. Je reste à la maison avec lui et nous allons chez le pédiatre demain. Je vous préviendrai dès qu'il sera de nouveau en bonne santé. Merci et meilleures salutations, Andrea Rossi",
+   "words": 64
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la commune : trop peu de places de parc pour vélos",
+   "modelAnswer": "Madame, Monsieur, j'habite depuis avril à la rue du Collège 18, au troisième étage. Dans notre immeuble, il n'y a que dix places pour les vélos, mais beaucoup plus de vélos. Toutes les places sont prises et je n'en ai pas pour mon vélo. En ce moment, je dois le monter chaque jour dans l'appartement, ce qui est pénible et abîme la cage d'escalier. J'utilise mon vélo tous les jours pour aller au travail. Je vous prie donc de m'attribuer une place ou de trouver une autre solution, par exemple un support à vélos dans la cour. Existe-t-il une liste d'attente sur laquelle je pourrais m'inscrire ? Merci d'avance pour votre réponse. Meilleures salutations, Jonas Weber",
+   "words": 116
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Carte : félicitations pour un bébé",
+   "modelAnswer": "Chers Sophie et Marc, toutes nos félicitations pour la naissance de votre petite Léa ! Nous sommes tellement heureux pour vous. Nous vous souhaitons beaucoup de joie, de douces nuits et à Léa une vie pleine de bonheur. Nous nous réjouissons de venir vous rendre visite ! Bisous, Amina et Karim",
+   "words": 51
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS au voisin : réceptionner un colis",
+   "modelAnswer": "Bonjour Madame Meyer, demain j'attends un colis important, mais je serai au travail. Est-ce que vous pourriez le réceptionner pour moi ? Il devrait arriver vers 11h. Je passerai le chercher demain soir. Un grand merci ! Nora, 1er étage",
+   "words": 40
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la régie : plaque de nom",
+   "modelAnswer": "Madame, Monsieur, j'ai emménagé le 1er juin dans l'appartement de la rue du Bourg 3, au deuxième étage à droite. Sur la boîte aux lettres et sur la porte, mon nom n'est pas encore inscrit. Je reçois donc mal mon courrier. Pourriez-vous ajouter les deux plaques avec mon nom ? Il s'écrit ainsi : Nguyen Van Minh. Merci beaucoup. Meilleures salutations, Nguyen Van Minh",
+   "words": 64
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Note à un collègue : réunion",
+   "modelAnswer": "Salut Marco, juste un petit rappel : demain à 9h, nous avons la réunion importante avec le nouveau client. Elle a lieu dans la salle de conférence au deuxième étage. N'oublie pas d'apporter l'offre et les chiffres du mois dernier. La cheffe veut commencer à l'heure. Merci et à demain ! Daria",
+   "words": 52
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel au service clientèle : facturé deux fois",
+   "modelAnswer": "Madame, Monsieur, en consultant ma facture du mois d'octobre, j'ai constaté qu'un montant a été facturé deux fois. Mon numéro de client est le 66102. Il s'agit de l'abonnement mensuel de 79 fr. 90, qui apparaît une fois le 1er octobre et une deuxième fois le 3 octobre. Je n'ai pourtant qu'un seul abonnement chez vous et je n'ai rien commandé en double. Il s'agit sans doute d'une erreur technique. Je vous prie de vérifier cette facture et de me rembourser le montant facturé en trop, ou de le déduire de la prochaine facture. Merci de me confirmer la correction par écrit. Meilleures salutations, Ines Duarte",
+   "words": 106
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Message de remerciement à une enseignante",
+   "modelAnswer": "Chère Madame Rey, l'année scolaire se termine et je voulais vous dire un grand merci. Vous avez beaucoup aidé Adam, surtout en lecture. Grâce à vous, il aime maintenant aller à l'école. Nous vous souhaitons de très belles vacances ! Meilleures salutations, Nasrin Rahman",
+   "words": 44
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS : reporter un rendez-vous entre amis",
+   "modelAnswer": "Salut Karim, désolé, mais je ne peux pas venir samedi. Je suis malade depuis hier, j'ai de la fièvre et je préfère me reposer. On peut se voir le week-end prochain ? Samedi prochain à 14h, ça te va ? Bonne soirée ! Tarek",
+   "words": 44
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la commune : nouvelle adresse électronique",
+   "modelAnswer": "Madame, Monsieur, j'ai une nouvelle adresse électronique et je vous prie de la noter dans votre système. Mes coordonnées : Svetlana Ivanova, née le 12 février 1987, chemin du Moulin 10, 1700 Fribourg. Ma nouvelle adresse est : s.ivanova@example.ch. L'ancienne adresse ne fonctionne plus. Merci de m'envoyer désormais vos messages à cette nouvelle adresse. Meilleures salutations, Svetlana Ivanova",
+   "words": 58
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Petite annonce : donner un lit",
+   "modelAnswer": "À donner : lit d'enfant ! Nos enfants ont grandi et nous donnons un lit d'enfant en bois blanc, 70 x 140 cm, avec matelas. Il est en très bon état et se démonte facilement. Il est gratuit, il faut seulement venir le chercher. Si vous êtes intéressé, sonnez chez Haddad au 1er étage ou appelez le 078 444 55 66. Merci !",
+   "words": 63
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courrier au journal : cours de français le soir",
+   "modelAnswer": "Madame, Monsieur, votre journal parle des cours de français dans notre commune. Je voudrais donner mon avis. Aujourd'hui, presque tous les cours ont lieu le matin. Mais beaucoup de personnes qui veulent apprendre le français travaillent justement le matin, par exemple dans la vente, le nettoyage ou la construction. Elles ne peuvent pas simplement prendre congé. D'autres ont de jeunes enfants et pas de garde. Le problème n'est donc pas la motivation, mais l'horaire. Je propose que la commune organise au moins un cours le soir et un cours le samedi matin. Je suis sûr que beaucoup plus de personnes s'inscriraient. Meilleures salutations, Rahel Tesfaye",
+   "words": 105
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Carte postale de vacances",
+   "modelAnswer": "Chère Lea, salutations de Zermatt ! Nous sommes ici depuis trois jours. Chaque jour, nous faisons une randonnée, et hier nous avons vu le Cervin de tout près. Il fait beau et chaud, mais le soir il fait frais. Je me réjouis de te revoir la semaine prochaine ! Bises, Amina",
+   "words": 51
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Formulaire : inscription au club de sport",
+   "modelAnswer": "Je m'appelle Tarik Mansour. Je voudrais jouer au volleyball. J'ai déjà joué dans un club dans mon pays. J'ai le temps deux fois par semaine, de préférence le mardi et le jeudi soir. Vous pouvez me joindre au 079 888 77 66.",
+   "words": 42
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Invitation à un anniversaire",
+   "modelAnswer": "Chère famille Meier, notre fils Emil va avoir sept ans et nous organisons une petite fête. Nous invitons Jan avec plaisir ! La fête a lieu le mercredi 15 mai, de 14h à 17h, chez nous, chemin des Jardins 8. Nous allons jouer dans le jardin et manger du gâteau. Merci de nous dire jusqu'à vendredi si Jan peut venir. Meilleures salutations, Famille Kovač",
+   "words": 64
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Petite évaluation d'un cours",
+   "modelAnswer": "J'ai suivi le cours de français A2 le soir et j'étais très satisfaite. L'enseignante était patiente et expliquait très bien. J'ai surtout aimé les nombreuses discussions en petits groupes. On pourrait améliorer la salle de cours, car elle était souvent trop chaude et un peu petite. Je recommande ce cours sans hésiter et je vais bientôt suivre le niveau suivant. Mariana, Lausanne",
+   "words": 62
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel : contester une facture de téléphone",
+   "modelAnswer": "Madame, Monsieur, j'ai reçu hier la facture de mon abonnement mobile pour le mois de septembre. Mon numéro de client est le 3307781. Normalement, je paie 45 francs par mois. Cette fois, le montant est de 162 francs. Je n'ai rien changé à mon utilisation, je ne suis pas parti à l'étranger et je n'ai pas commandé de nouveau service. Sur la facture, je vois un poste « Contenus tiers » de 117 francs que je ne connais pas. Je vous prie de vérifier cette facture, de supprimer ce montant et de m'envoyer une facture corrigée. Merci aussi de bloquer les achats de contenus tiers sur mon numéro. Meilleures salutations, Bekim Krasniqi",
+   "words": 112
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Mot au concierge : lumière du garage",
+   "modelAnswer": "Bonjour Monsieur Gerber, dans le garage souterrain, la lumière près des places 12 à 15 ne fonctionne plus. Le soir, il fait très sombre et on voit mal les voitures. Pourriez-vous la réparer bientôt ? Merci beaucoup ! Pedro Alves, place 14",
+   "words": 42
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS : en retard à la réunion",
+   "modelAnswer": "Salut Daria, j'ai un rendez-vous chez le médecin qui dure plus longtemps que prévu. J'arriverai à la réunion d'équipe avec environ un quart d'heure de retard. Vous pouvez commencer sans moi. Désolé et à tout de suite ! Marco",
+   "words": 39
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la caisse maladie : changement d'adresse",
+   "modelAnswer": "Madame, Monsieur, j'ai déménagé le 1er septembre. Ma nouvelle adresse est la suivante : rue de l'Église 12, 2800 Delémont. Je m'appelle Pedro Alves et mon numéro d'assuré est le 987654. Je vous prie d'envoyer désormais tout le courrier à cette nouvelle adresse. Merci de me confirmer le changement. Meilleures salutations, Pedro Alves",
+   "words": 53
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Inscription de l'enfant à la cantine",
+   "modelAnswer": "Madame, Monsieur, je souhaite inscrire mon fils Adam Rahman, en classe 4P, à la cantine de midi. Il mangera à la cantine le lundi, le mardi et le jeudi, à partir du mois de février. Il mange de tout et n'a pas d'allergie. Combien coûte un repas, et comment dois-je payer ? Merci d'avance pour votre réponse. Meilleures salutations, Nasrin Rahman",
+   "words": 61
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Carte : joyeux anniversaire à une collègue",
+   "modelAnswer": "Chère Sandra, joyeux anniversaire ! C'est toujours un plaisir de travailler avec toi, tu as toujours le sourire et une solution pour tout. Je te souhaite une magnifique journée. On va boire un verre ensemble vendredi après le travail pour fêter ça ? Bises, Hoa",
+   "words": 45
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS à un ami : décommander ce soir",
+   "modelAnswer": "Salut Luca, je suis désolée, mais je préfère rester à la maison ce soir. Je suis vraiment fatiguée après cette longue semaine. On peut se voir dimanche après-midi à la place ? Je t'offre le café ! Bonne soirée, Selma",
+   "words": 40
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la régie : fenêtre qui ferme mal",
+   "modelAnswer": "Madame, Monsieur, j'habite à l'avenue de la Gare 15, au deuxième étage à droite. Dans mon salon, la grande fenêtre ne se ferme plus bien. La poignée est bloquée et il reste une fente. L'air froid entre et la pièce ne chauffe plus correctement. Pourriez-vous envoyer quelqu'un pour la réparer ? Je suis à la maison tous les après-midis. Merci et meilleures salutations, Ahmad Nazari",
+   "words": 65
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Petite annonce : donne des jouets",
+   "modelAnswer": "À donner : jouets ! Nos enfants ont grandi, et nous donnons des jouets encore en très bon état : des Lego, une cuisine en bois, des puzzles et des livres pour enfants de 3 à 6 ans. Tout est gratuit. Vous pouvez venir les chercher samedi entre 10h et 12h. Appelez-moi avant au 079 321 65 43. Famille Lopez, 2e étage",
+   "words": 62
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Mot à l'enseignant : matériel oublié",
+   "modelAnswer": "Monsieur Rochat, ma fille Lina a oublié son matériel de dessin à la maison aujourd'hui. Nous l'avons remarqué seulement ce soir. Elle l'apportera demain matin sans faute pour le cours. Excusez-nous, s'il vous plaît. Meilleures salutations, Samira Haddad",
+   "words": 38
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la crèche : changer de jours",
+   "modelAnswer": "Chère équipe de la crèche, mon horaire de travail a changé à partir du mois prochain. Est-ce que ma fille Elif pourrait venir désormais le mardi et le jeudi, au lieu du lundi et du mercredi ? Je sais que les places sont limitées. Est-ce que ce changement est possible, et à partir de quand ? Dois-je remplir un formulaire ? Merci d'avance. Meilleures salutations, Zeynep Demir",
+   "words": 67
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel au voisin : merci pour le colis",
+   "modelAnswer": "Bonjour Monsieur Graf, merci beaucoup d'avoir réceptionné mon colis aujourd'hui pendant que j'étais au travail. C'est très gentil de votre part. Je passerai le chercher ce soir vers 19h, si cela vous convient. Et si un jour vous avez besoin d'un service, n'hésitez pas à me le demander ! Meilleures salutations, Ibrahim, 3e étage",
+   "words": 54
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Formulaire : coordonnées d'urgence pour l'école",
+   "modelAnswer": "En cas d'urgence, vous pouvez contacter la grand-mère de Lina, Samira Haddad. Elle habite à Lausanne, à dix minutes de l'école. Son numéro de téléphone est le 079 765 43 21. Elle parle français et arabe.",
+   "words": 36
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Réclamation à la régie : bruit répété",
+   "modelAnswer": "Madame, Monsieur, j'habite à la rue des Prés 14, au deuxième étage. Depuis environ six semaines, il y a presque chaque nuit de la musique très forte dans l'appartement voisin, souvent jusqu'à deux ou trois heures du matin. Je dois me lever à six heures et je n'arrive presque plus à dormir. Il y a trois semaines, j'ai parlé gentiment aux voisins et je leur ai demandé d'être plus attentifs. Malheureusement, rien n'a changé depuis. Je vous prie donc de rappeler par écrit aux voisins le règlement de l'immeuble et le repos nocturne dès 22 heures. Merci de m'informer des mesures que vous prendrez. Meilleures salutations, Ana Ribeiro",
+   "words": 108
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courrier au journal : plus de bancs dans le quartier",
+   "modelAnswer": "Madame, Monsieur, votre journal parle du manque de bancs dans notre quartier, et je voudrais donner mon avis. Le long de la rue principale, entre la gare et le centre commercial, il n'y a presque aucun banc. Pour les personnes âgées, ce trajet est long. Ma voisine de 82 ans doit s'arrêter plusieurs fois et s'appuyer contre un mur. Des bancs seraient aussi utiles pour les parents avec de petits enfants ou les personnes qui portent des courses. Je propose d'installer quelques bancs près de l'arrêt de bus et devant la poste. Ce n'est pas très cher, et cela rendrait le quartier plus agréable pour tout le monde. Meilleures salutations, Ivana Horvat",
+   "words": 112
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à l'employeur : demander une attestation de travail",
+   "modelAnswer": "Madame, Monsieur, je travaille depuis mars 2021 comme collaborateur logistique dans votre entreprise. Pour le renouvellement de mon permis de séjour, le Service de la population me demande une attestation de mon employeur. Elle devrait indiquer que je suis employé chez vous, depuis quand et à quel taux d'activité. Je travaille à 100 % avec un contrat à durée indéterminée. Pourriez-vous signer l'attestation et y mettre le timbre de l'entreprise ? J'en ai besoin au plus tard le 15 juin, car le service m'a fixé un délai. Vous pouvez me l'envoyer par la poste ou je peux passer la chercher au bureau. Merci beaucoup pour votre aide. Meilleures salutations, Kwame Boateng",
+   "words": 111
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Carte : merci pour le cadeau",
+   "modelAnswer": "Chère Katrin, merci beaucoup pour ce joli cadeau d'anniversaire ! Le foulard est magnifique, et la couleur me plaît énormément. Je le porte déjà tous les jours. On se voit bientôt pour un café ? Bises, Selma",
+   "words": 37
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS au collègue : échanger une équipe",
+   "modelAnswer": "Salut Dario, je ne peux pas travailler samedi, j'ai un rendez-vous familial important. Est-ce que tu pourrais prendre mon équipe de samedi ? En échange, je prends volontiers ton équipe de dimanche ou celle de la semaine prochaine. Merci d'avance ! Senad",
+   "words": 42
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la régie : boîte aux lettres cassée",
+   "modelAnswer": "Madame, Monsieur, j'habite à la rue du Château 9, au premier étage. La serrure de ma boîte aux lettres est cassée depuis lundi. La porte ne ferme plus et mon courrier n'est plus protégé. Les boîtes aux lettres se trouvent dans l'entrée principale de l'immeuble, la mienne est la numéro 4. Pourriez-vous faire réparer la serrure rapidement ? Merci et meilleures salutations, Lukas Horvat",
+   "words": 64
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Petite annonce : cherche une table",
+   "modelAnswer": "Cherche table de cuisine ! Je cherche une table de cuisine d'occasion, de préférence en bois, pour quatre personnes. Elle devrait mesurer environ 120 x 80 cm. Je suis prêt à payer jusqu'à 50 francs et je viens la chercher moi-même. Merci de m'appeler ou de m'envoyer un SMS au 076 555 44 33. Pavel, 3e étage",
+   "words": 57
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Mot à la voisine : arroser les plantes",
+   "modelAnswer": "Chère Madame Egli, nous partons quelques jours, du jeudi au lundi. Est-ce que vous pourriez arroser nos plantes une fois par jour ? La clé est dans votre boîte aux lettres. Un grand merci, c'est très gentil ! Famille Haddad",
+   "words": 40
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS à la crèche : je viens plus tard",
+   "modelAnswer": "Bonjour, ici la maman de Lina Berisha. À cause du travail, j'arriverai un peu plus tard aujourd'hui, vers 18h15 au lieu de 17h45. Je suis désolée et je vous remercie de votre compréhension. Arta Berisha",
+   "words": 35
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à l'école : demander une rencontre",
+   "modelAnswer": "Madame Marti, je souhaiterais vous rencontrer au sujet de mon fils David. Depuis quelques semaines, il semble triste après l'école et ne veut pas parler de sa journée. Il a aussi plus de difficultés avec les devoirs de mathématiques. Je voudrais comprendre ce qui se passe et trouver une solution avec vous. Je suis disponible mardi après 16h ou jeudi à 17h. Meilleures salutations, Irina Petrova",
+   "words": 66
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Formulaire : inscription à la bibliothèque",
+   "modelAnswer": "Je m'appelle Oksana Melnyk. J'habite à la rue des Alpes 4, 1950 Sion. Je suis née le 3 avril 1988. Je voudrais emprunter des livres en français facile et des livres pour mes enfants.",
+   "words": 34
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Note à l'équipe : machine à café en panne",
+   "modelAnswer": "Chère équipe, la machine à café de la salle de pause est en panne depuis ce matin. Elle ne chauffe plus l'eau. J'ai déjà prévenu le concierge, qui va appeler le service technique. En attendant, il y a une bouilloire et du café soluble dans l'armoire. Désolée pour le désagrément, et bonne journée à tous ! Tamara",
+   "words": 57
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel au club : s'inscrire à la sortie",
+   "modelAnswer": "Chers membres du comité, je m'inscris volontiers à la sortie au lac de Joux du dimanche 8 juin. Nous serons trois personnes : mon mari, notre fille de dix ans et moi. Qu'est-ce qu'il faut apporter ? Faut-il prendre le pique-nique ou est-ce que le club organise le repas ? Merci et à bientôt ! Meilleures salutations, Rosa Díaz",
+   "words": 59
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS au propriétaire : chauffage froid",
+   "modelAnswer": "Bonjour Madame Kunz, depuis hier matin, le chauffage de mon appartement ne chauffe plus. Tous les radiateurs sont froids, il fait 16 degrés. Est-ce que quelqu'un peut passer bientôt ? Je suis là dès 15h. Merci ! Ali Karimi, 2e étage",
+   "words": 41
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Carte : bonnes vacances à une amie",
+   "modelAnswer": "Chère Julie, je te souhaite de merveilleuses vacances au Portugal ! Profite bien du soleil et de la mer. Je penserai à toi ici sous la pluie. À ton retour, on se fait un café et tu me racontes tout ! Bises, Ana",
+   "words": 43
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la régie : dégât d'eau",
+   "modelAnswer": "Madame, Monsieur, hier soir, le 12 janvier, un tuyau a éclaté sous l'évier de la cuisine de mon appartement, à la rue des Champs 3, au deuxième étage. L'eau a coulé dans la cuisine et dans le salon. Le parquet est abîmé et une partie du mur près de l'évier est mouillée et la peinture se décolle. Le concierge a coupé l'eau tout de suite. J'ai pris des photos des dégâts. Je vous prie d'envoyer un installateur sanitaire le plus vite possible, car nous n'avons plus d'eau dans la cuisine. Merci aussi de me dire si je dois annoncer le dégât à mon assurance. Meilleures salutations, Ines Duarte",
+   "words": 108
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courrier au journal : sécurité près de l'école",
+   "modelAnswer": "Madame, Monsieur, votre journal parle de la sécurité devant l'école des Tilleuls. Je voudrais partager mon expérience. Tous les matins, j'accompagne mes enfants à l'école. Devant l'entrée, beaucoup de voitures roulent trop vite, même quand les enfants traversent. La semaine dernière, une voiture a failli renverser un petit garçon. Je propose de limiter la vitesse à 30 km/h dans cette rue et d'installer un passage piéton bien visible avec des patrouilleurs scolaires le matin. On pourrait aussi demander aux parents de ne pas déposer leurs enfants en voiture juste devant l'école. Bien sûr, c'est la commune qui décide, mais la sécurité des enfants doit passer en premier. Meilleures salutations, Fatma Yilmaz",
+   "words": 111
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à l'assurance : annoncer un vol de vélo",
+   "modelAnswer": "Madame, Monsieur, je souhaite annoncer le vol de mon vélo. Mon numéro de police est le MH-204-5567. Le vélo a été volé le mardi 14 mai entre 8h et 17h devant la gare de Lausanne, où je l'avais attaché avec un cadenas. Il s'agit d'un vélo électrique de marque Flyer, modèle Upstreet, de couleur noire, acheté en 2023 pour 2'900 francs. Le numéro de cadre est le WFY123456. J'ai déposé plainte à la police le jour même et je peux vous envoyer une copie, ainsi que la facture d'achat. Comment dois-je procéder pour la suite ? Merci pour votre réponse. Meilleures salutations, Jonas Weber",
+   "words": 104
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Carte : féliciter pour un nouvel emploi",
+   "modelAnswer": "Cher Samuel, félicitations pour ton nouvel emploi ! Je suis vraiment content pour toi, tu le mérites. Je te souhaite beaucoup de succès et de bons collègues. On fête ça samedi soir ? Je t'invite au restaurant ! Amitiés, Kenan",
+   "words": 40
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS au voisin : livraison",
+   "modelAnswer": "Bonjour Monsieur Aebi, demain j'attends une livraison, mais je serai absente toute la journée. Est-ce que vous pourriez prendre le colis pour moi ? Il devrait arriver vers 10h. Je passerai le chercher le soir. Merci beaucoup ! Nora, 2e étage",
+   "words": 41
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la régie : store cassé",
+   "modelAnswer": "Madame, Monsieur, j'habite à la rue du Parc 6, au troisième étage à gauche. Le store de mon balcon est cassé depuis samedi. Il est resté en bas et ne remonte plus, même avec la manivelle. Le salon est maintenant très sombre. Pourriez-vous envoyer quelqu'un pour le réparer ? Je suis à la maison le matin. Merci et meilleures salutations, Hamid Rahimi",
+   "words": 62
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Petite annonce : cherche un vélo d'enfant",
+   "modelAnswer": "Cherche vélo d'enfant ! Je cherche un vélo d'occasion pour mon fils de six ans, avec des roues de 16 ou 20 pouces. Il doit être en bon état et avoir des freins qui fonctionnent. Je suis prête à payer jusqu'à 60 francs. Merci de m'appeler ou de m'envoyer un SMS au 078 123 98 76. Famille Lopez",
+   "words": 58
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Mot à l'enseignant : rendez-vous manqué",
+   "modelAnswer": "Monsieur Rochat, je suis vraiment désolée d'avoir manqué notre rendez-vous de mardi. J'ai eu un imprévu au travail et j'ai oublié de vous prévenir. Est-ce qu'on pourrait fixer un nouveau rendez-vous ? Je suis libre jeudi ou vendredi après 16h. Meilleures salutations, Dragana Ilić",
+   "words": 44
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS à un ami : changer d'heure",
+   "modelAnswer": "Salut Ali, est-ce qu'on peut se voir à 19h au lieu de 18h ? Je dois encore aller chercher ma fille au foot et je ne serai pas à l'heure. On se retrouve toujours au café de la place, d'accord ? Merci et à ce soir ! Yusuf",
+   "words": 48
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la commune : demander un formulaire",
+   "modelAnswer": "Madame, Monsieur, je déménage à la fin du mois à Genève et je dois annoncer mon départ. J'ai besoin du formulaire d'annonce de départ. Est-ce que vous pouvez me l'envoyer par courriel ou par la poste ? Ou bien est-ce que je dois venir au guichet ? Je m'appelle Ali Hosseini et j'habite à la rue de la Gare 12. Merci d'avance. Meilleures salutations, Ali Hosseini",
+   "words": 66
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Formulaire : inscription à un cours",
+   "modelAnswer": "Je m'appelle Amina Yusuf. Mon niveau de français est A2. Je suis disponible le mardi et le jeudi soir, après 18h. Vous pouvez me joindre au numéro 079 456 12 30.",
+   "words": 31
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Note à la famille : liste de courses",
+   "modelAnswer": "Coucou ! Je pars au travail. Est-ce que quelqu'un peut faire les courses à la Migros cet après-midi ? Il faut acheter du lait, du pain, six œufs, des pommes, du riz et du fromage râpé pour les pâtes de ce soir. Prévoyez environ 40 francs. L'argent est dans l'enveloppe sur le frigo. N'oubliez pas les sacs ! Merci, bisous, Maman",
+   "words": 61
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel au club : annuler sa participation",
+   "modelAnswer": "Chers membres du comité, je m'étais inscrite à la sortie au Creux du Van de dimanche prochain. Malheureusement, je ne peux finalement pas venir, car ma mère arrive en visite ce week-end. Je vous prie donc d'annuler ma participation. Je suis désolée et je vous prie de m'excuser pour ce changement. Je vous souhaite une très belle journée. Meilleures salutations, Daniela Costa",
+   "words": 62
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS au médecin : annuler un rendez-vous",
+   "modelAnswer": "Bonjour, ici Selin Yılmaz. J'ai rendez-vous demain à 10h chez le Dr Huber. Malheureusement, je ne peux pas venir, car mon fils est malade. Pourriez-vous me proposer un autre rendez-vous la semaine prochaine ? Merci beaucoup.",
+   "words": 36
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Carte : remercier pour l'invitation",
+   "modelAnswer": "Chers Sandra et Michel, merci beaucoup pour le délicieux repas de samedi ! Nous avons passé une très belle soirée avec vous. Votre tarte aux pommes était parfaite. La prochaine fois, c'est nous qui vous invitons ! Amitiés, Maria et Luis",
+   "words": 41
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la régie : ascenseur bloqué",
+   "modelAnswer": "Madame, Monsieur, ce matin, vers 8h, l'ascenseur de notre immeuble, à l'avenue des Bois 22, est resté bloqué entre le troisième et le quatrième étage. Une voisine était à l'intérieur pendant environ quarante minutes. Elle a pu sortir grâce aux pompiers et elle va bien, mais elle a eu très peur. Depuis, l'ascenseur est hors service. Ce n'est pas la première panne ce mois-ci. Je vous prie de faire contrôler l'ascenseur rapidement et à fond par une entreprise spécialisée. Merci aussi d'informer les habitants de la date de la réparation. Meilleures salutations, Tomás García",
+   "words": 94
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courrier au journal : plus d'arbres dans le quartier",
+   "modelAnswer": "Madame, Monsieur, votre journal parle du manque de verdure dans notre quartier. Je voudrais donner mon avis. Dans notre quartier, il y a beaucoup de béton et presque pas d'arbres. En été, il fait très chaud dans les rues et dans les appartements. L'été dernier, il faisait plus de 30 degrés chez nous la nuit. Les arbres donnent de l'ombre et rafraîchissent l'air. Je propose de planter des arbres le long de la rue principale et dans la cour de l'école. On pourrait aussi créer un petit parc sur le terrain vide près de la poste. Ce serait aussi un lieu de rencontre pour les habitants. Meilleures salutations, Thi Lan Tran",
+   "words": 111
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à l'employeur : demander un congé",
+   "modelAnswer": "Chère Madame Zimmermann, j'aimerais prendre trois jours de congé le mois prochain, du mercredi 14 au vendredi 16 mai. Mon frère se marie en Italie et toute la famille sera réunie. C'est un événement très important pour moi. J'organiserai mon travail avant mon départ : je terminerai le rapport mensuel et j'informerai mes collègues des dossiers en cours. Anna a déjà accepté de répondre à mes clients pendant mon absence. Est-ce que ces jours de congé sont possibles ? Merci beaucoup pour votre réponse. Meilleures salutations, Mariam Saleh",
+   "words": 88
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Carte : bon courage pour un examen",
+   "modelAnswer": "Chère Amira, bon courage pour ton examen jeudi ! Tu as tellement travaillé, je suis sûre que tu vas réussir. Je crois en toi. Après l'examen, on va fêter ça ensemble avec un bon repas. Je t'embrasse, Leila",
+   "words": 38
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS au collègue : remplacer à une réunion",
+   "modelAnswer": "Salut Marco, je ne peux pas aller à la réunion de demain à 9h, j'ai un rendez-vous chez le médecin. Est-ce que tu pourrais me remplacer ? C'est la réunion sur le nouveau planning. Je te rends volontiers service la prochaine fois ! Daria",
+   "words": 44
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la régie : sonnette cassée",
+   "modelAnswer": "Madame, Monsieur, j'habite à la rue du Lac 3, au premier étage à droite. Depuis une semaine, la sonnette de mon appartement ne fonctionne plus. Mes visiteurs et la poste ne peuvent pas sonner, et j'ai déjà manqué un colis. Pourriez-vous envoyer quelqu'un pour la réparer ? Je suis à la maison le matin. Merci beaucoup. Meilleures salutations, Lena Bauer",
+   "words": 60
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Petite annonce : cherche un lit d'enfant",
+   "modelAnswer": "Cherche lit d'enfant ! Nous attendons un bébé pour le mois de mars et nous cherchons un lit d'enfant d'occasion, de préférence en bois, avec ou sans matelas. Il doit être en bon état et solide. Nous sommes prêts à payer entre 30 et 60 francs et nous venons le chercher. Merci d'appeler la famille Morina au 079 888 12 34.",
+   "words": 61
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Mot à la voisine : bruit tard le soir",
+   "modelAnswer": "Chère Madame Hofmann, j'espère que vous allez bien. Le soir, j'entends souvent votre musique assez fort, et j'ai du mal à m'endormir, car je me lève très tôt. Est-ce que vous pourriez baisser un peu le volume après 22h ? Merci beaucoup pour votre compréhension ! Ravi, 2e étage",
+   "words": 49
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS à un ami : annuler le sport",
+   "modelAnswer": "Salut Kemal, désolé, mais je ne viens pas au sport ce soir. J'ai eu une journée très longue au travail et je suis vraiment trop fatigué. On peut y aller jeudi à la place ? Bonne soirée ! Bekim",
+   "words": 39
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la commune : demander une attestation de domicile",
+   "modelAnswer": "Madame, Monsieur, mon nouvel employeur me demande une attestation de domicile pour mon dossier du personnel. J'en ai besoin d'ici le 20 mars. Je m'appelle Kwame Asante, je suis né le 2 août 1991 et j'habite au chemin des Vignes 15, 1820 Montreux. Pouvez-vous m'envoyer l'attestation par la poste ? Combien coûte-t-elle ? Merci d'avance. Meilleures salutations, Kwame Asante",
+   "words": 59
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Formulaire : inscription à la ludothèque",
+   "modelAnswer": "Je m'appelle Rana Haddad. J'habite à la rue du Simplon 8, 1006 Lausanne. Ma fille s'appelle Mila et elle a cinq ans. Elle aime beaucoup les jeux de société et les puzzles.",
+   "words": 32
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Note à l'équipe : nettoyage de la cuisine",
+   "modelAnswer": "Chère équipe, ces derniers temps, la cuisine commune est souvent laissée sale : vaisselle dans l'évier, tables collantes et frigo plein de restes. Pour que tout le monde puisse en profiter, merci de nettoyer après usage. Je propose aussi un petit tour de rôle : chaque semaine, une personne vide le frigo le vendredi. La liste est sur le frigo. Merci à tous ! Ivana",
+   "words": 65
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à l'école : autoriser une sortie",
+   "modelAnswer": "Madame Ammann, j'autorise ma fille Amira Saleh, en classe 6P, à participer à la sortie au musée d'histoire naturelle du jeudi 22 mai. Pendant la sortie, vous pouvez me joindre à tout moment au 078 444 55 66. Amira n'a pas d'allergie. Merci d'organiser cette belle sortie pour les enfants. Meilleures salutations, Rania Saleh",
+   "words": 54
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS au propriétaire : fuite au plafond",
+   "modelAnswer": "Bonjour Monsieur Bachmann, c'est urgent : une tache d'eau est apparue au plafond de ma salle de bain et elle grandit vite. Il y a peut-être une fuite chez le voisin du dessus. Est-ce que quelqu'un peut venir aujourd'hui ? Merci ! Lina Bauer",
+   "words": 44
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Carte : remercier pour un service rendu",
+   "modelAnswer": "Cher Monsieur Sutter, un immense merci pour votre aide pendant notre déménagement ! Sans vous et votre voiture, nous n'aurions jamais tout fini en un jour. Cela nous a beaucoup touchés. Nous aimerions vous inviter à dîner chez nous bientôt. Amitiés, Famille Okoro",
+   "words": 43
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la régie : moisissure dans la salle de bain",
+   "modelAnswer": "Madame, Monsieur, j'habite à la rue des Tilleuls 9, au rez-de-chaussée. Depuis environ un mois, de la moisissure noire apparaît sur le mur extérieur de la salle de bain, près de la fenêtre et au plafond. La tache fait maintenant environ 50 centimètres. Nous aérons pourtant plusieurs fois par jour et nous nettoyons régulièrement, mais elle revient toujours. Je pense que le mur est humide ou mal isolé. Nous avons un bébé de huit mois, et la moisissure est mauvaise pour la santé. Je vous prie donc d'envoyer rapidement un spécialiste pour contrôler la cause et faire les travaux nécessaires. Je peux vous envoyer des photos. Meilleures salutations, Elena Morina",
+   "words": 110
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courrier au journal : passage piéton dangereux",
+   "modelAnswer": "Madame, Monsieur, votre journal parle de la sécurité routière dans notre quartier. Je voudrais signaler un problème précis. Le passage piéton de la route de Berne, à 100 mètres de l'école, est très peu visible. Les lignes sont presque effacées, et un buisson cache les enfants qui attendent. Le matin, en hiver, il fait encore nuit et les voitures arrivent vite. Plusieurs parents ont déjà vu des situations dangereuses. Je propose de repeindre le passage, de couper le buisson et d'installer un éclairage plus fort. Un panneau lumineux « École » serait aussi utile. La commune décide bien sûr, mais j'espère qu'elle agira avant un accident. Meilleures salutations, Omar Farouk",
+   "words": 110
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à l'assurance : déclarer un dégât d'eau",
+   "modelAnswer": "Madame, Monsieur, je souhaite déclarer un dégât d'eau. Mon numéro de police ménage est le HR-204-5567. Le samedi 12 janvier, la machine à laver de mon appartement, à la rue des Champs 3, a eu une fuite pendant que nous étions absents. L'eau a coulé dans la cuisine et dans le couloir. Le parquet est gonflé, un tapis est abîmé et le bas d'une armoire en bois est mouillé et déformé. J'ai pris des photos et j'ai informé la régie. Comment dois-je déclarer ce sinistre officiellement ? Y a-t-il un formulaire ? Est-ce que quelqu'un va venir voir les dégâts, ou est-ce que je peux déjà jeter le tapis ? Merci pour votre réponse rapide. Meilleures salutations, Ines Duarte",
+   "words": 119
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS au voisin : prendre un colis pour moi",
+   "modelAnswer": "Bonjour Monsieur Frei, demain j'attends un colis, mais je serai absente toute la journée. Pourriez-vous le prendre pour moi ? Il arrive normalement entre 9h et 12h. Je passe le chercher le soir. Merci mille fois ! Hoa, 4e étage",
+   "words": 40
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la crèche : enfant malade aujourd'hui",
+   "modelAnswer": "Chère équipe de la crèche, ma fille Mila est malade ce matin. Elle a de la fièvre et elle a vomi pendant la nuit. Elle ne viendra donc pas à la crèche aujourd'hui. Je vais l'emmener chez le pédiatre cet après-midi. Si vous avez des questions, vous pouvez me joindre au 079 321 65 43. Merci et meilleures salutations, Rana Haddad",
+   "words": 61
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Carte : féliciter pour une nouvelle place",
+   "modelAnswer": "Cher Pedro, toutes mes félicitations pour ta nouvelle place ! Je suis vraiment content pour toi, tu as tellement cherché. Je te souhaite beaucoup de plaisir dans ce nouveau travail. On fête ça ce week-end ? Amitiés, Luis",
+   "words": 38
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Mot à la concierge : ampoule grillée dans l'escalier",
+   "modelAnswer": "Bonjour Madame Rochat, l'ampoule entre le premier et le deuxième étage de la cage d'escalier est grillée. Le soir, il fait très sombre et on voit mal les marches. Pourriez-vous la remplacer bientôt ? Merci beaucoup ! Famille Costa",
+   "words": 39
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Petite annonce : donner des habits de bébé",
+   "modelAnswer": "À donner : habits de bébé ! Je donne gratuitement des habits de bébé en très bon état, pour fille et garçon, de 0 à 12 mois : bodys, pyjamas, pantalons, pulls et deux vestes d'hiver. Tout est propre et sans taches. Vous pouvez venir les chercher chez moi. Merci de m'appeler avant au 076 777 88 99. Meryem, 1er étage",
+   "words": 61
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "SMS à un ami : proposer d'aller au marché",
+   "modelAnswer": "Salut Pedro ! Tu viens avec moi au marché ce matin ? J'aimerais acheter des fruits et du fromage. On se retrouve à 9h30 devant la fontaine de la place du Marché ? Après, on peut boire un café. À tout à l'heure ! Carla",
+   "words": 45
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la commune : demander les dates de la déchetterie",
+   "modelAnswer": "Madame, Monsieur, je viens d'emménager dans votre commune et je ne connais pas encore les horaires de la déchetterie. Quels jours et à quelles heures est-elle ouverte ? Qu'est-ce qu'on peut y apporter, par exemple des meubles, du bois ou des appareils électriques ? Est-ce qu'il faut payer ? Merci beaucoup pour votre réponse. Meilleures salutations, Abdi Mohamed",
+   "words": 58
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Formulaire : inscription à un cours de français",
+   "modelAnswer": "Je m'appelle Nikola Petrović. Mon niveau actuel de français est A2. Je comprends bien, mais j'ai encore des difficultés à écrire. Je suis libre le lundi et le mercredi soir, et aussi le samedi matin.",
+   "words": 35
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à l'employeur : demander un certificat de travail",
+   "modelAnswer": "Madame, Monsieur, je travaille depuis juin 2020 comme aide-cuisinier dans votre restaurant. J'ai besoin d'une attestation de travail pour mon dossier de demande de naturalisation, que je dois déposer à la commune. L'attestation devrait indiquer depuis quand je travaille chez vous, ma fonction, mon taux d'activité de 100 % et si mon contrat est à durée indéterminée. Pourriez-vous la signer et y mettre le timbre de l'entreprise ? J'en aurais besoin d'ici le 30 avril, car le dossier doit être complet à cette date. Je peux passer la chercher au bureau ou vous pouvez me l'envoyer par la poste. Je vous remercie beaucoup. Meilleures salutations, Daniel Mekonnen",
+   "words": 107
+  },
+  {
+   "bundle": "fide-french-writing",
+   "title": "Courriel à la régie : demander une place de parc",
+   "modelAnswer": "Madame, Monsieur, j'habite depuis le 1er février à la rue du Collège 18, au deuxième étage. Je viens d'acheter une voiture, car je travaille maintenant à Yverdon, et je cherche une place de parc dans notre immeuble. Est-ce qu'il y a actuellement une place libre dans le garage souterrain ou à l'extérieur ? Quel est le prix mensuel ? Comment puis-je la louer : faut-il signer un contrat séparé ? Et depuis quand serait-elle disponible ? S'il n'y a pas de place libre, est-ce qu'il existe une liste d'attente ? Merci d'avance pour votre réponse. Meilleures salutations, Jonas Weber",
+   "words": 99
+  }
+ ]
+}

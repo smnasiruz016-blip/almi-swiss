@@ -104,19 +104,31 @@ function checkItem(it: SwissItemSeed) {
 const KNOWN_PAYLOAD_KEYS = new Set([
   "passage", "transcript", "stimulus", "question", "options", "instructions",
   "left", "right", "items", "gaps", "criteria", "charBand", "minSeconds", "audioUrl",
+  // RR-447: modelAnswer is read by lib/ch/client-item.ts modelAnswerOf() and shown by ProductiveComposer (after submit)
+  // and MockFormRunner's review (after Finish); wordRange, prepSeconds and part are shown by both.
+  "modelAnswer", "wordRange", "prepSeconds", "part",
 ]);
+// RR-447: provenance tags the owner's fide mock-A pack carries on its 18 tasks (the task kind, and which mock form it was
+// written for). They are kept verbatim from the pack and NO renderer reads them, so they are listed apart: this list
+// says "deliberately not rendered", never "rendered".
+const PROVENANCE_PAYLOAD_KEYS = new Set(["kind", "mockForm"]);
 
 function checkPayloadKeys(it: SwissItemSeed) {
   const p = it.payload as Record<string, unknown>;
   if (!p || typeof p !== "object") return note(it, "payload is not an object");
   for (const k of Object.keys(p)) {
-    if (!KNOWN_PAYLOAD_KEYS.has(k)) {
+    if (!KNOWN_PAYLOAD_KEYS.has(k) && !PROVENANCE_PAYLOAD_KEYS.has(k)) {
       note(it, `payload key "${k}" is not read by any renderer — typo? (content would silently not render)`);
     }
   }
   // A productive task with no stimulus is an instruction with nothing to respond to.
   if (it.taskType === "WRITING_PROMPT" && !p.stimulus) {
     note(it, "WRITING_PROMPT has no stimulus — the learner would see only the instruction");
+  }
+  // RR-447b: the same hole existed for speaking and nothing checked it: 19 fide-german-speaking tasks went live with no
+  // task text, so the learner saw only the title and "Sprechen Sie mindestens N Sekunden".
+  if (it.taskType === "SPEAKING_PROMPT" && !(typeof p.stimulus === "string" && p.stimulus.trim())) {
+    note(it, "SPEAKING_PROMPT has no stimulus — the learner would see only the title and the timing");
   }
   if (!isObjectiveTask(it.taskType) && !(p.criteria as unknown[])?.length) {
     note(it, "productive task has no criteria — nothing to grade it against");

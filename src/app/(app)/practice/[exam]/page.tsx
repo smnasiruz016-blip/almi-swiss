@@ -11,6 +11,7 @@ import { isTasteActive } from "@/lib/billing/taste";
 import { aiBadge } from "@/lib/billing/ai-badge";
 import { countAiScored } from "@/lib/ch/free-ai-used";
 import { examBySlug, SKILL_LABELS, TRACKS } from "@/lib/ch/registry";
+import { mockFormOf } from "@/lib/ch/mocks";
 import { isFreeSkill } from "@/lib/ch/types";
 import type { SwissSkill, SwissTrack } from "@/lib/ch/types";
 
@@ -113,17 +114,18 @@ export default async function ExamPage({
             <div>
               <div className="flex items-center gap-2">
                 <span aria-hidden className="text-xl">🏁</span>
-                <h2 className="text-lg font-semibold text-almi-ink">Full timed mock</h2>
+                <h2 className="text-lg font-semibold text-almi-ink">Timed practice mock</h2>
                 <span className="rounded-full bg-almi-coral px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-almi-ink">
                   Pro
                 </span>
               </div>
               <p className="mt-2 max-w-xl text-sm text-almi-text">
-                All parts in exam order (~{exam.mockMinutes} min), then an honest overall estimate —
-                never an official result.
+                Four parts in fide order, each on its own countdown ({mockFormOf(exam)?.parts.reduce((n, p) => n + p.minutes, 0)} minutes of
+                practice timing). Writing and speaking graded by AI, then an estimated level per part and a model
+                answer for each task — never an official result.
               </p>
             </div>
-            <span className="text-sm font-semibold text-almi-coral">Start full mock →</span>
+            <span className="text-sm font-semibold text-almi-coral">Start the timed mock →</span>
           </div>
         </Link>
       ) : null}

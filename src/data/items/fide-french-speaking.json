@@ -10,6 +10,9 @@
     "title": "Se présenter",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, je m'appelle Daniel Mensah. Je viens du Ghana, de la ville de Kumasi. J'habite en Suisse depuis huit ans, d'abord à Fribourg et maintenant à Yverdon. Je travaille comme magasinier dans une grande entreprise. Je suis marié, ma femme s'appelle Abena, et nous avons deux enfants : un fils de six ans et une fille de trois ans."
+      },
       "stimulus": "Présentez-vous : d'où venez-vous, depuis combien de temps vivez-vous ici, que faites-vous comme travail, et qui compose votre famille ?",
       "criteria": [
         "Répond aux quatre points de la consigne",
@@ -33,6 +36,9 @@
     "title": "Prendre un rendez-vous",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Maria Lopes. Je suis patiente du docteur Favre. J'ai mal au genou depuis une semaine, surtout dans les escaliers. J'aimerais prendre un rendez-vous. Je suis disponible le lundi et le mercredi après-midi. Jeudi à 9h ? Malheureusement, ça ne me convient pas, je travaille le matin. Est-ce que vous auriez quelque chose plutôt l'après-midi, après 14h ? Mercredi à 15h, parfait. Merci beaucoup."
+      },
       "stimulus": "Vous téléphonez à un cabinet médical pour prendre rendez-vous. Dites qui vous êtes, ce que vous avez, et quand vous êtes disponible. La secrétaire vous propose un horaire qui ne vous convient pas : réagissez.",
       "criteria": [
         "Se nomme et dit le motif de l'appel",
@@ -56,6 +62,9 @@
     "title": "Décrire le chemin",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "C'est facile. Vous descendez du bus et vous allez à gauche. Vous continuez tout droit jusqu'au grand carrefour avec le feu. Là, vous traversez la rue et vous prenez à droite, la rue du Marché. La poste est à environ deux cents mètres, sur votre gauche, à côté de la pharmacie. À pied, il faut environ cinq minutes."
+      },
       "stimulus": "Quelqu'un vous demande dans la rue comment aller de l'arrêt de bus à la poste. Décrivez le chemin.",
       "criteria": [
         "Donne les indications dans un ordre logique",
@@ -79,6 +88,9 @@
     "title": "Faire les courses",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. Je voudrais un kilo de tomates, s'il vous plaît. Et aussi du fromage. Qu'est-ce que vous me conseillez ? Du gruyère, très bien, j'en prends trois cents grammes. Ça fait combien en tout ? Douze francs cinquante. Voilà. Est-ce que je peux payer avec TWINT ? Merci, bonne journée !"
+      },
       "stimulus": "Vous êtes au marché. Vous voulez un kilo de tomates et du fromage. Vous demandez aussi le prix, puis vous payez.",
       "criteria": [
         "Formule sa demande clairement",
@@ -102,6 +114,9 @@
     "title": "Parler de sa journée",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "En général, je me lève à six heures. Je prends le petit-déjeuner avec ma famille et je pars au travail à sept heures en bus. Je travaille dans une boulangerie avec trois collègues. Je vends le pain et je prépare les sandwiches. J'ai une pause à midi. Je finis à seize heures. Le soir, je cuisine, je mange avec mes enfants et je regarde un peu la télévision."
+      },
       "stimulus": "Racontez une journée de travail ordinaire : quand vous vous levez, ce que vous faites, avec qui, et ce que vous faites le soir.",
       "criteria": [
         "Raconte dans un ordre chronologique",
@@ -125,6 +140,9 @@
     "title": "Signaler un défaut à la régie",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Ahmed Saleh, rue du Lac 8, troisième étage. Je vous appelle parce que l'eau chaude ne fonctionne plus dans ma salle de bain depuis deux jours. À la cuisine, il y a de l'eau chaude, mais à la douche et au lavabo, seulement de l'eau froide. J'ai déjà demandé au concierge, il ne sait pas pourquoi. Vous me proposez jeudi matin ? Malheureusement, je travaille le matin. Est-ce que le technicien pourrait passer l'après-midi, après quinze heures ? Ou bien je peux laisser la clé au concierge. Merci beaucoup."
+      },
       "stimulus": "L'eau chaude de votre salle de bain ne fonctionne plus depuis deux jours. Vous téléphonez à la régie. Décrivez le problème et convenez de la suite. La personne vous propose un rendez-vous pendant vos heures de travail.",
       "criteria": [
         "Décrit le problème précisément et depuis quand",
@@ -149,6 +167,9 @@
     "title": "Au guichet de la commune",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, je viens annoncer mon arrivée. J'habite depuis le 1er juin à l'avenue de la Gare 20. J'ai mon passeport, mon permis de séjour et mon contrat de bail. Ah, vous avez aussi besoin de l'attestation de départ de mon ancienne commune ? Je ne l'ai pas sur moi, je suis désolé. Je l'ai reçue par courriel. Est-ce que je peux vous l'envoyer par courriel aujourd'hui ? Ou bien est-ce que je dois revenir ? Jusqu'à quand est-ce que je dois l'apporter ?"
+      },
       "stimulus": "Vous êtes au contrôle des habitants pour annoncer votre arrivée. L'employé vous demande un document que vous n'avez pas sur vous. Expliquez la situation et trouvez une solution.",
       "criteria": [
         "Explique le motif de sa venue",
@@ -173,6 +194,9 @@
     "title": "Parler à l'enseignante",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Merci de m'en parler. Je crois que je sais pourquoi. Depuis notre déménagement il y a deux mois, Noah dort très mal. Il se réveille souvent la nuit et il a peur dans sa nouvelle chambre. Le matin, il est fatigué. Nous essayons de le coucher plus tôt et nous laissons une petite lumière allumée. Qu'est-ce que vous remarquez exactement en classe ? Est-ce qu'il pourrait s'asseoir plus près de vous pendant quelque temps ? Et je vous propose qu'on se reparle dans un mois pour voir si ça va mieux."
+      },
       "stimulus": "L'enseignante de votre fils vous dit qu'il est souvent distrait en classe. Vous savez qu'il dort mal depuis le déménagement. Parlez-en avec elle et cherchez ensemble une solution.",
       "criteria": [
         "Écoute et réagit à ce qui est dit, sans monologuer",
@@ -197,6 +221,9 @@
     "title": "Chez le médecin",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "J'ai mal au dos depuis environ trois semaines, en bas du dos. Au début, ce n'était pas très fort, mais maintenant c'est plus douloureux. C'est pire le matin quand je me lève et quand je reste longtemps assis. Au travail, je dois porter des caisses lourdes, c'est peut-être ça. Parfois, la douleur descend dans la jambe gauche. J'ai déjà essayé de prendre de l'ibuprofène et de mettre une bouillotte chaude. Ça aide quelques heures, mais ensuite la douleur revient. Qu'est-ce que je peux faire ?"
+      },
       "stimulus": "Vous avez mal au dos depuis trois semaines. Décrivez au médecin ce que vous ressentez, depuis quand, ce qui aggrave la douleur, et ce que vous avez déjà essayé.",
       "criteria": [
         "Décrit les symptômes de façon différenciée, pas seulement « j'ai mal »",
@@ -221,6 +248,9 @@
     "title": "Un malentendu avec un voisin",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Monsieur Rochat. Je comprends que vous soyez fâché, les déchets dans le mauvais conteneur, c'est vraiment embêtant. Mais je vous assure que ce n'était pas moi. Moi, je trie toujours : le verre, le papier, le PET, et j'utilise les sacs taxés. En plus, j'étais en vacances la semaine dernière, je suis rentré seulement hier soir. C'est peut-être quelqu'un d'autre dans l'immeuble, ou quelqu'un qui ne connaît pas encore les règles. Si vous voulez, on peut mettre ensemble une petite affiche avec les règles du tri à l'entrée."
+      },
       "stimulus": "Votre voisin vous reproche d'avoir mis vos déchets dans le mauvais conteneur. Ce n'était pas vous. Répondez-lui.",
       "criteria": [
         "Contredit clairement, sans agressivité",
@@ -245,6 +275,9 @@
     "title": "Expliquer son parcours",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je viens du Portugal, où j'ai fait une formation de cuisinier. J'ai travaillé cinq ans dans un hôtel à Porto, d'abord comme commis, puis comme chef de partie. Il y a six ans, je suis venu en Suisse. Ici, j'ai d'abord travaillé dans un restaurant à Sion, puis dans la cuisine d'un EMS à Martigny, où je travaille encore. J'ai appris à cuisiner pour beaucoup de personnes et à respecter les régimes alimentaires. Ce poste m'intéresse parce que j'aimerais prendre plus de responsabilités et diriger une petite équipe. Et votre cuisine travaille avec des produits locaux, ce qui me plaît beaucoup."
+      },
       "stimulus": "Lors d'un entretien d'embauche, on vous demande : « Parlez-nous de votre parcours. Qu'avez-vous fait jusqu'ici et pourquoi ce poste ? »",
       "criteria": [
         "Raconte au passé de manière compréhensible",
@@ -269,6 +302,9 @@
     "title": "Défendre une position à la séance",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je suis pour la fermeture de la rue de l'École aux voitures. D'abord, c'est le chemin de l'école pour beaucoup d'enfants. Aujourd'hui, les voitures roulent souvent trop vite et c'est dangereux. Ensuite, la rue pourrait devenir un lieu de rencontre, avec des bancs et un peu de verdure. Je sais que certains habitants ont peur de ne plus pouvoir accéder à leur maison. Mais on peut autoriser les livraisons et les riverains à rouler au pas. Et il y a la rue parallèle pour les autres voitures. Je pense donc que les avantages pour les enfants et pour le quartier sont plus importants."
+      },
       "stimulus": "Lors d'une séance de l'association du quartier, on discute de la fermeture de la rue de l'École aux voitures. Prenez position : dites ce que vous en pensez, pourquoi, et répondez à l'objection principale de l'autre camp.",
       "criteria": [
         "Prend une position claire et la garde",
@@ -294,6 +330,9 @@
     "title": "Expliquer une facture contestée",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Peter Ivanov, numéro de client 48210. Je vous appelle au sujet de la facture de juin pour mon abonnement Internet. J'ai résilié cet abonnement le 3 avril. Vous ne voyez aucune résiliation dans le système ? C'est étonnant, parce que j'ai reçu une confirmation de votre part, par courriel, le 5 avril. J'ai ce courriel devant moi, avec un numéro de référence. Je peux vous l'envoyer tout de suite. Je vous prie donc d'annuler la facture et de vérifier pourquoi la résiliation n'a pas été enregistrée. Est-ce que vous pouvez me confirmer cela par écrit ?"
+      },
       "stimulus": "Vous téléphonez à une entreprise au sujet d'une facture pour un abonnement que vous avez résilié. La personne au téléphone dit qu'elle ne voit aucune résiliation dans le système. Expliquez la situation et obtenez une suite.",
       "criteria": [
         "Expose les faits dans un ordre compréhensible",
@@ -319,6 +358,9 @@
     "title": "Parler de son intégration",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je suis arrivée en Suisse il y a neuf ans. Au début, c'était difficile. Je ne parlais presque pas français et je n'avais pas d'amis ici, seulement mon mari. Les règles, par exemple pour les déchets, étaient aussi nouvelles pour moi. Ce qui s'est bien passé, c'est le cours de français à la commune. Là, j'ai rencontré d'autres femmes, et nous sommes devenues amies. Aujourd'hui, je travaille dans une crèche, je parle français tous les jours et mes enfants vont à l'école ici. Ce qui me relie à cet endroit, ce sont les gens : mes voisins, mes collègues et le club de gym. Je me sens chez moi."
+      },
       "stimulus": "Lors d'un entretien à la commune, on vous demande : « Racontez-nous votre vie ici. Qu'est-ce qui a été difficile, qu'est-ce qui s'est bien passé, et qu'est-ce qui vous relie à cet endroit ? » Répondez honnêtement — les difficultés ne sont pas une mauvaise réponse.",
       "criteria": [
         "Répond aux trois volets de la question",
@@ -344,6 +386,9 @@
     "title": "Comparer deux options",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Pour nous, les deux options ont des avantages. En ville, nous sommes près du travail et de l'école. Les enfants peuvent aller à l'école à pied, et nous n'avons pas besoin de voiture. Mais les loyers sont très chers, et l'appartement est petit. Au village, nous aurions une maison plus grande avec un jardin, et le loyer serait moins cher. Mais je devrais faire une heure de trajet chaque jour, et il faudrait sûrement acheter une voiture. Avec la voiture, nous économiserions peut-être moins que prévu. Finalement, je préfère rester en ville pour le moment. Le temps avec la famille est plus important pour moi que l'espace."
+      },
       "stimulus": "Votre famille hésite : rester en ville, plus cher mais proche du travail et des écoles, ou s'installer dans un village, moins cher mais avec des trajets plus longs. Pesez le pour et le contre, puis dites ce que vous choisiriez et pourquoi.",
       "criteria": [
         "Traite réellement les deux options, pas seulement celle qui a sa préférence",
@@ -369,6 +414,9 @@
     "title": "Prendre rendez-vous chez le médecin",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Selin Yılmaz. Je suis patiente du docteur Huber. Je ne me sens pas bien depuis quatre jours. Je tousse beaucoup, surtout la nuit, et j'ai un peu de fièvre, environ trente-huit. Je suis aussi très fatiguée. J'aimerais avoir un rendez-vous, si possible rapidement. Je travaille le matin, mais je suis libre l'après-midi à partir de quatorze heures. Demain à quinze heures ? Oui, ça me convient très bien. Est-ce que je dois porter un masque ?"
+      },
       "stimulus": "Vous ne vous sentez pas bien depuis quelques jours : toux et un peu de fièvre. Appelez le cabinet médical : décrivez brièvement vos symptômes, demandez un rendez-vous et dites quand vous êtes disponible. Posez une question si quelque chose n'est pas clair.",
       "minSeconds": 60,
       "criteria": [
@@ -392,6 +440,9 @@
     "title": "Réclamer un article défectueux",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. J'ai acheté cette bouilloire ici il y a une semaine. Depuis hier, elle ne fonctionne plus. Quand je l'allume, la lumière s'allume, mais l'eau ne chauffe pas. Je l'ai utilisée normalement et je ne l'ai jamais fait tomber. Voici le ticket de caisse. J'aimerais l'échanger contre une nouvelle bouilloire du même modèle. Si vous ne l'avez plus, je préfère être remboursée. Je ne veux pas de réparation, car elle est neuve."
+      },
       "stimulus": "Vous avez acheté une bouilloire il y a une semaine et elle ne fonctionne déjà plus. Retournez au magasin : expliquez le problème, montrez le ticket de caisse et dites ce que vous souhaitez (un échange ou le remboursement).",
       "minSeconds": 60,
       "criteria": [
@@ -415,6 +466,9 @@
     "title": "Proposer une idée au conseil des parents",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "J'aimerais faire une proposition. Aujourd'hui, les entretiens avec les enseignants ont lieu seulement entre 14h et 17h. Mais beaucoup de parents travaillent à ces heures-là, comme moi. Nous devons alors prendre congé, ou nous ne venons pas du tout. Je propose que chaque enseignant offre, une fois par trimestre, quelques entretiens le soir jusqu'à 19h. Je sais que c'est du travail en plus pour les enseignants. On pourrait leur libérer un après-midi en échange. Je pense qu'avec des rendez-vous le soir, beaucoup plus de parents viendraient, et cela aiderait les enfants."
+      },
       "stimulus": "Au conseil des parents de l'école, vous voulez proposer que les entretiens avec les enseignants aient aussi lieu le soir, pour les parents qui travaillent. Présentez votre proposition, justifiez-la et répondez à une objection possible (par exemple le temps ou l'organisation).",
       "minSeconds": 90,
       "criteria": [
@@ -439,6 +493,9 @@
     "title": "Acheter des légumes au marché",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. Je voudrais un kilo de tomates, s'il vous plaît, et deux carottes. Vous avez aussi de la salade ? Alors une laitue aussi. Ça fait combien ? Huit francs septante. Voilà, merci. Bonne journée !"
+      },
       "stimulus": "Vous êtes au marché et vous voulez acheter des légumes. Dites à la vendeuse ce que vous voulez et en quelle quantité (par exemple un kilo de tomates et deux carottes), demandez le prix et payez.",
       "minSeconds": 40,
       "criteria": [
@@ -461,6 +518,9 @@
     "title": "Demander le chemin de la poste",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Excusez-moi, bonjour Madame. Pouvez-vous m'aider, s'il vous plaît ? Je cherche la poste. Ah, je vais tout droit jusqu'à l'église, puis à gauche, et la poste est à côté de la banque. C'est bien ça ? Et c'est loin à pied ? Cinq minutes, super. Merci beaucoup !"
+      },
       "stimulus": "Vous cherchez la poste et vous ne connaissez pas le chemin. Demandez à une passante : saluez, demandez poliment le chemin, répétez brièvement pour être sûr(e), et remerciez.",
       "minSeconds": 40,
       "criteria": [
@@ -483,6 +543,9 @@
     "title": "Contester une double facturation",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Ines Duarte, numéro de client 66102. Je vous appelle parce que sur mon relevé bancaire, il y a deux prélèvements identiques de votre part. Ce sont deux fois septante-neuf francs nonante, une fois le 1er octobre et une deuxième fois le 3 octobre. Mais je n'ai qu'un seul abonnement chez vous. Je pense que c'est une erreur technique. Pouvez-vous vérifier, s'il vous plaît ? Comment est-ce que je serai remboursée : sur mon compte ou avec la prochaine facture ? Et est-ce que vous pouvez me le confirmer par écrit ?"
+      },
       "stimulus": "Sur votre facture, un montant a été prélevé deux fois. Téléphonez au fournisseur : expliquez calmement le problème, donnez les montants et les dates, et demandez comment vous serez remboursé(e).",
       "minSeconds": 60,
       "criteria": [
@@ -506,6 +569,9 @@
     "title": "Demander une attestation au guichet",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. J'ai besoin d'une attestation de domicile. Mon nouvel employeur la demande pour mon dossier du personnel. Je m'appelle Kwame Asante et j'habite depuis deux ans au chemin des Vignes 15. Combien coûte l'attestation ? Et combien de temps est-ce qu'il faut attendre ? Est-ce que je peux la prendre tout de suite, ou vous me l'envoyez ? J'ai ma carte d'identité avec moi, la voici."
+      },
       "stimulus": "Vous avez besoin d'une attestation de domicile pour votre employeur. Allez au guichet de la commune : expliquez ce dont vous avez besoin et pourquoi, demandez le prix et le délai, et si vous devez apporter quelque chose.",
       "minSeconds": 60,
       "criteria": [
@@ -529,6 +595,9 @@
     "title": "Donner son avis sur un sujet du quartier",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je suis pour une zone de rencontre dans la rue des Écoles. Premièrement, beaucoup de familles habitent dans cette rue, et les enfants n'ont presque pas de place pour jouer. Deuxièmement, c'est le chemin de l'école. Aujourd'hui, les voitures y roulent souvent trop vite. On pourrait me répondre que les habitants ne pourront plus aller chez eux en voiture. Mais dans une zone de rencontre, les voitures peuvent encore circuler, seulement à vingt kilomètres à l'heure. Donc je pense que tout le monde y gagne."
+      },
       "stimulus": "Dans votre quartier, on discute de fermer une rue aux voitures pour en faire une zone de rencontre. Donnez votre avis : dites votre position, justifiez-la avec deux arguments et répondez à une objection possible.",
       "minSeconds": 90,
       "criteria": [
@@ -553,6 +622,9 @@
     "title": "Réserver une table au restaurant",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Nowak. Je voudrais réserver une table pour samedi soir, à dix-neuf heures trente. Nous sommes quatre personnes. Est-ce que vous avez encore de la place ? Parfait. Si possible près de la fenêtre. Jusqu'à quelle heure est-ce qu'on doit arriver au plus tard ? D'accord, merci beaucoup !"
+      },
       "stimulus": "Vous voulez aller au restaurant samedi soir avec quatre personnes. Téléphonez : dites pour quand et pour combien de personnes vous voulez une table, et demandez jusqu'à quelle heure vous pouvez arriver.",
       "minSeconds": 40,
       "criteria": [
@@ -575,6 +647,9 @@
     "title": "Acheter un billet de train au guichet",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. Je voudrais aller à Genève cet après-midi. Un aller-retour en deuxième classe, s'il vous plaît. J'ai l'abonnement demi-tarif. Combien ça coûte ? Et de quelle voie part le prochain train ? Voie trois, à quatorze heures cinq. Merci beaucoup !"
+      },
       "stimulus": "Vous voulez voyager en train vers une autre ville. Au guichet, achetez un billet : dites où vous allez, si c'est un aller simple ou un aller-retour, et demandez le prix et la voie.",
       "minSeconds": 40,
       "criteria": [
@@ -597,6 +672,9 @@
     "title": "Décrire des douleurs persistantes chez le médecin",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "J'ai mal à la tête depuis environ deux semaines, et ça ne passe pas. Les douleurs viennent presque tous les jours, surtout l'après-midi. J'ai mal devant, au front et derrière les yeux. Sur une échelle de un à dix, c'est à peu près six. Je travaille beaucoup à l'ordinateur, c'est peut-être pour ça. J'ai déjà essayé de boire plus d'eau et j'ai pris du paracétamol. Ça aide quelques heures, mais après, la douleur revient. Qu'est-ce que je peux faire ? Est-ce que je devrais aller chez l'ophtalmologue ?"
+      },
       "stimulus": "Vous avez mal à la tête depuis deux semaines et ça ne passe pas. Vous êtes chez le médecin. Décrivez vos douleurs précisément : depuis quand, à quelle fréquence, à quel point, ce que vous avez déjà essayé, et demandez ce que vous pouvez faire.",
       "minSeconds": 60,
       "criteria": [
@@ -620,6 +698,9 @@
     "title": "Se renseigner sur un appartement par téléphone",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, je m'appelle Hamid Rahimi. J'ai vu votre annonce pour l'appartement de trois pièces à la rue des Jardins. Est-ce qu'il est encore libre ? Combien est le loyer, et combien sont les charges ? Quelques mots sur moi : je travaille comme cuisinier dans un hôtel, avec un contrat fixe. Nous sommes trois personnes, ma femme, notre fille et moi. Nous ne fumons pas et nous n'avons pas d'animaux. Est-ce qu'une visite serait possible ? Je suis libre lundi et mardi."
+      },
       "stimulus": "Vous avez vu une annonce pour un appartement de trois pièces. Téléphonez : présentez-vous, demandez le loyer, les charges et un rendez-vous pour visiter, et dites brièvement qui vous êtes (profession, nombre de personnes).",
       "minSeconds": 60,
       "criteria": [
@@ -643,6 +724,9 @@
     "title": "Présenter une proposition au comité du club",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "J'aimerais faire une proposition au comité. Je pense que ce serait bien d'organiser une fois par an une sortie pour tous les membres du club, par exemple une randonnée au bord du lac ou la visite d'un musée, suivie d'un pique-nique. Pourquoi ? Beaucoup de membres se voient seulement aux entraînements et ne se connaissent pas vraiment. Une sortie permettrait aussi aux nouveaux membres de s'intégrer. Je sais que certains pensent au coût. On pourrait choisir une sortie simple, en train, et chacun paie son billet. Je suis prête à aider pour l'organisation."
+      },
       "stimulus": "Vous êtes dans un club de quartier. Vous voulez proposer d'organiser une fois par an une sortie pour les membres. Présentez votre proposition au comité : décrivez l'idée, justifiez-la et proposez de participer à l'organisation.",
       "minSeconds": 90,
       "criteria": [
@@ -667,6 +751,9 @@
     "title": "Commander à la boulangerie",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. Je voudrais un pain mi-blanc et deux croissants, s'il vous plaît. Un demi-pain, ça suffit. Ça fait combien ? Six francs vingt. Est-ce que je peux payer par carte ? Merci beaucoup, bonne journée !"
+      },
       "stimulus": "Vous êtes à la boulangerie et vous voulez acheter du pain et deux croissants. Dites à la vendeuse ce que vous voulez, demandez le prix et demandez si vous pouvez payer par carte.",
       "minSeconds": 40,
       "criteria": [
@@ -689,6 +776,9 @@
     "title": "Demander les horaires par téléphone",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Rana Haddad. J'aimerais venir à la bibliothèque. Quels sont vos horaires d'ouverture ? Du mardi au vendredi de dix heures à dix-huit heures, et le samedi jusqu'à seize heures, d'accord. Est-ce qu'il faut une carte pour emprunter des livres ? Et est-ce qu'elle coûte quelque chose ? Merci beaucoup !"
+      },
       "stimulus": "Vous voulez aller à la bibliothèque mais vous ne connaissez pas les horaires. Téléphonez : saluez, demandez les horaires d'ouverture et s'il faut une carte pour emprunter des livres, et remerciez.",
       "minSeconds": 40,
       "criteria": [
@@ -711,6 +801,9 @@
     "title": "Réclamer une facture déjà payée",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Omar Farouk, numéro de client 52019. J'ai reçu aujourd'hui un rappel pour la facture du 1er mai de huitante-neuf francs. Mais j'ai déjà payé cette facture, le 18 mai, par e-banking. J'ai la preuve de paiement avec le numéro de référence. Peut-être que le paiement n'a pas été bien attribué. Comment est-ce qu'on peut régler ça ? Est-ce que je vous envoie la preuve par courriel ? Et s'il vous plaît, annulez les frais de rappel, puisque j'ai payé à temps."
+      },
       "stimulus": "Vous avez reçu un rappel pour une facture que vous avez déjà payée il y a deux semaines. Téléphonez au fournisseur : expliquez calmement la situation, dites quand et comment vous avez payé, et demandez comment cela va être réglé.",
       "minSeconds": 60,
       "criteria": [
@@ -734,6 +827,9 @@
     "title": "S'excuser auprès d'un voisin pour le bruit",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Monsieur Weber. Je voulais m'excuser pour hier soir. C'était très bruyant et tard, jusqu'après minuit. Je suis vraiment désolée. C'était l'anniversaire de mon mari, il avait quarante ans, et on a fêté avec des amis. Nous n'avons pas vu le temps passer. Je comprends si vous avez mal dormi. La prochaine fois, je vous préviendrai avant, et nous arrêterons la musique forte à vingt-deux heures. Est-ce que je peux vous apporter un morceau de gâteau pour m'excuser ? Il en reste beaucoup."
+      },
       "stimulus": "Hier soir, vous avez fait une fête et il a fini tard et bruyamment. Aujourd'hui, vous croisez votre voisin dans l'escalier. Excusez-vous : dites que vous êtes désolé(e), expliquez brièvement l'occasion et dites que la prochaine fois vous finirez plus tôt ou le préviendrez avant.",
       "minSeconds": 60,
       "criteria": [
@@ -757,6 +853,9 @@
     "title": "Refuser poliment une tâche supplémentaire",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Merci de penser à moi, Madame Graf. Malheureusement, je n'y arriverai pas cette semaine. Je suis déjà occupée avec l'inventaire, et jeudi arrive la grande livraison que je dois contrôler. Si je prends encore une tâche, je ne pourrai rien faire correctement. Mais j'aimerais vous aider. Je pourrais m'en occuper la semaine prochaine, dès lundi. Ou je peux montrer à quelqu'un de l'équipe comment faire et le soutenir. Qu'est-ce que vous préférez ? Je ne veux pas que la qualité du travail baisse et qu'il y ait des erreurs à la fin. J'espère que vous comprenez ma situation."
+      },
       "stimulus": "Votre supérieure vous demande de prendre une tâche supplémentaire cette semaine. Mais vous n'y arrivez pas, car vous avez déjà beaucoup de travail. Refusez poliment : expliquez votre situation, proposez une solution (plus tard ou avec de l'aide) et restez aimable.",
       "minSeconds": 90,
       "criteria": [
@@ -781,6 +880,9 @@
     "title": "Prendre rendez-vous à la commune par téléphone",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, je m'appelle Ana Ribeiro. Je dois annoncer mon chien à la commune et j'ai besoin d'un rendez-vous. Quand est-ce que vous avez de la place ? Jeudi à dix heures, ça me va bien. Qu'est-ce que je dois apporter ? Le carnet de vaccination et le numéro de la puce, d'accord. Merci, au revoir !"
+      },
       "stimulus": "Vous avez besoin d'un rendez-vous à la commune pour faire une démarche. Téléphonez : dites de quoi il s'agit, demandez un rendez-vous et demandez ce que vous devez apporter.",
       "minSeconds": 40,
       "criteria": [
@@ -803,6 +905,9 @@
     "title": "Demander une autre taille en magasin",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Excusez-moi, est-ce que vous pouvez m'aider ? Je voudrais acheter cette veste bleue. Mais dans le rayon, il y a seulement du S et du XL. Moi, j'ai besoin d'un M. Est-ce que vous l'avez encore en stock ? Non ? Quand est-ce qu'elle revient ? La semaine prochaine, très bien. Est-ce que vous pouvez m'en réserver une ?"
+      },
       "stimulus": "Vous voulez acheter une veste, mais votre taille n'est pas en rayon. Demandez à la vendeuse : dites quelle veste et quelle taille vous cherchez, et demandez si elle est encore disponible ou quand elle reviendra.",
       "minSeconds": 40,
       "criteria": [
@@ -825,6 +930,9 @@
     "title": "Signaler un problème dans l'appartement à la régie",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Ali Karimi, rue du Collège 9, deuxième étage. Je vous appelle parce que le chauffage ne chauffe plus dans mon appartement depuis hier matin. Tous les radiateurs sont froids. Il fait seulement seize degrés à l'intérieur, et nous avons un bébé. J'ai déjà contrôlé les vannes des radiateurs, elles sont ouvertes. Chez ma voisine, le chauffage fonctionne. Est-ce que quelqu'un peut passer aujourd'hui ou demain ? Je suis à la maison à partir de quinze heures."
+      },
       "stimulus": "Dans votre appartement, le chauffage ne chauffe plus depuis hier et il fait froid. Téléphonez à la régie : décrivez le problème, dites depuis quand, et demandez si quelqu'un peut passer bientôt.",
       "minSeconds": 60,
       "criteria": [
@@ -848,6 +956,9 @@
     "title": "Échanger un vêtement en magasin",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. Samedi dernier, j'ai acheté ce pantalon ici. Voici le ticket de caisse. Dans le magasin, je ne l'ai pas essayé parce qu'il y avait beaucoup de monde. À la maison, j'ai vu qu'il était trop serré à la taille. La longueur est bonne. Je l'ai seulement essayé une fois, l'étiquette est encore dessus. J'aimerais l'échanger. Est-ce que vous l'avez en 42 ? Sinon, est-ce qu'il y a un modèle semblable ? Sinon, je préfère un bon d'achat ou un remboursement."
+      },
       "stimulus": "Vous avez acheté un pantalon qui, à la maison, ne vous va pas. Retournez au magasin : expliquez ce que vous voulez, montrez le ticket de caisse, dites pourquoi vous voulez l'échanger et demandez s'il existe dans une autre taille.",
       "minSeconds": 60,
       "criteria": [
@@ -871,6 +982,9 @@
     "title": "Donner son avis à la réunion de l'école",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je trouve que c'est une très bonne idée d'organiser plus d'activités pour les familles. Beaucoup de parents ne se connaissent presque pas, surtout les nouvelles familles. Quand les parents se connaissent, c'est plus facile de s'entraider, par exemple pour aller chercher les enfants. Et les enfants sont fiers quand leurs parents viennent à l'école. Je sais que les enseignants ont déjà beaucoup de travail. C'est pourquoi je propose que les parents s'occupent de l'organisation. L'école donnerait seulement la salle ou la cour. Je suis prête à aider."
+      },
       "stimulus": "À la réunion des parents, on discute d'organiser plus d'activités communes pour les familles, par exemple une fête ou un après-midi de jeux. Donnez votre avis : dites votre position, justifiez-la avec deux arguments et répondez à une objection possible (par exemple le temps ou les coûts).",
       "minSeconds": 90,
       "criteria": [
@@ -895,6 +1009,9 @@
     "title": "Commander au restaurant",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonsoir. Pour boire, nous voudrions une carafe d'eau et deux jus de pomme, s'il vous plaît. Est-ce qu'il y a un menu du jour ? Ah, des filets de perche avec des frites. Ça coûte combien ? Vingt-huit francs, d'accord. Alors, un menu du jour pour moi, et pour mon ami une pizza margherita. Merci !"
+      },
       "stimulus": "Vous êtes au restaurant avec un ami. Le serveur arrive. Commandez : dites ce que vous voulez boire et manger, demandez s'il y a un menu du jour et demandez le prix.",
       "minSeconds": 40,
       "criteria": [
@@ -917,6 +1034,9 @@
     "title": "Demander le chemin de la gare",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Excusez-moi, bonjour Monsieur. Je cherche la gare, vous pouvez m'aider ? Ah, je vais tout droit jusqu'au rond-point, puis à droite, et la gare est au bout de la rue. C'est bien ça ? Merci beaucoup, bonne journée !"
+      },
       "stimulus": "Vous cherchez la gare et vous ne connaissez pas le chemin. Demandez à un passant : saluez, demandez poliment le chemin, répétez brièvement pour être sûr(e) et remerciez.",
       "minSeconds": 40,
       "criteria": [
@@ -939,6 +1059,9 @@
     "title": "Prendre un rendez-vous et expliquer un problème",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, je m'appelle Tarek Haddad. Je suis patient du docteur Muller. Depuis quatre jours, j'ai mal au dos, en bas, à gauche. C'est arrivé après avoir porté un meuble pendant un déménagement. J'ai du mal à me pencher et à dormir. J'ai pris un antidouleur, mais ça ne passe pas. J'aimerais un rendez-vous, si possible cette semaine. Je travaille jusqu'à seize heures, donc je suis disponible en fin d'après-midi ou le samedi matin. Vendredi à dix-sept heures ? Parfait, merci."
+      },
       "stimulus": "Depuis quelques jours, vous avez mal au dos. Téléphonez au cabinet médical : décrivez brièvement votre problème, demandez un rendez-vous et dites quand vous êtes disponible. Posez une question si quelque chose n'est pas clair.",
       "minSeconds": 60,
       "criteria": [
@@ -962,6 +1085,9 @@
     "title": "Se renseigner à la commune sur une démarche",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, je m'appelle Clara Silva. J'habite à Renens et je déménage le mois prochain dans un autre appartement, mais dans la même commune. Je ne sais pas comment annoncer le changement d'adresse. Est-ce que je dois venir au guichet, ou est-ce que je peux le faire en ligne ? Quels documents faut-il ? Le nouveau bail, d'accord. Et jusqu'à quand je dois l'annoncer ? Excusez-moi, vous pouvez répéter le délai ? Quatorze jours après le déménagement, merci. Et est-ce que ça coûte quelque chose ?"
+      },
       "stimulus": "Vous devez faire une démarche à la commune (par exemple annoncer un changement d'adresse), mais vous ne savez pas comment. Téléphonez au guichet : expliquez votre situation, demandez comment faire, quels documents apporter et les horaires du guichet.",
       "minSeconds": 60,
       "criteria": [
@@ -985,6 +1111,9 @@
     "title": "Proposer une activité au comité du club",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "J'aimerais proposer au comité d'organiser un après-midi de jeux pour les familles, par exemple un dimanche d'automne, dans la salle du club. Les familles apporteraient des jeux de société et de cartes, et il y aurait un coin dessin pour les petits. Pourquoi ? Dans notre quartier, beaucoup de familles ne se connaissent pas. En jouant, on parle facilement, même si on ne parle pas encore bien français. Et ça ne coûte presque rien. Je peux m'occuper de l'affiche, de la salle et de la vente de gâteaux."
+      },
       "stimulus": "Vous êtes membre d'un club de quartier. Vous voulez proposer d'organiser un après-midi de jeux pour les familles. Présentez votre proposition au comité : décrivez l'idée, justifiez-la et proposez d'aider à l'organisation. Répondez à une objection possible.",
       "minSeconds": 90,
       "criteria": [
@@ -1009,6 +1138,9 @@
     "title": "Poster un colis à la poste",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. Je voudrais envoyer ce colis en Allemagne, à Munich. Combien ça coûte ? Et combien de temps faut-il pour la livraison ? Trois à cinq jours, d'accord. Est-ce que je peux suivre l'envoi ? Parfait. Je prends l'envoi normal, s'il vous plaît."
+      },
       "stimulus": "Vous voulez envoyer un colis. Allez au guichet de la poste : dites que vous voulez poster un colis, dites où il va, et demandez le prix et le temps de livraison.",
       "minSeconds": 40,
       "criteria": [
@@ -1031,6 +1163,9 @@
     "title": "Demander les horaires d'un service",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Amina Yusuf. J'aimerais aller à la piscine avec mes enfants. Quels sont les horaires d'ouverture le week-end ? De neuf heures à dix-huit heures, d'accord. Et combien coûte l'entrée pour un adulte et pour les enfants ? Merci beaucoup, au revoir !"
+      },
       "stimulus": "Vous voulez aller à la piscine mais vous ne connaissez pas les horaires. Téléphonez : saluez, demandez les horaires d'ouverture et le prix de l'entrée, et remerciez.",
       "minSeconds": 40,
       "criteria": [
@@ -1053,6 +1188,9 @@
     "title": "Réserver une table et poser des questions",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Mohammed Al-Sayed. J'aimerais réserver une table pour l'anniversaire de ma femme, samedi 14 juin, à dix-neuf heures. Nous serons huit personnes, dont deux enfants. Est-ce que vous avez un menu pour les groupes ? Et est-ce qu'il y a des plats végétariens ? Ma sœur ne mange pas de viande. Est-ce que nous pouvons apporter notre propre gâteau d'anniversaire ? Merci beaucoup, alors je confirme la réservation au nom d'Al-Sayed."
+      },
       "stimulus": "Vous voulez réserver une table au restaurant pour un anniversaire, avec huit personnes. Téléphonez : dites pour quand et pour combien de personnes, demandez s'il y a un menu de groupe et si on peut apporter un gâteau.",
       "minSeconds": 60,
       "criteria": [
@@ -1076,6 +1214,9 @@
     "title": "Expliquer un malentendu à un voisin",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Monsieur Rochat. Je comprends que vous soyez fâché de trouver des cartons dans votre cave. Mais je vous assure que ce n'est pas moi. Mes affaires sont toutes dans ma cave, la numéro six. Vous pouvez venir voir si vous voulez. Les cartons sont peut-être ceux des nouveaux locataires du troisième, ils ont emménagé la semaine dernière. Je peux leur demander avec vous, si vous voulez. Je vous propose aussi d'en parler au concierge, il sait peut-être à qui ils sont."
+      },
       "stimulus": "Votre voisin pense que vous avez mis vos affaires dans sa cave, mais ce n'est pas vous. Parlez-lui calmement : expliquez que ce n'est pas vous, proposez de l'aider à trouver à qui elles sont et gardez de bonnes relations.",
       "minSeconds": 60,
       "criteria": [
@@ -1099,6 +1240,9 @@
     "title": "Proposer une amélioration à la séance de quartier",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "J'aimerais proposer quelque chose de simple. À l'arrêt de bus de la place du Marché, il n'y a ni banc ni abri. Beaucoup de personnes âgées attendent debout, parfois dix ou quinze minutes. En été, il fait très chaud au soleil. Je propose d'installer un banc et un peu d'ombre, par exemple un arbre ou un petit toit. Cela aiderait aussi les parents avec des poussettes. Je sais que la commune doit payer. Mais un banc ne coûte pas très cher, et on pourrait peut-être demander de l'aide à l'association du quartier."
+      },
       "stimulus": "À la séance des habitants du quartier, vous voulez proposer d'installer un banc et un peu d'ombre près de l'arrêt de bus. Présentez votre proposition : décrivez l'idée, justifiez-la avec deux arguments et répondez à une objection possible (par exemple les coûts).",
       "minSeconds": 90,
       "criteria": [
@@ -1123,6 +1267,9 @@
     "title": "Demander un renseignement dans un magasin",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Excusez-moi, est-ce que vous pouvez m'aider ? Je cherche du café en grains et du sucre, mais je ne trouve pas. Dans quel rayon est-ce que c'est ? Ah, le rayon quatre, au fond à gauche, à côté du thé. Merci beaucoup !"
+      },
       "stimulus": "Vous êtes dans un magasin et vous cherchez du café et du sucre, mais vous ne savez pas où c'est. Demandez à un employé : dites ce que vous cherchez et demandez dans quel rayon c'est. Remerciez.",
       "minSeconds": 40,
       "criteria": [
@@ -1145,6 +1292,9 @@
     "title": "Prendre rendez-vous chez le coiffeur",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Mira Petrović. J'aimerais prendre rendez-vous pour une coupe, juste raccourcir un peu. Est-ce que vous avez de la place jeudi en fin d'après-midi, vers dix-sept heures ? Parfait. Ça dure combien de temps à peu près ? Quarante minutes, d'accord. Merci, à jeudi !"
+      },
       "stimulus": "Vous voulez prendre rendez-vous chez le coiffeur pour une coupe. Téléphonez : dites ce que vous voulez, proposez un jour et une heure, et demandez combien de temps cela dure.",
       "minSeconds": 40,
       "criteria": [
@@ -1167,6 +1317,9 @@
     "title": "Rapporter un objet défectueux au magasin",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. J'ai acheté cette lampe de bureau ici il y a quatre jours. Elle ne fonctionne déjà plus. Avant-hier, elle s'est éteinte toute seule, et maintenant elle ne s'allume plus du tout. J'ai essayé une autre ampoule et une autre prise, mais rien. Voici le ticket de caisse. J'aimerais l'échanger contre une nouvelle lampe. Si vous n'en avez plus, je voudrais être remboursé."
+      },
       "stimulus": "Vous avez acheté une lampe qui ne fonctionne plus après quelques jours. Retournez au magasin : expliquez le problème, montrez le ticket de caisse et dites ce que vous souhaitez (un échange ou le remboursement).",
       "minSeconds": 60,
       "criteria": [
@@ -1190,6 +1343,9 @@
     "title": "Insister poliment pour une réparation",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Monsieur Weber, je vous rappelle au sujet du four. Il ne fonctionne plus depuis cinq semaines, il ne chauffe plus du tout. Je vous l'ai signalé le 3 octobre, et vous m'avez dit que vous enverriez quelqu'un. Personne n'est encore venu. J'ai vérifié le fusible et lu le mode d'emploi, mais ça n'a rien changé. Nous sommes une famille de cinq et nous cuisinons tous les jours. Le four fait partie de l'appartement, et je paie le loyer complet. Je vous demande donc poliment, mais clairement, une date de réparation d'ici la fin de la semaine."
+      },
       "stimulus": "Dans votre appartement, le four ne fonctionne plus depuis des semaines. La régie ne réagit pas vraiment. Téléphonez : décrivez le problème, dites ce que vous avez déjà fait, et insistez poliment mais fermement pour une réparation rapide.",
       "minSeconds": 60,
       "criteria": [
@@ -1213,6 +1369,9 @@
     "title": "Donner son avis sur un sujet de société",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je suis en partie d'accord. En ville, il y a beaucoup d'avantages. Il y a plus de travail, et les trajets sont courts. Moi, par exemple, je n'ai pas besoin de voiture, parce que les bus vont partout. Il y a aussi beaucoup d'offres : cinémas, cours, restaurants du monde entier. Pour une personne étrangère, c'est aussi plus facile de rencontrer des gens de son pays. Mais la vie à la campagne est plus calme et plus saine. Les enfants peuvent jouer dehors, et les loyers sont moins chers. Pour les familles, la campagne peut donc être meilleure. Pour le moment, moi, je préfère la ville."
+      },
       "stimulus": "Quelqu'un dit : « Il vaut mieux vivre en ville qu'à la campagne. » Dites si vous êtes d'accord ou non. Justifiez votre avis avec des exemples et donnez aussi un argument de l'autre côté.",
       "minSeconds": 90,
       "criteria": [
@@ -1237,6 +1396,9 @@
     "title": "Acheter des fruits au marché",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. Je voudrais un kilo de pommes, s'il vous plaît, et six bananes. Les pommes, elles viennent d'où ? Du Valais, très bien. Ça fait combien ? Sept francs quarante. Voilà. Merci, bonne journée !"
+      },
       "stimulus": "Vous êtes au marché et vous voulez acheter des fruits. Dites à la vendeuse ce que vous voulez et en quelle quantité (par exemple un kilo de pommes et six bananes), demandez le prix et payez.",
       "minSeconds": 40,
       "criteria": [
@@ -1259,6 +1421,9 @@
     "title": "Demander son chemin vers l'hôpital",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Excusez-moi, bonjour. Est-ce que vous pouvez m'aider ? Je cherche l'hôpital. Ah, je prends la deuxième rue à droite et je continue tout droit jusqu'au parc. L'hôpital est derrière le parc. Il faut combien de temps à pied ? Dix minutes, merci beaucoup !"
+      },
       "stimulus": "Vous cherchez l'hôpital et vous ne connaissez pas le chemin. Demandez à un passant : saluez, demandez poliment le chemin et à peu près combien de temps il faut, et remerciez.",
       "minSeconds": 40,
       "criteria": [
@@ -1281,6 +1446,9 @@
     "title": "Se renseigner sur un cours par téléphone",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, je m'appelle Nikola Petrović. Je m'intéresse à votre cours d'informatique pour débutants. J'aimerais apprendre Word, Excel et à envoyer des courriels avec des pièces jointes, pour chercher du travail. Quand commence le prochain cours ? Combien coûte-t-il ? Quelles connaissances faut-il ? Je sais utiliser mon téléphone, mais j'ai peu d'expérience avec l'ordinateur. Et est-ce qu'il y a aussi des cours le soir ? Je travaille pendant la journée."
+      },
       "stimulus": "Vous vous intéressez à un cours d'informatique. Téléphonez : demandez quand commence le prochain cours, combien il coûte, quelles connaissances préalables il faut, et s'il y a des cours le soir.",
       "minSeconds": 60,
       "criteria": [
@@ -1304,6 +1472,9 @@
     "title": "Demander un remboursement",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Rui Santos, numéro de client 77215. J'ai fait une erreur : j'ai payé deux fois votre facture du 15 mars de cent vingt francs. Une première fois le 20 mars par e-banking, et une deuxième fois le 25 mars, parce que j'avais oublié. Je vois les deux paiements sur mon compte. Comment est-ce que je peux être remboursé ? Vous me versez l'argent sur mon compte, ou c'est déduit de la prochaine facture ? Je peux vous envoyer les preuves de paiement par courriel."
+      },
       "stimulus": "Vous avez payé deux fois par erreur une facture. Téléphonez au fournisseur : expliquez calmement la situation, dites quand et comment vous avez payé, et demandez comment vous serez remboursé(e).",
       "minSeconds": 60,
       "criteria": [
@@ -1327,6 +1498,9 @@
     "title": "Proposer une activité au conseil des parents",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "J'aimerais proposer que l'école organise une fête de fin d'année pour les familles, par exemple un vendredi soir de juin, dans la cour. Chaque famille pourrait apporter un plat de son pays, et les enfants pourraient présenter une chanson ou un petit spectacle. Pourquoi ? C'est une belle façon de terminer l'année, et les parents de différents pays apprennent à se connaître. On pourrait me dire que c'est beaucoup de travail. C'est pourquoi je propose de créer un petit groupe de parents pour l'organisation. Je suis volontaire."
+      },
       "stimulus": "Au conseil des parents, vous voulez proposer que l'école organise une fête de fin d'année pour les familles. Présentez votre proposition : décrivez l'idée, justifiez-la et proposez d'aider. Répondez à une objection possible (temps, coûts).",
       "minSeconds": 90,
       "criteria": [
@@ -1351,6 +1525,9 @@
     "title": "Négocier un délai de paiement",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Ibrahim Diallo, numéro de client 30418. J'ai reçu votre facture du 2 octobre de trois cent quarante francs. Ce mois-ci, je ne peux malheureusement pas payer tout en une fois. Nous avons eu des frais imprévus, ma voiture est tombée en panne. Je vous propose de payer en deux fois : cent septante francs à la fin octobre et cent septante francs à la fin novembre. Est-ce que c'est possible ? Est-ce qu'il y a des frais supplémentaires ? Merci de votre compréhension."
+      },
       "stimulus": "Vous avez reçu une facture que vous ne pouvez pas payer en une fois ce mois-ci. Téléphonez au fournisseur : expliquez votre situation, proposez de payer en deux fois et demandez si c'est possible.",
       "minSeconds": 60,
       "criteria": [
@@ -1374,6 +1551,9 @@
     "title": "Signaler un bruit répété à la régie",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Ana Ribeiro, rue de l'École 10, premier étage. Je vous appelle au sujet du bruit dans l'immeuble. Depuis environ six semaines, on rénove l'appartement du deuxième étage. En semaine, ce n'est pas un problème. Mais il y a aussi du bruit de chantier le samedi toute la journée, et deux fois le dimanche. Je travaille en équipes la semaine et j'ai besoin du week-end pour me reposer. Mon mari est malade et doit dormir. Selon le règlement, le dimanche doit être calme. Est-ce que vous pouvez parler avec le locataire ou l'entreprise ? Et combien de temps les travaux vont-ils encore durer ?"
+      },
       "stimulus": "Depuis des semaines, il y a du bruit de chantier le week-end dans votre immeuble. Téléphonez à la régie : décrivez le problème de façon objective, dites comment cela vous gêne et demandez ce que la régie peut faire.",
       "minSeconds": 60,
       "criteria": [
@@ -1397,6 +1577,9 @@
     "title": "Expliquer pourquoi on arrive en retard au travail",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Madame Steiner, je suis désolé pour mon retard. Ce matin, le bus est tombé en panne entre deux arrêts. Nous avons attendu presque vingt minutes le bus de remplacement. J'ai donc environ trente minutes de retard. Je n'ai pas pu vous appeler, car mon téléphone n'avait plus de batterie. Je peux rattraper le temps ce soir ou demain. Et la prochaine fois, je prendrai le bus plus tôt."
+      },
       "stimulus": "À cause d'une panne de bus, vous arrivez en retard au travail. Parlez à votre supérieure : expliquez ce qui s'est passé, dites de combien de temps vous êtes en retard et proposez de rattraper le temps.",
       "minSeconds": 60,
       "criteria": [
@@ -1420,6 +1603,9 @@
     "title": "Convaincre un ami de participer à une fête",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Allez, viens avec moi à la fête de quartier samedi ! Ce sera super. Il y aura de la cuisine de plein de pays, de la musique en live et un feu d'artifice le soir. Tu dis que tu ne connais personne ? Mais c'est justement l'occasion de rencontrer les voisins. Et tu me connais, moi ! Tu dis aussi qu'il y aura trop de monde et de bruit. Je te propose une chose : on y va à cinq heures, on mange, on écoute un peu de musique, et si tu n'aimes pas, on rentre après deux heures. Je t'offre même la première boisson. Alors, tu essaies ?"
+      },
       "stimulus": "Vous voulez aller à une fête de quartier ce week-end et vous aimeriez qu'un ami vienne. Il n'a pas très envie. Convainquez-le : dites pourquoi ce sera bien, répondez à ses objections et faites une proposition qui l'arrange.",
       "minSeconds": 90,
       "criteria": [
@@ -1444,6 +1630,9 @@
     "title": "Acheter du pain à la boulangerie",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Madame. Je voudrais une tresse, s'il vous plaît, et deux croissants. Une petite tresse, ça suffit. Ça fait combien ? Huit francs dix. Est-ce que je peux payer par carte ? Merci beaucoup, bonne journée !"
+      },
       "stimulus": "Vous êtes à la boulangerie. Vous voulez acheter du pain et deux croissants. Dites à la vendeuse ce que vous voulez, demandez le prix et demandez si vous pouvez payer par carte.",
       "minSeconds": 40,
       "criteria": [
@@ -1466,6 +1655,9 @@
     "title": "Demander le prix d'un article",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Excusez-moi, Monsieur. Cette veste me plaît beaucoup, mais il n'y a pas d'étiquette de prix. Combien est-ce qu'elle coûte ? Cent vingt francs, d'accord. Est-ce que vous l'avez aussi dans une autre couleur, en bleu ou en vert ? Merci pour votre aide !"
+      },
       "stimulus": "Dans un magasin, vous voyez une veste sans étiquette de prix. Demandez à un employé : dites ce qui vous intéresse, demandez le prix et demandez s'il y a une autre couleur. Remerciez.",
       "minSeconds": 40,
       "criteria": [
@@ -1488,6 +1680,9 @@
     "title": "Prendre rendez-vous au garage par téléphone",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Monsieur Kaya. Ma voiture fait un bruit bizarre quand je freine, comme un sifflement. Ça a commencé il y a trois jours. Est-ce que je peux avoir un rendez-vous cette semaine ? Mercredi matin, très bien. Combien de temps est-ce que ça va prendre, à peu près ? Merci, à mercredi."
+      },
       "stimulus": "Votre voiture fait un bruit bizarre. Téléphonez au garage : dites quel est le problème, demandez un rendez-vous et demandez combien de temps cela peut prendre.",
       "minSeconds": 40,
       "criteria": [
@@ -1510,6 +1705,9 @@
     "title": "Se renseigner sur un appartement à louer",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, je m'appelle Tarek Haddad. J'ai vu votre annonce pour l'appartement de trois pièces à l'avenue des Alpes. Est-ce qu'il est encore libre ? Quel est le loyer, et combien sont les charges ? Quelques mots sur nous : je travaille comme électricien, avec un contrat fixe. Ma femme travaille à mi-temps dans une crèche, et nous avons un fils de quatre ans. Nous ne fumons pas. Est-ce que nous pourrions visiter l'appartement ? Je suis libre en fin de journée ou le samedi."
+      },
       "stimulus": "Vous avez vu une annonce pour un appartement de trois pièces. Téléphonez : présentez-vous, demandez le loyer et les charges, demandez une visite et dites brièvement qui vous êtes.",
       "minSeconds": 60,
       "criteria": [
@@ -1533,6 +1731,9 @@
     "title": "Rapporter un appareil défectueux",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. J'ai acheté ce grille-pain ici la semaine dernière. Il ne marche déjà plus. Il ne chauffe plus, le pain reste froid. Je l'ai utilisé normalement, seulement pour du pain. Voici le ticket de caisse. J'aimerais l'échanger contre un nouveau grille-pain du même modèle. Si ce n'est pas possible, je souhaite être remboursée. Je l'ai acheté pour ma mère, elle l'attend. Est-ce que vous pouvez faire l'échange tout de suite ? Merci."
+      },
       "stimulus": "Vous avez acheté un grille-pain qui ne marche plus après une semaine. Retournez au magasin : expliquez le problème, montrez le ticket de caisse et dites ce que vous souhaitez (échange ou remboursement).",
       "minSeconds": 60,
       "criteria": [
@@ -1556,6 +1757,9 @@
     "title": "Donner son avis sur les transports du quartier",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je pense qu'il faut vraiment améliorer les transports publics dans notre quartier. Ce qui manque surtout, c'est un bus le soir et le dimanche. Aujourd'hui, le dernier bus part à vingt heures. Premièrement, beaucoup de gens travaillent tard, par exemple dans les restaurants ou dans les soins. Ils doivent rentrer à pied ou prendre un taxi, et c'est cher. Deuxièmement, les jeunes et les personnes âgées n'ont souvent pas de voiture. Sans bus, ils restent à la maison. On pourrait me répondre que ça coûte trop cher. Mais on pourrait commencer avec un petit bus, ou un bus sur appel. Je suis sûr que beaucoup de gens l'utiliseraient."
+      },
       "stimulus": "Dans votre quartier, on discute d'améliorer les transports publics. Donnez votre avis : dites ce qui manque, justifiez avec deux arguments et répondez à une objection possible (par exemple le coût).",
       "minSeconds": 90,
       "criteria": [
@@ -1580,6 +1784,9 @@
     "title": "Demander de l'aide dans un magasin",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Excusez-moi, Madame. Je cherche le rayon des produits pour bébés, les couches et le lait en poudre. Où est-ce que je peux le trouver ? Au premier étage, à côté de la pharmacie, d'accord. Merci beaucoup !"
+      },
       "stimulus": "Vous cherchez le rayon des produits pour bébés dans un grand magasin. Demandez à un employé : dites ce que vous cherchez et demandez où c'est. Remerciez.",
       "minSeconds": 40,
       "criteria": [
@@ -1602,6 +1809,9 @@
     "title": "Prendre rendez-vous et décrire un symptôme",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Selin Yılmaz. Je suis patiente du docteur Huber. Je tousse depuis environ une semaine. Au début, c'était une toux sèche, mais maintenant c'est plus fort, surtout la nuit, et j'ai un peu mal à la poitrine. Je n'ai pas de fièvre. J'aimerais avoir un rendez-vous, si possible cette semaine. Je travaille le matin, donc je suis disponible l'après-midi, à partir de quatorze heures. Jeudi à quinze heures ? C'est parfait, merci."
+      },
       "stimulus": "Vous toussez depuis plusieurs jours. Téléphonez au cabinet médical : décrivez brièvement votre problème, demandez un rendez-vous et dites quand vous êtes disponible.",
       "minSeconds": 60,
       "criteria": [
@@ -1625,6 +1835,9 @@
     "title": "Réclamer un remboursement au magasin",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. J'ai acheté ces chaussures ici il y a dix jours. Regardez, la semelle se décolle déjà, et il y a un trou sur le côté. Je les ai seulement portées quelques fois, pour aller au travail. Voici le ticket de caisse. Pour ce prix, je trouve que ce n'est pas normal. J'aimerais être remboursé. Si ce n'est pas possible, j'accepte un échange contre une autre paire de bonne qualité."
+      },
       "stimulus": "Vous avez acheté des chaussures qui se sont abîmées après quelques jours. Retournez au magasin : expliquez le problème, montrez le ticket de caisse et demandez un remboursement ou un échange.",
       "minSeconds": 60,
       "criteria": [
@@ -1648,6 +1861,9 @@
     "title": "Expliquer une absence à l'employeur",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame Zimmermann, je dois vous parler d'une absence. Mardi prochain, j'ai un rendez-vous au Service de la population pour le renouvellement de mon permis. C'est un rendez-vous important, que je ne peux pas déplacer. Il est à dix heures, et je serai absent environ trois heures, de neuf heures trente à midi trente. Je peux rattraper ce temps mercredi ou jeudi en restant plus tard. Et je vais préparer les commandes urgentes lundi. Est-ce que c'est d'accord pour vous ?"
+      },
       "stimulus": "Vous devez vous absenter du travail pour un rendez-vous important. Parlez à votre supérieure : expliquez de quoi il s'agit, dites quand et combien de temps, et proposez de rattraper le travail.",
       "minSeconds": 60,
       "criteria": [
@@ -1671,6 +1887,9 @@
     "title": "Proposer une sortie au comité du club",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "J'aimerais proposer une sortie d'automne pour tous les membres du club. Par exemple, un samedi d'octobre, nous pourrions aller cueillir des pommes dans une ferme près de Morges, puis faire une petite raclette ensemble. Pourquoi ? D'abord, beaucoup de membres se voient seulement aux entraînements et ne se connaissent pas vraiment. Ensuite, c'est une activité pour toute la famille, les enfants adorent ça. Je sais que certains vont penser au prix. Mais la ferme demande seulement dix francs par personne, et on peut voyager en train. Je propose de m'occuper des inscriptions et de contacter la ferme."
+      },
       "stimulus": "Vous êtes membre d'un club et vous voulez proposer une sortie d'automne pour les membres. Présentez votre proposition au comité : décrivez l'idée, justifiez-la et proposez d'aider à l'organiser. Répondez à une objection possible.",
       "minSeconds": 90,
       "criteria": [
@@ -1695,6 +1914,9 @@
     "title": "Se renseigner sur une place en crèche",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, je m'appelle Elena Popescu. Je cherche une place en crèche pour mon fils Luca. Il a un an et demi. Je recommence à travailler en mars, à soixante pour cent. J'aurais donc besoin d'une place trois jours par semaine, si possible le lundi, le mardi et le jeudi. Est-ce que vous avez de la place à partir de mars ? Combien coûte une journée ? Est-ce que le tarif dépend du revenu ? J'aimerais aussi visiter la crèche et vous rencontrer. Est-ce qu'un rendez-vous serait possible la semaine prochaine ?"
+      },
       "stimulus": "Vous cherchez une place en crèche pour votre enfant. Téléphonez : expliquez ce que vous cherchez (âge de l'enfant, jours souhaités), demandez s'il y a de la place et le prix, et demandez un rendez-vous.",
       "minSeconds": 60,
       "criteria": [
@@ -1718,6 +1940,9 @@
     "title": "Demander une correction de facture",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Bekim Krasniqi, numéro de client 52700. Je vous appelle parce que sur ma facture de novembre, un montant est compté deux fois. C'est la ligne « Option TV » à quinze francs. Elle apparaît deux fois, avec la même date, le 1er novembre. Je n'ai qu'une seule option TV. La facture est donc de quinze francs trop élevée : cent dix au lieu de nonante-cinq francs. Est-ce que vous pouvez corriger la facture et m'en envoyer une nouvelle ?"
+      },
       "stimulus": "Sur votre facture, un montant a été compté deux fois. Téléphonez au fournisseur : expliquez calmement le problème, donnez les montants et les dates, et demandez une correction.",
       "minSeconds": 60,
       "criteria": [
@@ -1741,6 +1966,9 @@
     "title": "Décrire un problème de chauffage à la régie",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Ali Karimi, rue du Collège 9, deuxième étage. Je vous appelle parce que le chauffage ne fonctionne plus depuis deux jours. Tous les radiateurs sont froids. Ce matin, il faisait seulement quinze degrés dans le salon. Nous avons un bébé de six mois, c'est donc urgent. J'ai contrôlé les vannes, elles sont ouvertes. Le concierge dit que chez lui, ça marche. Est-ce que vous pouvez envoyer quelqu'un rapidement, si possible aujourd'hui ? Je suis à la maison toute la journée."
+      },
       "stimulus": "Le chauffage de votre appartement ne fonctionne plus depuis deux jours. Téléphonez à la régie : décrivez le problème, dites depuis quand et demandez qu'on envoie quelqu'un rapidement.",
       "minSeconds": 60,
       "criteria": [
@@ -1764,6 +1992,9 @@
     "title": "Convaincre un voisin de faire moins de bruit",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonsoir Luca, tu as une minute ? Je voulais te parler de quelque chose, sans me fâcher. Le soir, j'entends souvent ta musique assez fort, surtout les basses. Moi, je commence le travail à six heures, donc je me couche tôt, et j'ai du mal à m'endormir. Je sais que tu aimes la musique, et c'est normal. Est-ce qu'on pourrait trouver une solution ? Par exemple, après vingt-deux heures, tu mets un casque, ou tu éloignes les haut-parleurs du mur. Le week-end, ça peut être un peu plus tard. Qu'est-ce que tu en penses ?"
+      },
       "stimulus": "Votre voisin écoute souvent de la musique très fort le soir. Parlez-lui : expliquez calmement le problème, dites comment cela vous gêne et proposez ensemble une solution, sans vous fâcher.",
       "minSeconds": 90,
       "criteria": [
@@ -1788,6 +2019,9 @@
     "title": "Se renseigner sur un cours de natation",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Fatima Ali. J'aimerais inscrire ma fille Sara à un cours de natation. Elle a sept ans et elle ne sait pas encore nager. Quand ont lieu les cours pour débutants ? Est-ce qu'il y en a le mercredi après-midi ou le samedi ? Combien coûte un cours ? À partir de quel âge les enfants peuvent-ils commencer ? Et comment est-ce que je peux l'inscrire, sur Internet ou à la caisse ? Merci beaucoup."
+      },
       "stimulus": "Vous voulez inscrire votre enfant à un cours de natation. Téléphonez à la piscine : demandez quand ont lieu les cours pour débutants, combien ça coûte, à partir de quel âge et comment s'inscrire.",
       "minSeconds": 60,
       "criteria": [
@@ -1811,6 +2045,9 @@
     "title": "Rapporter un vêtement trop petit",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. J'ai acheté ce pull ici samedi dernier. Voici le ticket. C'était pour l'anniversaire de mon mari, mais il est trop petit, surtout aux épaules et aux manches. Il ne l'a pas porté, l'étiquette est encore dessus. J'aimerais l'échanger. Est-ce que vous l'avez dans une taille plus grande, en L ? Si ce n'est pas le cas, est-ce que je peux avoir un bon d'achat ?"
+      },
       "stimulus": "Vous avez acheté un pull qui est trop petit. Retournez au magasin : expliquez ce que vous voulez, montrez le ticket, dites pourquoi et demandez s'il existe une taille plus grande.",
       "minSeconds": 60,
       "criteria": [
@@ -1834,6 +2071,9 @@
     "title": "Donner son avis sur le tri des déchets",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je trouve que le tri des déchets fonctionne déjà assez bien dans notre quartier, mais on peut l'améliorer. Premièrement, le point de collecte pour le verre et l'alu est loin. Beaucoup de gens sans voiture ne vont pas jusque-là, et le verre finit dans la poubelle. Deuxièmement, beaucoup de nouveaux habitants ne connaissent pas les règles, et il y a des erreurs. Je propose donc un petit point de collecte près de l'école, et une affiche simple avec des images dans chaque immeuble. On pourrait me dire que ça coûte cher. Mais si on trie mieux, la commune paie moins pour incinérer les déchets. Donc à la fin, on économise."
+      },
       "stimulus": "Dans votre quartier, on discute d'améliorer le tri des déchets. Donnez votre avis : dites ce que vous pensez, justifiez avec deux arguments et faites une proposition. Répondez à une objection possible.",
       "minSeconds": 90,
       "criteria": [
@@ -1858,6 +2098,9 @@
     "title": "Prendre rendez-vous chez le dentiste",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Hamid Rahimi. J'ai mal à une dent depuis deux jours, en bas à droite. La douleur est forte, surtout quand je mange quelque chose de froid ou de sucré. Cette nuit, je n'ai presque pas dormi. J'aimerais un rendez-vous rapidement, si possible aujourd'hui ou demain. Je peux venir à n'importe quelle heure, je vais m'arranger avec mon travail. Demain à huit heures ? Parfait, merci beaucoup."
+      },
       "stimulus": "Vous avez mal à une dent. Téléphonez au cabinet dentaire : décrivez brièvement le problème, demandez un rendez-vous rapidement et dites quand vous êtes disponible.",
       "minSeconds": 60,
       "criteria": [
@@ -1881,6 +2124,9 @@
     "title": "Commander une glace au kiosque",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour ! Je voudrais deux glaces, s'il vous plaît : une à la fraise et une au chocolat, en cornet. Ça fait combien ? Sept francs. Est-ce que vous avez aussi des glaces sans lactose ? Non ? Pas grave. Voilà. Merci, bonne journée !"
+      },
       "stimulus": "Vous êtes à un kiosque et vous voulez acheter deux glaces. Dites ce que vous voulez, demandez le prix et payez.",
       "minSeconds": 40,
       "criteria": [
@@ -1903,6 +2149,9 @@
     "title": "Demander où se trouve la poste",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Excusez-moi, bonjour Monsieur. Je cherche la poste, vous savez où elle est ? Ah, tout droit, puis la deuxième rue à gauche. C'est loin à pied ? Cinq minutes, super. Merci beaucoup, bonne journée !"
+      },
       "stimulus": "Vous cherchez la poste et vous ne connaissez pas le chemin. Demandez à un passant : saluez, demandez poliment le chemin et remerciez.",
       "minSeconds": 40,
       "criteria": [
@@ -1925,6 +2174,9 @@
     "title": "Acheter un billet de bus",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. Je voudrais aller au centre-ville, à la place Saint-François. Un billet simple, s'il vous plaît. Ça coûte combien ? Trois francs septante. Voilà. Et à quel arrêt est-ce que je dois descendre ? Merci beaucoup !"
+      },
       "stimulus": "Vous voulez prendre le bus vers le centre-ville. Au guichet, achetez un billet : dites où vous allez, demandez le prix et demandez à quel arrêt descendre.",
       "minSeconds": 40,
       "criteria": [
@@ -1947,6 +2199,9 @@
     "title": "Réserver une place à un cours",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, je m'appelle Leila Benali. J'aimerais m'inscrire au cours de cuisine libanaise du jeudi soir. Est-ce qu'il reste encore de la place ? Super. Et quand est-ce que le cours commence ? Le 10 octobre, d'accord. Merci beaucoup !"
+      },
       "stimulus": "Vous voulez vous inscrire à un cours de cuisine. Téléphonez : dites à quel cours vous voulez participer, demandez s'il reste de la place et quand il commence.",
       "minSeconds": 40,
       "criteria": [
@@ -1969,6 +2224,9 @@
     "title": "Réclamer une réparation à la régie",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Ana Ribeiro, rue de l'École 10, premier étage. Je vous rappelle au sujet du robinet de la cuisine. Il fuit depuis une semaine, et je vous l'ai signalé lundi dernier par téléphone et par courriel. Personne n'est encore venu. L'eau coule goutte à goutte jour et nuit, et l'armoire sous l'évier commence à être mouillée. J'ai fermé la vanne, mais maintenant je n'ai plus d'eau à la cuisine. Je vous prie poliment, mais avec insistance, d'envoyer quelqu'un cette semaine. Quand est-ce que je peux compter sur une intervention ?"
+      },
       "stimulus": "Dans votre appartement, un robinet fuit depuis une semaine et la régie n'a pas réagi. Téléphonez : décrivez le problème, dites depuis quand et ce que vous avez déjà fait, et insistez poliment pour une réparation rapide.",
       "minSeconds": 60,
       "criteria": [
@@ -1992,6 +2250,9 @@
     "title": "Expliquer un retard de paiement",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Ibrahim Diallo, numéro de client 30418. J'ai reçu votre facture de deux cent quarante francs, à payer avant le 30 octobre. Malheureusement, je ne peux pas la payer à temps ce mois-ci. J'ai eu des frais imprévus chez le dentiste. Je vous propose de payer en deux fois : cent vingt francs fin octobre et cent vingt francs fin novembre. Ou bien, je peux payer tout le montant le 25 novembre, quand je reçois mon salaire. Est-ce que c'est possible ?"
+      },
       "stimulus": "Vous ne pouvez pas payer une facture à temps ce mois-ci. Téléphonez au fournisseur : expliquez votre situation, proposez de payer un peu plus tard ou en deux fois, et demandez si c'est possible.",
       "minSeconds": 60,
       "criteria": [
@@ -2015,6 +2276,9 @@
     "title": "Proposer une amélioration au conseil de quartier",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "J'aimerais proposer quelque chose pour l'arrêt de bus de la rue du Pont. Aujourd'hui, il n'y a aucun abri. Quand il pleut ou qu'il neige, les gens attendent sous la pluie, parfois quinze minutes. Je propose d'installer un abri avec un banc. D'abord, beaucoup de personnes âgées et de parents avec des enfants prennent ce bus. Pour eux, attendre debout sous la pluie est vraiment difficile. Ensuite, avec un abri, plus de gens prendraient le bus au lieu de la voiture. Je sais que c'est la commune qui paie, et que le trottoir est étroit. Mais il existe des petits abris qui prennent peu de place. Je propose de faire une pétition dans le quartier pour montrer que c'est important pour nous."
+      },
       "stimulus": "Au conseil de quartier, vous voulez proposer d'installer un abri à l'arrêt de bus, car il n'y a pas de protection contre la pluie. Présentez votre proposition : décrivez l'idée, justifiez-la avec deux arguments et répondez à une objection possible (le coût).",
       "minSeconds": 90,
       "criteria": [
@@ -2039,6 +2303,9 @@
     "title": "Se renseigner sur un abonnement de transport",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. J'aimerais prendre le bus tous les jours pour aller au travail, de Prilly jusqu'au centre de Lausanne. Quels abonnements est-ce que vous avez ? Il y a un abonnement mensuel et un annuel, d'accord. Combien coûtent-ils ? Est-ce qu'il y a un tarif réduit, par exemple pour les jeunes ou les personnes avec un petit revenu ? Ma fille a dix-sept ans, elle va aussi au gymnase en bus. Comment est-ce qu'on s'inscrit ? Il faut une photo ?"
+      },
       "stimulus": "Vous voulez un abonnement pour prendre le bus tous les jours. Téléphonez ou allez au guichet : demandez les différents abonnements, les prix, s'il y a un tarif réduit et comment s'inscrire.",
       "minSeconds": 60,
       "criteria": [
@@ -2062,6 +2329,9 @@
     "title": "Demander le remboursement d'un billet",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. J'ai acheté ce billet de train hier pour aller à Zurich demain. Malheureusement, je ne peux plus faire ce voyage, car ma fille est malade et je dois rester à la maison. Voici le billet. C'est un aller-retour en deuxième classe. Est-ce que je peux être remboursée ? S'il y a des frais, combien est-ce qu'ils coûtent ? Et comment se fait le remboursement : en espèces ou sur ma carte ?"
+      },
       "stimulus": "Vous avez acheté un billet de train pour un voyage que vous ne pouvez plus faire. Au guichet, demandez si vous pouvez être remboursé(e) : expliquez la situation, montrez le billet et demandez comment cela se passe.",
       "minSeconds": 60,
       "criteria": [
@@ -2085,6 +2355,9 @@
     "title": "Décrire un problème au médecin",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Depuis trois jours, j'ai mal au ventre. La douleur est surtout ici, en bas à droite. Elle est assez forte, environ sept sur dix, et elle augmente quand je marche. Hier, j'ai aussi eu un peu de fièvre et j'avais mal au cœur. Je n'ai rien mangé de spécial, mais j'ai très peu d'appétit. J'ai pris du paracétamol, mais ça n'aide presque pas. Qu'est-ce que je peux faire ? Est-ce que c'est grave ?"
+      },
       "stimulus": "Vous avez des douleurs au ventre depuis quelques jours. Chez le médecin, décrivez vos douleurs : depuis quand, où, à quel point, ce que vous avez mangé ou pris, et demandez ce que vous pouvez faire.",
       "minSeconds": 60,
       "criteria": [
@@ -2108,6 +2381,9 @@
     "title": "Convaincre un collègue d'échanger une équipe",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Dario, j'ai un service à te demander. Samedi, mon frère se marie, et je ne peux vraiment pas travailler ce jour-là. Je sais que tu as déjà des projets, mais est-ce que tu pourrais prendre mon équipe de samedi ? En échange, je prends ton équipe de dimanche prochain, ou celle que tu veux le mois prochain. Je peux aussi te remplacer pendant tes vacances. Ce serait vraiment important pour moi. Je sais que ce n'est pas facile de changer ses plans, et je ne te le demanderais pas si ce n'était pas si important. Toute ma famille vient d'Italie pour ce mariage. Tu ferais ça pour moi ?"
+      },
       "stimulus": "Vous ne pouvez pas travailler samedi et vous aimeriez qu'un collègue prenne votre équipe. Il hésite. Convainquez-le poliment : expliquez votre situation, proposez de prendre une de ses équipes en échange et montrez-vous flexible.",
       "minSeconds": 90,
       "criteria": [
@@ -2132,6 +2408,9 @@
     "title": "Se renseigner sur une place de parc",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Jonas Weber, rue du Collège 18, deuxième étage. Je viens d'acheter une voiture et je cherche une place de parc dans notre immeuble. Est-ce qu'il y a actuellement des places libres dans le garage ou à l'extérieur ? Quel est le prix par mois ? Il faut signer un contrat séparé ? Et s'il n'y a pas de place libre, est-ce qu'il existe une liste d'attente ? Merci pour les informations."
+      },
       "stimulus": "Vous cherchez une place de parc pour votre voiture dans votre immeuble. Téléphonez à la régie : demandez s'il y a des places libres, le prix par mois et s'il existe une liste d'attente.",
       "minSeconds": 60,
       "criteria": [
@@ -2155,6 +2434,9 @@
     "title": "Rapporter un objet trouvé",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. J'ai trouvé ce porte-monnaie dans la rue, il y a une heure, devant la boulangerie de la place de la Gare. Il est en cuir brun. Je ne l'ai pas ouvert, sauf pour voir s'il y avait une carte d'identité, mais il n'y en a pas. Qu'est-ce que je dois faire ? Est-ce que je dois remplir un formulaire ? Et est-ce que vous avez besoin de mes coordonnées ?"
+      },
       "stimulus": "Vous avez trouvé un porte-monnaie dans la rue. Allez au poste de police ou au guichet : expliquez ce que vous avez trouvé et où, et demandez ce qu'il faut faire.",
       "minSeconds": 60,
       "criteria": [
@@ -2178,6 +2460,9 @@
     "title": "Donner son avis sur les horaires d'ouverture",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "À mon avis, les magasins de notre quartier devraient être ouverts plus tard, au moins un soir par semaine jusqu'à vingt et une heures. Premièrement, beaucoup de gens travaillent jusqu'à dix-huit ou dix-neuf heures. Quand ils sortent du travail, les magasins sont déjà fermés, et ils doivent faire toutes leurs courses le samedi, quand c'est plein. Deuxièmement, une ouverture le soir aiderait aussi les petits commerces du quartier, qui ont plus de clients. On pourrait m'objecter que les vendeuses et les vendeurs ont aussi droit à leur soirée. C'est vrai. C'est pourquoi je propose un seul soir par semaine, avec des équipes qui changent. Je pense que ce serait un bon compromis."
+      },
       "stimulus": "Dans votre quartier, on discute des horaires des magasins. Donnez votre avis : dites ce qui vous conviendrait, justifiez avec deux arguments et répondez à une objection possible.",
       "minSeconds": 90,
       "criteria": [
@@ -2202,6 +2487,9 @@
     "title": "Prendre rendez-vous pour une visite d'appartement",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, je m'appelle Omar Farouk. J'ai vu votre annonce pour l'appartement de quatre pièces à la rue du Midi. Je suis très intéressé. Est-ce que je pourrais le visiter ? Quel est le loyer, et combien sont les charges ? Je suis disponible lundi et mercredi après dix-sept heures, ou samedi toute la journée. Samedi à onze heures ? Parfait. Est-ce que je dois apporter des documents, par exemple un extrait des poursuites ?"
+      },
       "stimulus": "Vous avez vu une annonce pour un appartement. Téléphonez à la régie : présentez-vous, demandez une visite, demandez le loyer et les charges et dites quand vous êtes disponible.",
       "minSeconds": 60,
       "criteria": [
@@ -2225,6 +2513,9 @@
     "title": "Acheter des timbres à la poste",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. Je voudrais deux timbres, s'il vous plaît. Une lettre va à Berne, et l'autre va en France, à Lyon. Ça fait combien ? Trois francs dix en tout ? Est-ce que la lettre pour Lyon arrive cette semaine ? Voilà. Merci beaucoup !"
+      },
       "stimulus": "Vous voulez envoyer deux lettres. Au guichet de la poste, demandez deux timbres, dites où vont les lettres et demandez le prix.",
       "minSeconds": 40,
       "criteria": [
@@ -2247,6 +2538,9 @@
     "title": "Demander l'heure d'ouverture d'un magasin",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Madame. Je voudrais passer à votre magasin aujourd'hui. À quelle heure est-ce que vous ouvrez et à quelle heure vous fermez ? De neuf heures à dix-neuf heures, d'accord. Et le samedi ? Merci beaucoup, au revoir !"
+      },
       "stimulus": "Vous voulez aller dans un magasin mais vous ne connaissez pas les horaires. Téléphonez : saluez, demandez à quelle heure le magasin ouvre et ferme, et remerciez.",
       "minSeconds": 40,
       "criteria": [
@@ -2269,6 +2563,9 @@
     "title": "Commander au restaurant rapide",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. Je voudrais un burger végétarien avec des frites, et un thé froid, s'il vous plaît. Sur place. Ça fait combien ? Quinze francs quarante. Est-ce que je peux avoir de la mayonnaise avec les frites ? Je paie par carte. Merci !"
+      },
       "stimulus": "Vous êtes dans un restaurant rapide. Commandez : dites ce que vous voulez manger et boire, demandez si c'est à emporter ou sur place, et payez.",
       "minSeconds": 40,
       "criteria": [
@@ -2291,6 +2588,9 @@
     "title": "Demander son chemin vers la piscine",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Excusez-moi, bonjour Madame. Je cherche la piscine, vous pouvez m'aider ? Ah, je traverse le parc et c'est juste après le stade. Il faut combien de temps à pied ? Dix minutes, parfait. Merci beaucoup, bonne journée !"
+      },
       "stimulus": "Vous cherchez la piscine et vous ne connaissez pas le chemin. Demandez à un passant : saluez, demandez poliment le chemin et remerciez.",
       "minSeconds": 40,
       "criteria": [
@@ -2313,6 +2613,9 @@
     "title": "Réclamer un article non livré",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Elif Şahin. Je vous appelle au sujet de ma commande numéro 4471-889. J'ai commandé un sac bleu le 2 mai et je l'ai payé tout de suite par carte, quatre-vingt-neuf francs. Sur votre site, on annonçait une livraison en trois jours. Aujourd'hui, nous sommes le 20 mai, et je n'ai toujours rien reçu. Le suivi de l'envoi ne montre aucune information. Est-ce que vous pouvez vérifier où est le colis ? Si vous ne pouvez pas le livrer cette semaine, je voudrais être remboursée."
+      },
       "stimulus": "Vous avez commandé et payé un article, mais il n'est jamais arrivé. Téléphonez au service clientèle : expliquez la situation, donnez votre numéro de commande et demandez soit la livraison, soit le remboursement.",
       "minSeconds": 60,
       "criteria": [
@@ -2336,6 +2639,9 @@
     "title": "Expliquer un changement d'adresse au guichet",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. Je viens annoncer un changement d'adresse. J'ai déménagé dans la commune le 1er novembre. Mon ancienne adresse était rue du Lac 8, et ma nouvelle adresse est chemin des Roses 14, au deuxième étage. Quels documents faut-il ? J'ai apporté mon nouveau bail et ma carte d'identité. Est-ce que je dois annoncer aussi mes enfants ? Et est-ce que ça coûte quelque chose ? Est-ce que vous informez la caisse maladie, ou est-ce que je dois le faire moi-même ?"
+      },
       "stimulus": "Vous avez déménagé dans la commune. Au guichet du contrôle des habitants, annoncez votre changement d'adresse : donnez l'ancienne et la nouvelle adresse, demandez quels documents il faut et si cela a un coût.",
       "minSeconds": 60,
       "criteria": [
@@ -2359,6 +2665,9 @@
     "title": "Proposer un projet au conseil des parents",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "J'aimerais proposer un projet de jardin partagé à l'école. Il y a un coin d'herbe derrière la salle de gym qui n'est pas utilisé. On pourrait y faire quelques carrés de légumes et de fleurs, que les classes s'occupent à tour de rôle. Premièrement, les enfants apprennent d'où vient la nourriture, et ils mangent plus volontiers des légumes qu'ils ont plantés eux-mêmes. Deuxièmement, c'est un projet qui réunit les parents de différents pays, chacun peut apporter ses connaissances. On pourrait me dire : qui va arroser pendant les vacances ? Je propose une liste de familles volontaires pour l'été. Moi, je suis prête à aider pour la plantation et l'organisation."
+      },
       "stimulus": "Au conseil des parents, vous voulez proposer un projet de jardin partagé à l'école. Présentez votre idée : décrivez le projet, justifiez-le avec deux arguments et proposez d'aider. Répondez à une objection possible.",
       "minSeconds": 90,
       "criteria": [
@@ -2383,6 +2692,9 @@
     "title": "Se renseigner sur un cours pour adultes",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, je m'appelle Amina Yusuf. J'aimerais suivre un cours du soir à la maison de quartier. Quels cours proposez-vous ? Il y a du français, de l'informatique et de la couture, d'accord. Je suis intéressée par l'informatique. Quels sont les horaires ? Combien coûte le cours ? Est-ce qu'il y a un tarif réduit ? Et comment est-ce que je peux m'inscrire, en ligne ou sur place ? Merci beaucoup."
+      },
       "stimulus": "Vous voulez suivre un cours du soir. Téléphonez à la maison de quartier : demandez quels cours sont proposés, les horaires, les prix et comment s'inscrire.",
       "minSeconds": 60,
       "criteria": [
@@ -2406,6 +2718,9 @@
     "title": "Contester un montant sur une facture",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Pedro Alves, numéro de client 48210. J'ai reçu ma facture d'électricité pour le trimestre, et il y a un montant que je ne comprends pas. C'est une ligne « Frais de service » de soixante francs. Je ne l'avais jamais vue avant. À quoi correspond ce montant ? Je n'ai rien demandé de spécial. Si c'est une erreur, est-ce que vous pouvez corriger la facture et m'en envoyer une nouvelle ? Merci beaucoup."
+      },
       "stimulus": "Sur votre facture, il y a un montant que vous ne comprenez pas. Téléphonez : expliquez calmement, demandez à quoi correspond ce montant et demandez une correction si c'est une erreur.",
       "minSeconds": 60,
       "criteria": [
@@ -2429,6 +2744,9 @@
     "title": "Décrire une douleur au dos chez le médecin",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "J'ai mal au dos depuis une semaine, en bas, du côté droit. Ça a commencé après avoir porté des cartons pendant un déménagement. Ça fait surtout mal le matin quand je me lève, et quand je me penche, par exemple pour mettre mes chaussures. La nuit, j'ai aussi du mal à trouver une bonne position. J'ai essayé une bouillotte chaude et des antidouleurs, de l'ibuprofène. Ça aide un peu, mais pas longtemps. Qu'est-ce que je peux faire ? Est-ce que je peux continuer à travailler ?"
+      },
       "stimulus": "Vous avez mal au dos depuis une semaine. Chez le médecin, décrivez : depuis quand, où, à quel moment ça fait mal, ce que vous avez essayé, et demandez ce que vous pouvez faire.",
       "minSeconds": 60,
       "criteria": [
@@ -2452,6 +2770,9 @@
     "title": "Convaincre un ami de faire du sport ensemble",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Kemal, j'ai envie de recommencer le sport, et j'aimerais que tu viennes avec moi. On pourrait aller courir au bord du lac deux fois par semaine. Ça nous ferait du bien, on est assis toute la journée au bureau. Tu dis que tu n'as pas le temps ? On peut y aller tôt le matin, avant le travail, juste trente minutes. Tu dis aussi que tu n'es pas en forme ? Moi non plus ! On commence doucement, en marchant et en courant un peu. Allez, on essaie juste pendant un mois, et après tu décides. D'accord ?"
+      },
       "stimulus": "Vous voulez commencer à faire du sport et vous aimeriez qu'un ami vienne avec vous. Il hésite. Convainquez-le : dites pourquoi ce serait bien, répondez à ses objections et proposez quelque chose de simple pour commencer.",
       "minSeconds": 90,
       "criteria": [
@@ -2476,6 +2797,9 @@
     "title": "Se renseigner sur les transports scolaires",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, je m'appelle Rana Haddad. Nous venons d'emménager au hameau des Prés, et mon fils de huit ans va à l'école du Centre. C'est à trois kilomètres. Est-ce qu'il existe un bus scolaire ? Quels sont les horaires le matin et l'après-midi ? Où est l'arrêt le plus proche de chez nous ? Et est-ce que c'est payant pour les parents ? Merci beaucoup pour les informations."
+      },
       "stimulus": "Votre enfant doit aller à l'école un peu loin. Téléphonez à la commune : demandez s'il existe un bus scolaire, les horaires, l'arrêt le plus proche et si c'est payant.",
       "minSeconds": 60,
       "criteria": [
@@ -2499,6 +2823,9 @@
     "title": "Rapporter un appareil sous garantie",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. J'ai acheté cet aspirateur ici il y a six mois. Depuis hier, il ne fonctionne plus. Il s'allume quelques secondes, puis il s'arrête tout seul. Je l'ai utilisé normalement et je vide régulièrement le sac. Voici le ticket de caisse. L'appareil a deux ans de garantie, donc il est encore sous garantie. J'aimerais qu'il soit réparé gratuitement. Combien de temps est-ce que la réparation va durer ? Et est-ce que vous pouvez me prêter un appareil en attendant ?"
+      },
       "stimulus": "Un appareil que vous avez acheté il y a six mois est tombé en panne. Retournez au magasin : expliquez le problème, dites qu'il est encore sous garantie, montrez le ticket et demandez une réparation ou un échange.",
       "minSeconds": 60,
       "criteria": [
@@ -2522,6 +2849,9 @@
     "title": "Donner son avis sur les places de jeux",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "À mon avis, notre quartier a besoin de meilleures places de jeux. La seule place que nous avons est vieille, il y a seulement une balançoire et un toboggan, et le sol est en béton. Premièrement, c'est dangereux : les enfants peuvent se faire mal en tombant. Deuxièmement, il n'y a rien pour les enfants plus grands, de huit à douze ans, alors ils jouent dans la rue. Je propose de rénover la place avec un sol plus doux, un mur de grimpe et une table de ping-pong. On pourrait me dire que la commune n'a pas d'argent. Mais on pourrait organiser une fête de quartier pour récolter de l'argent, et les parents peuvent aider à construire."
+      },
       "stimulus": "Dans votre quartier, on discute des places de jeux pour les enfants. Donnez votre avis : dites ce qui manque ou ce qui pourrait être mieux, justifiez avec deux arguments et répondez à une objection possible.",
       "minSeconds": 90,
       "criteria": [
@@ -2546,6 +2876,9 @@
     "title": "Prendre rendez-vous pour un service de la voiture",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Bekim Krasniqi. Ma voiture, une Skoda Octavia, doit passer le service des trente mille kilomètres. Je voudrais aussi faire contrôler les freins. Est-ce que je peux avoir un rendez-vous la semaine prochaine ? Mardi à huit heures, parfait. Combien de temps est-ce que ça va prendre ? Toute la journée, d'accord. Est-ce que je peux avoir une voiture de remplacement ? J'en ai besoin pour aller au travail."
+      },
       "stimulus": "Votre voiture doit passer un service. Téléphonez au garage : dites ce dont vous avez besoin, demandez un rendez-vous, combien de temps ça prend et si vous pouvez avoir une voiture de remplacement.",
       "minSeconds": 60,
       "criteria": [
@@ -2569,6 +2902,9 @@
     "title": "Acheter des fruits et légumes",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. Je voudrais un kilo de pommes, s'il vous plaît, et une salade. Une laitue, oui. Ça fait combien ? Six francs quatre-vingts. Les pommes sont de la région ? Très bien. Voilà. Merci, bonne journée !"
+      },
       "stimulus": "Vous êtes au marché. Achetez un kilo de pommes et une salade. Dites ce que vous voulez, demandez le prix et payez.",
       "minSeconds": 40,
       "criteria": [
@@ -2591,6 +2927,9 @@
     "title": "Demander l'horaire du prochain bus",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Excusez-moi, Monsieur. Je veux aller à la gare. À quelle heure passe le prochain bus ? Dans dix minutes, à seize heures vingt, d'accord. C'est bien le numéro deux ? Et je dois acheter le billet où ? Au distributeur, d'accord. Merci beaucoup !"
+      },
       "stimulus": "Vous êtes à un arrêt et vous ne savez pas quand passe le prochain bus. Demandez à quelqu'un ou au guichet : dites où vous voulez aller et demandez à quelle heure passe le prochain bus.",
       "minSeconds": 40,
       "criteria": [
@@ -2613,6 +2952,9 @@
     "title": "Commander une pizza au téléphone",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonsoir. Je voudrais commander une pizza à emporter, s'il vous plaît. Une pizza quatre fromages, grande. Mon nom, c'est Petrović. Elle sera prête quand ? Dans vingt minutes, parfait. Ça fait combien ? Merci, à tout à l'heure !"
+      },
       "stimulus": "Vous voulez commander une pizza à emporter. Téléphonez : dites quelle pizza vous voulez, donnez votre nom et demandez quand elle sera prête.",
       "minSeconds": 40,
       "criteria": [
@@ -2635,6 +2977,9 @@
     "title": "Demander son chemin vers la mairie",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Excusez-moi, bonjour Madame. Je cherche la mairie. Vous savez où elle est ? Ah, à côté de l'église, en haut de la rue. Et elle est ouverte l'après-midi ? Je ne sais pas, d'accord. Merci beaucoup, bonne journée !"
+      },
       "stimulus": "Vous cherchez la mairie et vous ne connaissez pas le chemin. Demandez à un passant : saluez, demandez poliment le chemin et remerciez.",
       "minSeconds": 40,
       "criteria": [
@@ -2657,6 +3002,9 @@
     "title": "Se plaindre d'un voisin bruyant",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Monsieur Gerber, j'ai un problème avec le voisin du troisième, à côté de chez moi. Depuis environ trois semaines, il fait beaucoup de bruit tard le soir, souvent jusqu'à une heure du matin : de la musique et des gens qui parlent fort. Je commence le travail tôt et je dors très mal. J'ai déjà sonné chez lui une fois, gentiment, mais ça n'a rien changé. J'ai aussi noté les dates. Qu'est-ce qu'on peut faire ? Est-ce que vous pourriez lui parler, ou est-ce que je dois écrire à la régie ?"
+      },
       "stimulus": "Depuis quelques semaines, un voisin fait beaucoup de bruit tard le soir. Parlez-en au concierge : décrivez le problème, dites ce que vous avez déjà essayé et demandez ce qu'on peut faire.",
       "minSeconds": 60,
       "criteria": [
@@ -2680,6 +3028,9 @@
     "title": "Prévenir son responsable d'un retard",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Monsieur Wyss, je suis désolée pour mon retard. Ce matin, mon bus a été supprimé, et le suivant passait seulement trente minutes plus tard. J'ai essayé de vous appeler, mais vous étiez en réunion. Je vous présente mes excuses. Je peux rattraper le temps ce soir en restant jusqu'à dix-sept heures trente. Et à partir de demain, je prendrai un bus plus tôt pour avoir de la marge."
+      },
       "stimulus": "Vous arrivez en retard au travail à cause d'un bus supprimé. Expliquez la situation à votre responsable : dites ce qui s'est passé, présentez vos excuses et proposez de rattraper le temps.",
       "minSeconds": 60,
       "criteria": [
@@ -2703,6 +3054,9 @@
     "title": "Inscrire son enfant à l'école",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. Nous venons d'arriver dans la commune la semaine dernière, et je dois inscrire mon fils à l'école. Il a neuf ans. Avant, il allait à l'école à Genève, en 5P. Quels documents faut-il ? J'ai son passeport, notre attestation d'arrivée et son dernier bulletin scolaire. Comment se passe l'inscription ? Est-ce qu'il peut commencer tout de suite ? Et est-ce qu'il y a des cours d'appui en français, s'il en a besoin ?"
+      },
       "stimulus": "Vous venez d'arriver dans la commune et devez inscrire votre enfant à l'école. Au guichet, expliquez la situation, demandez quels documents il faut et comment se passe l'inscription.",
       "minSeconds": 60,
       "criteria": [
@@ -2726,6 +3080,9 @@
     "title": "Rendre un vêtement trop petit",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. J'ai acheté ce pull ici il y a quelques jours. Voici le ticket. À la maison, je l'ai essayé et il est trop petit, surtout aux bras. C'est dommage, parce que j'aime beaucoup la couleur. Je ne l'ai pas porté, l'étiquette est encore là. Est-ce que je peux l'échanger contre une taille plus grande ? Si ce n'est pas possible, je voudrais être remboursée."
+      },
       "stimulus": "Vous avez acheté un pull, mais il est trop petit. Retournez au magasin : expliquez le problème, montrez le ticket et demandez un échange ou un remboursement.",
       "minSeconds": 60,
       "criteria": [
@@ -2749,6 +3106,9 @@
     "title": "Organiser un covoiturage avec un collègue",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Dis, Marco, on habite tous les deux à Renens et on travaille ici aux mêmes heures. Pourquoi est-ce qu'on ne ferait pas du covoiturage ? On économiserait de l'essence et des frais de parking, et c'est mieux pour l'environnement. On pourrait alterner : une semaine je conduis, une semaine tu conduis. Je peux passer te prendre à sept heures et quart devant la gare. Le soir, si l'un de nous doit rester plus tard, il prend le bus. Qu'est-ce que tu en penses ?"
+      },
       "stimulus": "Vous et un collègue habitez le même quartier et travaillez au même endroit. Proposez-lui un covoiturage : expliquez l'avantage, proposez une organisation et demandez son avis.",
       "minSeconds": 60,
       "criteria": [
@@ -2772,6 +3132,9 @@
     "title": "Demander un délai de paiement",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Ibrahim Diallo, numéro de client 30418. J'ai reçu votre facture du 2 novembre de quatre cent vingt francs. Je ne peux malheureusement pas la payer tout de suite. J'ai été malade pendant un mois et mon salaire était plus bas. Est-ce que je pourrais avoir un délai jusqu'au 15 décembre ? Ou bien payer en trois fois, cent quarante francs par mois ? Est-ce qu'il y a des frais en plus ? Maintenant je travaille de nouveau à cent pour cent, donc je pourrai payer sans problème. Je vous remercie beaucoup de votre compréhension."
+      },
       "stimulus": "Vous avez reçu une facture que vous ne pouvez pas payer tout de suite. Téléphonez au service concerné : expliquez calmement votre situation, demandez un délai ou un paiement en plusieurs fois, et restez poli et honnête.",
       "minSeconds": 90,
       "criteria": [
@@ -2796,6 +3159,9 @@
     "title": "Proposer une activité pour la fête du quartier",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Pour la fête du quartier, je propose un stand de cuisine du monde. Chaque famille qui veut participer prépare un petit plat de son pays, par exemple des samoussas, des empanadas ou de la tarte aux pruneaux, et on les vend à petit prix. Je pense que ça plairait beaucoup, parce que dans notre quartier, il y a des gens de plus de trente pays. C'est une façon simple de se découvrir et de discuter. Et l'argent gagné pourrait payer la musique de la fête. Je peux m'occuper de la liste des plats et de l'organisation du stand. On pourrait me dire qu'il y a des règles d'hygiène. C'est vrai, je vais me renseigner à la commune et nous suivrons les règles."
+      },
       "stimulus": "On prépare la fête du quartier et chacun peut proposer une idée. Présentez la vôtre : décrivez l'activité, dites pourquoi elle plairait, proposez d'aider et répondez à une objection possible.",
       "minSeconds": 90,
       "criteria": [
@@ -2820,6 +3186,9 @@
     "title": "Réserver une table pour le soir",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. Je voudrais réserver une table pour ce soir, s'il vous plaît, pour quatre personnes. À dix-neuf heures trente. Au nom de Haddad. Est-ce qu'il est possible d'avoir une table en terrasse ? Et vous avez une chaise pour un enfant ? Merci beaucoup, à ce soir !"
+      },
       "stimulus": "Vous voulez réserver une table pour ce soir. Téléphonez au restaurant : dites pour combien de personnes, à quelle heure et donnez votre nom.",
       "minSeconds": 40,
       "criteria": [
@@ -2842,6 +3211,9 @@
     "title": "Demander où se trouve la pharmacie",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Excusez-moi, bonjour Monsieur. Est-ce qu'il y a une pharmacie dans le quartier ? Ah, au coin de la rue, à côté de la banque. Elle est ouverte maintenant ? Jusqu'à dix-neuf heures, parfait. Merci beaucoup !"
+      },
       "stimulus": "Vous cherchez une pharmacie dans le quartier. Demandez à un passant : saluez, demandez poliment où elle se trouve et remerciez.",
       "minSeconds": 40,
       "criteria": [
@@ -2864,6 +3236,9 @@
     "title": "Prendre un billet de train au guichet",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. Je voudrais un billet pour Neuchâtel, s'il vous plaît. Un aller-retour en deuxième classe. Combien ça coûte ? Avec le demi-tarif ? Voilà ma carte. Et le prochain train part à quelle heure, et de quelle voie ? Merci beaucoup !"
+      },
       "stimulus": "Vous voulez acheter un billet de train. Au guichet, dites où vous voulez aller, si c'est un aller simple ou un aller-retour, et demandez le prix.",
       "minSeconds": 40,
       "criteria": [
@@ -2871,6 +3246,214 @@
         "Précise aller simple ou aller-retour",
         "Demande le prix et paie"
       ]
+    },
+    "answer": null,
+    "maxPoints": 0
+  },
+  {
+    "language": "FR",
+    "track": "CITIZENSHIP",
+    "exam": "FIDE",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "difficulty": "FOUNDATION",
+    "cefr": "A1",
+    "title": "CH-FR-S-MA-1",
+    "prompt": "Parlez pendant au moins 30 secondes.",
+    "payload": {
+      "stimulus": "Vous voyez une image : une boulangerie, une femme achète du pain, un enfant regarde les gâteaux. Que voyez-vous ?",
+      "criteria": [
+        "names people/things",
+        "simple sentences"
+      ],
+      "minSeconds": 30,
+      "prepSeconds": 0,
+      "kind": "image",
+      "part": "Parler A1",
+      "mockForm": "A",
+      "modelAnswer": {
+        "text": "Je vois une boulangerie. Une femme achète du pain. Elle paie à la caisse. Un enfant regarde les gâteaux. Il veut peut-être un gâteau.",
+        "markingPoints": [
+          "names people/things",
+          "simple sentences"
+        ]
+      }
+    },
+    "answer": null,
+    "maxPoints": 0
+  },
+  {
+    "language": "FR",
+    "track": "CITIZENSHIP",
+    "exam": "FIDE",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "difficulty": "FOUNDATION",
+    "cefr": "A1",
+    "title": "CH-FR-S-MA-2",
+    "prompt": "Parlez pendant au moins 30 secondes.",
+    "payload": {
+      "stimulus": "Présentez-vous : nom, origine, domicile, famille.",
+      "criteria": [
+        "name",
+        "origin",
+        "place",
+        "family"
+      ],
+      "minSeconds": 30,
+      "prepSeconds": 0,
+      "kind": "questions",
+      "part": "Parler A1",
+      "mockForm": "A",
+      "modelAnswer": {
+        "text": "Je m'appelle Samira. Je viens d'Érythrée. J'habite à Lausanne. Je suis mariée et j'ai deux enfants.",
+        "markingPoints": [
+          "name",
+          "origin",
+          "place",
+          "family"
+        ]
+      }
+    },
+    "answer": null,
+    "maxPoints": 0
+  },
+  {
+    "language": "FR",
+    "track": "CITIZENSHIP",
+    "exam": "FIDE",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "difficulty": "CORE",
+    "cefr": "A2",
+    "title": "CH-FR-S-MA-3",
+    "prompt": "Parlez pendant au moins 45 secondes.",
+    "payload": {
+      "stimulus": "Vous téléphonez à la commune. Vous voulez savoir quand les sacs poubelles sont ramassés. Que dites-vous ?",
+      "criteria": [
+        "greeting",
+        "who",
+        "question",
+        "follow-up question"
+      ],
+      "minSeconds": 45,
+      "prepSeconds": 0,
+      "kind": "situation",
+      "part": "Parler A2",
+      "mockForm": "A",
+      "modelAnswer": {
+        "text": "Bonjour, ici Monsieur Kaya. Je viens d'arriver dans la commune. Pouvez-vous me dire quel jour les sacs poubelles sont ramassés ? Et où est-ce que je peux acheter les sacs taxés ? Merci beaucoup.",
+        "markingPoints": [
+          "greeting",
+          "who",
+          "question",
+          "follow-up question"
+        ]
+      }
+    },
+    "answer": null,
+    "maxPoints": 0
+  },
+  {
+    "language": "FR",
+    "track": "CITIZENSHIP",
+    "exam": "FIDE",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "difficulty": "CORE",
+    "cefr": "A2",
+    "title": "CH-FR-S-MA-4",
+    "prompt": "Parlez pendant au moins 60 secondes.",
+    "payload": {
+      "stimulus": "Racontez : qu'avez-vous fait le week-end dernier ?",
+      "criteria": [
+        "passé composé",
+        "time order",
+        "evaluation"
+      ],
+      "minSeconds": 60,
+      "prepSeconds": 0,
+      "kind": "raconter",
+      "part": "Parler A2",
+      "mockForm": "A",
+      "modelAnswer": {
+        "text": "Samedi matin, j'ai fait les courses et ensuite j'ai nettoyé l'appartement. L'après-midi, nous sommes allés au lac avec les enfants. Dimanche, nous avons invité des amis à manger. C'était un beau week-end.",
+        "markingPoints": [
+          "passé composé",
+          "time order",
+          "evaluation"
+        ]
+      }
+    },
+    "answer": null,
+    "maxPoints": 0
+  },
+  {
+    "language": "FR",
+    "track": "CITIZENSHIP",
+    "exam": "FIDE",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "difficulty": "STRETCH",
+    "cefr": "B1",
+    "title": "CH-FR-S-MA-5",
+    "prompt": "Parlez pendant au moins 90 secondes.",
+    "payload": {
+      "stimulus": "Faut-il apprendre une deuxième langue nationale dès l'école enfantine ? Donnez votre avis et justifiez-le.",
+      "criteria": [
+        "opinion",
+        "reason",
+        "counter-point",
+        "conclusion"
+      ],
+      "minSeconds": 90,
+      "prepSeconds": 0,
+      "kind": "opinion",
+      "part": "Parler B1",
+      "mockForm": "A",
+      "modelAnswer": {
+        "text": "Je trouve que c'est une bonne idée d'apprendre une deuxième langue tôt, parce que les enfants apprennent très vite à cet âge. En Suisse, c'est particulièrement utile, car on a souvent besoin de l'allemand ou du français pour le travail. Mais il ne faut pas que ce soit trop. Pour les enfants qui parlent une autre langue à la maison, le français est déjà une nouvelle langue. C'est pourquoi il faudrait d'abord bien apprendre le français, puis la deuxième langue nationale.",
+        "markingPoints": [
+          "opinion",
+          "reason",
+          "counter-point",
+          "conclusion"
+        ]
+      }
+    },
+    "answer": null,
+    "maxPoints": 0
+  },
+  {
+    "language": "FR",
+    "track": "CITIZENSHIP",
+    "exam": "FIDE",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "difficulty": "STRETCH",
+    "cefr": "B1",
+    "title": "CH-FR-S-MA-6",
+    "prompt": "Parlez pendant au moins 90 secondes.",
+    "payload": {
+      "stimulus": "Avec une collègue, vous organisez une fête d'adieu pour un collègue. Faites des propositions : quand, où, repas, cadeau.",
+      "criteria": [
+        "suggestions for each point",
+        "reasons",
+        "asks the partner"
+      ],
+      "minSeconds": 90,
+      "prepSeconds": 0,
+      "kind": "discussion",
+      "part": "Parler B1",
+      "mockForm": "A",
+      "modelAnswer": {
+        "text": "Je propose qu'on fasse la fête vendredi après le travail, comme ça tout le monde est libre. On pourrait utiliser la salle de pause, c'est gratuit. Pour le repas, chacun peut apporter quelque chose, par exemple une salade ou un gâteau. Comme cadeau, je trouve qu'un bon d'achat est bien, parce qu'il peut choisir lui-même. Qu'est-ce que tu en penses ?",
+        "markingPoints": [
+          "suggestions for each point",
+          "reasons",
+          "asks the partner"
+        ]
+      }
     },
     "answer": null,
     "maxPoints": 0

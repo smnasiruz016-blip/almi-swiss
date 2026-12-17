@@ -1,0 +1,764 @@
+{
+ "version": "AlmiSwiss model answers v1 — fide-german-speaking",
+ "note": "19 items (16–34) have NO task text live; stimulusToAdd fills payload.stimulus. Items 15 and 35 are withheld (B2) and get no model.",
+ "count": 123,
+ "items": [
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Sich vorstellen",
+   "modelAnswer": "Grüezi, ich heisse Daniel Mensah. Ich komme aus Ghana, aus der Stadt Kumasi. Ich lebe seit acht Jahren in der Schweiz, zuerst in Bern und jetzt in Olten. Ich arbeite als Lagerist in einer grossen Firma, meistens am Morgen. Ich bin verheiratet. Meine Frau heisst Abena, und wir haben zwei Kinder: einen Sohn mit sechs und eine Tochter mit drei Jahren.",
+   "words": 61
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Einen Termin vereinbaren",
+   "modelAnswer": "Guten Tag, hier spricht Maria Lopes. Ich bin Patientin bei Doktor Frei. Ich habe seit einer Woche Schmerzen im Knie, vor allem auf der Treppe. Ich möchte gerne einen Termin. Ich habe am Montag und am Mittwoch am Nachmittag Zeit, ab 14 Uhr. Am Dienstag geht es leider nicht. Muss ich etwas mitbringen, zum Beispiel die Versichertenkarte?",
+   "words": 57
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Den Weg beschreiben",
+   "modelAnswer": "Das ist ganz einfach. Sie gehen aus dem Bahnhof hinaus und dann nach links. Sie gehen geradeaus bis zur grossen Kreuzung mit der Ampel. Dort gehen Sie über die Strasse und dann rechts in die Kirchstrasse. Nach etwa zweihundert Metern sehen Sie eine Bäckerei. Mein Haus ist direkt neben der Bäckerei, die Nummer 14. Zu Fuss sind es etwa zehn Minuten.",
+   "words": 61
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Etwas im Laden zurückgeben",
+   "modelAnswer": "Guten Tag. Ich habe letzte Woche diese Jacke hier gekauft. Leider ist sie zu klein, sie ist an den Armen zu kurz. Hier ist die Quittung. Ich habe die Jacke nur zu Hause anprobiert. Kann ich sie gegen eine grössere Grösse umtauschen? Ich brauche Grösse L. Wenn Sie keine L mehr haben, möchte ich lieber das Geld zurück.",
+   "words": 58
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Am Schalter der Gemeinde",
+   "modelAnswer": "Guten Tag. Ich möchte mich anmelden. Ich bin neu zugezogen und wohne seit dem 1. Juni an der Seestrasse 20. Vorher habe ich in Zürich gewohnt, und dort habe ich mich schon abgemeldet. Ich habe meinen Ausweis, meine Aufenthaltsbewilligung und den Mietvertrag mitgebracht. Fehlt noch etwas? Brauche ich vielleicht eine Bestätigung von der Krankenkasse? Und bis wann muss ich die fehlenden Unterlagen bringen? Kann ich sie auch per Post oder per E-Mail schicken? Ich arbeite nämlich tagsüber und kann nicht so oft an den Schalter kommen.",
+   "words": 86
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Ein Problem in der Wohnung melden",
+   "modelAnswer": "Guten Tag, hier ist Ahmed Saleh von der Lindenstrasse 8, dritter Stock. Ich rufe an, weil die Heizung in meiner Wohnung seit drei Tagen nicht funktioniert. Alle Heizkörper sind kalt, und in der Wohnung sind nur noch fünfzehn Grad. Ich habe schon die Thermostate ganz aufgedreht und die Heizkörper entlüftet, aber es hat nichts gebracht. Ich habe auch den Nachbarn gefragt, bei ihm funktioniert die Heizung. Wir haben kleine Kinder, deshalb ist es dringend. Wann kann jemand kommen? Ich bin jeden Tag ab 15 Uhr zu Hause.",
+   "words": 87
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Gespräch mit der Lehrperson",
+   "modelAnswer": "Danke, dass Sie sich Zeit nehmen. Ich mache mir etwas Sorgen um meine Tochter Lina. Bei den Hausaufgaben kommt sie oft nicht mit. Sie sitzt manchmal eine Stunde am Tisch und weiss nicht, was sie machen soll. Vor allem in Mathematik versteht sie die Aufgaben nicht. Ich versuche ihr zu helfen, aber ich kenne die Methoden aus der Schweiz nicht gut, und mein Deutsch ist noch nicht perfekt. Sie ist dann traurig und sagt, sie ist dumm. Was beobachten Sie in der Schule? Und was kann ich zu Hause tun? Gibt es vielleicht eine Aufgabenhilfe an der Schule?",
+   "words": 98
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Beim Arzt: Beschwerden schildern",
+   "modelAnswer": "Ich habe seit ungefähr zwei Wochen Rückenschmerzen, unten im Rücken. Am Anfang war es nur ein bisschen, aber jetzt ist es stärker. Am schlimmsten ist es am Morgen nach dem Aufstehen und wenn ich lange sitze. Bei der Arbeit muss ich schwere Kisten tragen, vielleicht kommt es davon. Manchmal zieht der Schmerz auch ins linke Bein. Ich nehme ab und zu eine Schmerztablette, Ibuprofen, aber das hilft nur ein paar Stunden. Andere Medikamente nehme ich nicht regelmässig. Was kann ich tun? Soll ich weiter arbeiten?",
+   "words": 85
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Mit einer Nachbarin etwas klären",
+   "modelAnswer": "Hallo Frau Weber, haben Sie einen Moment Zeit? Ich möchte etwas mit Ihnen besprechen. Ihr Velo steht oft im Hausgang, gleich bei der Treppe. Mit dem Kinderwagen komme ich dann leider nicht durch, und ich muss das Velo jedes Mal wegstellen. Ich weiss, dass im Veloraum wenig Platz ist. Vielleicht könnten Sie das Velo an die Wand beim Briefkasten stellen? Dort stört es niemanden. Oder wir fragen zusammen den Hauswart, ob es im Veloraum noch einen Platz gibt. Was meinen Sie?",
+   "words": 81
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Über die eigene Arbeit sprechen",
+   "modelAnswer": "Ich arbeite seit drei Jahren als Pflegehelferin in einem Altersheim. Ich helfe den Bewohnerinnen und Bewohnern beim Aufstehen, beim Waschen und beim Essen. Ausserdem begleite ich sie zu Spaziergängen. Was mir am besten gefällt, ist der Kontakt mit den alten Menschen. Viele erzählen gern von früher, und ich lerne dabei auch viel Deutsch und sogar Schweizerdeutsch. Schwierig ist die Schichtarbeit, besonders der Frühdienst um sechs Uhr, weil ich kleine Kinder habe. Und manchmal ist es traurig, wenn jemand stirbt, den ich gut gekannt habe.",
+   "words": 84
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Eine Meinung begründen: Vereine und Integration",
+   "modelAnswer": "Ich finde, die Aussage ist teilweise richtig, aber zu einfach. Ein Verein kann wirklich helfen. Ich selbst spiele seit zwei Jahren in einem Volleyballverein. Dort habe ich Leute kennengelernt, die ich sonst nie getroffen hätte, und ich spreche viel mehr Deutsch als früher. Man lernt auch, wie die Menschen hier denken und was ihnen wichtig ist. Aber es klappt nicht einfach so. Viele Menschen arbeiten Schicht oder haben kleine Kinder und deshalb keine Zeit am Abend. Andere trauen sich nicht, weil sie noch wenig Deutsch sprechen. Ausserdem kostet ein Verein oft einen Mitgliederbeitrag. Man könnte also sagen: Integration braucht auch Arbeit, Sprachkurse und offene Nachbarn. Deshalb meine ich: Ein Verein ist eine gute Chance, aber nicht die einzige Lösung.",
+   "words": 119
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Etwas erklären, das man selbst gelernt hat",
+   "modelAnswer": "In den ersten drei Monaten musst du ein paar wichtige Dinge erledigen. Zuerst musst du dich innerhalb von vierzehn Tagen bei der Gemeinde anmelden. Das ist wichtig, weil du sonst Probleme mit der Bewilligung bekommst. Dann musst du eine Krankenkasse wählen. In der Schweiz ist das obligatorisch, und du hast dafür drei Monate Zeit. Vergleiche die Preise, denn sie sind sehr unterschiedlich. Danach brauchst du ein Bankkonto, damit du deinen Lohn bekommst und die Rechnungen bezahlen kannst. Wenn du Kinder hast, melde sie gleich in der Schule an. Und mein persönlicher Tipp: Melde dich für einen Deutschkurs an. Viele Gemeinden haben günstige Kurse. Mit der Sprache wird alles andere viel einfacher. Die genauen Regeln sind aber je nach Kanton etwas verschieden, deshalb frag am besten bei deiner Gemeinde nach.",
+   "words": 129
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Auf einen Entscheid reagieren",
+   "modelAnswer": "Guten Tag, ich heisse Ana Petrović. Ich komme wegen Ihres Briefes vom 3. Mai. Sie haben meinen Antrag auf Prämienverbilligung abgelehnt. Als Grund schreiben Sie, dass mein Einkommen zu hoch sei. Das stimmt aber nicht. Sie haben mit dem Lohn vom letzten Jahr gerechnet, als ich noch hundert Prozent gearbeitet habe. Seit Januar arbeite ich nur noch sechzig Prozent, weil ich meinen kranken Vater pflege. Hier habe ich den neuen Arbeitsvertrag und die letzten drei Lohnabrechnungen. Ich bitte Sie, den Antrag mit diesen Zahlen noch einmal zu prüfen. Können Sie mir sagen, wie lange das dauert? Und muss ich dafür eine schriftliche Einsprache machen? Wenn ja, bis wann? Ich möchte die Frist auf keinen Fall verpassen.",
+   "words": 116
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Vergleichen: früher und heute",
+   "modelAnswer": "Als ich vor neun Jahren in die Schweiz kam, war alles neu und schwierig. Am Anfang konnte ich fast kein Deutsch. Beim Einkaufen habe ich nur gezeigt, was ich wollte. Ich hatte keine Freunde hier, nur meinen Mann. Heute ist mein Alltag ganz anders. Ich arbeite in einer Kita, spreche jeden Tag Deutsch und verstehe sogar Schweizerdeutsch, wenn man nicht zu schnell spricht. Ich habe Freundinnen aus der Schweiz, aus Italien und aus Eritrea. Schwieriger als erwartet war für mich das Schweizerdeutsch. Im Kurs lernt man Hochdeutsch, aber auf der Strasse hört man Dialekt. Auch die vielen Regeln, zum Beispiel beim Abfall oder in der Waschküche, haben mich überrascht. Heute finde ich die Regeln eigentlich gut, weil das Zusammenleben dadurch einfacher ist.",
+   "words": 122
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Sich beim Verein anmelden",
+   "modelAnswer": "Guten Tag, ich heisse Fatima Ali. Ich rufe an, weil meine Tochter Sara gerne schwimmen lernen möchte. Sie ist acht Jahre alt und kann noch nicht gut schwimmen. Gibt es bei Ihnen eine Gruppe für Kinder in ihrem Alter? An welchen Tagen ist das Training, und um welche Zeit? Und was kostet es pro Jahr?",
+   "words": 55,
+   "stimulusToAdd": "Sie möchten sich selbst oder Ihr Kind in einem Sportverein anmelden. Rufen Sie an: Sagen Sie, wer Sie sind und für wen die Anmeldung ist (mit Alter), und fragen Sie nach Trainingszeiten und Kosten."
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Eine Auskunft am Telefon erfragen",
+   "modelAnswer": "Guten Tag, mein Name ist Ivan Horvat. Ich habe eine Frage zum Deutschkurs am Abend. Wann beginnt der nächste Kurs? Entschuldigung, können Sie das bitte wiederholen? Ich habe das Datum nicht genau verstanden. Ah, am 12. September. Und wie kann ich mich anmelden? Vielen Dank für die Auskunft. Auf Wiederhören!",
+   "words": 50,
+   "stimulusToAdd": "Sie rufen bei einer Sprachschule an, weil Sie wissen möchten, wann der nächste Abendkurs beginnt. Nennen Sie Ihren Namen und Ihr Anliegen, stellen Sie Ihre Frage und fragen Sie nach, wenn Sie etwas nicht verstehen."
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Über Ihr Wochenende sprechen",
+   "modelAnswer": "Am Samstagmorgen habe ich lange geschlafen. Danach habe ich mit meiner Familie gefrühstückt. Am Mittag bin ich auf den Markt gegangen und habe Gemüse gekauft. Am Nachmittag waren wir im Park, und die Kinder haben Fussball gespielt. Am Abend haben wir Freunde besucht. Am Sonntag bin ich zu Hause geblieben und habe gekocht.",
+   "words": 53,
+   "stimulusToAdd": "Erzählen Sie, was Sie letztes Wochenende gemacht haben, vom Samstagmorgen bis zum Sonntagabend."
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Etwas im Restaurant bestellen",
+   "modelAnswer": "Guten Abend. Ich möchte gerne bestellen. Für mich bitte das Menü eins, das Schnitzel mit Pommes frites. Ist da Schweinefleisch drin? Ah, Kalbfleisch, gut, dann nehme ich das. Zum Trinken hätte ich gern ein Mineralwasser ohne Kohlensäure. Ja, eine grosse Flasche, bitte. Und als Vorspeise einen kleinen grünen Salat. Danke vielmals.",
+   "words": 51,
+   "stimulusToAdd": "Sie sind in einem Restaurant. Bestellen Sie ein Essen und ein Getränk, fragen Sie nach den Zutaten oder dem Preis und beantworten Sie die Rückfrage der Bedienung."
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Sagen, wo Sie wohnen",
+   "modelAnswer": "Ich wohne in Winterthur, im Quartier Töss. Meine Wohnung ist im dritten Stock. Sie hat drei Zimmer, eine kleine Küche und einen Balkon. In der Nähe gibt es einen Supermarkt, eine Schule und eine Bushaltestelle. Der Bahnhof ist zehn Minuten mit dem Bus entfernt. Mir gefällt es hier, weil es ruhig ist.",
+   "words": 52,
+   "stimulusToAdd": "Erzählen Sie, wo Sie wohnen: in welchem Ort und Quartier, wie Ihre Wohnung ist und was es in der Nähe gibt."
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Beim Elternabend etwas fragen",
+   "modelAnswer": "Ich habe eine Frage zum Schwimmunterricht. Sie haben gesagt, dass die Kinder ab nächstem Monat jede Woche schwimmen gehen. Mein Sohn kann noch nicht schwimmen, weil es in unserem Heimatland keine Möglichkeit gab. Das ist mir wichtig, weil ich nicht möchte, dass er Angst hat oder sich schämt. Gibt es eine Gruppe für Kinder, die noch nicht schwimmen können? Ah, gut, das beruhigt mich. Muss ich ihn dafür speziell anmelden, oder machen Sie das? Und soll ich ihm Schwimmflügel mitgeben?",
+   "words": 80,
+   "stimulusToAdd": "Am Elternabend informiert die Lehrperson über den Schwimmunterricht, der bald beginnt. Ihr Kind kann noch nicht schwimmen. Stellen Sie vor den anderen Eltern Ihre Frage, sagen Sie, warum sie Ihnen wichtig ist, und reagieren Sie auf die Antwort."
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Eine Reparatur am Telefon melden",
+   "modelAnswer": "Guten Tag, hier ist Samira Haddad, Rosenweg 4, zweiter Stock links. Ich möchte eine Reparatur melden. Der Abfluss in der Dusche ist verstopft. Das Wasser läuft nur noch sehr langsam ab, und nach dem Duschen steht es zehn Zentimeter hoch. Das Problem gibt es seit etwa einer Woche. Ich habe schon ein Mittel aus dem Supermarkt benutzt, aber es hat nicht geholfen. Ich möchte nichts kaputt machen. Könnten Sie bitte diese Woche einen Sanitär schicken? Ich bin am Vormittag zu Hause, oder Sie erreichen mich unter 079 123 45 67.",
+   "words": 90,
+   "stimulusToAdd": "Der Abfluss in Ihrer Dusche ist verstopft. Rufen Sie die Hausverwaltung an: Beschreiben Sie das Problem, sagen Sie, seit wann es besteht und was Sie schon versucht haben, wann Sie erreichbar sind und was Sie erwarten."
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Am Schalter: Unterlagen nachreichen",
+   "modelAnswer": "Guten Tag, mein Name ist Kemal Aydın, geboren am 3. März 1988. Ich habe letzte Woche das Gesuch für die Verlängerung meiner Aufenthaltsbewilligung abgegeben. Jetzt habe ich einen Brief bekommen, dass noch der aktuelle Arbeitsvertrag fehlt. Mein alter Vertrag war dabei, aber ich habe im Juli die Stelle gewechselt. Den neuen Vertrag habe ich hier. Kann ich ihn gleich bei Ihnen abgeben? Oder muss ich ihn per Post schicken? Bis wann haben Sie ihn spätestens nötig? Und brauchen Sie eine Kopie oder das Original?",
+   "words": 84,
+   "stimulusToAdd": "Sie haben ein Gesuch eingereicht und einen Brief bekommen: Ein Dokument fehlt. Gehen Sie zum Schalter: Erklären Sie, welches Dokument fehlt und warum, geben Sie Ihre Angaben und fragen Sie nach Frist und Form der Abgabe."
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Mit dem Hauswart etwas klären",
+   "modelAnswer": "Guten Tag Herr Bühler, haben Sie kurz Zeit? Es geht um die Beleuchtung im Keller. Die Lampe vor unseren Kellerabteilen ist seit zwei Wochen kaputt. Es ist dort ganz dunkel, und am Abend ist es schwierig, etwas zu finden. Letzte Woche bin ich fast über eine Kiste gestolpert. Ich weiss, dass Sie viel zu tun haben. Ich könnte eine neue Glühbirne kaufen, wenn Sie mir sagen, welche passt. Oder sehen Sie das anders, gibt es ein anderes Problem mit der Lampe?",
+   "words": 81,
+   "stimulusToAdd": "Im Keller ist die Lampe seit zwei Wochen kaputt. Sie treffen den Hauswart. Sprechen Sie das Problem freundlich an, erklären Sie, warum es stört, schlagen Sie eine Lösung vor und hören Sie seine Sicht."
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Über den Deutschkurs sprechen",
+   "modelAnswer": "Ich besuche seit einem Jahr einen Deutschkurs am Abend, zweimal pro Woche. Am meisten hilft mir, dass wir viel sprechen, in kleinen Gruppen. Dabei verliere ich die Angst vor Fehlern. Die Grammatik ist manchmal schwierig, vor allem die Artikel, der, die, das. Ich finde aber, dass der Kurs zu wenig mit dem Alltag zu tun hat. Zum Beispiel lernen wir nicht, wie man mit der Krankenkasse telefoniert. Letzte Woche musste ich genau das machen, und ich war sehr nervös. Ich würde mir mehr solche Übungen wünschen.",
+   "words": 86,
+   "stimulusToAdd": "Erzählen Sie von Ihrem Deutschkurs oder davon, wie Sie Deutsch lernen: Was hilft Ihnen, was hilft weniger, und warum? Nennen Sie ein Beispiel aus Ihrem Alltag."
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Eine Rechnung reklamieren",
+   "modelAnswer": "Guten Tag, hier ist Pedro Alves, Kundennummer 48210. Ich rufe an wegen Ihrer Rechnung vom 15. Oktober über 245 Franken. Auf der Rechnung steht eine Reparatur am Kühlschrank für zwei Stunden. Ihr Techniker war aber nur etwa dreissig Minuten bei mir. Ich habe die Zeit notiert. Ich bitte Sie deshalb, die Rechnung zu korrigieren und mir eine neue zu schicken. Ich verstehe, dass Sie eine Pauschale für die Anfahrt haben. Die bezahle ich gerne, aber nicht zwei volle Stunden Arbeit.",
+   "words": 80,
+   "stimulusToAdd": "Ein Techniker hat bei Ihnen etwas repariert. Auf der Rechnung stehen zwei Stunden Arbeit, er war aber nur etwa eine halbe Stunde da. Rufen Sie an: Nennen Sie die Rechnung, erklären Sie, was nicht stimmt, sagen Sie, was Sie erwarten, und reagieren Sie auf einen Einwand."
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Im Verein einen Vorschlag machen",
+   "modelAnswer": "Ich bin noch nicht lange im Verein, aber ich möchte gerne etwas vorschlagen. Wir könnten nach dem Training einmal im Monat zusammen essen, zum Beispiel im Vereinslokal. Jede Person bringt etwas mit. So lernen wir uns besser kennen, auch die neuen Mitglieder. Ich würde beim ersten Mal die Organisation übernehmen und eine Liste machen, wer was bringt. Vielleicht denken einige, dass das zu viel Aufwand ist. Darum schlage ich vor, es zuerst einmal auszuprobieren und dann zu entscheiden.",
+   "words": 78,
+   "stimulusToAdd": "Sie sind seit Kurzem Mitglied in einem Verein. An der Sitzung möchten Sie etwas vorschlagen, das die Mitglieder näher zusammenbringt. Machen Sie einen konkreten Vorschlag, begründen Sie ihn, sagen Sie, was Sie selbst beitragen, und nehmen Sie einen Einwand vorweg."
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Beim Arzt: Behandlung besprechen",
+   "modelAnswer": "Sie sagen, ich brauche eine Physiotherapie für die Schulter. Was bedeutet das genau? Wie oft muss ich hingehen, und wie lange dauert eine Sitzung? Ich frage, weil ich Vollzeit arbeite und zwei kleine Kinder habe. Am Tag ist es für mich schwierig. Gibt es auch Termine am Abend oder am Samstag? Und gibt es eine andere Möglichkeit, zum Beispiel Übungen, die ich zu Hause machen kann? Bezahlt die Krankenkasse die Physiotherapie? Entschuldigung, dass ich so viel frage, aber ich möchte es richtig verstehen.",
+   "words": 83,
+   "stimulusToAdd": "Die Ärztin schlägt Ihnen eine Behandlung vor, die mehrere Termine braucht (zum Beispiel Physiotherapie). Fragen Sie nach, was sie bedeutet, nennen Sie Ihre Situation (Arbeit, Kinder) und fragen Sie nach Alternativen und Kosten."
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Über das Leben im Quartier sprechen",
+   "modelAnswer": "Ich wohne seit vier Jahren im Quartier Gundeli in Basel. Was mir gefällt: Es ist sehr international, und es gibt viele kleine Läden und Restaurants. Ausserdem ist der Bahnhof ganz nah. Schwierig finde ich den Verkehr. Auf unserer Strasse fahren viele Autos, und es ist laut. Für meine Kinder ist der Schulweg deshalb nicht ganz sicher. Es gibt auch wenig grüne Plätze. Ein gutes Beispiel ist aber der Quartiertreff: Dort gibt es jeden Mittwoch einen Mittagstisch, und man lernt die Nachbarn kennen.",
+   "words": 82,
+   "stimulusToAdd": "Erzählen Sie über das Leben in Ihrem Quartier: Was gefällt Ihnen, was ist schwierig, und warum? Nennen Sie ein konkretes Beispiel."
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Eine Meinung begründen: Abfallgebühren",
+   "modelAnswer": "Bei uns gibt es eine Diskussion, ob die Gebühr pro Abfallsack höher werden soll. Ich bin eher dafür. Erstens bezahlt so jeder für den Abfall, den er selbst produziert. Das finde ich gerecht. Wer wenig wegwirft und viel rezykliert, bezahlt weniger. Zweitens motiviert eine höhere Gebühr die Leute, Papier, Glas und PET besser zu trennen. Das ist gut für die Umwelt. Ein Gegenargument ist, dass grosse Familien mehr bezahlen müssen, obwohl sie oft wenig Geld haben. Das stimmt. Trotzdem glaube ich, dass man das lösen kann, zum Beispiel mit Gratis-Säcken für Familien mit kleinen Kindern, weil Windeln viel Abfall machen. Deshalb meine ich: höhere Gebühren ja, aber mit einer Lösung für Familien.",
+   "words": 112,
+   "stimulusToAdd": "In Ihrer Gemeinde wird diskutiert, ob die Gebühr für Abfallsäcke erhöht werden soll. Sagen Sie Ihre Meinung, begründen Sie sie mit mindestens zwei Argumenten und gehen Sie auf ein Gegenargument ein."
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Etwas erklären: der Weg zur Einbürgerung",
+   "modelAnswer": "Ich erkläre dir gern, wie es bei mir gelaufen ist. Zuerst musst du prüfen, ob du die Voraussetzungen erfüllst. Man braucht die Niederlassungsbewilligung C und muss insgesamt zehn Jahre in der Schweiz gelebt haben. Wie lange man in der Gemeinde wohnen muss, ist je nach Kanton verschieden. Dann brauchst du einen Sprachnachweis, zum Beispiel den fide-Test. Das ist wichtig, weil das Gesuch ohne Nachweis nicht angenommen wird. Danach holst du die Unterlagen und reichst das Gesuch bei der Gemeinde ein. Oft gibt es auch einen Test über die Schweiz und ein Gespräch. Am Schluss entscheiden Gemeinde, Kanton und Bund. Das kann ein bis zwei Jahre dauern. Aber Achtung: Vieles ist von Kanton zu Kanton und von Gemeinde zu Gemeinde anders. Frag deshalb unbedingt zuerst bei deiner Gemeinde nach.",
+   "words": 128,
+   "stimulusToAdd": "Eine Bekannte fragt Sie: «Wie wird man in der Schweiz eingebürgert?» Erklären Sie die wichtigsten Schritte in einer sinnvollen Reihenfolge und sagen Sie, warum sie wichtig sind. Sagen Sie auch, dass die Regeln je nach Kanton und Gemeinde verschieden sind."
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Auf eine Mahnung reagieren",
+   "modelAnswer": "Guten Tag, ich heisse Leila Benali, Kundennummer 77345. Ich habe heute eine Mahnung von Ihnen bekommen, mit einer Mahngebühr von 30 Franken. Es geht um die Rechnung vom 2. März über 120 Franken. Diese Rechnung habe ich aber am 20. März bezahlt, per E-Banking. Ich habe den Zahlungsbeleg hier vor mir, mit dem Datum und der Referenznummer. Ich kann ihn Ihnen per E-Mail schicken. Vielleicht wurde die Zahlung falsch zugeordnet. Ich verstehe, dass so etwas passieren kann. Aber die Mahngebühr bezahle ich nicht, weil ich pünktlich bezahlt habe. Können Sie bitte Ihre Zahlungen prüfen und mir schriftlich bestätigen, dass die Mahnung gestrichen ist?",
+   "words": 103,
+   "stimulusToAdd": "Sie bekommen eine Mahnung mit Mahngebühr für eine Rechnung, die Sie pünktlich bezahlt haben. Rufen Sie an: Schildern Sie den Fall geordnet, belegen Sie Ihre Zahlung mit Angaben, sagen Sie klar, was Sie erwarten, und bleiben Sie sachlich."
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Über eine Veränderung im Quartier sprechen",
+   "modelAnswer": "In meinem Quartier hat sich in den letzten zwei Jahren viel verändert. Früher war an der Hauptstrasse eine alte Fabrik. Sie war leer, und der Platz davor war ein Parkplatz. Jetzt stehen dort neue Wohnhäuser mit einem kleinen Park und einem Spielplatz. Früher gab es im Quartier nur einen kleinen Laden, heute haben wir einen Supermarkt und ein Café. Ich finde die Veränderung grösstenteils positiv. Meine Kinder können jetzt im Park spielen, und es gibt mehr Leben auf der Strasse. Ein Nachteil ist, dass die Mieten gestiegen sind. Einige Familien, die ich kannte, mussten wegziehen, weil sie die Miete nicht mehr bezahlen konnten. Das finde ich schade. Insgesamt ist das Quartier aber schöner geworden.",
+   "words": 114,
+   "stimulusToAdd": "Erzählen Sie von einer Veränderung in Ihrem Quartier oder Ihrem Ort in den letzten Jahren. Wie war es vorher, wie ist es jetzt? Bewerten Sie die Veränderung und begründen Sie Ihre Meinung."
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Eine Position an der Versammlung vertreten",
+   "modelAnswer": "Ich bin dafür, dass wir im Hof einen Veloständer mit Dach bauen. Erstens haben wir im Veloraum viel zu wenig Platz. Viele Velos stehen deshalb im Treppenhaus, und das ist gefährlich, besonders bei einem Brand. Zweitens fahren immer mehr Bewohner mit dem Velo zur Arbeit, auch Kinder zur Schule. Ich weiss, was einige jetzt denken: Das kostet Geld, und der Hof wird kleiner. Ich habe mich informiert. Ein einfacher Veloständer kostet etwa dreitausend Franken, also pro Wohnung weniger als zweihundert Franken. Und er braucht nur die Ecke beim Eingang, wo jetzt niemand ist. Deshalb bitte ich Sie: Stimmen Sie dem Vorschlag zu.",
+   "words": 102,
+   "stimulusToAdd": "An der Hausversammlung wird darüber entschieden, ob im Hof ein überdachter Veloständer gebaut wird. Vertreten Sie Ihre Position: Nennen Sie sie gleich am Anfang, begründen Sie sie mit mindestens zwei Argumenten, nehmen Sie einen Einwand vorweg und kommen Sie zu einem Schluss."
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Am Schalter: nach der Anmeldefrist fragen",
+   "modelAnswer": "Guten Tag. Ich bin letzte Woche in Ihre Gemeinde gezogen, an den Birkenweg 3, und möchte mich anmelden. Bis wann muss ich das machen? Vierzehn Tage, sagen Sie? Gut, dann bin ich noch rechtzeitig. Welche Unterlagen brauchen Sie von mir? Ich habe den Pass, die Aufenthaltsbewilligung und den Mietvertrag dabei. Entschuldigung, was meinen Sie mit Abmeldebestätigung? Ah, das Papier von meiner alten Gemeinde. Das habe ich leider nicht dabei. Kann ich es per E-Mail nachschicken?",
+   "words": 75
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Über einen Umzug erzählen",
+   "modelAnswer": "Letztes Jahr bin ich mit meiner Familie von Biel nach Solothurn umgezogen, weil ich dort eine neue Stelle bekommen habe. Wir mussten viel organisieren: einen Lieferwagen mieten, Kisten packen, die Kinder in der neuen Schule anmelden und uns bei der Gemeinde ab- und anmelden. Einfach war das Packen, weil Freunde geholfen haben. Schwierig war die Wohnungsabgabe. Der Verwalter hat jedes kleine Loch in der Wand gesehen. Beim nächsten Mal würde ich vorher eine Reinigungsfirma nehmen, mit Abnahmegarantie. Das kostet zwar etwas, aber man hat viel weniger Stress.",
+   "words": 87
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Im Elternrat einen Vorschlag machen",
+   "modelAnswer": "Ich möchte einen Vorschlag machen. Im Moment finden die Elterngespräche nur zwischen 14 und 17 Uhr statt. Viele Eltern arbeiten aber zu dieser Zeit, so wie ich. Wir müssen dann freinehmen oder wir kommen gar nicht. Ich schlage deshalb vor, dass jede Lehrperson an einem Abend pro Quartal auch Gespräche bis 19 Uhr anbietet. Ich weiss, dass das für die Lehrpersonen zusätzliche Arbeit ist. Man könnte dafür einen Nachmittag freigeben, damit es nicht mehr Stunden werden. Ein anderer Einwand ist vielleicht, dass das Schulhaus am Abend geschlossen ist. Aber für den Elternabend ist es ja auch offen. Ich glaube, mit Abendterminen würden viel mehr Eltern kommen, und das hilft am Ende den Kindern.",
+   "words": 113
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Sagen, welche Unterlagen Sie dabei haben",
+   "modelAnswer": "Ich habe meinen Pass dabei und meine Aufenthaltsbewilligung B. Hier ist auch der Mietvertrag für die neue Wohnung, und das Formular habe ich schon zu Hause ausgefüllt. Ein Passfoto habe ich auch mitgebracht. Fehlt noch etwas? Wenn ja, kann ich es morgen bringen. Brauchen Sie auch die Bestätigung von der Krankenkasse?",
+   "words": 51
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Vermitteln: Streit um die Waschküche",
+   "modelAnswer": "Darf ich kurz zusammenfassen, wie ich euch beide verstanden habe? Frau Keller, Sie halten sich immer an den Waschplan und möchten, dass das auch die anderen tun. Das verstehe ich. Frau Ramos, Sie finden den Plan unfair, weil Sie nur am Dienstagvormittag waschen dürfen und dann arbeiten. Auch das ist nachvollziehbar. Ihr wollt also beide eigentlich dasselbe: eine Regel, die für alle funktioniert. Wie wäre es, wenn wir den Plan neu machen und jede Partei einmal einen Abend- oder Samstagtermin bekommt, abwechselnd? Und wer seinen Termin nicht braucht, schreibt das auf eine Liste, damit andere ihn nutzen können. Wäre das für Sie beide in Ordnung? Dann können wir den Vorschlag an der nächsten Hausversammlung vorstellen.",
+   "words": 115
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Über die Nebenkostenabrechnung nachfragen",
+   "modelAnswer": "Guten Tag, hier ist Marko Ilić, Talstrasse 9, Wohnung 6. Ich habe die Nebenkostenabrechnung für das letzte Jahr bekommen. Ich soll 480 Franken nachzahlen. Letztes Jahr waren es nur 90 Franken, deshalb bin ich etwas überrascht. Können Sie mir bitte erklären, wofür die Kosten sind? Ich sehe einen grossen Posten für Heizöl. Ist der Preis gestiegen? Ich möchte gerne die Belege einsehen. Kann ich in Ihr Büro kommen, oder können Sie mir Kopien schicken? Vielen Dank.",
+   "words": 76
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Einen Nachbarn um einen Gefallen bitten",
+   "modelAnswer": "Hallo Herr Graf, darf ich Sie um einen Gefallen bitten? Wir fahren vom 5. bis 19. Juli in die Ferien. Könnten Sie in dieser Zeit unsere Pflanzen giessen und den Briefkasten leeren? Die Pflanzen auf dem Balkon brauchen jeden zweiten Tag Wasser, die in der Wohnung nur einmal pro Woche. Die Giesskanne steht in der Küche. Die Post können Sie einfach auf den Tisch legen. Den Schlüssel bringe ich Ihnen am Freitag vorbei. Und wenn Sie einmal weg sind, mache ich das gerne für Sie.",
+   "words": 85
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Einen Fehler in einem Brief des Amtes klären",
+   "modelAnswer": "Guten Tag, mein Name ist Rosa Díaz, geboren am 12. April 1985. Ich habe von Ihnen einen Brief zur Steuerrechnung bekommen, vom 3. Oktober. Darin steht, dass ich 2'400 Franken bezahlen muss. Ich glaube, da ist ein Fehler passiert. Im Brief steht ein Einkommen von 84'000 Franken. Mein Lohnausweis zeigt aber 48'000 Franken. Ich habe den Lohnausweis hier. Vielleicht wurden die Zahlen vertauscht. Wie wird der Fehler korrigiert? Soll ich Ihnen eine Kopie des Lohnausweises schicken? Und muss ich die Rechnung jetzt trotzdem bezahlen, oder warte ich auf eine neue?",
+   "words": 90
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Nach den Öffnungszeiten fragen",
+   "modelAnswer": "Grüezi, mein Name ist Ahmed Nasser. Ich möchte am Schalter eine Wohnsitzbestätigung holen. Wann ist der Schalter offen? Am Montag bis Freitag von acht bis zwölf Uhr, gut. Und am Nachmittag? Ah, nur am Donnerstag bis sechs Uhr. Muss ich einen Termin abmachen, oder kann ich einfach kommen? Gut, danke vielmals. Auf Wiederhören!",
+   "words": 53
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Vermitteln: Streit um den Veloraum",
+   "modelAnswer": "Ich möchte zuerst beide Seiten zusammenfassen. Herr Brunner, Sie sagen, die Familie Costa stellt fünf Velos in den Raum, und deshalb finden Sie keinen Platz. Familie Costa, Sie sagen, Herr Brunner hat zwei alte Velos dort, die er nie benutzt. Ich höre, dass Sie beide das gleiche Problem haben: zu wenig Platz. Niemand ist hier der Schuldige. Mein Vorschlag: Wir machen eine Aktion. Jede Partei markiert ihre Velos mit einem Zettel. Velos ohne Zettel kommen nach einem Monat weg. Familie Costa, könnten die Kindervelos im Winter vielleicht in den Keller? Und Herr Brunner, brauchen Sie wirklich beide Velos? So hätten wir sicher genug Platz. Können Sie beide mit diesem Vorschlag leben?",
+   "words": 111
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Telefonisch einen Arzttermin vereinbaren",
+   "modelAnswer": "Guten Tag, hier ist Selin Yılmaz. Ich bin Patientin bei Doktor Huber. Ich fühle mich seit vier Tagen nicht gut. Ich habe Husten, vor allem in der Nacht, und leichtes Fieber, etwa 38 Grad. Ich bin auch sehr müde. Ich möchte gerne einen Termin, möglichst bald. Ich arbeite am Vormittag, aber am Nachmittag habe ich Zeit, ab 14 Uhr. Morgen um 15 Uhr? Ja, das passt mir gut. Soll ich vorher etwas beachten, zum Beispiel eine Maske tragen?",
+   "words": 78
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Ein defektes Gerät reklamieren",
+   "modelAnswer": "Guten Tag. Ich habe vor einer Woche hier diesen Wasserkocher gekauft. Seit gestern funktioniert er nicht mehr. Wenn ich ihn einschalte, leuchtet das Licht, aber das Wasser wird nicht warm. Ich habe ihn ganz normal benutzt und nie fallen lassen. Hier ist der Kassenbeleg. Ich möchte den Wasserkocher gerne umtauschen, gegen einen neuen, gleichen. Wenn Sie keinen mehr haben, möchte ich lieber das Geld zurück. Eine Reparatur möchte ich nicht, weil er ja ganz neu ist.",
+   "words": 76
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Eine Nachbarin um Rücksicht bitten",
+   "modelAnswer": "Hallo Frau Okafor, haben Sie einen Moment? Ich möchte etwas mit Ihnen besprechen, und ich hoffe, Sie verstehen mich nicht falsch. Ihre Kinder spielen am Abend oft im Treppenhaus, und es ist dann ziemlich laut. Mein Sohn ist erst zwei und geht um sieben Uhr ins Bett. Er wacht dann oft wieder auf und kann nicht mehr einschlafen. Ich weiss, dass Kinder spielen müssen, und Ihre Kinder sind sehr nett. Vielleicht könnten sie nach sieben Uhr in der Wohnung oder im Hof spielen? Oder haben Sie eine andere Idee? Ich bin offen für eine Lösung, die für uns beide gut ist.",
+   "words": 101
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Im Café etwas bestellen und bezahlen",
+   "modelAnswer": "Grüezi. Ich hätte gern einen Cappuccino und ein Stück Apfelkuchen, bitte. Haben Sie auch Hafermilch? Gut, dann mit Hafermilch. Kann man hier mit Karte bezahlen? Super, danke. ... Entschuldigung, darf ich bitte die Rechnung haben? Danke, das war sehr fein. Und stimmt so, behalten Sie den Rest.",
+   "words": 47
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Vermitteln: Streit um die Besucherparkplätze",
+   "modelAnswer": "Darf ich zusammenfassen? Herr Meier, Sie stellen Ihr Zweitauto auf den Besucherparkplatz, weil Sie nur einen Garagenplatz haben und die Plätze oft leer sind. Familie Popović, Sie sagen, die Plätze sind für Gäste, und letzte Woche mussten Ihre Eltern weit weg parken. Beide Punkte verstehe ich. Die Plätze sind tatsächlich oft leer, aber wenn Gäste kommen, fehlen sie. Wie wäre es mit dieser Regel: Am Wochenende und am Abend bleiben die Plätze immer frei für Besucher. Unter der Woche tagsüber darf man sie kurz nutzen, aber nur mit einem Zettel mit Telefonnummer im Auto, damit man das Auto wegstellen kann. Wir könnten die Regel auch der Verwaltung vorschlagen. Ist das für beide Seiten in Ordnung?",
+   "words": 115
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Telefonisch nach einer Wohnung fragen",
+   "modelAnswer": "Guten Tag, mein Name ist Hamid Rahimi. Ich habe Ihr Inserat für die 3-Zimmer-Wohnung an der Gartenstrasse gesehen. Ist die Wohnung noch frei? Wie hoch ist die Miete, und was kosten die Nebenkosten? Kurz zu mir: Ich arbeite als Koch in einem Hotel, mit einer festen Stelle. Wir sind drei Personen, meine Frau, unsere Tochter und ich. Wir rauchen nicht und haben keine Haustiere. Wäre eine Besichtigung möglich? Ich habe am Montag und Dienstag frei.",
+   "words": 75
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Einen kleinen Unfall bei der Arbeit melden",
+   "modelAnswer": "Frau Steiner, ich muss Ihnen etwas melden. Vor etwa zehn Minuten ist mir in der Küche ein Glas heruntergefallen und zerbrochen. Meine Kollegin Ana wollte mir helfen, die Scherben aufzuheben, und hat sich dabei leicht an der Hand geschnitten. Wir haben die Wunde gleich gereinigt und ein Pflaster gemacht. Es geht ihr gut, und sie arbeitet weiter. Die Scherben sind weggeräumt. Muss ich ein Formular ausfüllen, für die Unfallversicherung oder so? Es tut mir leid, ich passe in Zukunft besser auf.",
+   "words": 81
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Sich bei der Kita nach einem Platz erkundigen",
+   "modelAnswer": "Guten Tag, mein Name ist Elena Popescu. Ich suche einen Betreuungsplatz für meinen Sohn Luca. Er ist jetzt anderthalb Jahre alt. Ich beginne im März wieder zu arbeiten, sechzig Prozent. Deshalb bräuchte ich einen Platz für drei Tage pro Woche, am liebsten Montag, Dienstag und Donnerstag. Haben Sie ab März freie Plätze? Und was kostet ein Tag? Gibt es einen Tarif nach Einkommen? Ich würde gerne die Kita einmal ansehen und mit Ihnen sprechen. Wäre nächste Woche ein Termin möglich? Am besten am Nachmittag, dann kann ich Luca mitbringen.",
+   "words": 89
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Nach dem Weg zum Gemeindehaus fragen",
+   "modelAnswer": "Entschuldigung, grüezi. Können Sie mir bitte helfen? Ich suche das Gemeindehaus. Ah, ich gehe hier geradeaus bis zur Kirche, dann links, und das Gemeindehaus ist das grosse Gebäude neben der Post. Habe ich das richtig verstanden? Und wie lange geht man zu Fuss? Fünf Minuten, super. Vielen Dank!",
+   "words": 48
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Vermitteln: Streit über Ruhezeiten am Wochenende",
+   "modelAnswer": "Lassen Sie mich die beiden Sichten kurz zusammenfassen. Herr Kaya, Sie renovieren Ihre Wohnung und können nur am Samstag arbeiten, weil Sie unter der Woche einen Job haben. Herr Schmid, Sie arbeiten die ganze Woche und möchten sich am Wochenende erholen. Beide Wünsche sind verständlich. In der Hausordnung steht übrigens, dass am Samstag ab 17 Uhr und am Sonntag den ganzen Tag Ruhe gilt. Mein Vorschlag: Herr Kaya bohrt am Samstag nur von 9 bis 12 Uhr und von 14 bis 17 Uhr. Er informiert vorher mit einem Zettel, wann die lauten Arbeiten sind. Und am Sonntag macht er keine lauten Arbeiten. Herr Schmid, wäre das für Sie tragbar, wenn Sie wissen, dass es in ein paar Wochen fertig ist?",
+   "words": 120
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Am Schalter eine Bescheinigung verlangen",
+   "modelAnswer": "Guten Tag. Ich brauche eine Wohnsitzbescheinigung. Meine neue Arbeitgeberin verlangt sie für meine Personalakte. Ich heisse Kwame Asante und wohne seit zwei Jahren an der Bahnhofstrasse 15. Was kostet die Bescheinigung? Und wie lange dauert es? Kann ich sie gleich mitnehmen, oder schicken Sie sie mir? Muss ich etwas mitbringen, zum Beispiel meinen Ausweis? Ich habe den Ausweis dabei, hier bitte. Und kann ich mit Karte bezahlen? Gut. Falls ich später noch eine zweite Bescheinigung brauche, kann ich die auch online bestellen?",
+   "words": 82
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Eine doppelte Abbuchung klären",
+   "modelAnswer": "Guten Tag, hier ist Ines Duarte, Kundennummer 66102. Ich rufe an, weil auf meinem Kontoauszug zwei gleiche Abbuchungen von Ihnen stehen. Beide Male sind es 79 Franken 90, einmal am 1. Oktober und noch einmal am 3. Oktober. Ich habe aber nur ein Abo bei Ihnen. Ich denke, es ist ein technischer Fehler. Können Sie das bitte prüfen? Wie bekomme ich das Geld zurück? Wird es auf mein Konto überwiesen oder mit der nächsten Rechnung verrechnet? Und können Sie mir das bitte schriftlich bestätigen?",
+   "words": 84
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Einen Vorschlag im Team machen und begründen",
+   "modelAnswer": "Ich möchte einen kleinen Vorschlag machen. In letzter Zeit gab es bei uns mehrere Missverständnisse. Letzte Woche zum Beispiel wusste die Spätschicht nicht, dass eine Lieferung verschoben wurde. Das liegt daran, dass wir Informationen meistens nur mündlich weitergeben. Ich schlage vor, dass wir im Pausenraum eine Tafel aufhängen. Dort schreibt jede Schicht kurz die wichtigsten Infos auf. Das dauert nur zwei Minuten. Ich weiss, einige denken vielleicht: Noch mehr Arbeit, und niemand liest das. Darum schlage ich vor, es einen Monat zu testen. Danach schauen wir zusammen, ob es weniger Fehler gibt. Ich kümmere mich gerne um die Tafel.",
+   "words": 99
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Einen Tisch im Restaurant reservieren",
+   "modelAnswer": "Guten Tag, mein Name ist Nowak. Ich möchte gerne einen Tisch reservieren, für diesen Samstagabend um halb acht. Wir sind vier Personen. Haben Sie noch einen Tisch frei? Super. Wenn möglich am Fenster. Bis wann müssen wir spätestens kommen? Gut, um Viertel vor acht. Vielen Dank, bis Samstag!",
+   "words": 48
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Vermitteln: Streit über den gemeinsamen Garten",
+   "modelAnswer": "Ich versuche, beide Sichten fair zusammenzufassen. Frau Lehmann, Sie möchten im Garten Gemüse anpflanzen. Sie haben keinen Balkon, und Gärtnern ist Ihnen sehr wichtig. Familie Haddad, Sie möchten eine Rasenfläche, damit die Kinder draussen spielen können, ohne auf die Strasse zu gehen. Beide Wünsche sind gut für das Haus. Der Garten ist ziemlich gross. Wie wäre es, wenn wir ihn teilen? Hinten, wo viel Sonne ist, gibt es zwei oder drei Gemüsebeete, mit einem kleinen Zaun. Vorne bleibt der Rasen für die Kinder. Und vielleicht helfen die Kinder sogar einmal beim Ernten. Was meinen Sie beide? Wenn Sie einverstanden sind, fragen wir die Verwaltung um Erlaubnis.",
+   "words": 106
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Sich telefonisch nach einer Stelle erkundigen",
+   "modelAnswer": "Guten Tag, mein Name ist Bekim Krasniqi. Ich rufe an wegen Ihres Inserats auf jobs.ch. Sie suchen eine Aushilfe im Verkauf, in Ihrer Filiale am Bahnhof. Ich habe zwei Jahre in einem Supermarkt gearbeitet, an der Kasse und im Lager. Darf ich fragen, wie die Arbeitszeiten sind? Ist es eher am Morgen oder am Abend, und auch am Samstag? Und wie kann ich mich bewerben? Soll ich die Unterlagen per E-Mail schicken oder persönlich vorbeibringen?",
+   "words": 75
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Einen Termin absagen und neu vereinbaren",
+   "modelAnswer": "Guten Tag, hier ist Mira Petrović. Ich habe morgen um 10 Uhr einen Termin bei Frau Rossi zum Haareschneiden. Leider muss ich den Termin absagen. Mein Sohn ist krank, und ich muss mit ihm zu Hause bleiben. Es tut mir leid, dass ich so kurzfristig anrufe. Hätten Sie nächste Woche einen neuen Termin für mich? Am liebsten am Dienstag oder Mittwoch am Vormittag. Mittwoch um 9 Uhr? Ja, das passt perfekt. Vielen Dank!",
+   "words": 73
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Der Lehrperson die Situation des Kindes erklären",
+   "modelAnswer": "Danke für das Gespräch. Meine Tochter Amina ist seit drei Wochen in Ihrer Klasse. Wir sind erst im Sommer aus Somalia in die Schweiz gekommen. Sie versteht schon ziemlich viel Deutsch, aber sie traut sich noch nicht zu sprechen. Zu Hause erzählt sie, dass sie in der Pause oft allein ist. Was ihr hilft: Sie braucht etwas Zeit und eine Person, die sie gut kennt. Wenn sie eine Freundin hat, wird sie offener. Vielleicht könnte ein Kind aus der Klasse eine Art Gotte für sie sein? Wie kann ich mit Ihnen zusammenarbeiten? Soll ich zu Hause bestimmte Dinge üben? Ich möchte gern, dass wir in Kontakt bleiben.",
+   "words": 107
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Im Laden nach einer anderen Grösse fragen",
+   "modelAnswer": "Entschuldigung, können Sie mir helfen? Ich möchte diese Jacke hier kaufen, die blaue. Im Regal gibt es aber nur Grösse S und XL. Ich brauche Grösse M. Haben Sie die Jacke noch im Lager? Nein? Wann kommt sie wieder? Nächste Woche, gut. Können Sie mir eine reservieren?",
+   "words": 47
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Vermitteln: Streit über die Lautstärke im Treppenhaus",
+   "modelAnswer": "Ich fasse zuerst kurz zusammen. Herr Frei, Sie arbeiten nachts und schlafen am Nachmittag. Wenn die Kinder im Treppenhaus rennen, wachen Sie auf. Familie Santos, Sie sagen, Ihre Kinder brauchen Bewegung, und die Wohnung ist klein. Beide Seiten haben recht. Das Treppenhaus ist aber für alle ein Durchgang und kein Spielplatz, auch aus Sicherheitsgründen. Wie wäre es so: Die Kinder spielen am Nachmittag im Hof oder auf dem Spielplatz gegenüber und nicht im Treppenhaus. Herr Frei, Sie könnten der Familie sagen, an welchen Tagen Sie schlafen müssen. Und vielleicht gibt es im Keller einen Raum, den die Kinder bei Regen benutzen dürfen. Wäre das ein Weg für beide?",
+   "words": 108
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Eine Rechnung reklamieren, die man schon bezahlt hat",
+   "modelAnswer": "Guten Tag, hier ist Omar Farouk, Kundennummer 52019. Ich habe heute eine Mahnung bekommen, für die Rechnung vom 1. Mai über 89 Franken. Diese Rechnung habe ich aber schon bezahlt, am 18. Mai per E-Banking. Ich habe den Beleg mit der Referenznummer. Vielleicht wurde die Zahlung nicht richtig zugeordnet. Wie können wir das klären? Soll ich Ihnen den Beleg per E-Mail schicken? Und bitte streichen Sie die Mahngebühr, weil ich ja pünktlich bezahlt habe.",
+   "words": 74
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Sich beim Nachbarn für den Lärm entschuldigen",
+   "modelAnswer": "Guten Morgen, Herr Weber. Ich möchte mich bei Ihnen entschuldigen. Gestern Abend war es bei uns sehr laut und spät, bis nach Mitternacht. Das tut mir wirklich leid. Mein Mann hatte seinen 40. Geburtstag, und wir haben mit Freunden gefeiert. Wir haben die Zeit vergessen. Ich verstehe, wenn Sie schlecht geschlafen haben. Das nächste Mal informiere ich Sie vorher und wir hören um zehn Uhr mit der lauten Musik auf. Darf ich Ihnen als Entschuldigung ein Stück Kuchen bringen? Es ist noch viel übrig.",
+   "words": 84
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Eine zusätzliche Aufgabe höflich ablehnen",
+   "modelAnswer": "Danke, dass Sie an mich denken, Frau Graf. Leider schaffe ich das diese Woche nicht. Ich bin schon mit der Inventur beschäftigt, und am Donnerstag kommt die grosse Lieferung, die ich kontrollieren muss. Wenn ich jetzt noch eine Aufgabe übernehme, kann ich keine davon gut machen. Ich möchte aber helfen. Ich könnte die Aufgabe nächste Woche übernehmen, ab Montag. Oder ich zeige jemandem aus dem Team, wie es geht, und unterstütze ihn. Was ist Ihnen lieber? Ich möchte nur nicht, dass die Qualität leidet und am Ende Fehler passieren. Ich hoffe, Sie verstehen das.",
+   "words": 94
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Beim Amt telefonisch einen Termin abmachen",
+   "modelAnswer": "Guten Tag, mein Name ist Ana Ribeiro. Ich möchte meinen Hund anmelden und brauche dafür einen Termin. Wann hätten Sie Zeit? Am Donnerstag um 10 Uhr, das passt mir gut. Was muss ich mitbringen? Den Impfausweis und die Chipnummer, gut. Muss ich auch etwas bezahlen? Gut, vielen Dank, auf Wiederhören.",
+   "words": 50
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Vermitteln: Streit über die Nutzung des Trockenraums",
+   "modelAnswer": "Ich versuche, beide Seiten fair darzustellen. Frau Berisha, Sie lassen die Wäsche manchmal zwei oder drei Tage hängen. Sie sagen, im Winter trocknet sie nicht schneller, und Sie haben fünf Personen in der Familie. Die anderen Parteien sagen, sie finden nie einen freien Platz. Beide Probleme sind echt. Mein Vorschlag: Jede Wohnung bekommt im Trockenraum bestimmte Tage, passend zum Waschplan. Nach spätestens zwei Tagen muss die Wäsche weg. Wenn sie noch nass ist, darf man sie in einen Korb legen. Und wir fragen die Verwaltung, ob man einen Luftentfeuchter installieren kann, damit die Wäsche schneller trocknet. Können Sie beide damit leben?",
+   "words": 101
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Beim Amt nach dem Einbürgerungsverfahren fragen",
+   "modelAnswer": "Guten Tag. Ich interessiere mich für die Einbürgerung und weiss nicht, wie ich anfangen soll. Ich lebe seit elf Jahren in der Schweiz, davon sechs in dieser Gemeinde, und habe die Niederlassungsbewilligung C. Wie läuft das Verfahren ab? Wo beginne ich, bei Ihnen oder beim Kanton? Welche Unterlagen brauche ich? Sie sagen, ich brauche einen Sprachnachweis. Entschuldigung, welches Niveau genau? B1 mündlich und A2 schriftlich, verstehe ich das richtig? Und gibt es auch einen Test über die Schweiz? Haben Sie vielleicht ein Merkblatt für mich?",
+   "words": 85
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Ein wiederkehrendes Problem mit dem Nachbarn ansprechen",
+   "modelAnswer": "Hallo Herr Müller, darf ich kurz etwas ansprechen? Es geht um Ihr Velo. Es steht oft direkt vor der Haustür, und mit dem Kinderwagen komme ich kaum vorbei. Gestern musste ich das Baby herausnehmen, damit ich durchkomme. Ich weiss, Sie stellen es dort hin, weil Sie schnell weg müssen. Das verstehe ich. Könnten Sie das Velo vielleicht ein paar Meter weiter an die Wand stellen, neben dem Briefkasten? Dort hat es genug Platz, und es stört niemanden. Das wäre für mich eine grosse Hilfe.",
+   "words": 84
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Die eigene Meinung zu einem Quartierthema begründen",
+   "modelAnswer": "Ich bin dafür, dass die Schulstrasse eine Spielstrasse wird. Erstens wohnen an dieser Strasse sehr viele Familien, und die Kinder haben kaum Platz zum Spielen. Der nächste Spielplatz ist weit weg. Zweitens ist die Strasse der Schulweg für viele Kinder. Im Moment fahren dort Autos oft zu schnell, und das ist gefährlich. Ein möglicher Einwand ist, dass die Anwohner dann nicht mehr mit dem Auto zu ihrem Haus fahren können. Aber bei einer Spielstrasse dürfen Anwohner meistens langsam zufahren. Und es gibt ja die Parallelstrasse für den Durchgangsverkehr. Deshalb finde ich: Die Vorteile für die Kinder sind grösser.",
+   "words": 98
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Etwas in der Bäckerei kaufen",
+   "modelAnswer": "Grüezi. Ich hätte gern ein Ruchbrot und zwei Gipfeli, bitte. Ein halbes Brot genügt. Ist das Brot von heute? Und haben Sie die Gipfeli auch mit Schokolade? Nein, dann nehme ich die normalen. Was kostet das zusammen? Gut. Kann ich mit Karte bezahlen? Super, danke. Einen schönen Tag noch!",
+   "words": 49
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Vermitteln: Streit über den Lärm auf dem Spielplatz",
+   "modelAnswer": "Ich fasse beide Sichten zusammen. Die Anwohner sagen: Am Abend treffen sich Jugendliche auf dem Spielplatz, hören laute Musik und lassen Abfall liegen. Sie können dann nicht schlafen. Die Jugendlichen sagen: Wir haben sonst keinen Ort, wo wir uns treffen dürfen. Tagsüber sind die kleinen Kinder da, am Abend ist der Platz leer. Beide Seiten haben ein berechtigtes Anliegen. Mein Vorschlag: Die Jugendlichen dürfen sich am Abend auf dem Platz treffen, aber ab 22 Uhr ist Ruhe, und sie nehmen den Abfall mit. Gleichzeitig fragen wir die Gemeinde, ob es einen Jugendtreff gibt oder einen anderen Platz. Und vielleicht kann man einmal zusammen ein Fest machen, damit man sich besser kennt. Wäre das ein Anfang?",
+   "words": 115
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Beim Arzt anhaltende Beschwerden schildern",
+   "modelAnswer": "Ich habe seit etwa zwei Wochen Kopfschmerzen, und sie gehen nicht weg. Sie kommen fast jeden Tag, meistens am Nachmittag. Der Schmerz ist vorne an der Stirn und hinter den Augen. Auf einer Skala von eins bis zehn ist er etwa bei sechs. Ich arbeite viel am Computer, vielleicht hat es damit zu tun. Ich habe schon mehr Wasser getrunken und Paracetamol genommen. Das hilft ein paar Stunden, aber dann kommen die Schmerzen wieder. Was kann ich tun? Muss ich vielleicht zum Augenarzt?",
+   "words": 83
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Eine Wohnungsbesichtigung vereinbaren",
+   "modelAnswer": "Guten Tag, mein Name ist Tarek Haddad. Ich interessiere mich für die 4-Zimmer-Wohnung an der Weiherstrasse, die ich auf Homegate gesehen habe. Ist die Wohnung noch frei? Und wie viel kostet sie mit Nebenkosten? Ich würde sie sehr gerne besichtigen. Ich habe am Montag und Mittwoch nach 17 Uhr Zeit, oder am Samstag den ganzen Tag. Gut, dann komme ich am Samstag um 11 Uhr. Muss ich etwas mitbringen, zum Beispiel einen Betreibungsauszug?",
+   "words": 73
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Im Elterngespräch eine Bitte äussern",
+   "modelAnswer": "Ich möchte Ihnen etwas erzählen, das mir Sorgen macht. Mein Sohn Jonas sagt in letzter Zeit oft, dass in der Pause niemand mit ihm spielt. Er steht dann allein am Rand. Am Morgen will er manchmal nicht in die Schule gehen. In der Klasse geht es ihm gut, und er lernt gern. Meine Bitte ist: Könnten Sie in der Pause ein bisschen darauf achten? Vielleicht gibt es ein Spiel, bei dem er mitmachen kann, oder ein anderes Kind, das gut zu ihm passt. Mir ist das wichtig, weil ich möchte, dass er gern in die Schule kommt und Freunde findet. Was denken Sie?",
+   "words": 103
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Am Kiosk etwas kaufen und nach dem Weg fragen",
+   "modelAnswer": "Grüezi. Ich hätte gern diese Zeitung und eine Flasche Wasser, bitte. Was macht das? Sechs Franken zwanzig, hier bitte. Und noch eine Frage: Wie komme ich zur nächsten Bushaltestelle? Ah, hier links und dann geradeaus bis zur Ampel. Und welcher Bus fährt zum Bahnhof? Die Nummer zwei, super. Danke vielmals!",
+   "words": 50
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Vermitteln: Streit über die Grillnutzung im Hof",
+   "modelAnswer": "Ich versuche, beide Seiten fair zusammenzufassen. Familie Ramos grillt gern und oft. Das gehört für sie zum Sommer, und der Grill ist ja für alle da. Die anderen Nachbarn stört der Rauch, weil er in die Wohnungen zieht, besonders wenn die Fenster offen sind. Beide Anliegen sind verständlich. Mein Vorschlag: Wir machen einen einfachen Grillplan. Jede Partei kann an zwei Abenden pro Woche grillen, nicht jeden Abend. Wer grillt, informiert kurz im Hausgang. Ausserdem könnte man den Grill an die Ecke beim Velounterstand stellen, weiter weg von den Fenstern. Und einmal im Monat machen wir einen gemeinsamen Grillabend für alle. Was halten Sie davon?",
+   "words": 104
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Ein Foto beschreiben: ein Familienfest",
+   "modelAnswer": "Auf diesem Foto sieht man den 70. Geburtstag meiner Mutter. Das war letzten Sommer im Garten meines Bruders in Aarau. In der Mitte sitzt meine Mutter an einem langen Tisch, sie trägt ein blaues Kleid und lacht. Neben ihr sitzen meine Tante und mein Vater. Hinten links stehen meine Brüder mit ihren Frauen. Die Kinder spielen vorne im Gras mit einem Ball. Auf dem Tisch gibt es viel Essen: Salate, Reis und eine grosse Torte. Die Stimmung war wunderbar, alle waren fröhlich, und am Abend haben wir noch getanzt.",
+   "words": 89
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Von einem schönen Tag erzählen",
+   "modelAnswer": "Ein schöner Tag war für mich der letzte Sonntag. Am Morgen haben wir lange gefrühstückt, mit frischem Zopf. Danach sind wir mit dem Zug an den Thunersee gefahren, meine Frau, unsere zwei Kinder und ich. Wir sind am See entlang spaziert, und die Kinder haben Steine ins Wasser geworfen. Am Mittag haben wir am Ufer ein Picknick gemacht. Es war sonnig, aber nicht zu heiss. Warum war der Tag schön? Weil wir einmal Zeit für uns hatten. Unter der Woche arbeiten wir beide viel, und da bleibt wenig Zeit für die Familie.",
+   "words": 92
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Erklären, wie man ein einfaches Gericht kocht",
+   "modelAnswer": "Ich erkläre dir, wie man Menemen kocht. Das ist ein türkisches Frühstück mit Eiern und Gemüse. Du brauchst zwei Peperoni, drei Tomaten, eine Zwiebel, vier Eier, Olivenöl, Salz und ein bisschen Paprikapulver. Zuerst schneidest du die Zwiebel und die Peperoni in kleine Stücke. Dann machst du Öl in eine Pfanne und brätst das Gemüse etwa fünf Minuten. Danach kommen die Tomaten dazu, auch klein geschnitten. Alles kocht noch einmal fünf Minuten, bis es eine Sauce gibt. Jetzt schlägst du die Eier in die Pfanne und rührst vorsichtig. Wenn die Eier fest sind, ist es fertig. Am Schluss Salz und Paprika darauf. Man isst es mit frischem Brot. Es geht schnell und schmeckt super!",
+   "words": 113
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Auf dem Markt Gemüse kaufen",
+   "modelAnswer": "Grüezi. Ich hätte gern ein Kilo Tomaten, bitte. Und zwei Rüebli. Haben Sie auch Salat? Dann noch einen Kopfsalat, bitte. Was kostet das zusammen? Neun Franken fünfzig, hier bitte. Kann ich auch mit TWINT zahlen? Ah, nur bar, kein Problem. Danke und einen schönen Tag!",
+   "words": 45
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Vermitteln: Streit über die Haustierhaltung im Haus",
+   "modelAnswer": "Ich fasse kurz zusammen, was ich gehört habe. Familie Rossi, für Sie gehört Ihr Hund Bello zur Familie, und er bellt nur, wenn er allein ist. Herr und Frau Baumann, Sie arbeiten von zu Hause und werden durch das Bellen gestört, manchmal eine Stunde lang. Beide Seiten haben recht: Der Hund darf hier wohnen, und die Nachbarn haben ein Recht auf Ruhe. Was wäre, wenn Familie Rossi den Hund nicht mehr so lange allein lässt? Vielleicht kann jemand am Mittag mit ihm spazieren gehen. Es gibt auch Hundetrainer, die helfen, wenn ein Hund nicht allein bleiben kann. Und Herr Baumann, Sie könnten der Familie direkt eine Nachricht schicken, wenn es wieder lange bellt, statt sich gleich bei der Verwaltung zu beschweren. Können wir das ein paar Wochen so versuchen?",
+   "words": 129
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Zwei Wohnungen vergleichen",
+   "modelAnswer": "Ich habe zwei Wohnungen angeschaut. Die erste hat vier Zimmer und einen grossen Balkon, aber sie liegt am Stadtrand. Zur Arbeit bräuchte ich fast eine Stunde mit dem Bus. Die zweite hat nur drei Zimmer und keinen Balkon, aber sie ist mitten in der Stadt und kostet zweihundert Franken weniger. Der Vorteil der ersten Wohnung ist der Platz, die Kinder hätten jeder ein eigenes Zimmer. Der Nachteil ist der lange Weg. Ich würde trotzdem die zentrale Wohnung nehmen. Ich spare Zeit und Geld, und die Schule ist zu Fuss erreichbar. Die Kinder können ein Zimmer teilen, sie sind noch klein.",
+   "words": 100
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Ihre Meinung zum Recycling im Quartier",
+   "modelAnswer": "Ich finde auch, dass es in unserem Quartier zu wenige Sammelstellen gibt. Die nächste Sammelstelle für Glas und Alu ist zwanzig Minuten zu Fuss entfernt. Viele Leute haben kein Auto und tragen das Glas nicht so weit. Dann landet es leider im normalen Abfall. Das ist schade für die Umwelt und kostet die Gemeinde mehr. Mein Vorschlag wäre, auf dem Platz bei der Schule eine kleine Sammelstelle für Glas, Alu und PET aufzustellen. Dort kommen sowieso viele Leute vorbei. Man könnte auch einmal im Monat eine Sammlung direkt vor den Häusern machen, wie beim Karton.",
+   "words": 95
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Ein Kleidungsstück umtauschen und begründen",
+   "modelAnswer": "Guten Tag. Ich habe letzten Samstag diese Hose hier gekauft. Hier ist der Kassenbon. Im Laden habe ich sie nicht anprobiert, weil es sehr voll war und ich keine Zeit hatte. Zu Hause habe ich gemerkt, dass sie zu eng ist, vor allem am Bauch. Die Länge ist aber gut. Ich habe sie nur einmal kurz angezogen, die Etikette ist noch dran. Ich möchte sie gerne umtauschen. Haben Sie die gleiche Hose in Grösse 42? Wenn nicht, gibt es vielleicht ein ähnliches Modell? Sonst hätte ich gern einen Gutschein oder das Geld zurück.",
+   "words": 93
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Jemandem den Weg zur Post erklären",
+   "modelAnswer": "Ja, das ist nicht weit. Sie gehen hier geradeaus bis zur Ampel. Dort gehen Sie nach rechts in die Hauptstrasse. Dann gehen Sie etwa zweihundert Meter weiter. Die Post ist auf der linken Seite, neben der Apotheke. Sie brauchen etwa fünf Minuten zu Fuss. Sie sehen schon von Weitem das gelbe Schild.",
+   "words": 52
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Vermitteln: Streit über die Reinigung des Treppenhauses",
+   "modelAnswer": "Ich versuche, beide Sichten fair darzustellen. Frau Meier, Sie sagen, Sie putzen jede Woche gründlich, auch die Fenster, und die anderen nur oberflächlich. Darum haben Sie das Gefühl, Sie machen mehr. Herr Osman, Sie finden den Putzplan unfair, weil Sie im dritten Stock wohnen und trotzdem das ganze Treppenhaus putzen müssen, auch die Kellertreppe. Beide Punkte verstehe ich. Das Problem ist, dass nicht klar ist, was genau zum Putzen gehört. Mein Vorschlag: Wir schreiben eine kurze Liste, was jede Woche gemacht wird und was nur einmal im Monat, zum Beispiel die Fenster. Dann ist es für alle gleich. Und wir fragen die Verwaltung, was eine Reinigungsfirma kosten würde. Vielleicht ist das für alle die einfachste Lösung. Wären Sie beide einverstanden?",
+   "words": 120
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Ihren typischen Tag beschreiben",
+   "modelAnswer": "Mein typischer Tag beginnt früh. Ich stehe um halb sechs auf, trinke einen Kaffee und mache das Frühstück für die Kinder. Um halb sieben fahre ich mit dem Velo zur Arbeit. Ich arbeite in einer Bäckerei bis zwei Uhr nachmittags. Am Nachmittag hole ich meine Tochter von der Schule ab, und wir machen zusammen die Hausaufgaben. Danach gehe ich einkaufen und koche. Am Abend essen wir als Familie, und um neun Uhr bin ich meistens schon müde. Am Tag gefällt mir die Zeit mit meiner Tochter am Nachmittag. Anstrengend ist das frühe Aufstehen, besonders im Winter.",
+   "words": 96
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Wohnen: Haus oder Wohnung?",
+   "modelAnswer": "Ich wohne lieber in einer Wohnung. Erstens muss ich mich nicht um alles selbst kümmern. Wenn etwas kaputt ist, rufe ich den Hauswart oder die Verwaltung an. Bei einem Haus muss man alles selbst reparieren und bezahlen. Zweitens ist eine Wohnung meistens günstiger und liegt näher bei der Stadt, beim Bahnhof und bei den Geschäften. Ein Nachteil ist natürlich, dass man Nachbarn hat. Manchmal ist es laut, und man muss Regeln einhalten, zum Beispiel in der Waschküche. Für meine Familie ist eine Wohnung im Moment aber die beste Lösung.",
+   "words": 89
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Ein Fest gemeinsam planen",
+   "modelAnswer": "Ich finde die Idee mit dem Sommerfest super. Wann sollen wir es machen? Ich schlage einen Samstag Ende Juni vor, dann sind noch keine Schulferien und viele sind zu Hause. Du sagst, am Sonntag ist es ruhiger? Das stimmt, aber am Sonntag muss es früh fertig sein. Dann lieber Samstag ab 16 Uhr. Als Ort finde ich den Hof am besten. Wenn es regnet, können wir in den Gemeinschaftsraum. Für das Essen könnte jede Familie etwas mitbringen, ein Buffet mit Gerichten aus verschiedenen Ländern. Du möchtest lieber grillieren? Gute Idee, wir können beides machen: Grill und Buffet. Dann schreiben wir zusammen eine Einladung und hängen sie im Treppenhaus auf. Ich frage noch die Verwaltung, ob wir den Hof benutzen dürfen.",
+   "words": 120
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Am Schalter ein Zugbillett kaufen",
+   "modelAnswer": "Grüezi. Ich möchte nach Luzern fahren, heute Nachmittag. Ein Billett hin und zurück, zweite Klasse, bitte. Ich habe ein Halbtax. Was kostet das? Gut. Und von welchem Gleis fährt der nächste Zug? Gleis sieben, um 14 Uhr 05. Muss ich umsteigen? Nein, super. Vielen Dank!",
+   "words": 45
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Vermitteln: Streit über die Temperatur im Büro",
+   "modelAnswer": "Darf ich kurz zusammenfassen? Marco und Lea, euch ist es im Büro zu warm, vor allem am Nachmittag, und ihr könnt euch dann schlecht konzentrieren. Sie, Frau Nguyen, und Herr Bianchi frieren, weil Ihre Plätze direkt beim Fenster sind und es zieht. Eigentlich wollt ihr alle dasselbe: gut arbeiten können. Ich habe einen Vorschlag. Wir lüften dreimal am Tag zehn Minuten richtig, am Morgen, am Mittag und am Nachmittag, statt das Fenster lange offen zu lassen. In dieser Zeit können die, die frieren, eine Pause machen. Ausserdem könnten wir fragen, ob man die Plätze tauschen kann, sodass die Personen, die leicht frieren, weiter weg vom Fenster sitzen. Und die Heizung stellen wir eine Stufe tiefer. Können wir das zwei Wochen testen?",
+   "words": 121
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Am Schalter fragen, welcher Einbürgerungsweg gilt",
+   "modelAnswer": "Guten Tag. Ich habe eine Frage zur Einbürgerung. Ich bin seit vier Jahren mit einer Schweizerin verheiratet, und wir wohnen zusammen hier in der Gemeinde. Ich lebe seit sechs Jahren in der Schweiz. Ich habe gehört, dass es für Ehepartner von Schweizerinnen eine erleichterte Einbürgerung gibt. Gilt das für mich, oder muss ich den ordentlichen Weg machen? Was ist der Unterschied? Und wo stelle ich das Gesuch, bei Ihnen oder beim Bund? Entschuldigung, können Sie das noch einmal langsam sagen? Ich möchte sicher sein, dass ich alles richtig verstanden habe.",
+   "words": 90
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Einem Freund einen Rat geben",
+   "modelAnswer": "Das klingt wirklich anstrengend. Wenn man jede Nacht schlecht schläft, ist man am Tag total kaputt. Ich verstehe, dass du wütend bist. Mein erster Tipp: Sprich zuerst ruhig mit den Nachbarn, vielleicht wissen sie gar nicht, dass man es so gut hört. Geh am besten am Tag hin, nicht mitten in der Nacht, wenn du wütend bist. Wenn das nichts bringt, schreib dir auf, wann es laut ist. Mit diesen Notizen kannst du dich dann bei der Verwaltung beschweren. Und bis dahin probier Ohrstöpsel, die helfen mir auch. Du schaffst das, und meistens kann man so etwas gut lösen.",
+   "words": 99
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Von einem Missgeschick erzählen",
+   "modelAnswer": "Letzten Monat ist mir etwas Peinliches passiert. Ich hatte ein Vorstellungsgespräch in Zürich, um neun Uhr. Am Morgen war ich sehr nervös und habe meinen Wecker falsch gestellt. Ich bin eine halbe Stunde zu spät aufgewacht. Ich bin schnell zum Bahnhof gerannt, aber der Zug ist mir direkt vor der Nase weggefahren. Ich war total gestresst. Dann habe ich sofort bei der Firma angerufen, mich entschuldigt und erklärt, was passiert ist. Die Frau am Telefon war sehr freundlich und hat das Gespräch um eine Stunde verschoben. Am Ende ist alles gut ausgegangen: Ich habe die Stelle sogar bekommen! Seitdem stelle ich immer zwei Wecker.",
+   "words": 104
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Am Postschalter ein Paket aufgeben",
+   "modelAnswer": "Guten Tag. Ich möchte dieses Paket aufgeben. Es geht nach Deutschland, nach München. Was kostet das? Und wie lange dauert es, bis es ankommt? Drei bis fünf Tage, gut. Kann ich die Sendung verfolgen? Super. Ich nehme den normalen Versand, bitte. Muss ich noch ein Formular für den Zoll ausfüllen?",
+   "words": 50
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Vermitteln: Streit über Kinderwagen im Hausflur",
+   "modelAnswer": "Ich fasse beide Sichten zusammen. Die Familien mit Babys sagen: Wir haben keinen anderen Platz. Den Kinderwagen jeden Tag in den dritten Stock zu tragen, mit Kind und Einkäufen, ist fast unmöglich. Die anderen Bewohner sagen: Der Flur ist eng, man kommt kaum durch, und im Notfall, zum Beispiel bei einem Brand, ist das gefährlich. Beide Seiten haben gute Gründe. Mein Vorschlag: Wir fragen die Verwaltung, ob man im Veloraum oder im Keller beim Eingang eine Ecke für Kinderwagen einrichten kann. Bis dahin stellen alle die Kinderwagen nur auf eine Seite des Flurs, an die Wand, sodass immer genug Platz zum Durchgehen bleibt. Und nur ein Kinderwagen pro Familie. Wäre das für beide Seiten in Ordnung?",
+   "words": 116
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Ihren Wohnort beschreiben",
+   "modelAnswer": "Ich wohne in Wettingen, im Kanton Aargau. Das ist eine Gemeinde in der Nähe von Baden, etwa zwanzig Minuten mit dem Zug von Zürich. Es gibt viele Geschäfte, zwei Supermärkte, mehrere Schulen und ein grosses Schwimmbad. Mir gefällt besonders, dass die Limmat in der Nähe ist. Dort kann man schön spazieren oder Velo fahren. Die Leute sind freundlich, und es ist ruhig. Was ich vermisse, ist ein Markt mit frischen Produkten wie in meiner Heimat, mit viel Leben auf der Strasse. Hier ist am Abend und am Sonntag alles sehr ruhig.",
+   "words": 91
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Zu einer Aussage Stellung nehmen",
+   "modelAnswer": "Ich bin teilweise einverstanden. In der Stadt hat man viele Vorteile. Es gibt mehr Arbeitsstellen, und die Wege sind kurz. Ich brauche zum Beispiel kein Auto, weil Bus und Tram überall hinfahren. Ausserdem gibt es viele Angebote: Kinos, Kurse, Restaurants aus aller Welt. Für mich als Ausländerin ist es in der Stadt auch einfacher, Leute aus meinem Land zu treffen. Auf der anderen Seite ist das Leben auf dem Land ruhiger und gesünder. Die Kinder können draussen spielen, und die Mieten sind günstiger. Für Familien mit kleinen Kindern kann das Land deshalb besser sein. Ich lebe im Moment lieber in der Stadt.",
+   "words": 102
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Einen gemeinsamen Ausflug planen",
+   "modelAnswer": "Hast du Lust, mit mir einen Ausflug zu machen? Ich schlage den Rheinfall vor. Ich war noch nie dort, und man sagt, er ist wunderschön. Wann hast du Zeit? Am Samstag arbeite ich, aber am Sonntag passt es mir gut. Sonntag? Super. Wir könnten um neun Uhr losfahren. Mit dem Zug geht es gut, wir müssen nur in Winterthur umsteigen. Ich schaue die Verbindung nach und kaufe die Billette mit der App. Wir können ein Picknick mitnehmen. Ich bringe Sandwiches und Früchte, und du nimmst Getränke und vielleicht einen Kuchen mit? Und wenn es regnet, verschieben wir den Ausflug auf den nächsten Sonntag. Einverstanden?",
+   "words": 104
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Im Kleidergeschäft nach Hilfe fragen",
+   "modelAnswer": "Entschuldigung, können Sie mir helfen? Ich suche einen Pullover aus Wolle, am liebsten in Grau oder Dunkelblau. Ich brauche Grösse M, manchmal auch L, weil ich die Pullover gern etwas weiter trage. Haben Sie so etwas? Ah, dieser hier ist schön. Gibt es ihn auch in Dunkelblau? Wo kann ich ihn anprobieren? Danke vielmals.",
+   "words": 54
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Vermitteln: Streit über die gemeinsame Küche",
+   "modelAnswer": "Ich versuche, beide Seiten fair zusammenzufassen. Tim, du sagst, du arbeitest sehr lange und hast am Abend keine Energie mehr, sofort abzuwaschen. Darum lässt du das Geschirr manchmal bis zum nächsten Tag stehen. Sara und Ali, ihr sagt, ihr wollt am Morgen in einer sauberen Küche frühstücken, und lange Arbeit ist keine Entschuldigung, weil ihr auch arbeitet. Beide Seiten verstehe ich. Das Ziel ist eine saubere Küche, ohne dass sich jemand ärgert. Mein Vorschlag: Wir machen eine einfache Regel. Geschirr darf nie über Nacht stehen bleiben, aber man kann es auch einfach in die Abwaschmaschine stellen, das geht schnell. Und wir machen einen Plan, wer die Maschine ausräumt. Tim, kannst du das versprechen? Und könnt ihr anderen Tim eine Chance geben?",
+   "words": 121
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Über Ihre Freizeit sprechen",
+   "modelAnswer": "In meiner Freizeit spiele ich gern Fussball. Ich spiele jeden Mittwochabend mit Kollegen auf einem Platz in der Nähe. Das macht mir grossen Spass, und es ist gut für die Gesundheit. Am Wochenende bin ich gern mit meiner Familie draussen, zum Beispiel im Wald oder am See. Ich koche auch gern, vor allem für Freunde. Etwas Neues möchte ich auch ausprobieren: Ich möchte schwimmen lernen. Ich kann nur ein bisschen schwimmen, und hier in der Schweiz gibt es so viele schöne Seen. Ich habe schon nach einem Kurs für Erwachsene gesucht.",
+   "words": 91
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Über Ihre Pläne sprechen",
+   "modelAnswer": "In den nächsten Monaten möchte ich vor allem mein Deutsch verbessern. Im Frühling mache ich den fide-Test und möchte mündlich B1 schaffen. Dafür gehe ich zweimal pro Woche in einen Kurs, und ich übe jeden Tag mit einer App. Bei der Arbeit möchte ich gern eine Weiterbildung zur Pflegeassistentin machen. Das ist mir wichtig, weil ich dann mehr Verantwortung habe und etwas mehr verdiene. Privat möchten mein Mann und ich in zwei oder drei Jahren eine grössere Wohnung finden. Wir sparen schon jetzt jeden Monat ein bisschen Geld.",
+   "words": 88
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Einen Freund überzeugen mitzukommen",
+   "modelAnswer": "Komm doch am Samstag mit ans Quartierfest! Es wird sicher toll. Es gibt Essen aus vielen Ländern, Live-Musik und am Abend sogar ein Feuerwerk. Ich weiss, du sagst, du kennst dort niemanden. Aber genau darum geht es ja: Man lernt Nachbarn kennen. Und du kennst mich und meine Familie! Du sagst auch, es ist dir zu laut und zu voll. Weisst du was? Wir müssen nicht den ganzen Abend bleiben. Wir gehen um fünf Uhr hin, essen etwas, hören ein bisschen Musik, und wenn es dir nicht gefällt, gehen wir nach zwei Stunden wieder. Ich lade dich auch zu einem Getränk ein. Was meinst du, probierst du es?",
+   "words": 108
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Beim Metzger einkaufen",
+   "modelAnswer": "Grüezi. Ich hätte gern 300 Gramm Hackfleisch vom Rind, bitte. Und vier Bratwürste. Sind die Bratwürste aus Schweinefleisch? Gut, dann nehme ich lieber die Kalbsbratwürste. Können Sie die Würste bitte einzeln einpacken? Was kostet das? Achtzehn Franken vierzig. Kann ich mit Karte zahlen? Gut, hier bitte. Danke und einen schönen Tag!",
+   "words": 51
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Vermitteln: Streit über den Gemeinschaftsraum",
+   "modelAnswer": "Ich fasse kurz zusammen. Familie Okoro hat drei Kinder und möchte den Gemeinschaftsraum für die Kindergeburtstage nutzen, weil die Wohnung zu klein ist. Die anderen Bewohner möchten den Raum auch benutzen, zum Beispiel für einen Strickabend oder ein ruhiges Treffen, und finden, dass er oft besetzt ist. Beide Anliegen sind verständlich. Der Raum ist für alle da. Mein Vorschlag: Wir machen einen Kalender, zum Beispiel online oder an der Tür. Jede Partei kann den Raum maximal zweimal pro Monat reservieren. Für laute Anlässe wie Kinderfeste gibt es feste Zeiten, zum Beispiel am Samstag- oder Mittwochnachmittag. Die ruhigen Anlässe haben dann die Abende. Und nach jedem Anlass wird der Raum sauber hinterlassen. Ist das für alle in Ordnung?",
+   "words": 117
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Über Ihre erste Zeit in der Schweiz erzählen",
+   "modelAnswer": "Ich bin vor sieben Jahren in die Schweiz gekommen. Neu für mich waren die vielen Regeln, zum Beispiel beim Abfall: Man muss alles trennen und spezielle Säcke kaufen. Am Anfang wusste ich das nicht und habe einen Brief von der Gemeinde bekommen. Schwierig war auch die Sprache, besonders das Schweizerdeutsch. Geholfen hat mir ein Deutschkurs in der Gemeinde, und dort habe ich meine erste Freundin kennengelernt. Seither hat sich viel verändert. Ich arbeite, spreche Deutsch und verstehe die Regeln. Heute fühle ich mich hier zu Hause.",
+   "words": 86
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Ihre Meinung: Handys in der Schule",
+   "modelAnswer": "Ich finde ein Handyverbot in der Schule eher gut, vor allem für jüngere Kinder. Erstens können sich die Kinder ohne Handy besser auf den Unterricht konzentrieren. Wenn das Handy auf dem Tisch liegt, schaut man immer wieder darauf. Zweitens spielen die Kinder in der Pause mehr miteinander und reden, statt nur auf den Bildschirm zu schauen. Ein Gegenargument ist, dass Eltern ihre Kinder im Notfall erreichen möchten. Das verstehe ich. Aber man kann das Handy ausschalten und in der Tasche lassen. Im Notfall kann man auch die Schule anrufen.",
+   "words": 89
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Mit dem Vermieter über eine Reparatur sprechen",
+   "modelAnswer": "Guten Tag Herr Weber, ich muss noch einmal mit Ihnen über den Backofen sprechen. Er funktioniert seit fünf Wochen nicht mehr. Er wird gar nicht warm. Ich habe Ihnen das am 3. Oktober gemeldet, und Sie haben gesagt, Sie schicken jemanden. Bis jetzt ist leider niemand gekommen. Ich habe die Sicherung kontrolliert und die Bedienungsanleitung gelesen, aber es hat nichts genützt. Für uns ist das ein grosses Problem, weil wir eine Familie mit drei Kindern sind und jeden Tag kochen. Der Backofen gehört zur Wohnung, und ich bezahle die volle Miete. Ich bitte Sie deshalb höflich, aber deutlich: Bitte nennen Sie mir bis Ende Woche einen Termin für die Reparatur. Sonst muss ich mich bei der Schlichtungsstelle informieren.",
+   "words": 118
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Nach den Öffnungszeiten der Bibliothek fragen",
+   "modelAnswer": "Guten Tag, mein Name ist Rana Haddad. Ich möchte gerne in die Bibliothek kommen. Wann haben Sie geöffnet? Am Dienstag bis Freitag von 10 bis 18 Uhr und am Samstag bis 16 Uhr, gut. Brauche ich einen Ausweis, um Bücher auszuleihen? Und kostet der Ausweis etwas? Vielen Dank für die Auskunft!",
+   "words": 51
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Vermitteln: Streit über das Rauchen auf dem Balkon",
+   "modelAnswer": "Ich versuche, beide Seiten fair darzustellen. Herr Keller, Sie sagen: Das ist mein Balkon, ich rauche draussen und nicht in der Wohnung, und das ist erlaubt. Familie Morina, Sie wohnen direkt darüber. Der Rauch kommt in die Wohnung, ins Kinderzimmer, und Ihr Baby ist erst sechs Monate alt. Sie möchten im Sommer die Fenster offen haben. Beide haben ein Recht: Herr Keller darf auf seinem Balkon rauchen, und die Familie darf frische Luft haben. Mein Vorschlag: Herr Keller, könnten Sie auf die andere Seite des Balkons gehen, weg vom Kinderzimmer? Und vielleicht nicht am Abend zwischen sieben und acht, wenn das Baby schlafen geht. Familie Morina, Sie könnten Herrn Keller sagen, wann es besonders stört. Können wir es so versuchen?",
+   "words": 120
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Ein Fest aus Ihrer Heimat beschreiben",
+   "modelAnswer": "In meiner Heimat, in Äthiopien, feiern wir im September Meskel. Das ist ein christliches Fest, und gleichzeitig beginnt dann der Frühling nach der Regenzeit. Am Abend vor dem Fest baut man einen grossen Holzstapel mit gelben Blumen, den Meskel-Blumen. Dann zündet man ihn an, und alle singen und tanzen um das Feuer. Am nächsten Tag besucht man die Familie und isst zusammen Injera mit verschiedenen Saucen. Mir gefällt besonders, dass das ganze Quartier zusammenkommt. Hier in der Schweiz feiern wir es kleiner, mit Freunden in der Kirche.",
+   "words": 87
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Ihre Meinung: mehr Grün in der Stadt",
+   "modelAnswer": "Ich finde mehr Grün in der Stadt sehr wichtig. Erstens wird es im Sommer in der Stadt immer heisser. Bäume geben Schatten und machen die Luft kühler. Letzten Sommer war es in unserer Wohnung manchmal über dreissig Grad. Zweitens sind Parks und Grünflächen Orte, wo Menschen sich treffen. Die Kinder können spielen, und ältere Menschen können auf einer Bank sitzen und mit den Nachbarn reden. Für das Quartier würde das bedeuten: bessere Luft, weniger Hitze und mehr Kontakt zwischen den Menschen. Ich würde sogar gern bei einem Gemeinschaftsgarten mitmachen.",
+   "words": 89
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Sich bei der Verwaltung über Lärm beschweren",
+   "modelAnswer": "Guten Tag. Ich wohne an der Schulstrasse 10 im ersten Stock. Ich komme wegen des Lärms im Haus. Seit etwa sechs Wochen wird in der Wohnung im zweiten Stock renoviert. Das ist an sich kein Problem. Aber es wird auch am Samstag den ganzen Tag gebohrt und gehämmert, und zweimal sogar am Sonntag. Ich arbeite unter der Woche im Schichtdienst und brauche das Wochenende zum Erholen. Mein Mann ist krank und muss sich ausruhen. Ich habe schon mit den Handwerkern gesprochen, aber sie sagen, sie machen nur ihre Arbeit. In der Hausordnung steht, dass am Sonntag Ruhe ist. Können Sie bitte mit dem Mieter oder dem Bauleiter sprechen? Und wie lange dauern die Arbeiten noch?",
+   "words": 115
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Im Reisebüro nach einem Angebot fragen",
+   "modelAnswer": "Guten Tag. Wir möchten in den Herbstferien eine Reise machen, ans Meer, vielleicht nach Spanien oder Portugal. Wir sind vier Personen, zwei Erwachsene und zwei Kinder. Wir möchten etwa eine Woche weg, Anfang Oktober. Haben Sie ein günstiges Angebot mit Flug und Hotel? Was kostet das ungefähr?",
+   "words": 47
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Vermitteln: Streit über die Lautstärke der Musik",
+   "modelAnswer": "Ich fasse beide Sichten kurz zusammen. Luca, du hörst gern Musik am Abend, und du sagst, um neun Uhr ist es ja noch nicht spät. Herr und Frau Brunner, Sie gehen früh schlafen, und die Bässe hören Sie durch die Wand, auch wenn es nicht sehr laut ist. Beide Seiten haben einen Punkt: Offiziell ist die Nachtruhe erst ab zehn Uhr, aber das Paar fühlt sich trotzdem gestört. Mein Vorschlag: Luca, ab halb neun könntest du Kopfhörer benutzen, oder die Lautsprecher von der Wand wegstellen. Das hilft bei den Bässen schon viel. Am Freitag und Samstag darf es auch einmal länger sein, aber spätestens um zehn ist Schluss. Und Herr Brunner, wenn es zu laut ist, klopfen Sie einfach kurz oder schreiben eine Nachricht. Können wir es so probieren?",
+   "words": 129
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Sich telefonisch über die Einbürgerung erkundigen",
+   "modelAnswer": "Guten Tag, mein Name ist Sanjay Patel. Ich wohne seit acht Jahren in Ihrer Gemeinde und seit zwölf Jahren in der Schweiz. Ich habe die C-Bewilligung. Ich möchte mich gerne einbürgern lassen und habe einige Fragen. Wie läuft das Verfahren ab? Welche Sprachkenntnisse braucht man? Sie sagen, mündlich B1 und schriftlich A2. Muss ich dafür einen bestimmten Test machen, zum Beispiel den fide-Test? Und wo stelle ich das Gesuch, bei Ihnen oder beim Kanton? Entschuldigung, können Sie den Namen des Amts noch einmal wiederholen? Ich schreibe es mir auf. Vielen Dank für die Auskunft.",
+   "words": 94
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Von einem Ausflug erzählen",
+   "modelAnswer": "Letzten Sommer habe ich mit meinen Kollegen vom Deutschkurs einen Ausflug nach Luzern gemacht. Wir sind am Morgen mit dem Zug hingefahren. Zuerst haben wir die Kapellbrücke angeschaut, die ist sehr alt und schön. Dann sind wir mit dem Schiff über den Vierwaldstättersee gefahren. Am Mittag haben wir am See gepicknickt, und jeder hat etwas aus seinem Land mitgebracht. Es war schön, weil wir viel gelacht und den ganzen Tag Deutsch gesprochen haben. Und die Berge und der See waren einfach wunderschön.",
+   "words": 82
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Im Elternrat mehr Aktivitäten vorschlagen",
+   "modelAnswer": "Ich möchte vorschlagen, dass unsere Schule mehr gemeinsame Aktivitäten für Familien anbietet, zum Beispiel ein Herbstfest oder zweimal im Jahr einen Spielnachmittag. Warum? Viele Eltern kennen sich kaum, besonders die neuen Familien. Wenn die Eltern sich kennen, ist es leichter, sich gegenseitig zu helfen, zum Beispiel beim Abholen der Kinder. Und die Kinder freuen sich, wenn ihre Eltern in die Schule kommen. Ich höre schon die Einwände: Die Lehrpersonen haben keine Zeit, und es kostet Geld. Darum schlage ich vor, dass wir Eltern die Organisation übernehmen. Die Schule müsste nur den Platz zur Verfügung stellen. Für das Essen kann jede Familie etwas mitbringen, das kostet fast nichts. Ich würde gerne in einer kleinen Gruppe mithelfen.",
+   "words": 115
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Am Kiosk eine Zeitung und ein Billett kaufen",
+   "modelAnswer": "Grüezi. Ich hätte gern diese Zeitung, bitte. Kann man hier auch ein Busbillett kaufen? Super. Ich möchte zum Spital fahren, einfach, bitte. Was kostet das zusammen? Acht Franken dreissig. Kann ich mit Karte bezahlen? Gut, hier bitte. Und wo ist die Haltestelle für den Bus zum Spital? Danke!",
+   "words": 48
+  },
+  {
+   "bundle": "fide-german-speaking",
+   "title": "Vermitteln: Streit über die gemeinsame Waschmaschine",
+   "modelAnswer": "Ich fasse beide Sichten zusammen. Frau Huber sagt, die Waschmaschine wird oft schmutzig hinterlassen, mit Haaren und Waschmittel im Fach, und letzten Monat ist sie kaputtgegangen, weil jemand zu viel hineingetan hat. Familie Demir fühlt sich zu Unrecht beschuldigt. Sie sagen, sie putzen die Maschine immer, und niemand weiss genau, wer sie überladen hat. Ich glaube, wir sollten nicht zurückschauen und einen Schuldigen suchen, sondern eine gute Regel für die Zukunft finden. Mein Vorschlag: Wir hängen neben der Maschine ein Blatt auf, wie viel Wäsche maximal hineingeht und was man nach dem Waschen putzen muss. Und es gibt eine Liste, wo man einträgt, wann man gewaschen hat. Wenn dann etwas ist, kann man es freundlich klären. Wären Sie beide damit einverstanden?",
+   "words": 121
+  }
+ ]
+}

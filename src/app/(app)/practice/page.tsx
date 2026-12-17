@@ -49,8 +49,8 @@ export default async function PracticePage() {
         <h1 className="mt-1 text-3xl font-semibold text-almi-ink">Choose a test</h1>
         <p className="mt-2 max-w-2xl text-sm text-almi-text">
           Start from your goal. Reading, Listening and the local-knowledge questions are auto-marked
-          and free to practise. Writing and Speaking are graded with honest AI-style feedback against
-          the level&apos;s criteria. Every readout is a per-skill readiness band for practice — never an
+          and free to practise. Writing and Speaking are graded with honest AI feedback against
+          the level&apos;s criteria (speaking answers are typed and graded as text). Every readout is a per-skill readiness band for practice — never an
           official result.
         </p>
       </header>

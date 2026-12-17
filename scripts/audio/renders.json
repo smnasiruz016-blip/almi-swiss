@@ -1,0 +1,3858 @@
+{
+  "/audio/ch/delf-tcf-french-listening--annonce-a-l-aeroport.mp3": {
+    "kind": "practice",
+    "title": "Annonce à l'aéroport",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 12.7,
+    "bytes": 76988
+  },
+  "/audio/ch/delf-tcf-french-listening--annonce-au-cinema.mp3": {
+    "kind": "practice",
+    "title": "Annonce au cinéma",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 8.6,
+    "bytes": 51932
+  },
+  "/audio/ch/delf-tcf-french-listening--annonce-au-grand-magasin.mp3": {
+    "kind": "practice",
+    "title": "Annonce au grand magasin",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 8.3,
+    "bytes": 50348
+  },
+  "/audio/ch/delf-tcf-french-listening--appel-au-service-clientele.mp3": {
+    "kind": "practice",
+    "title": "Appel au service clientèle",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 13.7,
+    "bytes": 82748
+  },
+  "/audio/ch/delf-tcf-french-listening--chronique-radio-moins-de-plastique.mp3": {
+    "kind": "practice",
+    "title": "Chronique radio : moins de plastique",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 16.6,
+    "bytes": 100028
+  },
+  "/audio/ch/delf-tcf-french-listening--commander-au-restaurant.mp3": {
+    "kind": "practice",
+    "title": "Commander au restaurant",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 12.8,
+    "bytes": 77564
+  },
+  "/audio/ch/delf-tcf-french-listening--debat-la-semaine-de-quatre-jours.mp3": {
+    "kind": "practice",
+    "title": "Débat : la semaine de quatre jours",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 4,
+    "rate": 0,
+    "durationSec": 33.6,
+    "bytes": 202268
+  },
+  "/audio/ch/delf-tcf-french-listening--deux-amis-organisent-la-soiree.mp3": {
+    "kind": "practice",
+    "title": "Deux amis organisent la soirée",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 18.9,
+    "bytes": 113852
+  },
+  "/audio/ch/delf-tcf-french-listening--entretien-apprendre-une-langue-adulte.mp3": {
+    "kind": "practice",
+    "title": "Entretien : apprendre une langue adulte",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 4,
+    "rate": 0,
+    "durationSec": 34.2,
+    "bytes": 205724
+  },
+  "/audio/ch/delf-tcf-french-listening--expose-pourquoi-les-pauses-comptent.mp3": {
+    "kind": "practice",
+    "title": "Exposé : pourquoi les pauses comptent",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 27.4,
+    "bytes": 165116
+  },
+  "/audio/ch/delf-tcf-french-listening--information-sur-la-visite-guidee.mp3": {
+    "kind": "practice",
+    "title": "Information sur la visite guidée",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 15.1,
+    "bytes": 91244
+  },
+  "/audio/ch/delf-tcf-french-listening--message-je-viens-te-chercher.mp3": {
+    "kind": "practice",
+    "title": "Message : je viens te chercher",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 10.0,
+    "bytes": 60716
+  },
+  "/audio/ch/delf-tcf-french-listening--meteo-du-week-end.mp3": {
+    "kind": "practice",
+    "title": "Météo du week-end",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 10.4,
+    "bytes": 62876
+  },
+  "/audio/ch/delf-tcf-french-listening--quatre-personnes-parlent-de-leur-loisir.mp3": {
+    "kind": "practice",
+    "title": "Quatre personnes parlent de leur loisir",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 4,
+    "rate": 0,
+    "durationSec": 33.9,
+    "bytes": 203852
+  },
+  "/audio/ch/delf-tcf-french-listening--telephone-une-reclamation.mp3": {
+    "kind": "practice",
+    "title": "Téléphone : une réclamation",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 4,
+    "rate": 0,
+    "durationSec": 27.6,
+    "bytes": 166412
+  },
+  "/audio/ch/fide-c-permit-french-listening--annonce-a-l-atelier.mp3": {
+    "kind": "practice",
+    "title": "Annonce à l'atelier",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 11.3,
+    "bytes": 68492
+  },
+  "/audio/ch/fide-c-permit-french-listening--appel-au-sujet-de-l-appartement.mp3": {
+    "kind": "practice",
+    "title": "Appel au sujet de l'appartement",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 19.5,
+    "bytes": 117884
+  },
+  "/audio/ch/fide-c-permit-french-listening--au-guichet-ce-que-nous-pouvons-dire.mp3": {
+    "kind": "practice",
+    "title": "Au guichet : ce que nous pouvons dire",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 18.2,
+    "bytes": 110108
+  },
+  "/audio/ch/fide-c-permit-french-listening--au-guichet-de-la-poste.mp3": {
+    "kind": "practice",
+    "title": "Au guichet de la poste",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 11.3,
+    "bytes": 68348
+  },
+  "/audio/ch/fide-c-permit-french-listening--deux-voisins-parlent-du-bruit.mp3": {
+    "kind": "practice",
+    "title": "Deux voisins parlent du bruit",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 4,
+    "rate": 0,
+    "durationSec": 35.3,
+    "bytes": 212636
+  },
+  "/audio/ch/fide-c-permit-french-listening--entretien-sur-la-declaration-d-impot.mp3": {
+    "kind": "practice",
+    "title": "Entretien sur la déclaration d'impôt",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 22.6,
+    "bytes": 136172
+  },
+  "/audio/ch/fide-c-permit-french-listening--information-sur-la-formation-continue.mp3": {
+    "kind": "practice",
+    "title": "Information sur la formation continue",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 18.0,
+    "bytes": 108524
+  },
+  "/audio/ch/fide-c-permit-french-listening--l-entretien-annuel.mp3": {
+    "kind": "practice",
+    "title": "L'entretien annuel",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 23.2,
+    "bytes": 139916
+  },
+  "/audio/ch/fide-c-permit-french-listening--le-collegue-demande-un-service.mp3": {
+    "kind": "practice",
+    "title": "Le collègue demande un service",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 15.9,
+    "bytes": 95852
+  },
+  "/audio/ch/fide-c-permit-french-listening--le-superieur-telephone.mp3": {
+    "kind": "practice",
+    "title": "Le supérieur téléphone",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 10.1,
+    "bytes": 61436
+  },
+  "/audio/ch/fide-c-permit-french-listening--message-de-l-electricien.mp3": {
+    "kind": "practice",
+    "title": "Message de l'électricien",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 12.3,
+    "bytes": 74540
+  },
+  "/audio/ch/fide-c-permit-french-listening--message-de-la-banque.mp3": {
+    "kind": "practice",
+    "title": "Message de la banque",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 15.3,
+    "bytes": 92396
+  },
+  "/audio/ch/fide-c-permit-french-listening--quatre-appels-au-travail.mp3": {
+    "kind": "practice",
+    "title": "Quatre appels au travail",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 4,
+    "rate": 0,
+    "durationSec": 31.1,
+    "bytes": 187436
+  },
+  "/audio/ch/fide-c-permit-french-listening--renseignement-sur-la-prime.mp3": {
+    "kind": "practice",
+    "title": "Renseignement sur la prime",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 18.4,
+    "bytes": 111116
+  },
+  "/audio/ch/fide-c-permit-french-listening--telephoner-au-service-des-automobiles.mp3": {
+    "kind": "practice",
+    "title": "Téléphoner au service des automobiles",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 17.5,
+    "bytes": 105500
+  },
+  "/audio/ch/fide-c-permit-german-listening--am-postschalter.mp3": {
+    "kind": "practice",
+    "title": "Am Postschalter",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 11.7,
+    "bytes": 70508
+  },
+  "/audio/ch/fide-c-permit-german-listening--anruf-wegen-der-wohnung.mp3": {
+    "kind": "practice",
+    "title": "Anruf wegen der Wohnung",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 21.1,
+    "bytes": 127388
+  },
+  "/audio/ch/fide-c-permit-german-listening--ansage-in-der-werkstatt.mp3": {
+    "kind": "practice",
+    "title": "Ansage in der Werkstatt",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 10.9,
+    "bytes": 66188
+  },
+  "/audio/ch/fide-c-permit-german-listening--auskunft-am-schalter-was-wir-sagen-durfen.mp3": {
+    "kind": "practice",
+    "title": "Auskunft am Schalter: was wir sagen dürfen",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 18.9,
+    "bytes": 113996
+  },
+  "/audio/ch/fide-c-permit-german-listening--auskunft-zur-pramie.mp3": {
+    "kind": "practice",
+    "title": "Auskunft zur Prämie",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 17.6,
+    "bytes": 106508
+  },
+  "/audio/ch/fide-c-permit-german-listening--beim-strassenverkehrsamt-anrufen.mp3": {
+    "kind": "practice",
+    "title": "Beim Strassenverkehrsamt anrufen",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 18.2,
+    "bytes": 109964
+  },
+  "/audio/ch/fide-c-permit-german-listening--das-mitarbeitergesprach.mp3": {
+    "kind": "practice",
+    "title": "Das Mitarbeitergespräch",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 22.7,
+    "bytes": 136892
+  },
+  "/audio/ch/fide-c-permit-german-listening--der-kollege-fragt-um-einen-gefallen.mp3": {
+    "kind": "practice",
+    "title": "Der Kollege fragt um einen Gefallen",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 16.6,
+    "bytes": 99884
+  },
+  "/audio/ch/fide-c-permit-german-listening--der-vorgesetzte-ruft-an.mp3": {
+    "kind": "practice",
+    "title": "Der Vorgesetzte ruft an",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 9.6,
+    "bytes": 58124
+  },
+  "/audio/ch/fide-c-permit-german-listening--gesprach-uber-die-steuererklarung.mp3": {
+    "kind": "practice",
+    "title": "Gespräch über die Steuererklärung",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 22.1,
+    "bytes": 132860
+  },
+  "/audio/ch/fide-c-permit-german-listening--information-zur-weiterbildung.mp3": {
+    "kind": "practice",
+    "title": "Information zur Weiterbildung",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 19.1,
+    "bytes": 115148
+  },
+  "/audio/ch/fide-c-permit-german-listening--nachricht-vom-elektriker.mp3": {
+    "kind": "practice",
+    "title": "Nachricht vom Elektriker",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 11.9,
+    "bytes": 72092
+  },
+  "/audio/ch/fide-c-permit-german-listening--nachricht-von-der-bank.mp3": {
+    "kind": "practice",
+    "title": "Nachricht von der Bank",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 16.1,
+    "bytes": 97292
+  },
+  "/audio/ch/fide-c-permit-german-listening--vier-anrufe-am-arbeitsplatz.mp3": {
+    "kind": "practice",
+    "title": "Vier Anrufe am Arbeitsplatz",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 4,
+    "rate": 0,
+    "durationSec": 33.4,
+    "bytes": 201116
+  },
+  "/audio/ch/fide-c-permit-german-listening--zwei-nachbarn-uber-den-larm.mp3": {
+    "kind": "practice",
+    "title": "Zwei Nachbarn über den Lärm",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 4,
+    "rate": 0,
+    "durationSec": 38.0,
+    "bytes": 228620
+  },
+  "/audio/ch/fide-french-listening--a-la-pharmacie.mp3": {
+    "kind": "practice",
+    "title": "À la pharmacie",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 15.3,
+    "bytes": 92540
+  },
+  "/audio/ch/fide-french-listening--annonce-a-la-gare-train-supprime.mp3": {
+    "kind": "practice",
+    "title": "Annonce à la gare : train supprimé",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 14.2,
+    "bytes": 85916
+  },
+  "/audio/ch/fide-french-listening--annonce-a-la-piscine-fermeture.mp3": {
+    "kind": "practice",
+    "title": "Annonce à la piscine : fermeture",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 15.0,
+    "bytes": 90812
+  },
+  "/audio/ch/fide-french-listening--annonce-a-la-reunion-de-parents.mp3": {
+    "kind": "practice",
+    "title": "Annonce à la réunion de parents",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 22.4,
+    "bytes": 134732
+  },
+  "/audio/ch/fide-french-listening--annonce-au-centre-commercial.mp3": {
+    "kind": "practice",
+    "title": "Annonce au centre commercial",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 16.5,
+    "bytes": 99452
+  },
+  "/audio/ch/fide-french-listening--annonce-au-marche-fruits-de-saison.mp3": {
+    "kind": "practice",
+    "title": "Annonce au marché : fruits de saison",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 14.4,
+    "bytes": 87068
+  },
+  "/audio/ch/fide-french-listening--annonce-au-marche-legumes-du-jour.mp3": {
+    "kind": "practice",
+    "title": "Annonce au marché : légumes du jour",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 14.0,
+    "bytes": 84476
+  },
+  "/audio/ch/fide-french-listening--annonce-au-marche.mp3": {
+    "kind": "practice",
+    "title": "Annonce au marché",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 15.8,
+    "bytes": 95564
+  },
+  "/audio/ch/fide-french-listening--annonce-au-supermarche-caisse.mp3": {
+    "kind": "practice",
+    "title": "Annonce au supermarché : caisse",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 16.7,
+    "bytes": 100604
+  },
+  "/audio/ch/fide-french-listening--annonce-au-supermarche-fermeture.mp3": {
+    "kind": "practice",
+    "title": "Annonce au supermarché : fermeture",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 13.8,
+    "bytes": 83324
+  },
+  "/audio/ch/fide-french-listening--annonce-au-supermarche.mp3": {
+    "kind": "practice",
+    "title": "Annonce au supermarché",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.1,
+    "bytes": 108956
+  },
+  "/audio/ch/fide-french-listening--annonce-avant-le-concert.mp3": {
+    "kind": "practice",
+    "title": "Annonce avant le concert",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 20.4,
+    "bytes": 122924
+  },
+  "/audio/ch/fide-french-listening--annonce-dans-le-bus-arret-deplace.mp3": {
+    "kind": "practice",
+    "title": "Annonce dans le bus : arrêt déplacé",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 14.7,
+    "bytes": 88508
+  },
+  "/audio/ch/fide-french-listening--annonce-dans-le-bus-dernier-arret.mp3": {
+    "kind": "practice",
+    "title": "Annonce dans le bus : dernier arrêt",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 13.0,
+    "bytes": 78572
+  },
+  "/audio/ch/fide-french-listening--annonce-dans-le-parking.mp3": {
+    "kind": "practice",
+    "title": "Annonce dans le parking",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.2,
+    "bytes": 103628
+  },
+  "/audio/ch/fide-french-listening--annonce-dans-le-train-correspondance.mp3": {
+    "kind": "practice",
+    "title": "Annonce dans le train : correspondance",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 14.4,
+    "bytes": 86924
+  },
+  "/audio/ch/fide-french-listening--annonce-dans-le-train-quai.mp3": {
+    "kind": "practice",
+    "title": "Annonce dans le train : quai",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 12.5,
+    "bytes": 75836
+  },
+  "/audio/ch/fide-french-listening--annonce-dans-le-train-retard.mp3": {
+    "kind": "practice",
+    "title": "Annonce dans le train : retard",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 15.5,
+    "bytes": 93548
+  },
+  "/audio/ch/fide-french-listening--annonce-dans-le-train-wagon-restaurant.mp3": {
+    "kind": "practice",
+    "title": "Annonce dans le train : wagon-restaurant",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 13.9,
+    "bytes": 84332
+  },
+  "/audio/ch/fide-french-listening--annonce-dans-le-tram-correspondance.mp3": {
+    "kind": "practice",
+    "title": "Annonce dans le tram : correspondance",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 13.9,
+    "bytes": 83900
+  },
+  "/audio/ch/fide-french-listening--annonce-en-gare-changement-de-voie.mp3": {
+    "kind": "practice",
+    "title": "Annonce en gare : changement de voie",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 12.7,
+    "bytes": 76844
+  },
+  "/audio/ch/fide-french-listening--annonce-en-gare.mp3": {
+    "kind": "practice",
+    "title": "Annonce en gare",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 16.4,
+    "bytes": 98732
+  },
+  "/audio/ch/fide-french-listening--appel-au-service-clientele-colis-non-recu.mp3": {
+    "kind": "practice",
+    "title": "Appel au service clientèle : colis non reçu",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 29.9,
+    "bytes": 179948
+  },
+  "/audio/ch/fide-french-listening--appel-changer-une-commande.mp3": {
+    "kind": "practice",
+    "title": "Appel : changer une commande",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 32.4,
+    "bytes": 195068
+  },
+  "/audio/ch/fide-french-listening--appel-commander-un-artisan.mp3": {
+    "kind": "practice",
+    "title": "Appel : commander un artisan",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 7,
+    "rate": 0,
+    "durationSec": 31.4,
+    "bytes": 188732
+  },
+  "/audio/ch/fide-french-listening--appel-commander-un-depannage.mp3": {
+    "kind": "practice",
+    "title": "Appel : commander un dépannage",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 7,
+    "rate": 0,
+    "durationSec": 31.6,
+    "bytes": 190172
+  },
+  "/audio/ch/fide-french-listening--appel-demander-un-devis-a-un-demenageur.mp3": {
+    "kind": "practice",
+    "title": "Appel : demander un devis à un déménageur",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 8,
+    "rate": 0,
+    "durationSec": 33.3,
+    "bytes": 200108
+  },
+  "/audio/ch/fide-french-listening--appel-demander-un-devis-a-un-electricien.mp3": {
+    "kind": "practice",
+    "title": "Appel : demander un devis à un électricien",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 8,
+    "rate": 0,
+    "durationSec": 31.6,
+    "bytes": 190460
+  },
+  "/audio/ch/fide-french-listening--appel-demander-un-devis-a-un-peintre.mp3": {
+    "kind": "practice",
+    "title": "Appel : demander un devis à un peintre",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 8,
+    "rate": 0,
+    "durationSec": 32.9,
+    "bytes": 198236
+  },
+  "/audio/ch/fide-french-listening--appel-prendre-rendez-vous-au-garage.mp3": {
+    "kind": "practice",
+    "title": "Appel : prendre rendez-vous au garage",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 32.5,
+    "bytes": 195644
+  },
+  "/audio/ch/fide-french-listening--appel-renseignement-a-la-bibliotheque.mp3": {
+    "kind": "practice",
+    "title": "Appel : renseignement à la bibliothèque",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 24.0,
+    "bytes": 144380
+  },
+  "/audio/ch/fide-french-listening--appel-reporter-un-cours.mp3": {
+    "kind": "practice",
+    "title": "Appel : reporter un cours",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 31.4,
+    "bytes": 189020
+  },
+  "/audio/ch/fide-french-listening--appel-reporter-un-rendez-vous-a-la-commune.mp3": {
+    "kind": "practice",
+    "title": "Appel : reporter un rendez-vous à la commune",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 30.4,
+    "bytes": 182828
+  },
+  "/audio/ch/fide-french-listening--appel-reporter-un-rendez-vous-chez-le-coiffeur.mp3": {
+    "kind": "practice",
+    "title": "Appel : reporter un rendez-vous chez le coiffeur",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 25.0,
+    "bytes": 150572
+  },
+  "/audio/ch/fide-french-listening--appel-reporter-une-livraison-de-meubles.mp3": {
+    "kind": "practice",
+    "title": "Appel : reporter une livraison de meubles",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 27.8,
+    "bytes": 167420
+  },
+  "/audio/ch/fide-french-listening--appel-reporter-une-reunion.mp3": {
+    "kind": "practice",
+    "title": "Appel : reporter une réunion",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 26.8,
+    "bytes": 161228
+  },
+  "/audio/ch/fide-french-listening--appel-resilier-un-abonnement.mp3": {
+    "kind": "practice",
+    "title": "Appel : résilier un abonnement",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 28.0,
+    "bytes": 168572
+  },
+  "/audio/ch/fide-french-listening--appel-signaler-un-colis-abime.mp3": {
+    "kind": "practice",
+    "title": "Appel : signaler un colis abîmé",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 27.6,
+    "bytes": 165980
+  },
+  "/audio/ch/fide-french-listening--appel-signaler-une-erreur-sur-une-facture.mp3": {
+    "kind": "practice",
+    "title": "Appel : signaler une erreur sur une facture",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 30.2,
+    "bytes": 181820
+  },
+  "/audio/ch/fide-french-listening--appel-signaler-une-fuite-d-eau-a-la-regie.mp3": {
+    "kind": "practice",
+    "title": "Appel : signaler une fuite d'eau à la régie",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 26.7,
+    "bytes": 160940
+  },
+  "/audio/ch/fide-french-listening--appel-signaler-une-livraison-en-retard.mp3": {
+    "kind": "practice",
+    "title": "Appel : signaler une livraison en retard",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 28.1,
+    "bytes": 169436
+  },
+  "/audio/ch/fide-french-listening--appel-signaler-une-panne-d-ascenseur.mp3": {
+    "kind": "practice",
+    "title": "Appel : signaler une panne d'ascenseur",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 29.1,
+    "bytes": 175196
+  },
+  "/audio/ch/fide-french-listening--appel-signaler-une-panne-d-internet.mp3": {
+    "kind": "practice",
+    "title": "Appel : signaler une panne d'internet",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 8,
+    "rate": 0,
+    "durationSec": 40.8,
+    "bytes": 245324
+  },
+  "/audio/ch/fide-french-listening--appel-une-courte-enquete.mp3": {
+    "kind": "practice",
+    "title": "Appel : une courte enquête",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 7,
+    "rate": 0,
+    "durationSec": 31.9,
+    "bytes": 191900
+  },
+  "/audio/ch/fide-french-listening--au-guichet-du-controle-des-habitants.mp3": {
+    "kind": "practice",
+    "title": "Au guichet du contrôle des habitants",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 20.1,
+    "bytes": 121196
+  },
+  "/audio/ch/fide-french-listening--bulletin-ouverture-de-la-piscine.mp3": {
+    "kind": "practice",
+    "title": "Bulletin : ouverture de la piscine",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 18.9,
+    "bytes": 113996
+  },
+  "/audio/ch/fide-french-listening--bulletin-radio-nouvelle-ligne-de-bus.mp3": {
+    "kind": "practice",
+    "title": "Bulletin radio : nouvelle ligne de bus",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 19.7,
+    "bytes": 119036
+  },
+  "/audio/ch/fide-french-listening--chronique-a-la-radio-locale.mp3": {
+    "kind": "practice",
+    "title": "Chronique à la radio locale",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 28.1,
+    "bytes": 168860
+  },
+  "/audio/ch/fide-french-listening--conversation-choisir-des-vacances-en-famille.mp3": {
+    "kind": "practice",
+    "title": "Conversation : choisir des vacances en famille",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 20.9,
+    "bytes": 125804
+  },
+  "/audio/ch/fide-french-listening--conversation-choisir-des-vacances.mp3": {
+    "kind": "practice",
+    "title": "Conversation : choisir des vacances",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 24.8,
+    "bytes": 149708
+  },
+  "/audio/ch/fide-french-listening--conversation-choisir-un-cadeau-de-depart.mp3": {
+    "kind": "practice",
+    "title": "Conversation : choisir un cadeau de départ",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 23.7,
+    "bytes": 142940
+  },
+  "/audio/ch/fide-french-listening--conversation-choisir-un-cadeau.mp3": {
+    "kind": "practice",
+    "title": "Conversation : choisir un cadeau",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 29.7,
+    "bytes": 178796
+  },
+  "/audio/ch/fide-french-listening--conversation-choisir-un-cours.mp3": {
+    "kind": "practice",
+    "title": "Conversation : choisir un cours",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 31.8,
+    "bytes": 191324
+  },
+  "/audio/ch/fide-french-listening--conversation-choisir-une-activite-pour-les-enfants.mp3": {
+    "kind": "practice",
+    "title": "Conversation : choisir une activité pour les enfants",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 24.3,
+    "bytes": 146252
+  },
+  "/audio/ch/fide-french-listening--conversation-inscrire-un-enfant-au-foot.mp3": {
+    "kind": "practice",
+    "title": "Conversation : inscrire un enfant au foot",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 26.6,
+    "bytes": 159932
+  },
+  "/audio/ch/fide-french-listening--conversation-mariee-a-un-suisse-quelle-voie.mp3": {
+    "kind": "practice",
+    "title": "Conversation : mariée à un Suisse — quelle voie ?",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 36.9,
+    "bytes": 221852
+  },
+  "/audio/ch/fide-french-listening--conversation-organiser-la-garde-des-enfants.mp3": {
+    "kind": "practice",
+    "title": "Conversation : organiser la garde des enfants",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 27.6,
+    "bytes": 166124
+  },
+  "/audio/ch/fide-french-listening--conversation-organiser-un-anniversaire-d-enfant.mp3": {
+    "kind": "practice",
+    "title": "Conversation : organiser un anniversaire d'enfant",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 27.1,
+    "bytes": 163388
+  },
+  "/audio/ch/fide-french-listening--conversation-organiser-un-covoiturage-scolaire.mp3": {
+    "kind": "practice",
+    "title": "Conversation : organiser un covoiturage scolaire",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 26.2,
+    "bytes": 157916
+  },
+  "/audio/ch/fide-french-listening--conversation-organiser-un-covoiturage.mp3": {
+    "kind": "practice",
+    "title": "Conversation : organiser un covoiturage",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 32.3,
+    "bytes": 194636
+  },
+  "/audio/ch/fide-french-listening--conversation-organiser-un-demenagement.mp3": {
+    "kind": "practice",
+    "title": "Conversation : organiser un déménagement",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 31.3,
+    "bytes": 188300
+  },
+  "/audio/ch/fide-french-listening--conversation-partager-la-garde-des-animaux.mp3": {
+    "kind": "practice",
+    "title": "Conversation : partager la garde des animaux",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 26.0,
+    "bytes": 156620
+  },
+  "/audio/ch/fide-french-listening--conversation-partager-une-voiture-pour-le-travail.mp3": {
+    "kind": "practice",
+    "title": "Conversation : partager une voiture pour le travail",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 25.0,
+    "bytes": 150716
+  },
+  "/audio/ch/fide-french-listening--conversation-planifier-le-week-end.mp3": {
+    "kind": "practice",
+    "title": "Conversation : planifier le week-end",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 25.5,
+    "bytes": 153884
+  },
+  "/audio/ch/fide-french-listening--conversation-preparer-un-repas-de-fete.mp3": {
+    "kind": "practice",
+    "title": "Conversation : préparer un repas de fête",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 30.2,
+    "bytes": 181820
+  },
+  "/audio/ch/fide-french-listening--conversation-preparer-une-fete-d-anniversaire.mp3": {
+    "kind": "practice",
+    "title": "Conversation : préparer une fête d'anniversaire",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 28.4,
+    "bytes": 170876
+  },
+  "/audio/ch/fide-french-listening--conversation-recommander-un-artisan.mp3": {
+    "kind": "practice",
+    "title": "Conversation : recommander un artisan",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 26.8,
+    "bytes": 161372
+  },
+  "/audio/ch/fide-french-listening--conversation-reporter-un-rendez-vous-medical.mp3": {
+    "kind": "practice",
+    "title": "Conversation : reporter un rendez-vous médical",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 30.4,
+    "bytes": 183260
+  },
+  "/audio/ch/fide-french-listening--conversation-reporter-une-livraison.mp3": {
+    "kind": "practice",
+    "title": "Conversation : reporter une livraison",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 32.6,
+    "bytes": 195932
+  },
+  "/audio/ch/fide-french-listening--conversation-trouver-une-baby-sitter.mp3": {
+    "kind": "practice",
+    "title": "Conversation : trouver une baby-sitter",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 27.3,
+    "bytes": 164252
+  },
+  "/audio/ch/fide-french-listening--deux-voisins-parlent-de-la-commune.mp3": {
+    "kind": "practice",
+    "title": "Deux voisins parlent de la commune",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 35.6,
+    "bytes": 214076
+  },
+  "/audio/ch/fide-french-listening--entretien-un-boulanger-raconte.mp3": {
+    "kind": "practice",
+    "title": "Entretien : un boulanger raconte",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 30.4,
+    "bytes": 183260
+  },
+  "/audio/ch/fide-french-listening--entretien-un-facteur-raconte.mp3": {
+    "kind": "practice",
+    "title": "Entretien : un facteur raconte",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 22.8,
+    "bytes": 137612
+  },
+  "/audio/ch/fide-french-listening--entretien-un-habitant-parle-de-son-quartier.mp3": {
+    "kind": "practice",
+    "title": "Entretien : un habitant parle de son quartier",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 23.2,
+    "bytes": 140060
+  },
+  "/audio/ch/fide-french-listening--entretien-une-benevole-raconte.mp3": {
+    "kind": "practice",
+    "title": "Entretien : une bénévole raconte",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 33.4,
+    "bytes": 201260
+  },
+  "/audio/ch/fide-french-listening--entretien-une-monitrice-de-natation-raconte.mp3": {
+    "kind": "practice",
+    "title": "Entretien : une monitrice de natation raconte",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 23.3,
+    "bytes": 140204
+  },
+  "/audio/ch/fide-french-listening--entretien-une-monitrice-de-sport-raconte.mp3": {
+    "kind": "practice",
+    "title": "Entretien : une monitrice de sport raconte",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 23.1,
+    "bytes": 139196
+  },
+  "/audio/ch/fide-french-listening--etat-des-lieux-de-sortie.mp3": {
+    "kind": "practice",
+    "title": "État des lieux de sortie",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 26.4,
+    "bytes": 158780
+  },
+  "/audio/ch/fide-french-listening--information-a-la-reunion-de-parents.mp3": {
+    "kind": "practice",
+    "title": "Information à la réunion de parents",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 23.4,
+    "bytes": 141356
+  },
+  "/audio/ch/fide-french-listening--information-au-service-des-naturalisations.mp3": {
+    "kind": "practice",
+    "title": "Information au service des naturalisations",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 33.8,
+    "bytes": 203564
+  },
+  "/audio/ch/fide-french-listening--le-prix-au-marche.mp3": {
+    "kind": "practice",
+    "title": "Le prix au marché",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 14.4,
+    "bytes": 87212
+  },
+  "/audio/ch/fide-french-listening--message-au-repondeur-le-resultat.mp3": {
+    "kind": "practice",
+    "title": "Message au répondeur : le résultat",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 15.8,
+    "bytes": 95132
+  },
+  "/audio/ch/fide-french-listening--message-au-repondeur-resultat-d-analyse.mp3": {
+    "kind": "practice",
+    "title": "Message au répondeur : résultat d'analyse",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 15.7,
+    "bytes": 94988
+  },
+  "/audio/ch/fide-french-listening--message-d-un-ami-match-reporte.mp3": {
+    "kind": "practice",
+    "title": "Message d'un ami : match reporté",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 13.0,
+    "bytes": 78716
+  },
+  "/audio/ch/fide-french-listening--message-d-un-ami-rendez-vous-au-cinema.mp3": {
+    "kind": "practice",
+    "title": "Message d'un ami : rendez-vous au cinéma",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.1,
+    "bytes": 102908
+  },
+  "/audio/ch/fide-french-listening--message-d-un-collegue-changement-de-salle.mp3": {
+    "kind": "practice",
+    "title": "Message d'un collègue : changement de salle",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 15.5,
+    "bytes": 93548
+  },
+  "/audio/ch/fide-french-listening--message-d-un-collegue-dejeuner-reporte.mp3": {
+    "kind": "practice",
+    "title": "Message d'un collègue : déjeuner reporté",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 16.5,
+    "bytes": 99884
+  },
+  "/audio/ch/fide-french-listening--message-d-un-collegue-manger-a-midi.mp3": {
+    "kind": "practice",
+    "title": "Message d'un collègue : manger à midi",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 14.5,
+    "bytes": 87644
+  },
+  "/audio/ch/fide-french-listening--message-d-une-collegue.mp3": {
+    "kind": "practice",
+    "title": "Message d'une collègue",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 18.0,
+    "bytes": 108668
+  },
+  "/audio/ch/fide-french-listening--message-d-une-voisine-arroser-les-plantes.mp3": {
+    "kind": "practice",
+    "title": "Message d'une voisine : arroser les plantes",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 21.6,
+    "bytes": 129980
+  },
+  "/audio/ch/fide-french-listening--message-de-l-ecole-photo-de-classe.mp3": {
+    "kind": "practice",
+    "title": "Message de l'école : photo de classe",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 19.2,
+    "bytes": 116156
+  },
+  "/audio/ch/fide-french-listening--message-de-l-ecole-reunion-d-information.mp3": {
+    "kind": "practice",
+    "title": "Message de l'école : réunion d'information",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 20.1,
+    "bytes": 121052
+  },
+  "/audio/ch/fide-french-listening--message-de-l-ecole-sortie-a-la-piscine.mp3": {
+    "kind": "practice",
+    "title": "Message de l'école : sortie à la piscine",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 20.0,
+    "bytes": 120908
+  },
+  "/audio/ch/fide-french-listening--message-de-l-ecole-sortie-au-musee.mp3": {
+    "kind": "practice",
+    "title": "Message de l'école : sortie au musée",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 19.4,
+    "bytes": 116732
+  },
+  "/audio/ch/fide-french-listening--message-de-l-ecole-sortie-reportee.mp3": {
+    "kind": "practice",
+    "title": "Message de l'école : sortie reportée",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.4,
+    "bytes": 105068
+  },
+  "/audio/ch/fide-french-listening--message-de-l-employeur-changement-d-horaire.mp3": {
+    "kind": "practice",
+    "title": "Message de l'employeur : changement d'horaire",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 16.5,
+    "bytes": 99884
+  },
+  "/audio/ch/fide-french-listening--message-de-l-employeur-reunion-avancee.mp3": {
+    "kind": "practice",
+    "title": "Message de l'employeur : réunion avancée",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 15.4,
+    "bytes": 93116
+  },
+  "/audio/ch/fide-french-listening--message-de-la-banque-carte-prete.mp3": {
+    "kind": "practice",
+    "title": "Message de la banque : carte prête",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 15.7,
+    "bytes": 94844
+  },
+  "/audio/ch/fide-french-listening--message-de-la-bibliotheque-livre-a-rendre.mp3": {
+    "kind": "practice",
+    "title": "Message de la bibliothèque : livre à rendre",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 19.2,
+    "bytes": 115868
+  },
+  "/audio/ch/fide-french-listening--message-de-la-caisse-maladie.mp3": {
+    "kind": "practice",
+    "title": "Message de la caisse maladie",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 22.0,
+    "bytes": 132860
+  },
+  "/audio/ch/fide-french-listening--message-de-la-creche-fermeture-exceptionnelle.mp3": {
+    "kind": "practice",
+    "title": "Message de la crèche : fermeture exceptionnelle",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 15.5,
+    "bytes": 93836
+  },
+  "/audio/ch/fide-french-listening--message-de-la-creche-fermeture-plus-tot.mp3": {
+    "kind": "practice",
+    "title": "Message de la crèche : fermeture plus tôt",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 19.7,
+    "bytes": 119036
+  },
+  "/audio/ch/fide-french-listening--message-de-la-pharmacie-jour-ferie.mp3": {
+    "kind": "practice",
+    "title": "Message de la pharmacie : jour férié",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 19.6,
+    "bytes": 118028
+  },
+  "/audio/ch/fide-french-listening--message-de-la-pharmacie-medicament-pret.mp3": {
+    "kind": "practice",
+    "title": "Message de la pharmacie : médicament prêt",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.2,
+    "bytes": 109964
+  },
+  "/audio/ch/fide-french-listening--message-de-la-regie-visite-de-l-appartement.mp3": {
+    "kind": "practice",
+    "title": "Message de la régie : visite de l'appartement",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 24.1,
+    "bytes": 145244
+  },
+  "/audio/ch/fide-french-listening--message-de-la-regie.mp3": {
+    "kind": "practice",
+    "title": "Message de la régie",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 22.4,
+    "bytes": 135308
+  },
+  "/audio/ch/fide-french-listening--message-de-la-voisine-cle.mp3": {
+    "kind": "practice",
+    "title": "Message de la voisine : clé",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.3,
+    "bytes": 110396
+  },
+  "/audio/ch/fide-french-listening--message-de-la-voisine-colis.mp3": {
+    "kind": "practice",
+    "title": "Message de la voisine : colis",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 14.6,
+    "bytes": 88364
+  },
+  "/audio/ch/fide-french-listening--message-de-la-voisine-plantes.mp3": {
+    "kind": "practice",
+    "title": "Message de la voisine : plantes",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 15.2,
+    "bytes": 91820
+  },
+  "/audio/ch/fide-french-listening--message-du-club-cotisation-a-payer.mp3": {
+    "kind": "practice",
+    "title": "Message du club : cotisation à payer",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 16.6,
+    "bytes": 100316
+  },
+  "/audio/ch/fide-french-listening--message-du-club-entrainement-deplace.mp3": {
+    "kind": "practice",
+    "title": "Message du club : entraînement déplacé",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 15.0,
+    "bytes": 90812
+  },
+  "/audio/ch/fide-french-listening--message-du-garage-voiture-prete.mp3": {
+    "kind": "practice",
+    "title": "Message du garage : voiture prête",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 18.6,
+    "bytes": 112412
+  },
+  "/audio/ch/fide-french-listening--message-du-proprietaire-eau-coupee.mp3": {
+    "kind": "practice",
+    "title": "Message du propriétaire : eau coupée",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.9,
+    "bytes": 107948
+  },
+  "/audio/ch/fide-french-listening--message-du-repondeur-cabinet-medical.mp3": {
+    "kind": "practice",
+    "title": "Message du répondeur : cabinet médical",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 21.3,
+    "bytes": 128540
+  },
+  "/audio/ch/fide-french-listening--message-du-secretariat-de-l-ecole.mp3": {
+    "kind": "practice",
+    "title": "Message du secrétariat de l'école",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.9,
+    "bytes": 107948
+  },
+  "/audio/ch/fide-french-listening--message-du-secretariat-documents-manquants.mp3": {
+    "kind": "practice",
+    "title": "Message du secrétariat : documents manquants",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 18.3,
+    "bytes": 110396
+  },
+  "/audio/ch/fide-french-listening--message-du-secretariat-formulaire-a-signer.mp3": {
+    "kind": "practice",
+    "title": "Message du secrétariat : formulaire à signer",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 17.5,
+    "bytes": 105932
+  },
+  "/audio/ch/fide-french-listening--message-rappel-de-rendez-vous-chez-le-dentiste.mp3": {
+    "kind": "practice",
+    "title": "Message : rappel de rendez-vous chez le dentiste",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.6,
+    "bytes": 106508
+  },
+  "/audio/ch/fide-french-listening--message-sur-le-repondeur.mp3": {
+    "kind": "practice",
+    "title": "Message sur le répondeur",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 20.4,
+    "bytes": 123068
+  },
+  "/audio/ch/fide-french-listening--quatre-messages-sur-le-repondeur.mp3": {
+    "kind": "practice",
+    "title": "Quatre messages sur le répondeur",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 4,
+    "rate": 0,
+    "durationSec": 47.6,
+    "bytes": 286220
+  },
+  "/audio/ch/fide-french-listening--renseignement-au-controle-des-habitants-s-annoncer.mp3": {
+    "kind": "practice",
+    "title": "Renseignement au contrôle des habitants : s'annoncer",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 29.7,
+    "bytes": 178796
+  },
+  "/audio/ch/fide-french-listening--renseignement-l-entretien-de-naturalisation.mp3": {
+    "kind": "practice",
+    "title": "Renseignement : l'entretien de naturalisation",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 27.4,
+    "bytes": 164828
+  },
+  "/audio/ch/fide-french-listening--renseignement-le-subside-ou-faire-la-demande.mp3": {
+    "kind": "practice",
+    "title": "Renseignement : le subside — où faire la demande",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 28.2,
+    "bytes": 170156
+  },
+  "/audio/ch/fide-french-listening--renseignement-quels-certificats-de-langue-sont-acceptes.mp3": {
+    "kind": "practice",
+    "title": "Renseignement : quels certificats de langue sont acceptés ?",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 30.6,
+    "bytes": 184412
+  },
+  "/audio/ch/fide-french-listening--visite-guidee-au-musee.mp3": {
+    "kind": "practice",
+    "title": "Visite guidée au musée",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 22.5,
+    "bytes": 135884
+  },
+  "/audio/ch/fide-german-listening--am-schalter-der-einwohnerdienste.mp3": {
+    "kind": "practice",
+    "title": "Am Schalter der Einwohnerdienste",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 38.3,
+    "bytes": 230348
+  },
+  "/audio/ch/fide-german-listening--am-schalter-eine-bestatigung-holen.mp3": {
+    "kind": "practice",
+    "title": "Am Schalter: eine Bestätigung holen",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 34.3,
+    "bytes": 206588
+  },
+  "/audio/ch/fide-german-listening--anruf-aus-der-velowerkstatt.mp3": {
+    "kind": "practice",
+    "title": "Anruf aus der Velowerkstatt",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 21.9,
+    "bytes": 131996
+  },
+  "/audio/ch/fide-german-listening--anruf-bei-der-krankenkasse.mp3": {
+    "kind": "practice",
+    "title": "Anruf bei der Krankenkasse",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 39.8,
+    "bytes": 239564
+  },
+  "/audio/ch/fide-german-listening--anruf-bei-der-verwaltung-heizung.mp3": {
+    "kind": "practice",
+    "title": "Anruf bei der Verwaltung: Heizung",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 38.2,
+    "bytes": 230060
+  },
+  "/audio/ch/fide-german-listening--anruf-beim-kundendienst-internet-gestort.mp3": {
+    "kind": "practice",
+    "title": "Anruf beim Kundendienst: Internet gestört",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 8,
+    "rate": 0,
+    "durationSec": 43.1,
+    "bytes": 259148
+  },
+  "/audio/ch/fide-german-listening--anruf-beim-sportverein.mp3": {
+    "kind": "practice",
+    "title": "Anruf beim Sportverein",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 28.4,
+    "bytes": 170876
+  },
+  "/audio/ch/fide-german-listening--anruf-ein-abo-kundigen.mp3": {
+    "kind": "practice",
+    "title": "Anruf: ein Abo kündigen",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 8,
+    "rate": 0,
+    "durationSec": 36.7,
+    "bytes": 220700
+  },
+  "/audio/ch/fide-german-listening--anruf-eine-auskunft-beim-amt.mp3": {
+    "kind": "practice",
+    "title": "Anruf: eine Auskunft beim Amt",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 30.4,
+    "bytes": 182972
+  },
+  "/audio/ch/fide-german-listening--anruf-eine-bestellung-andern.mp3": {
+    "kind": "practice",
+    "title": "Anruf: eine Bestellung ändern",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 33.0,
+    "bytes": 198380
+  },
+  "/audio/ch/fide-german-listening--anruf-eine-falsche-lieferung-reklamieren.mp3": {
+    "kind": "practice",
+    "title": "Anruf: eine falsche Lieferung reklamieren",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 38.0,
+    "bytes": 228476
+  },
+  "/audio/ch/fide-german-listening--anruf-eine-kurze-umfrage.mp3": {
+    "kind": "practice",
+    "title": "Anruf: eine kurze Umfrage",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 7,
+    "rate": 0,
+    "durationSec": 33.7,
+    "bytes": 202700
+  },
+  "/audio/ch/fide-german-listening--anruf-eine-lieferung-verschieben.mp3": {
+    "kind": "practice",
+    "title": "Anruf: eine Lieferung verschieben",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 32.7,
+    "bytes": 196796
+  },
+  "/audio/ch/fide-german-listening--anruf-eine-rechnung-klaren.mp3": {
+    "kind": "practice",
+    "title": "Anruf: eine Rechnung klären",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 41.7,
+    "bytes": 250796
+  },
+  "/audio/ch/fide-german-listening--anruf-eine-reparatur-nachfragen.mp3": {
+    "kind": "practice",
+    "title": "Anruf: eine Reparatur nachfragen",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 7,
+    "rate": 0,
+    "durationSec": 39.8,
+    "bytes": 239132
+  },
+  "/audio/ch/fide-german-listening--anruf-eine-reservation-andern.mp3": {
+    "kind": "practice",
+    "title": "Anruf: eine Reservation ändern",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 33.8,
+    "bytes": 203420
+  },
+  "/audio/ch/fide-german-listening--anruf-einen-handwerker-bestellen.mp3": {
+    "kind": "practice",
+    "title": "Anruf: einen Handwerker bestellen",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 7,
+    "rate": 0,
+    "durationSec": 33.7,
+    "bytes": 202844
+  },
+  "/audio/ch/fide-german-listening--anruf-einen-handwerker-um-eine-offerte-bitten.mp3": {
+    "kind": "practice",
+    "title": "Anruf: einen Handwerker um eine Offerte bitten",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 8,
+    "rate": 0,
+    "durationSec": 38.2,
+    "bytes": 230060
+  },
+  "/audio/ch/fide-german-listening--anruf-einen-kurs-abmelden.mp3": {
+    "kind": "practice",
+    "title": "Anruf: einen Kurs abmelden",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 29.9,
+    "bytes": 179948
+  },
+  "/audio/ch/fide-german-listening--anruf-einen-schichttausch-abmachen.mp3": {
+    "kind": "practice",
+    "title": "Anruf: einen Schichttausch abmachen",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 34.3,
+    "bytes": 206156
+  },
+  "/audio/ch/fide-german-listening--anruf-einen-termin-beim-amt-verschieben.mp3": {
+    "kind": "practice",
+    "title": "Anruf: einen Termin beim Amt verschieben",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 30.7,
+    "bytes": 184700
+  },
+  "/audio/ch/fide-german-listening--anruf-vom-vermieter-besichtigung-angekundigt.mp3": {
+    "kind": "practice",
+    "title": "Anruf vom Vermieter: Besichtigung angekündigt",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 33.8,
+    "bytes": 203276
+  },
+  "/audio/ch/fide-german-listening--anruf-vom-zahnarzt.mp3": {
+    "kind": "practice",
+    "title": "Anruf vom Zahnarzt",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.8,
+    "bytes": 113420
+  },
+  "/audio/ch/fide-german-listening--anruf-von-der-schule-ihr-kind-ist-krank-geworden.mp3": {
+    "kind": "practice",
+    "title": "Anruf von der Schule: Ihr Kind ist krank geworden",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 24.0,
+    "bytes": 144668
+  },
+  "/audio/ch/fide-german-listening--anrufbeantworter-der-praxis.mp3": {
+    "kind": "practice",
+    "title": "Anrufbeantworter der Praxis",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 23.3,
+    "bytes": 140636
+  },
+  "/audio/ch/fide-german-listening--ansage-am-telefon-warteschleife.mp3": {
+    "kind": "practice",
+    "title": "Ansage am Telefon: Warteschleife",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.0,
+    "bytes": 108668
+  },
+  "/audio/ch/fide-german-listening--ansage-auf-dem-markt.mp3": {
+    "kind": "practice",
+    "title": "Ansage auf dem Markt",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 16.0,
+    "bytes": 96428
+  },
+  "/audio/ch/fide-german-listening--ansage-auf-dem-wochenmarkt.mp3": {
+    "kind": "practice",
+    "title": "Ansage auf dem Wochenmarkt",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 16.9,
+    "bytes": 102332
+  },
+  "/audio/ch/fide-german-listening--ansage-im-einkaufszentrum.mp3": {
+    "kind": "practice",
+    "title": "Ansage im Einkaufszentrum",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 15.6,
+    "bytes": 94268
+  },
+  "/audio/ch/fide-german-listening--ansage-im-hallenbad.mp3": {
+    "kind": "practice",
+    "title": "Ansage im Hallenbad",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 13.0,
+    "bytes": 78428
+  },
+  "/audio/ch/fide-german-listening--ansage-im-kino.mp3": {
+    "kind": "practice",
+    "title": "Ansage im Kino",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 20.3,
+    "bytes": 122636
+  },
+  "/audio/ch/fide-german-listening--ansage-vor-dem-konzert.mp3": {
+    "kind": "practice",
+    "title": "Ansage vor dem Konzert",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 20.0,
+    "bytes": 120620
+  },
+  "/audio/ch/fide-german-listening--auskunft-am-schalter-anmeldung-nach-dem-umzug.mp3": {
+    "kind": "practice",
+    "title": "Auskunft am Schalter: Anmeldung nach dem Umzug",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 28.4,
+    "bytes": 170876
+  },
+  "/audio/ch/fide-german-listening--auskunft-der-gebuhrensack-in-der-neuen-gemeinde.mp3": {
+    "kind": "practice",
+    "title": "Auskunft: der Gebührensack in der neuen Gemeinde",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 28.3,
+    "bytes": 170300
+  },
+  "/audio/ch/fide-german-listening--auskunft-im-kurszentrum.mp3": {
+    "kind": "practice",
+    "title": "Auskunft im Kurszentrum",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 29.3,
+    "bytes": 176204
+  },
+  "/audio/ch/fide-german-listening--auskunft-wo-stelle-ich-das-einburgerungsgesuch.mp3": {
+    "kind": "practice",
+    "title": "Auskunft: Wo stelle ich das Einbürgerungsgesuch?",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 25.7,
+    "bytes": 154604
+  },
+  "/audio/ch/fide-german-listening--auskunft-zum-einburgerungsgesprach.mp3": {
+    "kind": "practice",
+    "title": "Auskunft zum Einbürgerungsgespräch",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 38.3,
+    "bytes": 230636
+  },
+  "/audio/ch/fide-german-listening--bei-der-fuhrung-im-museum.mp3": {
+    "kind": "practice",
+    "title": "Bei der Führung im Museum",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 23.4,
+    "bytes": 140780
+  },
+  "/audio/ch/fide-german-listening--beratung-der-sprachnachweis.mp3": {
+    "kind": "practice",
+    "title": "Beratung: der Sprachnachweis",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 37.2,
+    "bytes": 223724
+  },
+  "/audio/ch/fide-german-listening--beratung-ordentlich-oder-erleichtert-einburgern.mp3": {
+    "kind": "practice",
+    "title": "Beratung: ordentlich oder erleichtert einbürgern?",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 32.7,
+    "bytes": 197084
+  },
+  "/audio/ch/fide-german-listening--der-wetterbericht.mp3": {
+    "kind": "practice",
+    "title": "Der Wetterbericht",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 16.4,
+    "bytes": 99164
+  },
+  "/audio/ch/fide-german-listening--durchsage-am-bahnhof-gleisanderung.mp3": {
+    "kind": "practice",
+    "title": "Durchsage am Bahnhof: Gleisänderung",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 15.3,
+    "bytes": 92684
+  },
+  "/audio/ch/fide-german-listening--durchsage-am-bahnhof.mp3": {
+    "kind": "practice",
+    "title": "Durchsage am Bahnhof",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.2,
+    "bytes": 104060
+  },
+  "/audio/ch/fide-german-listening--durchsage-am-flughafen.mp3": {
+    "kind": "practice",
+    "title": "Durchsage am Flughafen",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.3,
+    "bytes": 110540
+  },
+  "/audio/ch/fide-german-listening--durchsage-im-bus-endstation.mp3": {
+    "kind": "practice",
+    "title": "Durchsage im Bus: Endstation",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 15.6,
+    "bytes": 93980
+  },
+  "/audio/ch/fide-german-listening--durchsage-im-bus.mp3": {
+    "kind": "practice",
+    "title": "Durchsage im Bus",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.0,
+    "bytes": 102620
+  },
+  "/audio/ch/fide-german-listening--durchsage-im-einkaufszentrum.mp3": {
+    "kind": "practice",
+    "title": "Durchsage im Einkaufszentrum",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.7,
+    "bytes": 106796
+  },
+  "/audio/ch/fide-german-listening--durchsage-im-freibad.mp3": {
+    "kind": "practice",
+    "title": "Durchsage im Freibad",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.8,
+    "bytes": 113564
+  },
+  "/audio/ch/fide-german-listening--durchsage-im-hallenbad-bald-schliessung.mp3": {
+    "kind": "practice",
+    "title": "Durchsage im Hallenbad: bald Schliessung",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 16.5,
+    "bytes": 99740
+  },
+  "/audio/ch/fide-german-listening--durchsage-im-kaufhaus-ein-kind-wird-gesucht.mp3": {
+    "kind": "practice",
+    "title": "Durchsage im Kaufhaus: ein Kind wird gesucht",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 15.4,
+    "bytes": 92828
+  },
+  "/audio/ch/fide-german-listening--durchsage-im-parkhaus.mp3": {
+    "kind": "practice",
+    "title": "Durchsage im Parkhaus",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.8,
+    "bytes": 113708
+  },
+  "/audio/ch/fide-german-listening--durchsage-im-supermarkt.mp3": {
+    "kind": "practice",
+    "title": "Durchsage im Supermarkt",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.5,
+    "bytes": 111836
+  },
+  "/audio/ch/fide-german-listening--durchsage-im-tram.mp3": {
+    "kind": "practice",
+    "title": "Durchsage im Tram",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.8,
+    "bytes": 107228
+  },
+  "/audio/ch/fide-german-listening--durchsage-im-warenhaus-sonderangebot.mp3": {
+    "kind": "practice",
+    "title": "Durchsage im Warenhaus: Sonderangebot",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.0,
+    "bytes": 102908
+  },
+  "/audio/ch/fide-german-listening--durchsage-im-zug-halt-entfallt.mp3": {
+    "kind": "practice",
+    "title": "Durchsage im Zug: Halt entfällt",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 14.3,
+    "bytes": 86204
+  },
+  "/audio/ch/fide-german-listening--durchsage-im-zug-nachster-halt.mp3": {
+    "kind": "practice",
+    "title": "Durchsage im Zug: nächster Halt",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 14.8,
+    "bytes": 89084
+  },
+  "/audio/ch/fide-german-listening--durchsage-im-zug-verpasster-anschluss.mp3": {
+    "kind": "practice",
+    "title": "Durchsage im Zug: verpasster Anschluss",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.1,
+    "bytes": 103340
+  },
+  "/audio/ch/fide-german-listening--durchsage-im-zug-verspatung.mp3": {
+    "kind": "practice",
+    "title": "Durchsage im Zug: Verspätung",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.2,
+    "bytes": 104060
+  },
+  "/audio/ch/fide-german-listening--durchsage-in-der-bibliothek.mp3": {
+    "kind": "practice",
+    "title": "Durchsage in der Bibliothek",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 20.0,
+    "bytes": 120476
+  },
+  "/audio/ch/fide-german-listening--einladung-zur-gemeindeversammlung.mp3": {
+    "kind": "practice",
+    "title": "Einladung zur Gemeindeversammlung",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 27.8,
+    "bytes": 167564
+  },
+  "/audio/ch/fide-german-listening--elterngesprach-eine-empfehlung.mp3": {
+    "kind": "practice",
+    "title": "Elterngespräch: eine Empfehlung",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 29.1,
+    "bytes": 174908
+  },
+  "/audio/ch/fide-german-listening--elterngesprach-in-der-schule.mp3": {
+    "kind": "practice",
+    "title": "Elterngespräch in der Schule",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 3,
+    "rate": 0,
+    "durationSec": 32.5,
+    "bytes": 195932
+  },
+  "/audio/ch/fide-german-listening--erinnerung-der-bibliothek-buch-abgeben.mp3": {
+    "kind": "practice",
+    "title": "Erinnerung der Bibliothek: Buch abgeben",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 21.6,
+    "bytes": 129980
+  },
+  "/audio/ch/fide-german-listening--gesprach-am-elternabend.mp3": {
+    "kind": "practice",
+    "title": "Gespräch am Elternabend",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 32.9,
+    "bytes": 197660
+  },
+  "/audio/ch/fide-german-listening--gesprach-das-wochenende-planen.mp3": {
+    "kind": "practice",
+    "title": "Gespräch: das Wochenende planen",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 27.9,
+    "bytes": 167996
+  },
+  "/audio/ch/fide-german-listening--gesprach-ein-geschenk-aussuchen.mp3": {
+    "kind": "practice",
+    "title": "Gespräch: ein Geschenk aussuchen",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 33.3,
+    "bytes": 200252
+  },
+  "/audio/ch/fide-german-listening--gesprach-ein-konto-bei-der-bank-eroffnen.mp3": {
+    "kind": "practice",
+    "title": "Gespräch: ein Konto bei der Bank eröffnen",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 8,
+    "rate": 0,
+    "durationSec": 38.5,
+    "bytes": 231644
+  },
+  "/audio/ch/fide-german-listening--gesprach-ein-zimmer-streichen.mp3": {
+    "kind": "practice",
+    "title": "Gespräch: ein Zimmer streichen",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 34.5,
+    "bytes": 207884
+  },
+  "/audio/ch/fide-german-listening--gesprach-eine-fahrgemeinschaft-abmachen.mp3": {
+    "kind": "practice",
+    "title": "Gespräch: eine Fahrgemeinschaft abmachen",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 30.8,
+    "bytes": 185276
+  },
+  "/audio/ch/fide-german-listening--gesprach-einen-arzttermin-verschieben.mp3": {
+    "kind": "practice",
+    "title": "Gespräch: einen Arzttermin verschieben",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 31.6,
+    "bytes": 190172
+  },
+  "/audio/ch/fide-german-listening--gesprach-einen-ausflug-planen.mp3": {
+    "kind": "practice",
+    "title": "Gespräch: einen Ausflug planen",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 33.1,
+    "bytes": 199100
+  },
+  "/audio/ch/fide-german-listening--gesprach-einen-deutschkurs-auswahlen.mp3": {
+    "kind": "practice",
+    "title": "Gespräch: einen Deutschkurs auswählen",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 33.2,
+    "bytes": 199820
+  },
+  "/audio/ch/fide-german-listening--gesprach-einen-handwerker-empfehlen.mp3": {
+    "kind": "practice",
+    "title": "Gespräch: einen Handwerker empfehlen",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 27.9,
+    "bytes": 167996
+  },
+  "/audio/ch/fide-german-listening--gesprach-einen-handwerkertermin-abmachen.mp3": {
+    "kind": "practice",
+    "title": "Gespräch: einen Handwerkertermin abmachen",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 7,
+    "rate": 0,
+    "durationSec": 40.0,
+    "bytes": 240572
+  },
+  "/audio/ch/fide-german-listening--gesprach-ferienbetreuung-organisieren.mp3": {
+    "kind": "practice",
+    "title": "Gespräch: Ferienbetreuung organisieren",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 7,
+    "rate": 0,
+    "durationSec": 35.0,
+    "bytes": 210476
+  },
+  "/audio/ch/fide-german-listening--gesprach-kinderbetreuung-organisieren.mp3": {
+    "kind": "practice",
+    "title": "Gespräch: Kinderbetreuung organisieren",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 27.2,
+    "bytes": 164108
+  },
+  "/audio/ch/fide-german-listening--gesprach-mundart-oder-hochdeutsch.mp3": {
+    "kind": "practice",
+    "title": "Gespräch: Mundart oder Hochdeutsch?",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 31.1,
+    "bytes": 187004
+  },
+  "/audio/ch/fide-german-listening--gesprach-uber-den-gebuhrensack.mp3": {
+    "kind": "practice",
+    "title": "Gespräch über den Gebührensack",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 4,
+    "rate": 0,
+    "durationSec": 25.7,
+    "bytes": 154748
+  },
+  "/audio/ch/fide-german-listening--gesprach-uber-die-arbeitszeit.mp3": {
+    "kind": "practice",
+    "title": "Gespräch über die Arbeitszeit",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 35.1,
+    "bytes": 211484
+  },
+  "/audio/ch/fide-german-listening--gesprach-uber-die-wohnungsabgabe.mp3": {
+    "kind": "practice",
+    "title": "Gespräch über die Wohnungsabgabe",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 7,
+    "rate": 0,
+    "durationSec": 41.1,
+    "bytes": 247052
+  },
+  "/audio/ch/fide-german-listening--gesprach-umzugshelfer-organisieren.mp3": {
+    "kind": "practice",
+    "title": "Gespräch: Umzugshelfer organisieren",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 35.9,
+    "bytes": 216092
+  },
+  "/audio/ch/fide-german-listening--gesprach-verheiratet-mit-einer-schweizerin-welcher-weg.mp3": {
+    "kind": "practice",
+    "title": "Gespräch: verheiratet mit einer Schweizerin — welcher Weg?",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 37.6,
+    "bytes": 226028
+  },
+  "/audio/ch/fide-german-listening--in-der-apotheke.mp3": {
+    "kind": "practice",
+    "title": "In der Apotheke",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 30.8,
+    "bytes": 185276
+  },
+  "/audio/ch/fide-german-listening--information-beim-elternabend.mp3": {
+    "kind": "practice",
+    "title": "Information beim Elternabend",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 25.3,
+    "bytes": 152588
+  },
+  "/audio/ch/fide-german-listening--information-im-museum-sonderausstellung.mp3": {
+    "kind": "practice",
+    "title": "Information im Museum: Sonderausstellung",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 20.5,
+    "bytes": 123644
+  },
+  "/audio/ch/fide-german-listening--interview-ein-backer-erzahlt.mp3": {
+    "kind": "practice",
+    "title": "Interview: ein Bäcker erzählt",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 33.4,
+    "bytes": 200828
+  },
+  "/audio/ch/fide-german-listening--interview-eine-freiwillige-erzahlt.mp3": {
+    "kind": "practice",
+    "title": "Interview: eine Freiwillige erzählt",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 36.2,
+    "bytes": 217964
+  },
+  "/audio/ch/fide-german-listening--kurznachricht-eine-neue-buslinie.mp3": {
+    "kind": "practice",
+    "title": "Kurznachricht: eine neue Buslinie",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 21.0,
+    "bytes": 126812
+  },
+  "/audio/ch/fide-german-listening--nachricht-auf-dem-anrufbeantworter.mp3": {
+    "kind": "practice",
+    "title": "Nachricht auf dem Anrufbeantworter",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 20.4,
+    "bytes": 122924
+  },
+  "/audio/ch/fide-german-listening--nachricht-aus-der-apotheke.mp3": {
+    "kind": "practice",
+    "title": "Nachricht aus der Apotheke",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.9,
+    "bytes": 108092
+  },
+  "/audio/ch/fide-german-listening--nachricht-aus-der-bibliothek.mp3": {
+    "kind": "practice",
+    "title": "Nachricht aus der Bibliothek",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 19.5,
+    "bytes": 117596
+  },
+  "/audio/ch/fide-german-listening--nachricht-der-apotheke-feiertag.mp3": {
+    "kind": "practice",
+    "title": "Nachricht der Apotheke: Feiertag",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 21.4,
+    "bytes": 129260
+  },
+  "/audio/ch/fide-german-listening--nachricht-der-hausverwaltung.mp3": {
+    "kind": "practice",
+    "title": "Nachricht der Hausverwaltung",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 26.0,
+    "bytes": 156332
+  },
+  "/audio/ch/fide-german-listening--nachricht-der-nachbarin-bitte-die-katze-futtern.mp3": {
+    "kind": "practice",
+    "title": "Nachricht der Nachbarin: bitte die Katze füttern",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 21.5,
+    "bytes": 129692
+  },
+  "/audio/ch/fide-german-listening--nachricht-des-sportvereins-training-verschoben.mp3": {
+    "kind": "practice",
+    "title": "Nachricht des Sportvereins: Training verschoben",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 20.4,
+    "bytes": 123068
+  },
+  "/audio/ch/fide-german-listening--nachricht-vom-kollegen-mittagessen.mp3": {
+    "kind": "practice",
+    "title": "Nachricht vom Kollegen: Mittagessen",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 15.8,
+    "bytes": 95564
+  },
+  "/audio/ch/fide-german-listening--nachricht-vom-kollegen.mp3": {
+    "kind": "practice",
+    "title": "Nachricht vom Kollegen",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.9,
+    "bytes": 108236
+  },
+  "/audio/ch/fide-german-listening--nachricht-vom-vermieter-wasser-abgestellt.mp3": {
+    "kind": "practice",
+    "title": "Nachricht vom Vermieter: Wasser abgestellt",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.9,
+    "bytes": 113852
+  },
+  "/audio/ch/fide-german-listening--nachricht-vom-zahnarzt-termin.mp3": {
+    "kind": "practice",
+    "title": "Nachricht vom Zahnarzt: Termin",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 19.3,
+    "bytes": 116156
+  },
+  "/audio/ch/fide-german-listening--nachricht-von-der-kita-fruher-schliessen.mp3": {
+    "kind": "practice",
+    "title": "Nachricht von der Kita: früher schliessen",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 19.8,
+    "bytes": 119612
+  },
+  "/audio/ch/fide-german-listening--nachricht-von-der-kita.mp3": {
+    "kind": "practice",
+    "title": "Nachricht von der Kita",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 19.3,
+    "bytes": 116300
+  },
+  "/audio/ch/fide-german-listening--nachricht-von-der-nachbarin-fest-am-wochenende.mp3": {
+    "kind": "practice",
+    "title": "Nachricht von der Nachbarin: Fest am Wochenende",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 20.2,
+    "bytes": 121628
+  },
+  "/audio/ch/fide-german-listening--nachricht-von-der-nachbarin-paket-angenommen.mp3": {
+    "kind": "practice",
+    "title": "Nachricht von der Nachbarin: Paket angenommen",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 14.8,
+    "bytes": 89660
+  },
+  "/audio/ch/fide-german-listening--nachricht-von-der-nachbarin.mp3": {
+    "kind": "practice",
+    "title": "Nachricht von der Nachbarin",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.2,
+    "bytes": 109676
+  },
+  "/audio/ch/fide-german-listening--nachricht-von-der-praxis-termin-bestatigt.mp3": {
+    "kind": "practice",
+    "title": "Nachricht von der Praxis: Termin bestätigt",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.3,
+    "bytes": 110540
+  },
+  "/audio/ch/fide-german-listening--nachricht-von-der-schule-elternabend-verschoben.mp3": {
+    "kind": "practice",
+    "title": "Nachricht von der Schule: Elternabend verschoben",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 20.3,
+    "bytes": 122348
+  },
+  "/audio/ch/fide-german-listening--nachricht-von-der-schule-fruher-schluss.mp3": {
+    "kind": "practice",
+    "title": "Nachricht von der Schule: früher Schluss",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.0,
+    "bytes": 108380
+  },
+  "/audio/ch/fide-german-listening--nachricht-von-der-schule.mp3": {
+    "kind": "practice",
+    "title": "Nachricht von der Schule",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.9,
+    "bytes": 108380
+  },
+  "/audio/ch/fide-german-listening--podcast-tipps-furs-sparen-beim-einkaufen.mp3": {
+    "kind": "practice",
+    "title": "Podcast: Tipps fürs Sparen beim Einkaufen",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 24.5,
+    "bytes": 147692
+  },
+  "/audio/ch/fide-german-listening--radiobeitrag-das-neue-hallenbad.mp3": {
+    "kind": "practice",
+    "title": "Radiobeitrag: das neue Hallenbad",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 21.5,
+    "bytes": 129548
+  },
+  "/audio/ch/fide-german-listening--radiobeitrag-vereine-im-dorf.mp3": {
+    "kind": "practice",
+    "title": "Radiobeitrag: Vereine im Dorf",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 33.4,
+    "bytes": 200972
+  },
+  "/audio/ch/fide-german-listening--sprachnachricht-von-einem-freund.mp3": {
+    "kind": "practice",
+    "title": "Sprachnachricht von einem Freund",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 18.6,
+    "bytes": 112556
+  },
+  "/audio/ch/fide-german-listening--telefonische-auskunft-zur-einburgerung.mp3": {
+    "kind": "practice",
+    "title": "Telefonische Auskunft zur Einbürgerung",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 35.2,
+    "bytes": 211772
+  },
+  "/audio/ch/fide-german-listening--telefonische-auskunft-zur-grundversicherung.mp3": {
+    "kind": "practice",
+    "title": "Telefonische Auskunft zur Grundversicherung",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 28.4,
+    "bytes": 171308
+  },
+  "/audio/ch/fide-german-listening--telefonische-auskunft-zur-pramienverbilligung.mp3": {
+    "kind": "practice",
+    "title": "Telefonische Auskunft zur Prämienverbilligung",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 26.9,
+    "bytes": 162380
+  },
+  "/audio/ch/fide-german-listening--verkehrsmeldung-im-radio.mp3": {
+    "kind": "practice",
+    "title": "Verkehrsmeldung im Radio",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 19.3,
+    "bytes": 116300
+  },
+  "/audio/ch/fide-german-listening--vier-ansagen-im-quartier.mp3": {
+    "kind": "practice",
+    "title": "Vier Ansagen im Quartier",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 4,
+    "rate": 0,
+    "durationSec": 33.9,
+    "bytes": 203708
+  },
+  "/audio/ch/fide-german-listening--vier-kurze-mitteilungen.mp3": {
+    "kind": "practice",
+    "title": "Vier kurze Mitteilungen",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 4,
+    "rate": -5,
+    "durationSec": 35.8,
+    "bytes": 215372
+  },
+  "/audio/ch/fide-german-listening--vier-personen-uber-das-ankommen.mp3": {
+    "kind": "practice",
+    "title": "Vier Personen über das Ankommen",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 4,
+    "rate": 0,
+    "durationSec": 46.3,
+    "bytes": 278300
+  },
+  "/audio/ch/fide-german-listening--vier-personen-uber-ihre-gemeinde.mp3": {
+    "kind": "practice",
+    "title": "Vier Personen über ihre Gemeinde",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 4,
+    "rate": 0,
+    "durationSec": 38.5,
+    "bytes": 231356
+  },
+  "/audio/ch/fide-german-listening--wegbeschreibung-zum-gemeindehaus.mp3": {
+    "kind": "practice",
+    "title": "Wegbeschreibung zum Gemeindehaus",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 22.7,
+    "bytes": 137036
+  },
+  "/audio/ch/fide-german-listening--wetterwarnung-im-radio.mp3": {
+    "kind": "practice",
+    "title": "Wetterwarnung im Radio",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.3,
+    "bytes": 104204
+  },
+  "/audio/ch/fide-german-listening--zwei-kolleginnen-uber-den-deutschkurs.mp3": {
+    "kind": "practice",
+    "title": "Zwei Kolleginnen über den Deutschkurs",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 46.1,
+    "bytes": 277292
+  },
+  "/audio/ch/fide-german-listening--zwei-nachbarn-uber-die-nebenkosten.mp3": {
+    "kind": "practice",
+    "title": "Zwei Nachbarn über die Nebenkosten",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 5,
+    "rate": 0,
+    "durationSec": 33.5,
+    "bytes": 201404
+  },
+  "/audio/ch/fide-german-listening--zwei-stimmen-zum-quartierfest.mp3": {
+    "kind": "practice",
+    "title": "Zwei Stimmen zum Quartierfest",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 2,
+    "rate": 0,
+    "durationSec": 28.1,
+    "bytes": 169436
+  },
+  "/audio/ch/getting-started-french-listening--a-la-caisse.mp3": {
+    "kind": "practice",
+    "title": "À la caisse",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 14.8,
+    "bytes": 89372
+  },
+  "/audio/ch/getting-started-french-listening--annonce-au-magasin.mp3": {
+    "kind": "practice",
+    "title": "Annonce au magasin",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 10.9,
+    "bytes": 65900
+  },
+  "/audio/ch/getting-started-french-listening--deux-collegues-parlent-du-trajet.mp3": {
+    "kind": "practice",
+    "title": "Deux collègues parlent du trajet",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 6,
+    "rate": -5,
+    "durationSec": 32.8,
+    "bytes": 197228
+  },
+  "/audio/ch/getting-started-french-listening--information-au-cours.mp3": {
+    "kind": "practice",
+    "title": "Information au cours",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 14.8,
+    "bytes": 89372
+  },
+  "/audio/ch/getting-started-french-listening--la-meteo-a-la-radio.mp3": {
+    "kind": "practice",
+    "title": "La météo à la radio",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 14.1,
+    "bytes": 85052
+  },
+  "/audio/ch/getting-started-french-listening--la-voisine-sonne.mp3": {
+    "kind": "practice",
+    "title": "La voisine sonne",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 12.9,
+    "bytes": 77996
+  },
+  "/audio/ch/getting-started-french-listening--le-cabinet-appelle.mp3": {
+    "kind": "practice",
+    "title": "Le cabinet appelle",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 16.0,
+    "bytes": 96572
+  },
+  "/audio/ch/getting-started-french-listening--le-chemin-de-la-poste.mp3": {
+    "kind": "practice",
+    "title": "Le chemin de la poste",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 17.0,
+    "bytes": 102620
+  },
+  "/audio/ch/getting-started-french-listening--le-premier-jour-de-travail.mp3": {
+    "kind": "practice",
+    "title": "Le premier jour de travail",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 20.3,
+    "bytes": 122492
+  },
+  "/audio/ch/getting-started-french-listening--le-prix-au-marche-nonante.mp3": {
+    "kind": "practice",
+    "title": "Le prix au marché : nonante",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 11.0,
+    "bytes": 66908
+  },
+  "/audio/ch/getting-started-french-listening--message-du-concierge.mp3": {
+    "kind": "practice",
+    "title": "Message du concierge",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 20.4,
+    "bytes": 123356
+  },
+  "/audio/ch/getting-started-french-listening--quatre-messages-courts.mp3": {
+    "kind": "practice",
+    "title": "Quatre messages courts",
+    "voices": [
+      "fr-CH-ArianeNeural",
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 4,
+    "rate": -5,
+    "durationSec": 36.3,
+    "bytes": 218396
+  },
+  "/audio/ch/getting-started-french-listening--quelque-chose-contre-le-rhume.mp3": {
+    "kind": "practice",
+    "title": "Quelque chose contre le rhume",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 15.3,
+    "bytes": 92540
+  },
+  "/audio/ch/getting-started-french-listening--septante-nonante-et-huitante.mp3": {
+    "kind": "practice",
+    "title": "Septante, nonante — et huitante ?",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 22.6,
+    "bytes": 136460
+  },
+  "/audio/ch/getting-started-french-listening--un-message-de-sara.mp3": {
+    "kind": "practice",
+    "title": "Un message de Sara",
+    "voices": [
+      "fr-CH-FabriceNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 14.2,
+    "bytes": 85916
+  },
+  "/audio/ch/getting-started-german-listening--an-der-kasse.mp3": {
+    "kind": "practice",
+    "title": "An der Kasse",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 12.8,
+    "bytes": 77564
+  },
+  "/audio/ch/getting-started-german-listening--anruf-von-der-praxis.mp3": {
+    "kind": "practice",
+    "title": "Anruf von der Praxis",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 18.7,
+    "bytes": 112556
+  },
+  "/audio/ch/getting-started-german-listening--ansage-im-laden.mp3": {
+    "kind": "practice",
+    "title": "Ansage im Laden",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 11.3,
+    "bytes": 68348
+  },
+  "/audio/ch/getting-started-german-listening--das-wetter-am-radio.mp3": {
+    "kind": "practice",
+    "title": "Das Wetter am Radio",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 12.5,
+    "bytes": 75548
+  },
+  "/audio/ch/getting-started-german-listening--der-erste-arbeitstag.mp3": {
+    "kind": "practice",
+    "title": "Der erste Arbeitstag",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 21.8,
+    "bytes": 131132
+  },
+  "/audio/ch/getting-started-german-listening--der-weg-zur-post.mp3": {
+    "kind": "practice",
+    "title": "Der Weg zur Post",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 16.4,
+    "bytes": 99308
+  },
+  "/audio/ch/getting-started-german-listening--die-nachbarin-klingelt.mp3": {
+    "kind": "practice",
+    "title": "Die Nachbarin klingelt",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 12.6,
+    "bytes": 75980
+  },
+  "/audio/ch/getting-started-german-listening--durchsage-im-zug.mp3": {
+    "kind": "practice",
+    "title": "Durchsage im Zug",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 14.2,
+    "bytes": 85772
+  },
+  "/audio/ch/getting-started-german-listening--eine-nachricht-von-sara.mp3": {
+    "kind": "practice",
+    "title": "Eine Nachricht von Sara",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 12.9,
+    "bytes": 78284
+  },
+  "/audio/ch/getting-started-german-listening--etwas-gegen-die-erkaltung-holen.mp3": {
+    "kind": "practice",
+    "title": "Etwas gegen die Erkältung holen",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 15.8,
+    "bytes": 95564
+  },
+  "/audio/ch/getting-started-german-listening--im-kurs-information.mp3": {
+    "kind": "practice",
+    "title": "Im Kurs: Information",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 14.3,
+    "bytes": 86348
+  },
+  "/audio/ch/getting-started-german-listening--mundart-und-hochdeutsch.mp3": {
+    "kind": "practice",
+    "title": "Mundart und Hochdeutsch",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 23.8,
+    "bytes": 143660
+  },
+  "/audio/ch/getting-started-german-listening--nachricht-vom-hauswart.mp3": {
+    "kind": "practice",
+    "title": "Nachricht vom Hauswart",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 17.5,
+    "bytes": 105788
+  },
+  "/audio/ch/getting-started-german-listening--vier-kurze-nachrichten.mp3": {
+    "kind": "practice",
+    "title": "Vier kurze Nachrichten",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 4,
+    "rate": -5,
+    "durationSec": 37.8,
+    "bytes": 227468
+  },
+  "/audio/ch/getting-started-german-listening--zwei-kolleginnen-sprechen-uber-den-weg-zur-arbeit.mp3": {
+    "kind": "practice",
+    "title": "Zwei Kolleginnen sprechen über den Weg zur Arbeit",
+    "voices": [
+      "de-CH-JanNeural",
+      "de-CH-LeniNeural"
+    ],
+    "turns": 6,
+    "rate": -5,
+    "durationSec": 32.9,
+    "bytes": 198236
+  },
+  "/audio/ch/telc-goethe-german-listening--anruf-beim-kundendienst.mp3": {
+    "kind": "practice",
+    "title": "Anruf beim Kundendienst",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 10.8,
+    "bytes": 65180
+  },
+  "/audio/ch/telc-goethe-german-listening--ansage-am-bahnhof.mp3": {
+    "kind": "practice",
+    "title": "Ansage am Bahnhof",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 9.2,
+    "bytes": 55676
+  },
+  "/audio/ch/telc-goethe-german-listening--ansage-der-gemeinde.mp3": {
+    "kind": "practice",
+    "title": "Ansage der Gemeinde",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 9.1,
+    "bytes": 55388
+  },
+  "/audio/ch/telc-goethe-german-listening--ansage-im-bus.mp3": {
+    "kind": "practice",
+    "title": "Ansage im Bus",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 8.4,
+    "bytes": 50924
+  },
+  "/audio/ch/telc-goethe-german-listening--ansage-im-zug.mp3": {
+    "kind": "practice",
+    "title": "Ansage im Zug",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 9.9,
+    "bytes": 59852
+  },
+  "/audio/ch/telc-goethe-german-listening--ansage-in-der-bibliothek.mp3": {
+    "kind": "practice",
+    "title": "Ansage in der Bibliothek",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 10.2,
+    "bytes": 62012
+  },
+  "/audio/ch/telc-goethe-german-listening--durchsage-im-einkaufszentrum.mp3": {
+    "kind": "practice",
+    "title": "Durchsage im Einkaufszentrum",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 10.8,
+    "bytes": 65468
+  },
+  "/audio/ch/telc-goethe-german-listening--durchsage-im-hallenbad.mp3": {
+    "kind": "practice",
+    "title": "Durchsage im Hallenbad",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 9.5,
+    "bytes": 57692
+  },
+  "/audio/ch/telc-goethe-german-listening--nachricht-auf-dem-telefon-arzttermin.mp3": {
+    "kind": "practice",
+    "title": "Nachricht auf dem Telefon: Arzttermin",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 13.6,
+    "bytes": 82316
+  },
+  "/audio/ch/telc-goethe-german-listening--nachricht-der-kita.mp3": {
+    "kind": "practice",
+    "title": "Nachricht der Kita",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 10.7,
+    "bytes": 64892
+  },
+  "/audio/ch/telc-goethe-german-listening--nachricht-einer-freundin.mp3": {
+    "kind": "practice",
+    "title": "Nachricht einer Freundin",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 7.7,
+    "bytes": 46892
+  },
+  "/audio/ch/telc-goethe-german-listening--nachricht-einer-kollegin.mp3": {
+    "kind": "practice",
+    "title": "Nachricht einer Kollegin",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 9.3,
+    "bytes": 56540
+  },
+  "/audio/ch/telc-goethe-german-listening--nachricht-vom-hauswart.mp3": {
+    "kind": "practice",
+    "title": "Nachricht vom Hauswart",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 12.3,
+    "bytes": 74252
+  },
+  "/audio/ch/telc-goethe-german-listening--nachricht-von-der-schule.mp3": {
+    "kind": "practice",
+    "title": "Nachricht von der Schule",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 11.5,
+    "bytes": 69788
+  },
+  "/audio/ch/telc-goethe-german-listening--wetterbericht.mp3": {
+    "kind": "practice",
+    "title": "Wetterbericht",
+    "voices": [
+      "de-CH-JanNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 8.2,
+    "bytes": 49628
+  }
+}

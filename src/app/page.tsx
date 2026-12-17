@@ -30,7 +30,7 @@ const PROMISES = [
   {
     title: "Honest readiness, not a fake score",
     detail:
-      "Reading and Listening are auto-marked to a clear per-skill band. Writing and Speaking get AI feedback labelled an estimate. We band each skill separately rather than averaging them, because the levels are not symmetrical — speaking is asked a full level above writing, and one blended number would hide exactly the gap that decides your case.",
+      "Reading and Listening are auto-marked to a clear per-skill band. Writing and Speaking get AI feedback labelled an estimate (speaking answers are typed and graded as text). We band each skill separately rather than averaging them, because the levels are not symmetrical — speaking is asked a full level above writing, and one blended number would hide exactly the gap that decides your case.",
   },
   {
     title: "100% original material",
@@ -45,17 +45,17 @@ const PROMISES = [
 ] as const;
 
 const PRICING_LINES = [
-  "Full access to Writing & Speaking AI-evaluation across every track",
+  "Unlimited AI feedback on Writing and Speaking across every track (speaking answers are typed and graded as text)",
   "Free, unlimited auto-marked Reading, Listening and local-knowledge practice sets",
   "AI analysis modelled on the real task formats and criteria — always an estimate, never an official result",
-  "Full timed mock for your chosen test, with per-skill readiness and progress tracking",
+  "Timed practice mock for your chosen test, with an estimated level per part and a model answer for every task",
   "Flat $12/month with one-click cancellation inside your account",
 ] as const;
 
 const FAQ = [
   {
     q: "Which tests does AlmiSwiss cover?",
-    a: "fide — the Swiss test used as proof of language for settlement permits and naturalisation — across Reading, Listening, Writing and Speaking, in German or French. Plus canton local-knowledge practice. We also point you to the SEM-recognised certificate alternatives (telc/Goethe for German, DELF/TCF for French, CELI for Italian) where your procedure accepts them. You pick your track and language in your account, and your practice and full mock run for it.",
+    a: "fide — the Swiss test used as proof of language for settlement permits and naturalisation — across Reading, Listening, Writing and Speaking, in German or French. Plus canton local-knowledge practice. We also point you to the SEM-recognised certificate alternatives (telc/Goethe for German, DELF/TCF for French, CELI for Italian) where your procedure accepts them. You pick your track and language in your account, and your practice and timed mock run for it.",
   },
   {
     q: "What language level do I need for Swiss naturalisation?",
@@ -83,7 +83,7 @@ const FAQ = [
   },
   {
     q: "How much does AlmiSwiss cost?",
-    a: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. Reading, Listening and local-knowledge practice are free. In your free 48 hours you can also practise Writing and Speaking, with 1 AI-scored Writing and 1 AI-scored Speaking; unlimited AI feedback and the full timed mock are part of the subscription.",
+    a: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. Reading, Listening and local-knowledge practice are free. In your free 48 hours you can also practise Writing and Speaking, with 1 AI-scored Writing and 1 AI-scored Speaking; unlimited AI feedback and the timed practice mock are part of the subscription.",
   },
 ] as const;
 
@@ -261,8 +261,8 @@ export default function Home() {
         <div className="mx-auto max-w-6xl">
           <h2 className="text-center text-3xl font-semibold text-almi-ink">Start from your goal</h2>
           <p className="mx-auto mt-3 max-w-2xl text-center text-base text-almi-text-muted">
-            Reading, Listening and the society knowledge questions are auto-marked and free to practise.
-            Writing and Speaking are graded with honest AI feedback against each exam's real criteria.
+            Reading, Listening and the local-knowledge questions are auto-marked and free to practise.
+            Writing and Speaking are graded with honest AI feedback against each exam's real criteria (speaking answers are typed and graded as text).
           </p>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {TRACKS.map((t) => (

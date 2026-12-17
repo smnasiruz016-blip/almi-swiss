@@ -190,4 +190,11 @@ export interface ProductivePayload {
   criteria: string[];
   charBand?: { min: number; max: number };
   minSeconds?: number;
+  /** RR-447 · the fide mock-A tasks state their length in words and give preparation time. */
+  wordRange?: [number, number];
+  prepSeconds?: number;
+  /** RR-447 · which fide part a task belongs to ("Schreiben A1–A2", "Parler B1"), shown above the task. */
+  part?: string;
+  // NOTE: payload.modelAnswer exists in the bundles but is NOT part of this client type: the pages strip it
+  // (lib/ch/client-item.ts) and it reaches the browser only after submit (practice) or Finish (mock).
 }

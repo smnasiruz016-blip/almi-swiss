@@ -74,7 +74,7 @@ export default async function AccountPage({
       )}
       {params.saved && (
         <div className="rounded-xl border border-almi-teal/30 bg-almi-teal/10 px-4 py-3 text-sm text-almi-ink">
-          Saved. Your practice and full mock now run at the exam you chose.
+          Saved. Your practice and timed mock now run at the exam you chose.
         </div>
       )}
       {params.needexam && (
@@ -129,7 +129,7 @@ export default async function AccountPage({
           <p className="mt-3 text-sm text-almi-text-muted">
             Reading, Listening and local-knowledge practice is free. For the first 48 hours after sign-up (no card) you can
             also practise Writing and Speaking, with 1 AI-scored Writing and 1 AI-scored Speaking. Unlock for $12/month for
-            unlimited AI feedback and the full timed mock; cancel anytime.
+            unlimited AI feedback and the timed practice mock; cancel anytime.
           </p>
         )}
       </section>
@@ -161,7 +161,7 @@ export default async function AccountPage({
       <section className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-6 shadow-sm">
         <h2 className="text-lg font-semibold text-almi-ink">What are you preparing for?</h2>
         <p className="mt-1 text-sm text-almi-text-muted">
-          Pick your goal and the language your canton uses — both, because “fide” on its own does not identify a test. This sets the default for your practice and full mock. You can change it any time.
+          Pick your goal and the language your canton uses — both, because “fide” on its own does not identify a test. This sets the default for your practice and timed mock. You can change it any time.
         </p>
         <form action={setExam} className="mt-4 flex flex-wrap items-center gap-3">
           <select

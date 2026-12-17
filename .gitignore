@@ -15,7 +15,11 @@ dist/
 # page. Not repo content; re-download rather than carry them in history.
 .piper-voices/
 
-# Rendered listening audio — 411 MB of WAV, DELIBERATELY not committed.
+# RR-447: the OLD Piper WAV renders (411 MB) stay out of git. The live clips are the Edge-voice MP3s next to them
+# (public/audio/ch/*.mp3, ~0.1 MB each), which ARE committed: leaving the whole folder out is why all 340 audioUrl
+# values returned 404 on the live site. Re-render the MP3s with scripts/audio/render-edge.py.
+#
+# Old note on the WAVs — 411 MB of WAV, DELIBERATELY not committed.
 #
 # It is fully regenerable and deterministic: the transcripts in src/data/items and
 # scripts/items/synth-listening.py together decide every sample. Putting 411 MB of binary
@@ -24,4 +28,4 @@ dist/
 # copy, so DO NOT `git clean -fdx` this working tree without re-rendering afterwards:
 #   python scripts/items/synth-listening.py
 #   python scripts/items/verify-listening-audio.py
-public/audio/ch/
+public/audio/ch/*.wav
