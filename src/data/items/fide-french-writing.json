@@ -10,6 +10,9 @@
     "title": "Formulaire : annonce d'arrivée",
     "prompt": "Complétez le champ libre en faisant des phrases entières. Écrivez 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "J'habite dans cet appartement depuis le 1er mars. J'habite ici avec mon mari et nos deux enfants. Notre fille a sept ans et notre fils a quatre ans. Avant, nous habitions à Genève."
+      },
       "stimulus": "Vous venez d'emménager dans une nouvelle commune. Sur le formulaire d'annonce du contrôle des habitants, il y a un champ libre : « Remarques : depuis quand habitez-vous ici, et qui vit avec vous dans le logement ? »",
       "criteria": [
         "Indique une date d'emménagement",
@@ -36,6 +39,9 @@
     "title": "SMS : annuler un rendez-vous",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Ana Pereira. J'ai rendez-vous demain à 15h chez la Dre Keller. Malheureusement, je ne peux pas venir parce que je dois travailler. Est-ce que vous pouvez me donner un nouveau rendez-vous, de préférence le matin ? Merci et meilleures salutations"
+      },
       "stimulus": "Vous avez rendez-vous demain à 15h chez la dentiste, mais vous ne pouvez pas venir parce que vous devez travailler. Écrivez un message au cabinet.",
       "criteria": [
         "Annule clairement le rendez-vous en indiquant le jour et l'heure",
@@ -62,6 +68,9 @@
     "title": "Mot à l'enseignant",
     "prompt": "Écrivez un mot court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Monsieur Favre, ma fille Lina Haddad, de la classe 5P, était malade hier, le 14 novembre. Elle avait de la fièvre et mal à la gorge, elle est donc restée à la maison. Je vous prie d'excuser son absence. Meilleures salutations, Samira Haddad"
+      },
       "stimulus": "Votre fille était malade hier et n'est pas allée à l'école. L'enseignant demande un mot écrit des parents.",
       "criteria": [
         "Nomme l'enfant et le jour d'absence",
@@ -88,6 +97,9 @@
     "title": "Petite annonce dans l'entrée",
     "prompt": "Rédigez une annonce courte. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "À donner ! J'ai une armoire blanche à deux portes, en bon état. Elle mesure environ 1,80 mètre de haut. Elle est gratuite, mais il faut venir la chercher. Si vous êtes intéressé, sonnez chez Silva au 2e étage ou appelez le 079 123 45 67."
+      },
       "stimulus": "Vous voulez donner une armoire dont vous n'avez plus besoin. Vous accrochez une annonce dans l'entrée de l'immeuble.",
       "criteria": [
         "Dit ce qui est proposé et que c'est gratuit",
@@ -114,6 +126,9 @@
     "title": "Message à une voisine",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère Madame Rochat, nous partons en vacances du 12 au 19 juillet. Est-ce que vous pourriez relever notre courrier pendant cette semaine ? Je vous laisse la clé de la boîte aux lettres. Un grand merci ! Amitiés, Famille Rossi"
+      },
       "stimulus": "Vous partez une semaine en vacances. Vous demandez à votre voisine de relever votre courrier. Écrivez-lui un message.",
       "criteria": [
         "Formule la demande clairement",
@@ -140,6 +155,9 @@
     "title": "Courriel à la régie : le chauffage",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'habite à la rue du Lac 8, au troisième étage à gauche. Depuis trois jours, le chauffage du salon ne fonctionne plus. Le radiateur reste froid et il fait seulement 16 degrés dans la pièce. Les autres radiateurs marchent. Pourriez-vous envoyer quelqu'un cette semaine ? Je suis à la maison le matin. Merci d'avance. Meilleures salutations, Daniel Okafor"
+      },
       "stimulus": "Depuis trois jours, le chauffage de votre salon ne fonctionne plus. Il fait froid. Écrivez à votre régie.",
       "criteria": [
         "Décrit le problème et depuis quand il dure",
@@ -167,6 +185,9 @@
     "title": "Courriel à la commune : demander un document",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, mon employeur me demande une attestation de domicile. Voici mes données : Samuel Mensah, né le 4 mai 1990, chemin des Fleurs 21, 1950 Sion. Est-ce que vous pouvez m'envoyer cette attestation par la poste ? Combien coûte-t-elle et comment puis-je payer ? Je travaille la journée et je ne peux pas venir au guichet. Merci beaucoup. Meilleures salutations, Samuel Mensah"
+      },
       "stimulus": "Vous avez besoin d'une attestation de domicile pour votre employeur. Écrivez au contrôle des habitants de votre commune.",
       "criteria": [
         "Dit précisément quel document est demandé",
@@ -194,6 +215,9 @@
     "title": "Répondre à une invitation",
     "prompt": "Répondez à l'invitation. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Salut Marco, merci beaucoup pour ton invitation à ton anniversaire samedi soir ! Ça me fait vraiment plaisir. Malheureusement, je ne peux pas venir : ma belle-mère est chez nous tout le week-end et je dois rester avec elle. Je suis désolé. On pourrait boire un verre ensemble la semaine prochaine pour fêter ça ? Je te souhaite une super soirée ! Amitiés, Tarek"
+      },
       "stimulus": "Un collègue vous invite à son anniversaire samedi soir. Vous ne pouvez pas venir : votre belle-mère est en visite ce week-end. Répondez-lui.",
       "criteria": [
         "Remercie pour l'invitation",
@@ -221,6 +245,9 @@
     "title": "Mot au secrétariat de l'école",
     "prompt": "Rédigez un message. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, je suis la mère d'Elif Demir, en classe 3P. Je viendrai avec plaisir à la réunion de parents mardi à 19h30. Je comprends bien le français quand on parle lentement, mais quand cela va vite, j'ai encore des difficultés. Vous avez écrit qu'on peut annoncer un besoin de traduction. Est-ce qu'une traduction en turc serait possible ? Merci beaucoup. Meilleures salutations, Zeynep Demir"
+      },
       "stimulus": "La réunion de parents a lieu mardi à 19h30. Vous voulez venir, mais vous comprenez encore mal le français à l'oral quand cela va vite. L'école a écrit qu'on peut annoncer un besoin de traduction. Écrivez au secrétariat.",
       "criteria": [
         "Confirme la présence",
@@ -248,6 +275,9 @@
     "title": "Message à l'employeur : enfant malade",
     "prompt": "Écrivez un message. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Madame Favre, mon fils Noah est malade ce matin. Il a de la fièvre et il ne peut pas aller à la crèche. Je dois donc rester à la maison avec lui aujourd'hui. Je suis désolée pour ce changement de dernière minute. Je vous tiendrai au courant pour demain. Si nécessaire, je peux répondre aux courriels depuis la maison. Meilleures salutations, Elena Popescu"
+      },
       "stimulus": "Votre fils est malade ce matin et vous devez rester à la maison. Écrivez à votre responsable.",
       "criteria": [
         "Annonce l'absence pour aujourd'hui",
@@ -275,6 +305,9 @@
     "title": "Résiliation du bail",
     "prompt": "Rédigez la lettre. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, par la présente, je résilie le bail de mon appartement de 3 pièces à la rue de la Gare 12, 2000 Neuchâtel, pour le 30 septembre, en respectant le délai de résiliation. Je vous prie de me confirmer la réception de cette lettre et de me proposer une date pour l'état des lieux. Veuillez agréer, Madame, Monsieur, mes salutations distinguées. Ali Hosseini"
+      },
       "stimulus": "Vous déménagez et devez résilier votre appartement par écrit auprès de la régie. La résiliation doit être claire et sans ambiguïté.",
       "criteria": [
         "Résilie clairement, avec l'adresse du logement",
@@ -302,6 +335,9 @@
     "title": "Contester une facture",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'ai reçu le 10 juin votre facture de 49 francs pour l'abonnement Internet du mois de juin. Or, j'ai résilié cet abonnement il y a deux mois, le 3 avril, et vous m'avez confirmé la résiliation par courriel le 5 avril. Je joins une copie de cette confirmation. Je n'ai donc plus aucun contrat avec vous depuis fin avril. Je vous prie d'annuler cette facture et de me le confirmer par écrit. Je vous remercie de votre compréhension. Meilleures salutations, Peter Ivanov"
+      },
       "stimulus": "Vous avez reçu une facture pour un abonnement que vous avez résilié il y a deux mois. Vous avez la confirmation écrite de la résiliation. Écrivez à l'entreprise.",
       "criteria": [
         "Nomme la facture (date, montant ou numéro de référence)",
@@ -330,6 +366,9 @@
     "title": "Courrier au journal communal",
     "prompt": "Rédigez la lettre de lecteur. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'ai appris que la commune envisage de réduire les horaires de la bibliothèque. Je trouve cela très dommage. La bibliothèque est un lieu important pour les familles : les enfants y découvrent les livres, et c'est gratuit. Pour les personnes qui apprennent le français, comme moi, c'est aussi un endroit pour lire, écouter des livres audio et rencontrer d'autres gens. Si la bibliothèque ferme plus tôt, beaucoup de personnes qui travaillent ne pourront plus y aller. Je comprends que la commune doit faire des économies. Mais je propose plutôt de garder au moins un soir par semaine et le samedi matin. Meilleures salutations, Rahel Tesfaye, Monthey"
+      },
       "stimulus": "Votre commune envisage de réduire les horaires de la bibliothèque. Vous trouvez cela dommage, en particulier pour les familles et les personnes qui apprennent le français. Écrivez au journal communal.",
       "criteria": [
         "Nomme le sujet dès le début",
@@ -358,6 +397,9 @@
     "title": "Lettre de motivation, court passage",
     "prompt": "Rédigez le passage. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Ce poste d'assistante en soins m'intéresse beaucoup, car j'aime travailler avec les personnes âgées et je veux les aider à garder une bonne qualité de vie. Dans mon pays, j'ai soigné ma grand-mère pendant trois ans, à la maison. En Suisse, j'ai suivi le cours d'auxiliaire de santé de la Croix-Rouge et j'ai fait un stage de deux mois dans un EMS à Lausanne. J'y ai appris à aider pour la toilette, les repas et les déplacements. Je suis patiente, calme et fiable, et je travaille volontiers en équipe. Les horaires irréguliers ne me posent pas de problème."
+      },
       "stimulus": "Vous postulez comme assistant ou assistante en soins dans un EMS. Rédigez le passage de votre lettre où vous expliquez pourquoi ce poste vous intéresse et ce que vous apportez.",
       "criteria": [
         "Fait un lien entre son propre parcours et le poste",
@@ -386,6 +428,9 @@
     "title": "Répondre à la régie après l'état des lieux",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, vous souhaitez retenir 400 francs sur ma garantie de loyer pour des trous dans les murs de l'appartement de la rue du Midi 7. Je ne suis pas d'accord. Il s'agit de quelques petits trous de chevilles pour des cadres. Après sept ans de location, c'est une usure normale, qui n'est pas à la charge du locataire. De plus, j'ai bouché les trous avant l'état des lieux. Je vous prie donc de me rembourser la garantie complète. Si vous maintenez votre position, merci de m'envoyer un décompte détaillé avec des photos. Meilleures salutations, Jovana Marković"
+      },
       "stimulus": "Après l'état des lieux de sortie, la régie veut retenir 400 francs sur votre garantie pour des trous dans les murs. Vous estimez qu'il s'agit d'usure normale. Écrivez à la régie.",
       "criteria": [
         "Renvoie à l'état des lieux et à sa date",
@@ -414,6 +459,9 @@
     "title": "SMS à un ami : arriver plus tard",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Salut Karim, désolé, je dois rester plus longtemps au travail. J'arrive environ une demi-heure plus tard, vers 15h30. On se retrouve directement au café de la gare ? Comme ça tu peux attendre au chaud. À tout à l'heure ! Yusuf"
+      },
       "stimulus": "Vous avez rendez-vous avec votre ami Karim à 15h, mais vous serez en retard d'environ une demi-heure à cause du travail. Écrivez-lui un court SMS : prévenez-le, excusez-vous et proposez un lieu de rendez-vous.",
       "charBand": {
         "min": 150,
@@ -440,6 +488,9 @@
     "title": "Mot au voisin : emprunter une échelle",
     "prompt": "Écrivez un mot court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Monsieur Aebi, je voudrais accrocher un tableau dans mon salon et j'ai besoin d'une échelle. Est-ce que je pourrais emprunter la vôtre samedi matin ? Je vous la rends le soir même. Merci beaucoup ! Meilleures salutations, Kenan, 2e étage"
+      },
       "stimulus": "Vous voulez accrocher un tableau et vous avez besoin d'une échelle. Écrivez un court mot à votre voisin, Monsieur Aebi : demandez poliment si vous pouvez emprunter son échelle et dites quand vous la rendrez.",
       "charBand": {
         "min": 150,
@@ -466,6 +517,9 @@
     "title": "Courriel à la crèche : jours de vacances",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère équipe de la crèche, dans deux semaines, nous partons une semaine en vacances. Notre fille Mila ne viendra donc pas du lundi 7 juillet au vendredi 11 juillet. Elle sera de retour le lundi 14 juillet. Est-ce que nous devons quand même payer cette semaine ? Merci d'avance pour votre réponse. Meilleures salutations, Famille Popović"
+      },
       "stimulus": "Votre enfant va à la crèche. Dans deux semaines, vous partez une semaine en vacances et votre enfant ne viendra pas. Écrivez un court courriel à la crèche : indiquez les jours exacts et demandez si vous devez quand même payer cette semaine-là.",
       "charBand": {
         "min": 250,
@@ -492,6 +546,9 @@
     "title": "Petite annonce : meuble à donner",
     "prompt": "Rédigez une annonce courte. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "À donner ! J'ai un canapé gris pour trois personnes et une petite table ronde en bois. Les deux sont en bon état, le canapé a seulement une petite tache. Les meubles sont gratuits, il faut juste venir les chercher vous-même. Si vous êtes intéressé, appelez-moi ou envoyez un SMS au 079 222 11 00. Ali, 3e étage"
+      },
       "stimulus": "Vous avez un canapé et une petite table dont vous n'avez plus besoin et que vous souhaitez donner. Rédigez une courte annonce pour le panneau de l'immeuble : décrivez les meubles, dites qu'ils sont gratuits et comment vous joindre.",
       "charBand": {
         "min": 250,
@@ -518,6 +575,9 @@
     "title": "Courriel à la régie : réparation non faite",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, le 10 octobre, je vous ai signalé par téléphone et par courriel que la fenêtre de ma chambre ne ferme plus correctement. Vous m'avez alors promis une réparation dans la semaine. Malheureusement, rien n'a été fait depuis. Maintenant il commence à faire froid, et de l'air froid entre par la fenêtre. La chambre ne chauffe plus bien et je dois chauffer davantage. Je vous prie donc de me donner d'ici la fin de la semaine une date précise pour la réparation. Je suis généralement à la maison le matin. Je vous remercie de votre réponse rapide. Meilleures salutations, Kofi Asante"
+      },
       "stimulus": "Il y a trois semaines, vous avez signalé à votre régie que votre fenêtre ne ferme plus bien. On vous a promis une réparation, mais rien n'a été fait, et il commence à faire froid. Rédigez un courriel objectif : rappelez votre signalement, décrivez les conséquences et demandez un rendez-vous précis.",
       "charBand": {
         "min": 400,
@@ -545,6 +605,9 @@
     "title": "Carte de remerciement à une voisine",
     "prompt": "Écrivez une carte courte. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère Madame Schneider, un grand merci pour votre aide quand j'étais malade ! Vous avez fait mes courses et vous m'avez même apporté de la soupe. C'était très gentil. Maintenant je vais mieux. Est-ce que je peux vous inviter à prendre un café la semaine prochaine ? Amitiés, Leyla"
+      },
       "stimulus": "Votre voisine vous a aidé(e) quand vous étiez malade : elle a fait vos courses. Écrivez-lui une courte carte de remerciement : remerciez-la, dites pour quoi, et proposez de lui rendre service à votre tour.",
       "charBand": {
         "min": 150,
@@ -571,6 +634,9 @@
     "title": "SMS au chef : retard à cause du train",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Monsieur Wyss, je suis désolée, mais mon train a du retard ce matin. J'arriverai au travail environ vingt minutes plus tard, vers 8h20. Je peux rattraper le temps ce soir. Merci de votre compréhension. Fatima"
+      },
       "stimulus": "Ce matin, votre train a du retard et vous arriverez au travail environ vingt minutes plus tard. Écrivez un court SMS à votre chef : excusez-vous, expliquez la raison et dites à quelle heure vous arrivez.",
       "charBand": {
         "min": 150,
@@ -597,6 +663,9 @@
     "title": "Courriel à la bibliothèque : carte perdue",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'ai malheureusement perdu ma carte de bibliothèque. Je m'appelle Oksana Melnyk et mon numéro de lectrice est le 20451. Pourriez-vous bloquer l'ancienne carte ? Est-ce que je peux obtenir une nouvelle carte ? Et est-ce que cela coûte quelque chose ? J'ai encore deux livres empruntés que je rapporterai la semaine prochaine. Merci d'avance. Meilleures salutations, Oksana Melnyk"
+      },
       "stimulus": "Vous avez perdu votre carte de bibliothèque. Écrivez un court courriel à la bibliothèque : signalez la perte, demandez si vous pouvez obtenir une nouvelle carte et si cela coûte quelque chose.",
       "charBand": {
         "min": 250,
@@ -623,6 +692,9 @@
     "title": "Message à l'école : absence d'un jour",
     "prompt": "Écrivez un message. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame Ammann, vendredi prochain, le 21 mars, notre fils Yanis ne pourra pas venir à l'école, parce que nous partons à une fête de famille à Lyon. Je vous annonce donc son absence pour ce jour-là. Est-ce qu'il devra rattraper quelque chose ? Si oui, il le fera volontiers à la maison pendant le week-end. Merci et meilleures salutations, Samia Benali"
+      },
       "stimulus": "Vendredi prochain, votre enfant ne pourra pas aller à l'école parce que vous partez à une fête de famille. Écrivez un court message à l'enseignant(e) : annoncez l'absence et demandez si votre enfant devra rattraper quelque chose.",
       "charBand": {
         "min": 250,
@@ -649,6 +721,9 @@
     "title": "Courrier au journal : une place de jeux",
     "prompt": "Rédigez la lettre de lecteur. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, votre journal parle d'une place de jeux dans notre quartier, et j'aimerais donner mon avis. Dans notre quartier vivent beaucoup de familles avec de jeunes enfants, mais la place de jeux la plus proche est à vingt minutes à pied. Beaucoup d'enfants jouent donc sur le parking, ce qui est dangereux. Une place de jeux serait aussi un lieu de rencontre pour les parents de différents pays. Je propose d'utiliser le pré derrière le collège. Il y a de la place pour des balançoires, un bac à sable et quelques bancs. Bien sûr, c'est la commune qui décide, et cela a un coût. J'espère pourtant qu'elle étudiera cette proposition. Meilleures salutations, Ayşe Kaya"
+      },
       "stimulus": "Dans votre quartier, il y a beaucoup d'enfants mais pas de bonne place de jeux. Le journal communal en discute. Rédigez une lettre de lecteur : expliquez pourquoi une place de jeux serait importante, faites une proposition et restez objectif(ve). Tenez compte du fait que c'est la commune qui décide.",
       "charBand": {
         "min": 400,
@@ -676,6 +751,9 @@
     "title": "Carte de vœux pour un mariage",
     "prompt": "Écrivez une carte courte. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère Julie, cher Samuel, toutes nos félicitations pour votre mariage ! Nous sommes très heureux pour vous. Nous vous souhaitons beaucoup d'amour, de santé et de bonheur pour votre vie à deux. Nous nous réjouissons déjà de la fête et de danser avec vous ! Bisous, Ana et Pedro"
+      },
       "stimulus": "Des amis vont bientôt se marier. Écrivez-leur une courte carte : félicitez-les pour le mariage, souhaitez-leur quelque chose de beau pour l'avenir et dites que vous vous réjouissez de la fête.",
       "charBand": {
         "min": 150,
@@ -702,6 +780,9 @@
     "title": "SMS à une amie : chercher l'enfant",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Salut Sabine, je suis bloquée au travail et je n'arriverai pas à temps. Est-ce que tu peux aller chercher Léo à 15h30 devant l'école des Pâquis ? Il peut attendre chez toi, je passe vers 17h. Je préviens la maîtresse. Mille mercis ! Leila"
+      },
       "stimulus": "Vous êtes bloqué(e) au travail et vous ne pouvez pas aller chercher votre enfant à l'école à temps. Écrivez un court SMS à votre amie : demandez si elle peut chercher votre enfant, dites à quelle heure et où, et remerciez.",
       "charBand": {
         "min": 150,
@@ -728,6 +809,9 @@
     "title": "Courriel au concierge : ampoule cassée",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Monsieur Gerber, dans la cage d'escalier de notre immeuble, à la rue des Alpes 5, l'ampoule entre le deuxième et le troisième étage est grillée. Le soir, il fait très sombre et on voit mal les marches. C'est dangereux, surtout pour les personnes âgées et les enfants. Pourriez-vous la remplacer bientôt ? Merci beaucoup et meilleures salutations, Famille Okoro, 3e étage"
+      },
       "stimulus": "Dans la cage d'escalier de votre immeuble, une ampoule est grillée et il fait sombre le soir. Écrivez un court courriel au concierge : signalez le problème, dites où c'est exactement et demandez de la remplacer bientôt.",
       "charBand": {
         "min": 250,
@@ -754,6 +838,9 @@
     "title": "Annonce : cherche appartement",
     "prompt": "Rédigez une annonce courte. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Cherche appartement ! Nous sommes une famille avec deux enfants et nous cherchons un appartement de 4,5 pièces dans le quartier. Le loyer ne devrait pas dépasser 2'200 francs, charges comprises. Nous cherchons à partir du 1er octobre ou plus tard. Nous sommes calmes et fiables. Merci de contacter la famille Osman au 079 456 12 30. Merci beaucoup !"
+      },
       "stimulus": "Vous cherchez un appartement plus grand dans le quartier. Rédigez une courte annonce pour le panneau : dites ce que vous cherchez (nombre de pièces, loyer approximatif), à partir de quand, et comment vous joindre.",
       "charBand": {
         "min": 250,
@@ -780,6 +867,9 @@
     "title": "Courriel au service clientèle : facture trop élevée",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'ai reçu aujourd'hui la facture de mon abonnement de téléphone pour le mois d'octobre. Mon numéro de client est le 5543210. D'habitude, je paie 39 francs par mois. Cette fois, la facture s'élève à 187 francs. J'ai utilisé mon téléphone comme toujours, je n'étais pas à l'étranger et je n'ai commandé aucun service supplémentaire. Sur la facture figure un poste « Services additionnels » de 148 francs que je ne comprends pas. Je vous prie donc de vérifier cette facture et de la corriger. Merci de m'envoyer ensuite une nouvelle facture. En attendant, je paie le montant habituel de 39 francs. Meilleures salutations, Ahmed Benali"
+      },
       "stimulus": "Vous avez reçu une facture pour votre abonnement de téléphone qui est bien plus élevée que d'habitude. Vous n'avez rien fait de différent. Rédigez un courriel objectif au service clientèle : décrivez le problème, donnez votre numéro de client et les montants, et demandez une vérification et une correction.",
       "charBand": {
         "min": 400,
@@ -807,6 +897,9 @@
     "title": "Message de remerciement après une visite",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère Sandra, cher Michel, merci beaucoup pour ce beau week-end chez vous à Fribourg ! Nous nous sommes sentis comme à la maison. Nous avons surtout adoré la balade dans la vieille ville et votre délicieuse fondue. Maintenant, c'est à vous de venir chez nous à Lausanne ! Bisous, Maria et Luis"
+      },
       "stimulus": "Vous avez passé le week-end chez des amis dans une autre ville. Écrivez-leur un court message : remerciez-les pour leur accueil, dites ce qui vous a particulièrement plu et invitez-les chez vous.",
       "charBand": {
         "min": 150,
@@ -833,6 +926,9 @@
     "title": "SMS au propriétaire : enfermé dehors",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonsoir Monsieur Müller, c'est urgent : j'ai tiré la porte et j'ai oublié la clé à l'intérieur. Je ne peux plus entrer dans l'appartement. Est-ce que vous avez un double de la clé ? Merci de m'appeler au 076 987 12 34. Lena Weiss, appartement 3"
+      },
       "stimulus": "Vous avez tiré la porte de votre appartement derrière vous et vous avez oublié la clé à l'intérieur. Vous ne pouvez plus entrer. Écrivez un court SMS au propriétaire : expliquez le problème, dites que c'est urgent et demandez s'il a une clé de secours.",
       "charBand": {
         "min": 150,
@@ -859,6 +955,9 @@
     "title": "Courriel à l'école : payer une sortie",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame Meier, merci pour l'information sur la sortie de classe. Ma fille Amira se réjouit beaucoup. Comment dois-je payer les 30 francs, et jusqu'à quand ? Est-ce que je peux donner l'argent à Amira dans une enveloppe, ou est-ce que je dois faire un virement ? Merci d'avance pour votre réponse. Meilleures salutations, Rania Saleh"
+      },
       "stimulus": "Votre enfant part en sortie avec la classe ; cela coûte 30 francs. Écrivez un court courriel à l'enseignant(e) : demandez comment et jusqu'à quand payer, et si vous pouvez donner l'argent à votre enfant.",
       "charBand": {
         "min": 250,
@@ -885,6 +984,9 @@
     "title": "Note à la famille : consignes",
     "prompt": "Écrivez une note. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Coucou tout le monde, je rentre seulement à 19h30 aujourd'hui. Il y a des lasagnes dans le frigo. Il faut juste les réchauffer 30 minutes au four, à 180 degrés. S'il vous plaît, achetez encore du lait et du pain, l'argent est sur la table. Et rangez votre chambre ! Merci, à ce soir. Maman"
+      },
       "stimulus": "Vous rentrerez plus tard aujourd'hui. Écrivez une courte note à votre famille : dites à quelle heure vous rentrez, ce qu'il y a à manger et ce qu'il reste à faire à la maison (par exemple faire les courses ou ranger).",
       "charBand": {
         "min": 250,
@@ -911,6 +1013,9 @@
     "title": "Courriel à la régie : ascenseur souvent en panne",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, dans notre immeuble à l'avenue des Bois 22, l'ascenseur est tombé en panne au moins cinq fois ces six dernières semaines, la dernière fois du 2 au 5 novembre. Il est réparé à chaque fois, mais quelques jours plus tard il ne fonctionne de nouveau plus. Pour beaucoup d'habitants, c'est un grand problème. Au cinquième étage vit par exemple une dame âgée qui a beaucoup de peine à monter les escaliers. Elle n'a pas pu faire ses courses pendant plusieurs jours. Les familles avec des poussettes ont aussi de grandes difficultés. Je vous prie donc de faire contrôler l'ascenseur à fond et de résoudre ce problème définitivement. Merci d'informer les habitants des mesures prévues. Meilleures salutations, Tomás García"
+      },
       "stimulus": "Dans votre immeuble, l'ascenseur est tombé en panne plusieurs fois ces dernières semaines. Pour les personnes âgées, c'est un problème. Rédigez un courriel objectif à la régie : décrivez la situation, nommez les conséquences et demandez une solution durable.",
       "charBand": {
         "min": 400,
@@ -938,6 +1043,9 @@
     "title": "Carte : bon rétablissement à un collègue",
     "prompt": "Écrivez une carte courte. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Cher Stéphane, nous avons appris que tu es malade. Nous te souhaitons un très bon rétablissement ! Tu nous manques dans l'équipe, surtout pendant la pause café. Si tu as besoin de quelque chose, par exemple des courses, dis-le-nous. Amitiés, Mirela et toute l'équipe"
+      },
       "stimulus": "Un collègue est malade et absent depuis une semaine. Écrivez-lui une courte carte : souhaitez-lui un bon rétablissement, dites qu'il/elle vous manque dans l'équipe et proposez votre aide.",
       "charBand": {
         "min": 150,
@@ -964,6 +1072,9 @@
     "title": "SMS à une amie : aller au cinéma",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Salut Mira ! Tu as le temps vendredi soir ? J'aimerais aller au cinéma. Au Rex, il y a le nouveau film de Pixar à 20h. On se retrouve à 19h30 devant le cinéma ? Comme ça on peut encore acheter du pop-corn. Dis-moi ! Bises, Nora"
+      },
       "stimulus": "Vous voulez aller au cinéma vendredi soir avec votre amie Mira. Écrivez-lui un court SMS : demandez si elle a le temps, proposez un film et une heure, et dites où vous vous retrouvez.",
       "charBand": {
         "min": 150,
@@ -990,6 +1101,9 @@
     "title": "Courriel au patron : rendez-vous médical",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Monsieur Lüthi, mardi prochain à 10h, j'ai un rendez-vous médical important. Je dois donc m'absenter du travail environ deux heures, de 9h30 à 11h30. Je peux rattraper ces deux heures mercredi ou jeudi en fin de journée. Est-ce que cela vous convient ? Merci de votre compréhension. Meilleures salutations, Petra Novak"
+      },
       "stimulus": "Mardi prochain à 10h, vous avez un rendez-vous médical important et vous devez vous absenter un moment du travail. Écrivez un court courriel à votre patron : informez-le, dites combien de temps vous serez absent(e) et proposez de rattraper le temps.",
       "charBand": {
         "min": 250,
@@ -1016,6 +1130,9 @@
     "title": "Courriel à la crèche : enfant malade",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère équipe de la crèche, notre fils Luca est malheureusement malade. Il a de la fièvre et de la toux depuis hier soir. Il ne peut donc pas venir à la crèche aujourd'hui. Je reste à la maison avec lui et nous allons chez le pédiatre demain. Je vous préviendrai dès qu'il sera de nouveau en bonne santé. Merci et meilleures salutations, Andrea Rossi"
+      },
       "stimulus": "Votre enfant est malade et ne peut pas aller à la crèche aujourd'hui. Écrivez un court courriel à la crèche : annoncez l'absence, donnez brièvement la raison et dites que vous préviendrez quand il/elle sera de nouveau en forme.",
       "charBand": {
         "min": 250,
@@ -1042,6 +1159,9 @@
     "title": "Courriel à la commune : trop peu de places de parc pour vélos",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'habite depuis avril à la rue du Collège 18, au troisième étage. Dans notre immeuble, il n'y a que dix places pour les vélos, mais beaucoup plus de vélos. Toutes les places sont prises et je n'en ai pas pour mon vélo. En ce moment, je dois le monter chaque jour dans l'appartement, ce qui est pénible et abîme la cage d'escalier. J'utilise mon vélo tous les jours pour aller au travail. Je vous prie donc de m'attribuer une place ou de trouver une autre solution, par exemple un support à vélos dans la cour. Existe-t-il une liste d'attente sur laquelle je pourrais m'inscrire ? Merci d'avance pour votre réponse. Meilleures salutations, Jonas Weber"
+      },
       "stimulus": "Dans votre immeuble, il y a trop peu de places pour les vélos, et vous n'en avez pas. Écrivez un courriel à la régie : décrivez la situation, demandez poliment une place ou une solution et demandez s'il existe une liste d'attente.",
       "charBand": {
         "min": 400,
@@ -1069,6 +1189,9 @@
     "title": "Carte : félicitations pour un bébé",
     "prompt": "Écrivez une carte courte. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chers Sophie et Marc, toutes nos félicitations pour la naissance de votre petite Léa ! Nous sommes tellement heureux pour vous. Nous vous souhaitons beaucoup de joie, de douces nuits et à Léa une vie pleine de bonheur. Nous nous réjouissons de venir vous rendre visite ! Bisous, Amina et Karim"
+      },
       "stimulus": "Des amis viennent d'avoir un bébé. Écrivez-leur une courte carte : félicitez-les, souhaitez-leur ainsi qu'au bébé quelque chose de beau, et dites que vous vous réjouissez de leur rendre visite.",
       "charBand": {
         "min": 150,
@@ -1095,6 +1218,9 @@
     "title": "SMS au voisin : réceptionner un colis",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Madame Meyer, demain j'attends un colis important, mais je serai au travail. Est-ce que vous pourriez le réceptionner pour moi ? Il devrait arriver vers 11h. Je passerai le chercher demain soir. Un grand merci ! Nora, 1er étage"
+      },
       "stimulus": "Vous attendez un colis important demain, mais vous serez au travail. Écrivez un court SMS à votre voisine : demandez si elle peut réceptionner le colis pour vous, dites vers quelle heure il arrive et remerciez.",
       "charBand": {
         "min": 150,
@@ -1121,6 +1247,9 @@
     "title": "Courriel à la régie : plaque de nom",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'ai emménagé le 1er juin dans l'appartement de la rue du Bourg 3, au deuxième étage à droite. Sur la boîte aux lettres et sur la porte, mon nom n'est pas encore inscrit. Je reçois donc mal mon courrier. Pourriez-vous ajouter les deux plaques avec mon nom ? Il s'écrit ainsi : Nguyen Van Minh. Merci beaucoup. Meilleures salutations, Nguyen Van Minh"
+      },
       "stimulus": "Vous venez d'emménager. Sur la boîte aux lettres et sur la porte, votre nom n'est pas encore inscrit. Écrivez un court courriel à la régie : signalez le problème et demandez d'ajouter les plaques avec votre nom.",
       "charBand": {
         "min": 250,
@@ -1147,6 +1276,9 @@
     "title": "Note à un collègue : réunion",
     "prompt": "Écrivez une note. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Salut Marco, juste un petit rappel : demain à 9h, nous avons la réunion importante avec le nouveau client. Elle a lieu dans la salle de conférence au deuxième étage. N'oublie pas d'apporter l'offre et les chiffres du mois dernier. La cheffe veut commencer à l'heure. Merci et à demain ! Daria"
+      },
       "stimulus": "Votre collègue a oublié que demain à 9h il y a une réunion importante. Écrivez-lui une courte note : rappelez-lui la réunion, donnez l'heure et le lieu, et dites ce qu'il doit apporter.",
       "charBand": {
         "min": 250,
@@ -1173,6 +1305,9 @@
     "title": "Courriel au service clientèle : facturé deux fois",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, en consultant ma facture du mois d'octobre, j'ai constaté qu'un montant a été facturé deux fois. Mon numéro de client est le 66102. Il s'agit de l'abonnement mensuel de 79 fr. 90, qui apparaît une fois le 1er octobre et une deuxième fois le 3 octobre. Je n'ai pourtant qu'un seul abonnement chez vous et je n'ai rien commandé en double. Il s'agit sans doute d'une erreur technique. Je vous prie de vérifier cette facture et de me rembourser le montant facturé en trop, ou de le déduire de la prochaine facture. Merci de me confirmer la correction par écrit. Meilleures salutations, Ines Duarte"
+      },
       "stimulus": "Sur votre facture, vous voyez qu'un montant a été facturé deux fois. Vous n'avez rien commandé en double. Rédigez un courriel objectif au service clientèle : décrivez le problème, donnez votre numéro de client, les montants et les dates, et demandez une correction et un remboursement.",
       "charBand": {
         "min": 400,
@@ -1200,6 +1335,9 @@
     "title": "Message de remerciement à une enseignante",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère Madame Rey, l'année scolaire se termine et je voulais vous dire un grand merci. Vous avez beaucoup aidé Adam, surtout en lecture. Grâce à vous, il aime maintenant aller à l'école. Nous vous souhaitons de très belles vacances ! Meilleures salutations, Nasrin Rahman"
+      },
       "stimulus": "L'enseignante de votre enfant a beaucoup aidé votre fils cette année. L'année scolaire se termine. Écrivez-lui un court message : remerciez-la, dites en quoi elle a aidé votre enfant et souhaitez-lui de bonnes vacances.",
       "charBand": {
         "min": 150,
@@ -1226,6 +1364,9 @@
     "title": "SMS : reporter un rendez-vous entre amis",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Salut Karim, désolé, mais je ne peux pas venir samedi. Je suis malade depuis hier, j'ai de la fièvre et je préfère me reposer. On peut se voir le week-end prochain ? Samedi prochain à 14h, ça te va ? Bonne soirée ! Tarek"
+      },
       "stimulus": "Vous deviez voir votre ami samedi, mais vous êtes malade et vous préférez reporter. Écrivez-lui un court SMS : dites que vous ne pouvez pas venir, expliquez pourquoi et proposez un autre jour.",
       "charBand": {
         "min": 150,
@@ -1252,6 +1393,9 @@
     "title": "Courriel à la commune : nouvelle adresse électronique",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'ai une nouvelle adresse électronique et je vous prie de la noter dans votre système. Mes coordonnées : Svetlana Ivanova, née le 12 février 1987, chemin du Moulin 10, 1700 Fribourg. Ma nouvelle adresse est : s.ivanova@example.ch. L'ancienne adresse ne fonctionne plus. Merci de m'envoyer désormais vos messages à cette nouvelle adresse. Meilleures salutations, Svetlana Ivanova"
+      },
       "stimulus": "Vous avez une nouvelle adresse électronique. Écrivez un court courriel au contrôle des habitants : indiquez votre nouvelle adresse électronique, donnez vos coordonnées (nom, adresse) et demandez de mettre à jour vos données.",
       "charBand": {
         "min": 250,
@@ -1278,6 +1422,9 @@
     "title": "Petite annonce : donner un lit",
     "prompt": "Rédigez une annonce courte. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "À donner : lit d'enfant ! Nos enfants ont grandi et nous donnons un lit d'enfant en bois blanc, 70 x 140 cm, avec matelas. Il est en très bon état et se démonte facilement. Il est gratuit, il faut seulement venir le chercher. Si vous êtes intéressé, sonnez chez Haddad au 1er étage ou appelez le 078 444 55 66. Merci !"
+      },
       "stimulus": "Vous avez un lit d'enfant dont vous n'avez plus besoin et que vous voulez donner. Rédigez une courte annonce pour le panneau de l'immeuble : décrivez le lit, dites qu'il est gratuit et comment vous joindre.",
       "charBand": {
         "min": 250,
@@ -1304,6 +1451,9 @@
     "title": "Courrier au journal : cours de français le soir",
     "prompt": "Rédigez la lettre de lecteur. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, votre journal parle des cours de français dans notre commune. Je voudrais donner mon avis. Aujourd'hui, presque tous les cours ont lieu le matin. Mais beaucoup de personnes qui veulent apprendre le français travaillent justement le matin, par exemple dans la vente, le nettoyage ou la construction. Elles ne peuvent pas simplement prendre congé. D'autres ont de jeunes enfants et pas de garde. Le problème n'est donc pas la motivation, mais l'horaire. Je propose que la commune organise au moins un cours le soir et un cours le samedi matin. Je suis sûr que beaucoup plus de personnes s'inscriraient. Meilleures salutations, Rahel Tesfaye"
+      },
       "stimulus": "Beaucoup de personnes qui travaillent aimeraient suivre un cours de français, mais les cours ont surtout lieu le matin. Le journal communal en discute. Rédigez une lettre de lecteur : expliquez le problème, proposez des cours le soir et restez objectif(ve). Tenez compte du fait que la commune décide de l'offre.",
       "charBand": {
         "min": 400,
@@ -1331,6 +1481,9 @@
     "title": "Carte postale de vacances",
     "prompt": "Écrivez une carte postale courte. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère Lea, salutations de Zermatt ! Nous sommes ici depuis trois jours. Chaque jour, nous faisons une randonnée, et hier nous avons vu le Cervin de tout près. Il fait beau et chaud, mais le soir il fait frais. Je me réjouis de te revoir la semaine prochaine ! Bises, Amina"
+      },
       "stimulus": "Vous êtes en vacances à la montagne. Écrivez une courte carte postale à votre amie Lea : dites où vous êtes, ce que vous faites, quel temps il fait, et que vous vous réjouissez de la revoir bientôt.",
       "charBand": {
         "min": 150,
@@ -1357,6 +1510,9 @@
     "title": "Formulaire : inscription au club de sport",
     "prompt": "Complétez les informations en faisant des phrases entières. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je m'appelle Tarik Mansour. Je voudrais jouer au volleyball. J'ai déjà joué dans un club dans mon pays. J'ai le temps deux fois par semaine, de préférence le mardi et le jeudi soir. Vous pouvez me joindre au 079 888 77 66."
+      },
       "stimulus": "Vous vous inscrivez à un club de sport. Complétez les informations en faisant des phrases entières : votre nom, le sport que vous voulez faire, à quelle fréquence vous êtes disponible et un numéro de téléphone pour vous joindre.",
       "charBand": {
         "min": 150,
@@ -1383,6 +1539,9 @@
     "title": "Invitation à un anniversaire",
     "prompt": "Rédigez une invitation. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère famille Meier, notre fils Emil va avoir sept ans et nous organisons une petite fête. Nous invitons Jan avec plaisir ! La fête a lieu le mercredi 15 mai, de 14h à 17h, chez nous, chemin des Jardins 8. Nous allons jouer dans le jardin et manger du gâteau. Merci de nous dire jusqu'à vendredi si Jan peut venir. Meilleures salutations, Famille Kovač"
+      },
       "stimulus": "Votre enfant fête bientôt son anniversaire et vous organisez une petite fête. Écrivez une invitation aux parents d'un ami : indiquez l'occasion, la date et l'heure, le lieu, et demandez une réponse pour savoir si l'enfant vient.",
       "charBand": {
         "min": 250,
@@ -1409,6 +1568,9 @@
     "title": "Petite évaluation d'un cours",
     "prompt": "Rédigez une évaluation courte. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "J'ai suivi le cours de français A2 le soir et j'étais très satisfaite. L'enseignante était patiente et expliquait très bien. J'ai surtout aimé les nombreuses discussions en petits groupes. On pourrait améliorer la salle de cours, car elle était souvent trop chaude et un peu petite. Je recommande ce cours sans hésiter et je vais bientôt suivre le niveau suivant. Mariana, Lausanne"
+      },
       "stimulus": "Vous avez suivi un cours de français et vous étiez satisfait(e). Rédigez une courte évaluation pour le site de l'école : dites ce qui vous a plu, ce qu'on pourrait améliorer, et si vous recommandez le cours.",
       "charBand": {
         "min": 250,
@@ -1435,6 +1597,9 @@
     "title": "Courriel : contester une facture de téléphone",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'ai reçu hier la facture de mon abonnement mobile pour le mois de septembre. Mon numéro de client est le 3307781. Normalement, je paie 45 francs par mois. Cette fois, le montant est de 162 francs. Je n'ai rien changé à mon utilisation, je ne suis pas parti à l'étranger et je n'ai pas commandé de nouveau service. Sur la facture, je vois un poste « Contenus tiers » de 117 francs que je ne connais pas. Je vous prie de vérifier cette facture, de supprimer ce montant et de m'envoyer une facture corrigée. Merci aussi de bloquer les achats de contenus tiers sur mon numéro. Meilleures salutations, Bekim Krasniqi"
+      },
       "stimulus": "Vous avez reçu une facture pour votre abonnement de téléphone bien plus élevée que d'habitude. Vous n'avez rien fait de différent. Rédigez un courriel objectif au service clientèle : décrivez le problème, donnez votre numéro de client et les montants, et demandez une vérification et une correction.",
       "charBand": {
         "min": 400,
@@ -1462,6 +1627,9 @@
     "title": "Mot au concierge : lumière du garage",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Monsieur Gerber, dans le garage souterrain, la lumière près des places 12 à 15 ne fonctionne plus. Le soir, il fait très sombre et on voit mal les voitures. Pourriez-vous la réparer bientôt ? Merci beaucoup ! Pedro Alves, place 14"
+      },
       "stimulus": "Dans le garage souterrain de votre immeuble, une lumière ne fonctionne plus et il fait sombre le soir. Écrivez un court mot au concierge : signalez le problème, dites où c'est exactement et demandez de la remplacer bientôt.",
       "charBand": {
         "min": 150,
@@ -1488,6 +1656,9 @@
     "title": "SMS : en retard à la réunion",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Salut Daria, j'ai un rendez-vous chez le médecin qui dure plus longtemps que prévu. J'arriverai à la réunion d'équipe avec environ un quart d'heure de retard. Vous pouvez commencer sans moi. Désolé et à tout de suite ! Marco"
+      },
       "stimulus": "Vous serez en retard d'environ un quart d'heure à une réunion d'équipe à cause d'un rendez-vous. Écrivez un court SMS à votre collègue : prévenez-le, dites de combien de temps, et demandez de commencer sans vous.",
       "charBand": {
         "min": 150,
@@ -1514,6 +1685,9 @@
     "title": "Courriel à la caisse maladie : changement d'adresse",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'ai déménagé le 1er septembre. Ma nouvelle adresse est la suivante : rue de l'Église 12, 2800 Delémont. Je m'appelle Pedro Alves et mon numéro d'assuré est le 987654. Je vous prie d'envoyer désormais tout le courrier à cette nouvelle adresse. Merci de me confirmer le changement. Meilleures salutations, Pedro Alves"
+      },
       "stimulus": "Vous avez déménagé. Écrivez un court courriel à votre caisse maladie : communiquez votre nouvelle adresse et demandez d'envoyer désormais le courrier à cette adresse.",
       "charBand": {
         "min": 250,
@@ -1540,6 +1714,9 @@
     "title": "Inscription de l'enfant à la cantine",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, je souhaite inscrire mon fils Adam Rahman, en classe 4P, à la cantine de midi. Il mangera à la cantine le lundi, le mardi et le jeudi, à partir du mois de février. Il mange de tout et n'a pas d'allergie. Combien coûte un repas, et comment dois-je payer ? Merci d'avance pour votre réponse. Meilleures salutations, Nasrin Rahman"
+      },
       "stimulus": "L'école propose une cantine à midi. Écrivez un court courriel à l'école : inscrivez votre enfant, dites quels jours il/elle mangera à la cantine, et demandez le prix.",
       "charBand": {
         "min": 250,
@@ -1566,6 +1743,9 @@
     "title": "Carte : joyeux anniversaire à une collègue",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère Sandra, joyeux anniversaire ! C'est toujours un plaisir de travailler avec toi, tu as toujours le sourire et une solution pour tout. Je te souhaite une magnifique journée. On va boire un verre ensemble vendredi après le travail pour fêter ça ? Bises, Hoa"
+      },
       "stimulus": "Une collègue fête son anniversaire. Écrivez-lui une courte carte : souhaitez-lui un joyeux anniversaire, dites quelque chose de gentil et proposez de fêter cela ensemble.",
       "charBand": {
         "min": 150,
@@ -1592,6 +1772,9 @@
     "title": "SMS à un ami : décommander ce soir",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Salut Luca, je suis désolée, mais je préfère rester à la maison ce soir. Je suis vraiment fatiguée après cette longue semaine. On peut se voir dimanche après-midi à la place ? Je t'offre le café ! Bonne soirée, Selma"
+      },
       "stimulus": "Vous deviez voir votre ami ce soir, mais vous êtes fatigué(e) et vous préférez rester à la maison. Écrivez-lui un court SMS : décommandez gentiment, expliquez pourquoi et proposez un autre jour.",
       "charBand": {
         "min": 150,
@@ -1618,6 +1801,9 @@
     "title": "Courriel à la régie : fenêtre qui ferme mal",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'habite à l'avenue de la Gare 15, au deuxième étage à droite. Dans mon salon, la grande fenêtre ne se ferme plus bien. La poignée est bloquée et il reste une fente. L'air froid entre et la pièce ne chauffe plus correctement. Pourriez-vous envoyer quelqu'un pour la réparer ? Je suis à la maison tous les après-midis. Merci et meilleures salutations, Ahmad Nazari"
+      },
       "stimulus": "Dans votre salon, une fenêtre ne se ferme plus bien et le froid entre. Écrivez un court courriel à la régie : décrivez le problème, dites où c'est et demandez une réparation.",
       "charBand": {
         "min": 250,
@@ -1644,6 +1830,9 @@
     "title": "Petite annonce : donne des jouets",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "À donner : jouets ! Nos enfants ont grandi, et nous donnons des jouets encore en très bon état : des Lego, une cuisine en bois, des puzzles et des livres pour enfants de 3 à 6 ans. Tout est gratuit. Vous pouvez venir les chercher samedi entre 10h et 12h. Appelez-moi avant au 079 321 65 43. Famille Lopez, 2e étage"
+      },
       "stimulus": "Vos enfants ont grandi et vous voulez donner des jouets encore en bon état. Rédigez une courte annonce pour le panneau de l'immeuble : décrivez ce que vous donnez, dites que c'est gratuit et comment vous joindre.",
       "charBand": {
         "min": 250,
@@ -1670,6 +1859,9 @@
     "title": "Mot à l'enseignant : matériel oublié",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Monsieur Rochat, ma fille Lina a oublié son matériel de dessin à la maison aujourd'hui. Nous l'avons remarqué seulement ce soir. Elle l'apportera demain matin sans faute pour le cours. Excusez-nous, s'il vous plaît. Meilleures salutations, Samira Haddad"
+      },
       "stimulus": "Votre enfant a oublié son matériel de dessin à la maison et en aura besoin demain. Écrivez un court mot à l'enseignant : expliquez la situation et dites que votre enfant l'apportera demain.",
       "charBand": {
         "min": 150,
@@ -1696,6 +1888,9 @@
     "title": "Courriel à la crèche : changer de jours",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère équipe de la crèche, mon horaire de travail a changé à partir du mois prochain. Est-ce que ma fille Elif pourrait venir désormais le mardi et le jeudi, au lieu du lundi et du mercredi ? Je sais que les places sont limitées. Est-ce que ce changement est possible, et à partir de quand ? Dois-je remplir un formulaire ? Merci d'avance. Meilleures salutations, Zeynep Demir"
+      },
       "stimulus": "Votre horaire de travail a changé. Écrivez un court courriel à la crèche : demandez si votre enfant peut venir désormais le mardi et le jeudi au lieu du lundi et du mercredi, et demandez si c'est possible.",
       "charBand": {
         "min": 250,
@@ -1722,6 +1917,9 @@
     "title": "Courriel au voisin : merci pour le colis",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Monsieur Graf, merci beaucoup d'avoir réceptionné mon colis aujourd'hui pendant que j'étais au travail. C'est très gentil de votre part. Je passerai le chercher ce soir vers 19h, si cela vous convient. Et si un jour vous avez besoin d'un service, n'hésitez pas à me le demander ! Meilleures salutations, Ibrahim, 3e étage"
+      },
       "stimulus": "Votre voisin a réceptionné un colis pour vous pendant que vous étiez au travail. Écrivez-lui un court courriel : remerciez-le, dites quand vous passerez le chercher et proposez de lui rendre service à votre tour.",
       "charBand": {
         "min": 250,
@@ -1748,6 +1946,9 @@
     "title": "Formulaire : coordonnées d'urgence pour l'école",
     "prompt": "Complétez les informations en faisant des phrases entières. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "En cas d'urgence, vous pouvez contacter la grand-mère de Lina, Samira Haddad. Elle habite à Lausanne, à dix minutes de l'école. Son numéro de téléphone est le 079 765 43 21. Elle parle français et arabe."
+      },
       "stimulus": "L'école demande une personne à contacter en cas d'urgence. Complétez les informations en faisant des phrases entières : le nom de votre enfant, une personne de contact, son lien avec l'enfant et un numéro de téléphone.",
       "charBand": {
         "min": 150,
@@ -1774,6 +1975,9 @@
     "title": "Réclamation à la régie : bruit répété",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'habite à la rue des Prés 14, au deuxième étage. Depuis environ six semaines, il y a presque chaque nuit de la musique très forte dans l'appartement voisin, souvent jusqu'à deux ou trois heures du matin. Je dois me lever à six heures et je n'arrive presque plus à dormir. Il y a trois semaines, j'ai parlé gentiment aux voisins et je leur ai demandé d'être plus attentifs. Malheureusement, rien n'a changé depuis. Je vous prie donc de rappeler par écrit aux voisins le règlement de l'immeuble et le repos nocturne dès 22 heures. Merci de m'informer des mesures que vous prendrez. Meilleures salutations, Ana Ribeiro"
+      },
       "stimulus": "Depuis plusieurs semaines, il y a presque chaque nuit de la musique très forte dans l'appartement voisin. Vous avez déjà parlé une fois gentiment aux voisins, sans succès. Rédigez une réclamation objective à la régie : décrivez le problème, ce que vous avez déjà tenté, et ce que vous attendez.",
       "charBand": {
         "min": 400,
@@ -1801,6 +2005,9 @@
     "title": "Courrier au journal : plus de bancs dans le quartier",
     "prompt": "Rédigez la lettre de lecteur. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, votre journal parle du manque de bancs dans notre quartier, et je voudrais donner mon avis. Le long de la rue principale, entre la gare et le centre commercial, il n'y a presque aucun banc. Pour les personnes âgées, ce trajet est long. Ma voisine de 82 ans doit s'arrêter plusieurs fois et s'appuyer contre un mur. Des bancs seraient aussi utiles pour les parents avec de petits enfants ou les personnes qui portent des courses. Je propose d'installer quelques bancs près de l'arrêt de bus et devant la poste. Ce n'est pas très cher, et cela rendrait le quartier plus agréable pour tout le monde. Meilleures salutations, Ivana Horvat"
+      },
       "stimulus": "Dans votre quartier, il manque des bancs pour se reposer, surtout pour les personnes âgées. Le journal communal en discute. Rédigez une lettre de lecteur : expliquez le besoin, faites une proposition et restez objectif(ve). Tenez compte du fait que la commune décide.",
       "charBand": {
         "min": 400,
@@ -1828,6 +2035,9 @@
     "title": "Courriel à l'employeur : demander une attestation de travail",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, je travaille depuis mars 2021 comme collaborateur logistique dans votre entreprise. Pour le renouvellement de mon permis de séjour, le Service de la population me demande une attestation de mon employeur. Elle devrait indiquer que je suis employé chez vous, depuis quand et à quel taux d'activité. Je travaille à 100 % avec un contrat à durée indéterminée. Pourriez-vous signer l'attestation et y mettre le timbre de l'entreprise ? J'en ai besoin au plus tard le 15 juin, car le service m'a fixé un délai. Vous pouvez me l'envoyer par la poste ou je peux passer la chercher au bureau. Merci beaucoup pour votre aide. Meilleures salutations, Kwame Boateng"
+      },
       "stimulus": "Vous avez besoin d'une attestation de votre employeur confirmant que vous y travaillez, pour une démarche administrative. Rédigez un courriel aux ressources humaines : expliquez pourquoi vous en avez besoin, ce qui doit y figurer (depuis quand, taux d'occupation) et pour quand.",
       "charBand": {
         "min": 400,
@@ -1855,6 +2065,9 @@
     "title": "Carte : merci pour le cadeau",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère Katrin, merci beaucoup pour ce joli cadeau d'anniversaire ! Le foulard est magnifique, et la couleur me plaît énormément. Je le porte déjà tous les jours. On se voit bientôt pour un café ? Bises, Selma"
+      },
       "stimulus": "Une amie vous a offert un joli cadeau pour votre anniversaire. Écrivez-lui une courte carte de remerciement : remerciez-la, dites que le cadeau vous plaît et proposez de vous voir bientôt.",
       "charBand": {
         "min": 150,
@@ -1881,6 +2094,9 @@
     "title": "SMS au collègue : échanger une équipe",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Salut Dario, je ne peux pas travailler samedi, j'ai un rendez-vous familial important. Est-ce que tu pourrais prendre mon équipe de samedi ? En échange, je prends volontiers ton équipe de dimanche ou celle de la semaine prochaine. Merci d'avance ! Senad"
+      },
       "stimulus": "Vous ne pouvez pas travailler samedi et vous aimeriez échanger votre équipe. Écrivez un court SMS à un collègue : demandez s'il peut prendre votre samedi, proposez de prendre son lundi en échange et remerciez.",
       "charBand": {
         "min": 150,
@@ -1907,6 +2123,9 @@
     "title": "Courriel à la régie : boîte aux lettres cassée",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'habite à la rue du Château 9, au premier étage. La serrure de ma boîte aux lettres est cassée depuis lundi. La porte ne ferme plus et mon courrier n'est plus protégé. Les boîtes aux lettres se trouvent dans l'entrée principale de l'immeuble, la mienne est la numéro 4. Pourriez-vous faire réparer la serrure rapidement ? Merci et meilleures salutations, Lukas Horvat"
+      },
       "stimulus": "La serrure de votre boîte aux lettres est cassée et ne ferme plus. Écrivez un court courriel à la régie : signalez le problème, dites où c'est et demandez une réparation.",
       "charBand": {
         "min": 250,
@@ -1933,6 +2152,9 @@
     "title": "Petite annonce : cherche une table",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Cherche table de cuisine ! Je cherche une table de cuisine d'occasion, de préférence en bois, pour quatre personnes. Elle devrait mesurer environ 120 x 80 cm. Je suis prêt à payer jusqu'à 50 francs et je viens la chercher moi-même. Merci de m'appeler ou de m'envoyer un SMS au 076 555 44 33. Pavel, 3e étage"
+      },
       "stimulus": "Vous cherchez une table de cuisine d'occasion. Rédigez une courte annonce pour le panneau : dites ce que vous cherchez, la taille souhaitée, le prix que vous êtes prêt(e) à mettre et comment vous joindre.",
       "charBand": {
         "min": 250,
@@ -1959,6 +2181,9 @@
     "title": "Mot à la voisine : arroser les plantes",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère Madame Egli, nous partons quelques jours, du jeudi au lundi. Est-ce que vous pourriez arroser nos plantes une fois par jour ? La clé est dans votre boîte aux lettres. Un grand merci, c'est très gentil ! Famille Haddad"
+      },
       "stimulus": "Vous partez quelques jours. Écrivez un court mot à votre voisine : demandez si elle peut arroser vos plantes une fois par jour, dites où est la clé et remerciez.",
       "charBand": {
         "min": 150,
@@ -1985,6 +2210,9 @@
     "title": "SMS à la crèche : je viens plus tard",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici la maman de Lina Berisha. À cause du travail, j'arriverai un peu plus tard aujourd'hui, vers 18h15 au lieu de 17h45. Je suis désolée et je vous remercie de votre compréhension. Arta Berisha"
+      },
       "stimulus": "À cause du travail, vous arriverez un peu plus tard pour chercher votre enfant à la crèche. Écrivez un court SMS : prévenez la crèche, dites vers quelle heure vous arrivez et remerciez.",
       "charBand": {
         "min": 150,
@@ -2011,6 +2239,9 @@
     "title": "Courriel à l'école : demander une rencontre",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame Marti, je souhaiterais vous rencontrer au sujet de mon fils David. Depuis quelques semaines, il semble triste après l'école et ne veut pas parler de sa journée. Il a aussi plus de difficultés avec les devoirs de mathématiques. Je voudrais comprendre ce qui se passe et trouver une solution avec vous. Je suis disponible mardi après 16h ou jeudi à 17h. Meilleures salutations, Irina Petrova"
+      },
       "stimulus": "Votre enfant a des difficultés et semble triste. Écrivez un court courriel à l'enseignant(e) : demandez un rendez-vous, expliquez brièvement ce que vous observez et proposez deux moments possibles.",
       "charBand": {
         "min": 250,
@@ -2037,6 +2268,9 @@
     "title": "Formulaire : inscription à la bibliothèque",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je m'appelle Oksana Melnyk. J'habite à la rue des Alpes 4, 1950 Sion. Je suis née le 3 avril 1988. Je voudrais emprunter des livres en français facile et des livres pour mes enfants."
+      },
       "stimulus": "Vous vous inscrivez à la bibliothèque. Complétez les informations en faisant des phrases entières : votre nom, votre adresse, votre date de naissance et pour quoi vous voulez la carte.",
       "charBand": {
         "min": 150,
@@ -2063,6 +2297,9 @@
     "title": "Note à l'équipe : machine à café en panne",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère équipe, la machine à café de la salle de pause est en panne depuis ce matin. Elle ne chauffe plus l'eau. J'ai déjà prévenu le concierge, qui va appeler le service technique. En attendant, il y a une bouilloire et du café soluble dans l'armoire. Désolée pour le désagrément, et bonne journée à tous ! Tamara"
+      },
       "stimulus": "La machine à café de la salle de pause est en panne. Écrivez une courte note à l'équipe : informez que la machine ne marche plus, dites que le concierge a été prévenu et proposez une solution en attendant.",
       "charBand": {
         "min": 250,
@@ -2089,6 +2326,9 @@
     "title": "Courriel au club : s'inscrire à la sortie",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chers membres du comité, je m'inscris volontiers à la sortie au lac de Joux du dimanche 8 juin. Nous serons trois personnes : mon mari, notre fille de dix ans et moi. Qu'est-ce qu'il faut apporter ? Faut-il prendre le pique-nique ou est-ce que le club organise le repas ? Merci et à bientôt ! Meilleures salutations, Rosa Díaz"
+      },
       "stimulus": "Votre club organise une sortie. Écrivez un court courriel au comité : inscrivez-vous à la sortie, dites combien de personnes viennent avec vous et demandez ce qu'il faut apporter.",
       "charBand": {
         "min": 250,
@@ -2115,6 +2355,9 @@
     "title": "SMS au propriétaire : chauffage froid",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Madame Kunz, depuis hier matin, le chauffage de mon appartement ne chauffe plus. Tous les radiateurs sont froids, il fait 16 degrés. Est-ce que quelqu'un peut passer bientôt ? Je suis là dès 15h. Merci ! Ali Karimi, 2e étage"
+      },
       "stimulus": "Depuis hier, votre chauffage ne chauffe plus et il fait froid. Écrivez un court SMS au propriétaire : décrivez le problème, dites depuis quand et demandez si quelqu'un peut passer.",
       "charBand": {
         "min": 150,
@@ -2141,6 +2384,9 @@
     "title": "Carte : bonnes vacances à une amie",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère Julie, je te souhaite de merveilleuses vacances au Portugal ! Profite bien du soleil et de la mer. Je penserai à toi ici sous la pluie. À ton retour, on se fait un café et tu me racontes tout ! Bises, Ana"
+      },
       "stimulus": "Votre amie part en vacances. Écrivez-lui une courte carte : souhaitez-lui de bonnes vacances, dites que vous pensez à elle et proposez de vous raconter tout à son retour.",
       "charBand": {
         "min": 150,
@@ -2167,6 +2413,9 @@
     "title": "Courriel à la régie : dégât d'eau",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, hier soir, le 12 janvier, un tuyau a éclaté sous l'évier de la cuisine de mon appartement, à la rue des Champs 3, au deuxième étage. L'eau a coulé dans la cuisine et dans le salon. Le parquet est abîmé et une partie du mur près de l'évier est mouillée et la peinture se décolle. Le concierge a coupé l'eau tout de suite. J'ai pris des photos des dégâts. Je vous prie d'envoyer un installateur sanitaire le plus vite possible, car nous n'avons plus d'eau dans la cuisine. Merci aussi de me dire si je dois annoncer le dégât à mon assurance. Meilleures salutations, Ines Duarte"
+      },
       "stimulus": "Un tuyau a éclaté dans votre appartement et a abîmé le sol et une partie du mur. Rédigez un courriel objectif à la régie : décrivez ce qui s'est passé, ce qui est abîmé, dites ce que vous avez déjà fait (fermé l'eau) et demandez que quelqu'un vienne rapidement.",
       "charBand": {
         "min": 400,
@@ -2194,6 +2443,9 @@
     "title": "Courrier au journal : sécurité près de l'école",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, votre journal parle de la sécurité devant l'école des Tilleuls. Je voudrais partager mon expérience. Tous les matins, j'accompagne mes enfants à l'école. Devant l'entrée, beaucoup de voitures roulent trop vite, même quand les enfants traversent. La semaine dernière, une voiture a failli renverser un petit garçon. Je propose de limiter la vitesse à 30 km/h dans cette rue et d'installer un passage piéton bien visible avec des patrouilleurs scolaires le matin. On pourrait aussi demander aux parents de ne pas déposer leurs enfants en voiture juste devant l'école. Bien sûr, c'est la commune qui décide, mais la sécurité des enfants doit passer en premier. Meilleures salutations, Fatma Yilmaz"
+      },
       "stimulus": "Devant l'école de votre quartier, les voitures roulent trop vite et c'est dangereux pour les enfants. Le journal communal en discute. Rédigez une lettre de lecteur : décrivez le problème, proposez une solution et restez objectif(ve). Tenez compte du fait que la commune décide.",
       "charBand": {
         "min": 400,
@@ -2221,6 +2473,9 @@
     "title": "Courriel à l'assurance : annoncer un vol de vélo",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, je souhaite annoncer le vol de mon vélo. Mon numéro de police est le MH-204-5567. Le vélo a été volé le mardi 14 mai entre 8h et 17h devant la gare de Lausanne, où je l'avais attaché avec un cadenas. Il s'agit d'un vélo électrique de marque Flyer, modèle Upstreet, de couleur noire, acheté en 2023 pour 2'900 francs. Le numéro de cadre est le WFY123456. J'ai déposé plainte à la police le jour même et je peux vous envoyer une copie, ainsi que la facture d'achat. Comment dois-je procéder pour la suite ? Merci pour votre réponse. Meilleures salutations, Jonas Weber"
+      },
       "stimulus": "On vous a volé votre vélo, qui était assuré. Rédigez un courriel à votre assurance : décrivez ce qui s'est passé (où, quand), donnez les informations utiles (marque, valeur) et demandez comment annoncer le sinistre et quels documents sont nécessaires.",
       "charBand": {
         "min": 400,
@@ -2248,6 +2503,9 @@
     "title": "Carte : féliciter pour un nouvel emploi",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Cher Samuel, félicitations pour ton nouvel emploi ! Je suis vraiment content pour toi, tu le mérites. Je te souhaite beaucoup de succès et de bons collègues. On fête ça samedi soir ? Je t'invite au restaurant ! Amitiés, Kenan"
+      },
       "stimulus": "Un ami a trouvé un nouvel emploi. Écrivez-lui une courte carte : félicitez-le, souhaitez-lui bonne chance pour ce nouveau travail et proposez de fêter cela.",
       "charBand": {
         "min": 150,
@@ -2274,6 +2532,9 @@
     "title": "SMS au voisin : livraison",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Monsieur Aebi, demain j'attends une livraison, mais je serai absente toute la journée. Est-ce que vous pourriez prendre le colis pour moi ? Il devrait arriver vers 10h. Je passerai le chercher le soir. Merci beaucoup ! Nora, 2e étage"
+      },
       "stimulus": "Vous attendez une livraison demain mais vous serez absent(e). Écrivez un court SMS à votre voisin : demandez s'il peut prendre le colis, dites vers quelle heure il arrive et remerciez.",
       "charBand": {
         "min": 150,
@@ -2300,6 +2561,9 @@
     "title": "Courriel à la régie : store cassé",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'habite à la rue du Parc 6, au troisième étage à gauche. Le store de mon balcon est cassé depuis samedi. Il est resté en bas et ne remonte plus, même avec la manivelle. Le salon est maintenant très sombre. Pourriez-vous envoyer quelqu'un pour le réparer ? Je suis à la maison le matin. Merci et meilleures salutations, Hamid Rahimi"
+      },
       "stimulus": "Le store de votre balcon est cassé et ne remonte plus. Écrivez un court courriel à la régie : signalez le problème, dites où c'est et demandez une réparation.",
       "charBand": {
         "min": 250,
@@ -2326,6 +2590,9 @@
     "title": "Petite annonce : cherche un vélo d'enfant",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Cherche vélo d'enfant ! Je cherche un vélo d'occasion pour mon fils de six ans, avec des roues de 16 ou 20 pouces. Il doit être en bon état et avoir des freins qui fonctionnent. Je suis prête à payer jusqu'à 60 francs. Merci de m'appeler ou de m'envoyer un SMS au 078 123 98 76. Famille Lopez"
+      },
       "stimulus": "Vous cherchez un vélo d'occasion pour un enfant de six ans. Rédigez une courte annonce : dites ce que vous cherchez, le prix que vous êtes prêt(e) à mettre et comment vous joindre.",
       "charBand": {
         "min": 250,
@@ -2352,6 +2619,9 @@
     "title": "Mot à l'enseignant : rendez-vous manqué",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Monsieur Rochat, je suis vraiment désolée d'avoir manqué notre rendez-vous de mardi. J'ai eu un imprévu au travail et j'ai oublié de vous prévenir. Est-ce qu'on pourrait fixer un nouveau rendez-vous ? Je suis libre jeudi ou vendredi après 16h. Meilleures salutations, Dragana Ilić"
+      },
       "stimulus": "Vous avez oublié un rendez-vous avec l'enseignant de votre enfant. Écrivez un court mot : excusez-vous, expliquez brièvement et demandez un nouveau rendez-vous.",
       "charBand": {
         "min": 150,
@@ -2378,6 +2648,9 @@
     "title": "SMS à un ami : changer d'heure",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Salut Ali, est-ce qu'on peut se voir à 19h au lieu de 18h ? Je dois encore aller chercher ma fille au foot et je ne serai pas à l'heure. On se retrouve toujours au café de la place, d'accord ? Merci et à ce soir ! Yusuf"
+      },
       "stimulus": "Vous deviez voir un ami à 18h, mais vous préférez à 19h. Écrivez un court SMS : demandez si on peut décaler d'une heure, expliquez pourquoi et confirmez le lieu.",
       "charBand": {
         "min": 150,
@@ -2404,6 +2677,9 @@
     "title": "Courriel à la commune : demander un formulaire",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, je déménage à la fin du mois à Genève et je dois annoncer mon départ. J'ai besoin du formulaire d'annonce de départ. Est-ce que vous pouvez me l'envoyer par courriel ou par la poste ? Ou bien est-ce que je dois venir au guichet ? Je m'appelle Ali Hosseini et j'habite à la rue de la Gare 12. Merci d'avance. Meilleures salutations, Ali Hosseini"
+      },
       "stimulus": "Vous avez besoin d'un formulaire d'annonce de départ, car vous déménagez. Écrivez un court courriel au contrôle des habitants : expliquez de quoi vous avez besoin et demandez comment l'obtenir.",
       "charBand": {
         "min": 250,
@@ -2430,6 +2706,9 @@
     "title": "Formulaire : inscription à un cours",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je m'appelle Amina Yusuf. Mon niveau de français est A2. Je suis disponible le mardi et le jeudi soir, après 18h. Vous pouvez me joindre au numéro 079 456 12 30."
+      },
       "stimulus": "Vous vous inscrivez à un cours de français. Complétez les informations en faisant des phrases entières : votre nom, votre niveau, à quel moment vous êtes disponible et un numéro de téléphone.",
       "charBand": {
         "min": 150,
@@ -2456,6 +2735,9 @@
     "title": "Note à la famille : liste de courses",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Coucou ! Je pars au travail. Est-ce que quelqu'un peut faire les courses à la Migros cet après-midi ? Il faut acheter du lait, du pain, six œufs, des pommes, du riz et du fromage râpé pour les pâtes de ce soir. Prévoyez environ 40 francs. L'argent est dans l'enveloppe sur le frigo. N'oubliez pas les sacs ! Merci, bisous, Maman"
+      },
       "stimulus": "Vous partez au travail et vous voulez que quelqu'un fasse les courses. Écrivez une courte note à la famille : dites ce qu'il faut acheter, où (le magasin) et à peu près combien d'argent prévoir.",
       "charBand": {
         "min": 250,
@@ -2482,6 +2764,9 @@
     "title": "Courriel au club : annuler sa participation",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chers membres du comité, je m'étais inscrite à la sortie au Creux du Van de dimanche prochain. Malheureusement, je ne peux finalement pas venir, car ma mère arrive en visite ce week-end. Je vous prie donc d'annuler ma participation. Je suis désolée et je vous prie de m'excuser pour ce changement. Je vous souhaite une très belle journée. Meilleures salutations, Daniela Costa"
+      },
       "stimulus": "Vous vous étiez inscrit(e) à une sortie du club, mais vous ne pouvez finalement pas venir. Écrivez un court courriel au comité : annulez votre participation, expliquez brièvement et excusez-vous.",
       "charBand": {
         "min": 250,
@@ -2508,6 +2793,9 @@
     "title": "SMS au médecin : annuler un rendez-vous",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Selin Yılmaz. J'ai rendez-vous demain à 10h chez le Dr Huber. Malheureusement, je ne peux pas venir, car mon fils est malade. Pourriez-vous me proposer un autre rendez-vous la semaine prochaine ? Merci beaucoup."
+      },
       "stimulus": "Vous avez un rendez-vous demain chez le médecin, mais vous ne pouvez pas venir. Écrivez un court SMS au cabinet : annulez le rendez-vous, dites pourquoi et demandez un autre créneau.",
       "charBand": {
         "min": 150,
@@ -2534,6 +2822,9 @@
     "title": "Carte : remercier pour l'invitation",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chers Sandra et Michel, merci beaucoup pour le délicieux repas de samedi ! Nous avons passé une très belle soirée avec vous. Votre tarte aux pommes était parfaite. La prochaine fois, c'est nous qui vous invitons ! Amitiés, Maria et Luis"
+      },
       "stimulus": "Des voisins vous ont invité(e) à un repas et vous avez passé une bonne soirée. Écrivez-leur une courte carte : remerciez-les pour l'invitation, dites ce qui vous a plu et proposez de les recevoir à votre tour.",
       "charBand": {
         "min": 150,
@@ -2560,6 +2851,9 @@
     "title": "Courriel à la régie : ascenseur bloqué",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, ce matin, vers 8h, l'ascenseur de notre immeuble, à l'avenue des Bois 22, est resté bloqué entre le troisième et le quatrième étage. Une voisine était à l'intérieur pendant environ quarante minutes. Elle a pu sortir grâce aux pompiers et elle va bien, mais elle a eu très peur. Depuis, l'ascenseur est hors service. Ce n'est pas la première panne ce mois-ci. Je vous prie de faire contrôler l'ascenseur rapidement et à fond par une entreprise spécialisée. Merci aussi d'informer les habitants de la date de la réparation. Meilleures salutations, Tomás García"
+      },
       "stimulus": "Ce matin, l'ascenseur de votre immeuble est resté bloqué entre deux étages, avec une personne à l'intérieur, qui a pu sortir. Rédigez un courriel objectif à la régie : décrivez ce qui s'est passé, dites que cela s'est déjà produit et demandez une vérification et une réparation.",
       "charBand": {
         "min": 400,
@@ -2587,6 +2881,9 @@
     "title": "Courrier au journal : plus d'arbres dans le quartier",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, votre journal parle du manque de verdure dans notre quartier. Je voudrais donner mon avis. Dans notre quartier, il y a beaucoup de béton et presque pas d'arbres. En été, il fait très chaud dans les rues et dans les appartements. L'été dernier, il faisait plus de 30 degrés chez nous la nuit. Les arbres donnent de l'ombre et rafraîchissent l'air. Je propose de planter des arbres le long de la rue principale et dans la cour de l'école. On pourrait aussi créer un petit parc sur le terrain vide près de la poste. Ce serait aussi un lieu de rencontre pour les habitants. Meilleures salutations, Thi Lan Tran"
+      },
       "stimulus": "Votre quartier manque de verdure et il fait très chaud en été. Le journal communal en discute. Rédigez une lettre de lecteur : décrivez le problème, proposez de planter des arbres et restez objectif(ve). Tenez compte du fait que la commune décide.",
       "charBand": {
         "min": 400,
@@ -2614,6 +2911,9 @@
     "title": "Courriel à l'employeur : demander un congé",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère Madame Zimmermann, j'aimerais prendre trois jours de congé le mois prochain, du mercredi 14 au vendredi 16 mai. Mon frère se marie en Italie et toute la famille sera réunie. C'est un événement très important pour moi. J'organiserai mon travail avant mon départ : je terminerai le rapport mensuel et j'informerai mes collègues des dossiers en cours. Anna a déjà accepté de répondre à mes clients pendant mon absence. Est-ce que ces jours de congé sont possibles ? Merci beaucoup pour votre réponse. Meilleures salutations, Mariam Saleh"
+      },
       "stimulus": "Vous aimeriez prendre trois jours de congé pour un événement de famille le mois prochain. Rédigez un courriel à votre supérieure : indiquez les dates, expliquez brièvement la raison, dites comment votre travail sera assuré et demandez une confirmation.",
       "charBand": {
         "min": 400,
@@ -2641,6 +2941,9 @@
     "title": "Carte : bon courage pour un examen",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère Amira, bon courage pour ton examen jeudi ! Tu as tellement travaillé, je suis sûre que tu vas réussir. Je crois en toi. Après l'examen, on va fêter ça ensemble avec un bon repas. Je t'embrasse, Leila"
+      },
       "stimulus": "Une amie passe bientôt un examen important. Écrivez-lui une courte carte : souhaitez-lui bon courage, dites que vous croyez en elle et proposez de fêter cela après.",
       "charBand": {
         "min": 150,
@@ -2667,6 +2970,9 @@
     "title": "SMS au collègue : remplacer à une réunion",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Salut Marco, je ne peux pas aller à la réunion de demain à 9h, j'ai un rendez-vous chez le médecin. Est-ce que tu pourrais me remplacer ? C'est la réunion sur le nouveau planning. Je te rends volontiers service la prochaine fois ! Daria"
+      },
       "stimulus": "Vous ne pouvez pas aller à une réunion demain. Écrivez un court SMS à un collègue : demandez s'il peut vous remplacer, dites de quoi il s'agit et proposez de lui rendre service en retour.",
       "charBand": {
         "min": 150,
@@ -2693,6 +2999,9 @@
     "title": "Courriel à la régie : sonnette cassée",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'habite à la rue du Lac 3, au premier étage à droite. Depuis une semaine, la sonnette de mon appartement ne fonctionne plus. Mes visiteurs et la poste ne peuvent pas sonner, et j'ai déjà manqué un colis. Pourriez-vous envoyer quelqu'un pour la réparer ? Je suis à la maison le matin. Merci beaucoup. Meilleures salutations, Lena Bauer"
+      },
       "stimulus": "La sonnette de votre appartement ne fonctionne plus. Écrivez un court courriel à la régie : signalez le problème et demandez une réparation.",
       "charBand": {
         "min": 250,
@@ -2719,6 +3028,9 @@
     "title": "Petite annonce : cherche un lit d'enfant",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Cherche lit d'enfant ! Nous attendons un bébé pour le mois de mars et nous cherchons un lit d'enfant d'occasion, de préférence en bois, avec ou sans matelas. Il doit être en bon état et solide. Nous sommes prêts à payer entre 30 et 60 francs et nous venons le chercher. Merci d'appeler la famille Morina au 079 888 12 34."
+      },
       "stimulus": "Vous cherchez un lit d'enfant d'occasion. Rédigez une courte annonce : dites ce que vous cherchez, le prix approximatif et comment vous joindre.",
       "charBand": {
         "min": 250,
@@ -2745,6 +3057,9 @@
     "title": "Mot à la voisine : bruit tard le soir",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère Madame Hofmann, j'espère que vous allez bien. Le soir, j'entends souvent votre musique assez fort, et j'ai du mal à m'endormir, car je me lève très tôt. Est-ce que vous pourriez baisser un peu le volume après 22h ? Merci beaucoup pour votre compréhension ! Ravi, 2e étage"
+      },
       "stimulus": "Le soir, la musique de votre voisine est souvent forte et vous n'arrivez pas à dormir. Écrivez-lui un mot poli : expliquez gentiment le problème et demandez de baisser un peu le soir.",
       "charBand": {
         "min": 150,
@@ -2771,6 +3086,9 @@
     "title": "SMS à un ami : annuler le sport",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Salut Kemal, désolé, mais je ne viens pas au sport ce soir. J'ai eu une journée très longue au travail et je suis vraiment trop fatigué. On peut y aller jeudi à la place ? Bonne soirée ! Bekim"
+      },
       "stimulus": "Vous deviez faire du sport avec un ami ce soir, mais vous êtes trop fatigué(e). Écrivez un court SMS : annulez, expliquez pourquoi et proposez un autre jour.",
       "charBand": {
         "min": 150,
@@ -2797,6 +3115,9 @@
     "title": "Courriel à la commune : demander une attestation de domicile",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, mon nouvel employeur me demande une attestation de domicile pour mon dossier du personnel. J'en ai besoin d'ici le 20 mars. Je m'appelle Kwame Asante, je suis né le 2 août 1991 et j'habite au chemin des Vignes 15, 1820 Montreux. Pouvez-vous m'envoyer l'attestation par la poste ? Combien coûte-t-elle ? Merci d'avance. Meilleures salutations, Kwame Asante"
+      },
       "stimulus": "Vous avez besoin d'une attestation de domicile pour votre employeur. Écrivez un court courriel au contrôle des habitants : expliquez de quoi vous avez besoin et pour quand, et demandez comment l'obtenir.",
       "charBand": {
         "min": 250,
@@ -2823,6 +3144,9 @@
     "title": "Formulaire : inscription à la ludothèque",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je m'appelle Rana Haddad. J'habite à la rue du Simplon 8, 1006 Lausanne. Ma fille s'appelle Mila et elle a cinq ans. Elle aime beaucoup les jeux de société et les puzzles."
+      },
       "stimulus": "Vous vous inscrivez à la ludothèque. Complétez les informations en faisant des phrases entières : votre nom, votre adresse, le nom et l'âge de votre enfant.",
       "charBand": {
         "min": 150,
@@ -2849,6 +3173,9 @@
     "title": "Note à l'équipe : nettoyage de la cuisine",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère équipe, ces derniers temps, la cuisine commune est souvent laissée sale : vaisselle dans l'évier, tables collantes et frigo plein de restes. Pour que tout le monde puisse en profiter, merci de nettoyer après usage. Je propose aussi un petit tour de rôle : chaque semaine, une personne vide le frigo le vendredi. La liste est sur le frigo. Merci à tous ! Ivana"
+      },
       "stimulus": "La cuisine commune du travail est souvent laissée sale. Écrivez une courte note à l'équipe : rappelez gentiment de nettoyer après usage et proposez un petit tour de rôle.",
       "charBand": {
         "min": 250,
@@ -2875,6 +3202,9 @@
     "title": "Courriel à l'école : autoriser une sortie",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame Ammann, j'autorise ma fille Amira Saleh, en classe 6P, à participer à la sortie au musée d'histoire naturelle du jeudi 22 mai. Pendant la sortie, vous pouvez me joindre à tout moment au 078 444 55 66. Amira n'a pas d'allergie. Merci d'organiser cette belle sortie pour les enfants. Meilleures salutations, Rania Saleh"
+      },
       "stimulus": "L'école demande une autorisation pour une sortie de votre enfant. Écrivez un court courriel : donnez votre autorisation, indiquez le nom de votre enfant et un numéro pour vous joindre pendant la sortie.",
       "charBand": {
         "min": 250,
@@ -2901,6 +3231,9 @@
     "title": "SMS au propriétaire : fuite au plafond",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Monsieur Bachmann, c'est urgent : une tache d'eau est apparue au plafond de ma salle de bain et elle grandit vite. Il y a peut-être une fuite chez le voisin du dessus. Est-ce que quelqu'un peut venir aujourd'hui ? Merci ! Lina Bauer"
+      },
       "stimulus": "Une tache d'eau apparaît au plafond de votre salle de bain et grandit. Écrivez un court SMS au propriétaire : décrivez le problème, dites que c'est urgent et demandez que quelqu'un vienne.",
       "charBand": {
         "min": 150,
@@ -2927,6 +3260,9 @@
     "title": "Carte : remercier pour un service rendu",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Cher Monsieur Sutter, un immense merci pour votre aide pendant notre déménagement ! Sans vous et votre voiture, nous n'aurions jamais tout fini en un jour. Cela nous a beaucoup touchés. Nous aimerions vous inviter à dîner chez nous bientôt. Amitiés, Famille Okoro"
+      },
       "stimulus": "Un voisin vous a beaucoup aidé pendant votre déménagement. Écrivez-lui une courte carte : remerciez-le, dites ce que cela a représenté et proposez de l'inviter.",
       "charBand": {
         "min": 150,
@@ -2953,6 +3289,9 @@
     "title": "Courriel à la régie : moisissure dans la salle de bain",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'habite à la rue des Tilleuls 9, au rez-de-chaussée. Depuis environ un mois, de la moisissure noire apparaît sur le mur extérieur de la salle de bain, près de la fenêtre et au plafond. La tache fait maintenant environ 50 centimètres. Nous aérons pourtant plusieurs fois par jour et nous nettoyons régulièrement, mais elle revient toujours. Je pense que le mur est humide ou mal isolé. Nous avons un bébé de huit mois, et la moisissure est mauvaise pour la santé. Je vous prie donc d'envoyer rapidement un spécialiste pour contrôler la cause et faire les travaux nécessaires. Je peux vous envoyer des photos. Meilleures salutations, Elena Morina"
+      },
       "stimulus": "De la moisissure apparaît sur le mur de votre salle de bain, malgré une bonne aération. Rédigez un courriel objectif à la régie : décrivez le problème, dites ce que vous avez déjà fait et demandez qu'une personne vienne voir et propose une solution.",
       "charBand": {
         "min": 400,
@@ -2980,6 +3319,9 @@
     "title": "Courrier au journal : passage piéton dangereux",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, votre journal parle de la sécurité routière dans notre quartier. Je voudrais signaler un problème précis. Le passage piéton de la route de Berne, à 100 mètres de l'école, est très peu visible. Les lignes sont presque effacées, et un buisson cache les enfants qui attendent. Le matin, en hiver, il fait encore nuit et les voitures arrivent vite. Plusieurs parents ont déjà vu des situations dangereuses. Je propose de repeindre le passage, de couper le buisson et d'installer un éclairage plus fort. Un panneau lumineux « École » serait aussi utile. La commune décide bien sûr, mais j'espère qu'elle agira avant un accident. Meilleures salutations, Omar Farouk"
+      },
       "stimulus": "Près de l'école de votre quartier, un passage piéton est peu visible et dangereux. Le journal communal en discute. Rédigez une lettre de lecteur : décrivez le problème, proposez une solution et restez objectif(ve). Tenez compte du fait que la commune décide.",
       "charBand": {
         "min": 400,
@@ -3007,6 +3349,9 @@
     "title": "Courriel à l'assurance : déclarer un dégât d'eau",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, je souhaite déclarer un dégât d'eau. Mon numéro de police ménage est le HR-204-5567. Le samedi 12 janvier, la machine à laver de mon appartement, à la rue des Champs 3, a eu une fuite pendant que nous étions absents. L'eau a coulé dans la cuisine et dans le couloir. Le parquet est gonflé, un tapis est abîmé et le bas d'une armoire en bois est mouillé et déformé. J'ai pris des photos et j'ai informé la régie. Comment dois-je déclarer ce sinistre officiellement ? Y a-t-il un formulaire ? Est-ce que quelqu'un va venir voir les dégâts, ou est-ce que je peux déjà jeter le tapis ? Merci pour votre réponse rapide. Meilleures salutations, Ines Duarte"
+      },
       "stimulus": "Un dégât d'eau a abîmé le sol et des meubles dans votre appartement. Rédigez un courriel à votre assurance : décrivez ce qui s'est passé et ce qui est abîmé, et demandez comment déclarer le sinistre et quels documents fournir.",
       "charBand": {
         "min": 400,
@@ -3034,6 +3379,9 @@
     "title": "SMS au voisin : prendre un colis pour moi",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Monsieur Frei, demain j'attends un colis, mais je serai absente toute la journée. Pourriez-vous le prendre pour moi ? Il arrive normalement entre 9h et 12h. Je passe le chercher le soir. Merci mille fois ! Hoa, 4e étage"
+      },
       "stimulus": "Vous attendez un colis mais vous serez absent(e) demain. Écrivez un court SMS à un voisin : demandez s'il peut le prendre pour vous, dites quand il arrive et remerciez-le.",
       "charBand": {
         "min": 150,
@@ -3060,6 +3408,9 @@
     "title": "Courriel à la crèche : enfant malade aujourd'hui",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère équipe de la crèche, ma fille Mila est malade ce matin. Elle a de la fièvre et elle a vomi pendant la nuit. Elle ne viendra donc pas à la crèche aujourd'hui. Je vais l'emmener chez le pédiatre cet après-midi. Si vous avez des questions, vous pouvez me joindre au 079 321 65 43. Merci et meilleures salutations, Rana Haddad"
+      },
       "stimulus": "Votre enfant est malade et ne peut pas aller à la crèche aujourd'hui. Écrivez un court courriel : dites que votre enfant est malade, qu'il ne viendra pas et donnez un numéro pour vous joindre.",
       "charBand": {
         "min": 250,
@@ -3086,6 +3437,9 @@
     "title": "Carte : féliciter pour une nouvelle place",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Cher Pedro, toutes mes félicitations pour ta nouvelle place ! Je suis vraiment content pour toi, tu as tellement cherché. Je te souhaite beaucoup de plaisir dans ce nouveau travail. On fête ça ce week-end ? Amitiés, Luis"
+      },
       "stimulus": "Un ami vient de trouver un nouvel emploi. Écrivez-lui une courte carte : félicitez-le, dites que vous êtes content(e) pour lui et proposez de fêter cela.",
       "charBand": {
         "min": 150,
@@ -3112,6 +3466,9 @@
     "title": "Mot à la concierge : ampoule grillée dans l'escalier",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Madame Rochat, l'ampoule entre le premier et le deuxième étage de la cage d'escalier est grillée. Le soir, il fait très sombre et on voit mal les marches. Pourriez-vous la remplacer bientôt ? Merci beaucoup ! Famille Costa"
+      },
       "stimulus": "Une ampoule est grillée dans la cage d'escalier et il fait sombre le soir. Écrivez un court mot à la concierge : signalez le problème, dites où c'est et demandez de la changer.",
       "charBand": {
         "min": 150,
@@ -3138,6 +3495,9 @@
     "title": "Petite annonce : donner des habits de bébé",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "À donner : habits de bébé ! Je donne gratuitement des habits de bébé en très bon état, pour fille et garçon, de 0 à 12 mois : bodys, pyjamas, pantalons, pulls et deux vestes d'hiver. Tout est propre et sans taches. Vous pouvez venir les chercher chez moi. Merci de m'appeler avant au 076 777 88 99. Meryem, 1er étage"
+      },
       "stimulus": "Vous voulez donner gratuitement des habits de bébé en bon état. Rédigez une courte annonce : dites ce que vous donnez, l'âge des habits et comment vous joindre.",
       "charBand": {
         "min": 250,
@@ -3164,6 +3524,9 @@
     "title": "SMS à un ami : proposer d'aller au marché",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Salut Pedro ! Tu viens avec moi au marché ce matin ? J'aimerais acheter des fruits et du fromage. On se retrouve à 9h30 devant la fontaine de la place du Marché ? Après, on peut boire un café. À tout à l'heure ! Carla"
+      },
       "stimulus": "C'est samedi et vous voulez aller au marché. Écrivez un court SMS à un ami : proposez d'y aller ensemble, dites à quelle heure et où vous retrouver.",
       "charBand": {
         "min": 150,
@@ -3190,6 +3553,9 @@
     "title": "Courriel à la commune : demander les dates de la déchetterie",
     "prompt": "Rédigez un courriel. 50 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, je viens d'emménager dans votre commune et je ne connais pas encore les horaires de la déchetterie. Quels jours et à quelles heures est-elle ouverte ? Qu'est-ce qu'on peut y apporter, par exemple des meubles, du bois ou des appareils électriques ? Est-ce qu'il faut payer ? Merci beaucoup pour votre réponse. Meilleures salutations, Abdi Mohamed"
+      },
       "stimulus": "Vous voulez connaître les jours d'ouverture de la déchetterie et ce qu'on peut y apporter. Écrivez un court courriel à la commune : posez vos questions poliment.",
       "charBand": {
         "min": 250,
@@ -3216,6 +3582,9 @@
     "title": "Formulaire : inscription à un cours de français",
     "prompt": "Écrivez un message court. 30 à 50 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je m'appelle Nikola Petrović. Mon niveau actuel de français est A2. Je comprends bien, mais j'ai encore des difficultés à écrire. Je suis libre le lundi et le mercredi soir, et aussi le samedi matin."
+      },
       "stimulus": "Vous vous inscrivez à un cours de français pour adultes. Complétez avec des phrases entières : votre nom, votre niveau actuel et les jours où vous êtes libre.",
       "charBand": {
         "min": 150,
@@ -3242,6 +3611,9 @@
     "title": "Courriel à l'employeur : demander un certificat de travail",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, je travaille depuis juin 2020 comme aide-cuisinier dans votre restaurant. J'ai besoin d'une attestation de travail pour mon dossier de demande de naturalisation, que je dois déposer à la commune. L'attestation devrait indiquer depuis quand je travaille chez vous, ma fonction, mon taux d'activité de 100 % et si mon contrat est à durée indéterminée. Pourriez-vous la signer et y mettre le timbre de l'entreprise ? J'en aurais besoin d'ici le 30 avril, car le dossier doit être complet à cette date. Je peux passer la chercher au bureau ou vous pouvez me l'envoyer par la poste. Je vous remercie beaucoup. Meilleures salutations, Daniel Mekonnen"
+      },
       "stimulus": "Vous avez besoin d'une attestation de travail (par exemple pour un dossier). Rédigez un courriel à votre employeur : expliquez pourquoi vous en avez besoin, ce qui doit y figurer et pour quand, et remerciez.",
       "charBand": {
         "min": 400,
@@ -3269,6 +3641,9 @@
     "title": "Courriel à la régie : demander une place de parc",
     "prompt": "Rédigez le courriel. 80 à 120 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'habite depuis le 1er février à la rue du Collège 18, au deuxième étage. Je viens d'acheter une voiture, car je travaille maintenant à Yverdon, et je cherche une place de parc dans notre immeuble. Est-ce qu'il y a actuellement une place libre dans le garage souterrain ou à l'extérieur ? Quel est le prix mensuel ? Comment puis-je la louer : faut-il signer un contrat séparé ? Et depuis quand serait-elle disponible ? S'il n'y a pas de place libre, est-ce qu'il existe une liste d'attente ? Merci d'avance pour votre réponse. Meilleures salutations, Jonas Weber"
+      },
       "stimulus": "Vous cherchez une place de parc dans votre immeuble. Rédigez un courriel à la régie : demandez s'il y a une place libre, le prix, comment la louer, et depuis quand elle serait disponible.",
       "charBand": {
         "min": 400,
@@ -3281,6 +3656,116 @@
         "Reste clair et poli",
         "Structure formelle avec formule d'appel et de clôture"
       ]
+    },
+    "answer": null,
+    "maxPoints": 0
+  },
+  {
+    "language": "FR",
+    "track": "CITIZENSHIP",
+    "exam": "FIDE",
+    "skill": "WRITING",
+    "taskType": "WRITING_PROMPT",
+    "difficulty": "FOUNDATION",
+    "cefr": "A1",
+    "title": "CH-FR-W-MA-1",
+    "prompt": "Écrivez 15 à 40 mots.",
+    "payload": {
+      "stimulus": "Vous inscrivez votre enfant à l'accueil de midi de l'école. Remplissez : nom de l'enfant, classe, jours, allergies, téléphone des parents.",
+      "criteria": [
+        "all fields",
+        "short and clear"
+      ],
+      "wordRange": [
+        15,
+        40
+      ],
+      "kind": "formulaire",
+      "part": "Écrire A1–A2",
+      "mockForm": "A",
+      "modelAnswer": {
+        "text": "Nom de l'enfant : Leyla Demir. Classe : 4P. Jours : lundi, mardi et jeudi. Allergies : aucune, mais elle ne mange pas de porc. Téléphone de la mère : 079 123 45 67.",
+        "markingPoints": [
+          "all fields",
+          "short and clear"
+        ]
+      }
+    },
+    "answer": null,
+    "maxPoints": 0
+  },
+  {
+    "language": "FR",
+    "track": "CITIZENSHIP",
+    "exam": "FIDE",
+    "skill": "WRITING",
+    "taskType": "WRITING_PROMPT",
+    "difficulty": "CORE",
+    "cefr": "A2",
+    "title": "CH-FR-W-MA-2",
+    "prompt": "Écrivez 35 à 60 mots.",
+    "payload": {
+      "stimulus": "Demain, vous ne pouvez pas venir au cours de français. Écrivez un court message à votre enseignante : pourquoi ? quand revenez-vous ? Demandez les devoirs.",
+      "criteria": [
+        "greeting/closing",
+        "reason",
+        "when back",
+        "request"
+      ],
+      "wordRange": [
+        35,
+        60
+      ],
+      "kind": "message",
+      "part": "Écrire A2",
+      "mockForm": "A",
+      "modelAnswer": {
+        "text": "Bonjour Madame Favre, malheureusement je ne peux pas venir au cours demain, parce que j'ai un rendez-vous chez le médecin. Je serai là jeudi. Est-ce que vous pouvez m'envoyer les devoirs par e-mail, s'il vous plaît ? Merci beaucoup et meilleures salutations, Ahmed",
+        "markingPoints": [
+          "greeting/closing",
+          "reason",
+          "when back",
+          "request"
+        ]
+      }
+    },
+    "answer": null,
+    "maxPoints": 0
+  },
+  {
+    "language": "FR",
+    "track": "CITIZENSHIP",
+    "exam": "FIDE",
+    "skill": "WRITING",
+    "taskType": "WRITING_PROMPT",
+    "difficulty": "STRETCH",
+    "cefr": "B1",
+    "title": "CH-FR-W-MA-3",
+    "prompt": "Écrivez 80 à 130 mots.",
+    "payload": {
+      "stimulus": "Dans votre immeuble, la machine à laver ne fonctionne plus depuis deux semaines. Écrivez à la gérance : décrivez le problème, expliquez pourquoi c'est important et proposez une solution.",
+      "criteria": [
+        "formal greeting/closing",
+        "problem described",
+        "why it matters",
+        "clear request / solution"
+      ],
+      "wordRange": [
+        80,
+        130
+      ],
+      "kind": "e-mail",
+      "part": "Écrire B1",
+      "mockForm": "A",
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'habite au deuxième étage de la rue de la Gare 12. Depuis deux semaines, la machine à laver de la buanderie ne fonctionne plus. Elle démarre, mais après quelques minutes elle s'arrête. C'est un gros problème pour nous, parce que nous avons trois petits enfants et nous devons laver presque tous les jours. En ce moment, nous allons à la laverie, et cela coûte cher. Pourriez-vous envoyer un technicien le plus vite possible ? Je suis souvent à la maison le matin. Je vous remercie de votre aide. Meilleures salutations, Maria Santos",
+        "markingPoints": [
+          "formal greeting/closing",
+          "problem described",
+          "why it matters",
+          "clear request / solution"
+        ]
+      }
     },
     "answer": null,
     "maxPoints": 0

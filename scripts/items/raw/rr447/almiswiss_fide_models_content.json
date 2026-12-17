@@ -1,0 +1,439 @@
+{
+ "version": "AlmiSwiss fide models v1",
+ "summary": {
+  "FIDE_GERMAN": {
+   "counts": {
+    "WRITING": 3,
+    "SPEAKING": 6
+   },
+   "balance": {}
+  },
+  "FIDE_FRENCH": {
+   "counts": {
+    "WRITING": 3,
+    "SPEAKING": 6
+   },
+   "balance": {}
+  }
+ },
+ "items": {
+  "FIDE_GERMAN": [
+   {
+    "title": "CH-GE-W-MA-1",
+    "exam": "FIDE_GERMAN",
+    "skill": "WRITING",
+    "taskType": "WRITING_PROMPT",
+    "part": "Schreiben A1–A2",
+    "mockForm": "A",
+    "payload": {
+     "task": "Sie melden Ihr Kind für den Mittagstisch der Schule an. Füllen Sie die Angaben aus: Name des Kindes, Klasse, Tage, Allergien, Telefonnummer der Eltern.",
+     "kind": "formular",
+     "modelAnswer": {
+      "text": "Name des Kindes: Leyla Demir. Klasse: 2b. Tage: Montag, Dienstag und Donnerstag. Allergien: keine, aber sie isst kein Schweinefleisch. Telefon der Mutter: 079 123 45 67.",
+      "markingPoints": [
+       "all fields",
+       "short and clear"
+      ]
+     },
+     "wordRange": [
+      15,
+      40
+     ]
+    }
+   },
+   {
+    "title": "CH-GE-W-MA-2",
+    "exam": "FIDE_GERMAN",
+    "skill": "WRITING",
+    "taskType": "WRITING_PROMPT",
+    "part": "Schreiben A2",
+    "mockForm": "A",
+    "payload": {
+     "task": "Sie können morgen nicht zum Deutschkurs kommen. Schreiben Sie eine kurze Nachricht an Ihre Kursleiterin: Warum nicht? Wann kommen Sie wieder? Bitten Sie um die Hausaufgaben.",
+     "kind": "nachricht",
+     "modelAnswer": {
+      "text": "Liebe Frau Meier, leider kann ich morgen nicht in den Kurs kommen, weil ich einen Termin beim Arzt habe. Am Donnerstag bin ich wieder da. Können Sie mir bitte die Hausaufgaben per E-Mail schicken? Vielen Dank und freundliche Grüsse, Ahmed",
+      "markingPoints": [
+       "greeting/closing",
+       "reason",
+       "when back",
+       "request"
+      ]
+     },
+     "wordRange": [
+      35,
+      60
+     ]
+    }
+   },
+   {
+    "title": "CH-GE-W-MA-3",
+    "exam": "FIDE_GERMAN",
+    "skill": "WRITING",
+    "taskType": "WRITING_PROMPT",
+    "part": "Schreiben B1",
+    "mockForm": "A",
+    "payload": {
+     "task": "In Ihrem Wohnhaus funktioniert die Waschmaschine seit zwei Wochen nicht. Schreiben Sie der Hausverwaltung: Beschreiben Sie das Problem, erklären Sie, warum es wichtig ist, und schlagen Sie eine Lösung vor.",
+     "kind": "e-mail",
+     "modelAnswer": {
+      "text": "Sehr geehrte Damen und Herren, ich wohne an der Bahnhofstrasse 12 im zweiten Stock. Seit zwei Wochen funktioniert die Waschmaschine im Keller nicht mehr. Sie startet, aber nach ein paar Minuten bleibt sie stehen. Das ist für uns ein grosses Problem, weil wir drei kleine Kinder haben und fast jeden Tag waschen müssen. Im Moment gehen wir in den Waschsalon, und das ist teuer. Könnten Sie bitte so schnell wie möglich einen Techniker schicken? Ich bin am Morgen meistens zu Hause. Vielen Dank für Ihre Hilfe. Freundliche Grüsse, Maria Santos",
+      "markingPoints": [
+       "formal greeting/closing",
+       "problem described",
+       "why it matters",
+       "clear request / solution"
+      ]
+     },
+     "wordRange": [
+      80,
+      130
+     ]
+    }
+   },
+   {
+    "title": "CH-GE-S-MA-1",
+    "exam": "FIDE_GERMAN",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Sprechen A1",
+    "mockForm": "A",
+    "payload": {
+     "task": "Sie sehen ein Bild: eine Bäckerei, eine Frau kauft Brot, ein Kind schaut die Kuchen an. Was sehen Sie?",
+     "kind": "bild",
+     "modelAnswer": {
+      "text": "Ich sehe eine Bäckerei. Eine Frau kauft Brot. Sie bezahlt an der Kasse. Ein Kind schaut die Kuchen an. Es möchte vielleicht einen Kuchen.",
+      "markingPoints": [
+       "names people/things",
+       "simple sentences"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 30
+    }
+   },
+   {
+    "title": "CH-GE-S-MA-2",
+    "exam": "FIDE_GERMAN",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Sprechen A1",
+    "mockForm": "A",
+    "payload": {
+     "task": "Stellen Sie sich vor: Name, Herkunft, Wohnort, Familie.",
+     "kind": "fragen",
+     "modelAnswer": {
+      "text": "Ich heisse Samira. Ich komme aus Eritrea. Ich wohne in Winterthur. Ich bin verheiratet und habe zwei Kinder.",
+      "markingPoints": [
+       "name",
+       "origin",
+       "place",
+       "family"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 30
+    }
+   },
+   {
+    "title": "CH-GE-S-MA-3",
+    "exam": "FIDE_GERMAN",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Sprechen A2",
+    "mockForm": "A",
+    "payload": {
+     "task": "Sie rufen bei der Gemeinde an. Sie möchten wissen, wann die Abfallsäcke abgeholt werden. Was sagen Sie?",
+     "kind": "situation",
+     "modelAnswer": {
+      "text": "Grüezi, hier ist Herr Kaya. Ich bin neu in der Gemeinde. Können Sie mir sagen, an welchem Tag die Abfallsäcke abgeholt werden? Und wo kann ich die Gebührensäcke kaufen? Danke vielmals.",
+      "markingPoints": [
+       "greeting",
+       "who",
+       "question",
+       "follow-up question"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 45
+    }
+   },
+   {
+    "title": "CH-GE-S-MA-4",
+    "exam": "FIDE_GERMAN",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Sprechen A2",
+    "mockForm": "A",
+    "payload": {
+     "task": "Erzählen Sie: Was haben Sie letztes Wochenende gemacht?",
+     "kind": "erzählen",
+     "modelAnswer": {
+      "text": "Am Samstag habe ich am Morgen eingekauft und dann die Wohnung geputzt. Am Nachmittag sind wir mit den Kindern an den See gegangen. Am Sonntag haben wir Freunde zum Essen eingeladen. Es war ein schönes Wochenende.",
+      "markingPoints": [
+       "past tense (Perfekt)",
+       "time order",
+       "evaluation"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 60
+    }
+   },
+   {
+    "title": "CH-GE-S-MA-5",
+    "exam": "FIDE_GERMAN",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Sprechen B1",
+    "mockForm": "A",
+    "payload": {
+     "task": "Sollen Kinder in der Schweiz schon im Kindergarten eine zweite Landessprache lernen? Sagen Sie Ihre Meinung und begründen Sie.",
+     "kind": "meinung",
+     "modelAnswer": {
+      "text": "Ich finde es gut, wenn Kinder früh eine zweite Sprache lernen, weil sie in diesem Alter sehr schnell lernen. In der Schweiz ist das besonders nützlich, denn man braucht oft Französisch oder Deutsch für die Arbeit. Aber es darf nicht zu viel sein. Für Kinder, die zu Hause eine andere Sprache sprechen, ist schon Deutsch eine neue Sprache. Deshalb sollte man zuerst gut Deutsch lernen und dann die zweite Landessprache.",
+      "markingPoints": [
+       "opinion",
+       "reason",
+       "counter-point",
+       "conclusion"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 90
+    }
+   },
+   {
+    "title": "CH-GE-S-MA-6",
+    "exam": "FIDE_GERMAN",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Sprechen B1",
+    "mockForm": "A",
+    "payload": {
+     "task": "Sie und eine Kollegin organisieren ein Abschiedsfest für einen Arbeitskollegen. Machen Sie Vorschläge: wann, wo, Essen, Geschenk.",
+     "kind": "gespräch",
+     "modelAnswer": {
+      "text": "Ich schlage vor, dass wir das Fest am Freitag nach der Arbeit machen, dann haben alle Zeit. Wir könnten den Pausenraum nehmen, das kostet nichts. Für das Essen kann jeder etwas mitbringen, zum Beispiel einen Salat oder einen Kuchen. Als Geschenk finde ich einen Gutschein gut, weil er dann selber etwas aussuchen kann. Was meinst du?",
+      "markingPoints": [
+       "suggestions for each point",
+       "reasons",
+       "asks the partner"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 90
+    }
+   }
+  ],
+  "FIDE_FRENCH": [
+   {
+    "title": "CH-FR-W-MA-1",
+    "exam": "FIDE_FRENCH",
+    "skill": "WRITING",
+    "taskType": "WRITING_PROMPT",
+    "part": "Écrire A1–A2",
+    "mockForm": "A",
+    "payload": {
+     "task": "Vous inscrivez votre enfant à l'accueil de midi de l'école. Remplissez : nom de l'enfant, classe, jours, allergies, téléphone des parents.",
+     "kind": "formulaire",
+     "modelAnswer": {
+      "text": "Nom de l'enfant : Leyla Demir. Classe : 4P. Jours : lundi, mardi et jeudi. Allergies : aucune, mais elle ne mange pas de porc. Téléphone de la mère : 079 123 45 67.",
+      "markingPoints": [
+       "all fields",
+       "short and clear"
+      ]
+     },
+     "wordRange": [
+      15,
+      40
+     ]
+    }
+   },
+   {
+    "title": "CH-FR-W-MA-2",
+    "exam": "FIDE_FRENCH",
+    "skill": "WRITING",
+    "taskType": "WRITING_PROMPT",
+    "part": "Écrire A2",
+    "mockForm": "A",
+    "payload": {
+     "task": "Demain, vous ne pouvez pas venir au cours de français. Écrivez un court message à votre enseignante : pourquoi ? quand revenez-vous ? Demandez les devoirs.",
+     "kind": "message",
+     "modelAnswer": {
+      "text": "Bonjour Madame Favre, malheureusement je ne peux pas venir au cours demain, parce que j'ai un rendez-vous chez le médecin. Je serai là jeudi. Est-ce que vous pouvez m'envoyer les devoirs par e-mail, s'il vous plaît ? Merci beaucoup et meilleures salutations, Ahmed",
+      "markingPoints": [
+       "greeting/closing",
+       "reason",
+       "when back",
+       "request"
+      ]
+     },
+     "wordRange": [
+      35,
+      60
+     ]
+    }
+   },
+   {
+    "title": "CH-FR-W-MA-3",
+    "exam": "FIDE_FRENCH",
+    "skill": "WRITING",
+    "taskType": "WRITING_PROMPT",
+    "part": "Écrire B1",
+    "mockForm": "A",
+    "payload": {
+     "task": "Dans votre immeuble, la machine à laver ne fonctionne plus depuis deux semaines. Écrivez à la gérance : décrivez le problème, expliquez pourquoi c'est important et proposez une solution.",
+     "kind": "e-mail",
+     "modelAnswer": {
+      "text": "Madame, Monsieur, j'habite au deuxième étage de la rue de la Gare 12. Depuis deux semaines, la machine à laver de la buanderie ne fonctionne plus. Elle démarre, mais après quelques minutes elle s'arrête. C'est un gros problème pour nous, parce que nous avons trois petits enfants et nous devons laver presque tous les jours. En ce moment, nous allons à la laverie, et cela coûte cher. Pourriez-vous envoyer un technicien le plus vite possible ? Je suis souvent à la maison le matin. Je vous remercie de votre aide. Meilleures salutations, Maria Santos",
+      "markingPoints": [
+       "formal greeting/closing",
+       "problem described",
+       "why it matters",
+       "clear request / solution"
+      ]
+     },
+     "wordRange": [
+      80,
+      130
+     ]
+    }
+   },
+   {
+    "title": "CH-FR-S-MA-1",
+    "exam": "FIDE_FRENCH",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Parler A1",
+    "mockForm": "A",
+    "payload": {
+     "task": "Vous voyez une image : une boulangerie, une femme achète du pain, un enfant regarde les gâteaux. Que voyez-vous ?",
+     "kind": "image",
+     "modelAnswer": {
+      "text": "Je vois une boulangerie. Une femme achète du pain. Elle paie à la caisse. Un enfant regarde les gâteaux. Il veut peut-être un gâteau.",
+      "markingPoints": [
+       "names people/things",
+       "simple sentences"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 30
+    }
+   },
+   {
+    "title": "CH-FR-S-MA-2",
+    "exam": "FIDE_FRENCH",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Parler A1",
+    "mockForm": "A",
+    "payload": {
+     "task": "Présentez-vous : nom, origine, domicile, famille.",
+     "kind": "questions",
+     "modelAnswer": {
+      "text": "Je m'appelle Samira. Je viens d'Érythrée. J'habite à Lausanne. Je suis mariée et j'ai deux enfants.",
+      "markingPoints": [
+       "name",
+       "origin",
+       "place",
+       "family"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 30
+    }
+   },
+   {
+    "title": "CH-FR-S-MA-3",
+    "exam": "FIDE_FRENCH",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Parler A2",
+    "mockForm": "A",
+    "payload": {
+     "task": "Vous téléphonez à la commune. Vous voulez savoir quand les sacs poubelles sont ramassés. Que dites-vous ?",
+     "kind": "situation",
+     "modelAnswer": {
+      "text": "Bonjour, ici Monsieur Kaya. Je viens d'arriver dans la commune. Pouvez-vous me dire quel jour les sacs poubelles sont ramassés ? Et où est-ce que je peux acheter les sacs taxés ? Merci beaucoup.",
+      "markingPoints": [
+       "greeting",
+       "who",
+       "question",
+       "follow-up question"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 45
+    }
+   },
+   {
+    "title": "CH-FR-S-MA-4",
+    "exam": "FIDE_FRENCH",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Parler A2",
+    "mockForm": "A",
+    "payload": {
+     "task": "Racontez : qu'avez-vous fait le week-end dernier ?",
+     "kind": "raconter",
+     "modelAnswer": {
+      "text": "Samedi matin, j'ai fait les courses et ensuite j'ai nettoyé l'appartement. L'après-midi, nous sommes allés au lac avec les enfants. Dimanche, nous avons invité des amis à manger. C'était un beau week-end.",
+      "markingPoints": [
+       "passé composé",
+       "time order",
+       "evaluation"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 60
+    }
+   },
+   {
+    "title": "CH-FR-S-MA-5",
+    "exam": "FIDE_FRENCH",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Parler B1",
+    "mockForm": "A",
+    "payload": {
+     "task": "Faut-il apprendre une deuxième langue nationale dès l'école enfantine ? Donnez votre avis et justifiez-le.",
+     "kind": "opinion",
+     "modelAnswer": {
+      "text": "Je trouve que c'est une bonne idée d'apprendre une deuxième langue tôt, parce que les enfants apprennent très vite à cet âge. En Suisse, c'est particulièrement utile, car on a souvent besoin de l'allemand ou du français pour le travail. Mais il ne faut pas que ce soit trop. Pour les enfants qui parlent une autre langue à la maison, le français est déjà une nouvelle langue. C'est pourquoi il faudrait d'abord bien apprendre le français, puis la deuxième langue nationale.",
+      "markingPoints": [
+       "opinion",
+       "reason",
+       "counter-point",
+       "conclusion"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 90
+    }
+   },
+   {
+    "title": "CH-FR-S-MA-6",
+    "exam": "FIDE_FRENCH",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Parler B1",
+    "mockForm": "A",
+    "payload": {
+     "task": "Avec une collègue, vous organisez une fête d'adieu pour un collègue. Faites des propositions : quand, où, repas, cadeau.",
+     "kind": "discussion",
+     "modelAnswer": {
+      "text": "Je propose qu'on fasse la fête vendredi après le travail, comme ça tout le monde est libre. On pourrait utiliser la salle de pause, c'est gratuit. Pour le repas, chacun peut apporter quelque chose, par exemple une salade ou un gâteau. Comme cadeau, je trouve qu'un bon d'achat est bien, parce qu'il peut choisir lui-même. Qu'est-ce que tu en penses ?",
+      "markingPoints": [
+       "suggestions for each point",
+       "reasons",
+       "asks the partner"
+      ]
+     },
+     "prepSeconds": 0,
+     "speakSeconds": 90
+    }
+   }
+  ]
+ }
+}

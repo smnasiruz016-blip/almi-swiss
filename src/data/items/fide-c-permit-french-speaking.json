@@ -9,6 +9,9 @@
     "title": "Dire où vous travaillez",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je travaille dans une boulangerie à Yverdon. Je suis vendeuse, et parfois j'aide aussi au laboratoire. J'y travaille depuis trois ans. Mes horaires sont de six heures à quatorze heures trente, du lundi au vendredi, et un samedi sur deux. Les matins sont durs, mais l'après-midi j'ai du temps pour mes enfants."
+      },
       "stimulus": "Quelqu'un vous pose des questions sur votre travail. Dites où vous travaillez, ce que vous faites, depuis quand, et quels sont vos horaires.",
       "criteria": [
         "Répond aux quatre points",
@@ -31,6 +34,9 @@
     "title": "Envoyer un colis",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. Je voudrais envoyer ce colis au Portugal. Combien ça coûte ? Et ça prend combien de temps ? Cinq à huit jours en Economy, et trois à quatre jours en Priority, mais c'est plus cher. C'est un cadeau d'anniversaire pour ma mère, son anniversaire est dans dix jours. Alors je prends Economy, ça suffit. Je peux payer par carte ?"
+      },
       "stimulus": "Vous êtes à la poste et voulez envoyer un colis à l'étranger. Demandez le prix et la durée, puis décidez.",
       "criteria": [
         "Dit clairement ce que vous voulez",
@@ -53,6 +59,9 @@
     "title": "S'annoncer malade au téléphone",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Goran Ilić, du dépôt. Je dois malheureusement m'annoncer malade. Depuis hier soir, j'ai beaucoup de fièvre et très mal à la gorge. Je vais chez le médecin aujourd'hui. Je pense que je serai absent deux ou trois jours. Si c'est plus long, j'apporterai un certificat médical. Je vous rappelle demain. Je suis désolé."
+      },
       "stimulus": "Vous téléphonez au travail pour vous annoncer malade. Dites qui vous êtes, ce que vous avez, et combien de temps vous serez probablement absent.",
       "criteria": [
         "Donne son nom et le motif de l'appel",
@@ -75,6 +84,9 @@
     "title": "Parler de votre quartier",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "J'habite dans le quartier de la Servette, à Genève. Il y a beaucoup de magasins, deux grands supermarchés, une poste et un parc. En général, je fais les grandes courses le samedi au supermarché, et pendant la semaine je passe vite à l'épicerie du coin. Ce qui me plaît, c'est que des gens de beaucoup de pays habitent ici et que la gare est tout près."
+      },
       "stimulus": "Racontez où vous habitez : ce qu'il y a dans le quartier, comment vous faites vos courses, ce qui vous plaît.",
       "criteria": [
         "Nomme plusieurs choses du quartier",
@@ -97,6 +109,9 @@
     "title": "Obtenir un renseignement au guichet",
     "prompt": "Parlez pendant au moins 40 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. Je voudrais renouveler mon permis de séjour, il expire dans deux mois. Qu'est-ce que je dois faire ? Quels documents faut-il ? L'ancien permis, une photo et le contrat de travail, d'accord. Est-ce que je dois prendre rendez-vous, ou je peux simplement venir avec les documents ? Et combien ça coûte ?"
+      },
       "stimulus": "Vous avez besoin d'un renseignement au guichet. Dites ce que vous voulez et demandez quels documents il vous faut.",
       "criteria": [
         "Dit clairement de quoi il s'agit",
@@ -119,6 +134,9 @@
     "title": "Visiter un appartement",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "L'appartement me plaît beaucoup. J'ai encore quelques questions. Combien sont les charges par mois, et est-ce que le chauffage est compris ? À partir de quand l'appartement est-il libre ? Est-ce qu'il y a une cave et une place de parc ? La buanderie est pour tout l'immeuble, avec un tournus ? Quelques mots sur nous : mon mari, moi et notre fille de six ans emménagerions. Nous travaillons tous les deux et nous n'avons pas d'animaux."
+      },
       "stimulus": "Vous visitez un appartement. Posez vos questions à la régie : les charges, à partir de quand il est libre, ce qui est compris. Dites aussi brièvement qui emménagerait avec vous.",
       "criteria": [
         "Pose au moins trois questions concrètes",
@@ -142,6 +160,9 @@
     "title": "Signaler un problème au travail",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Monsieur Huber, vous avez un moment ? J'ai regardé le planning de la semaine prochaine, et je crois qu'il y a une erreur. Mercredi, je suis inscrite deux fois : de 14h à 18h à la caisse et en même temps au dépôt. Ce n'est pas possible, bien sûr. Je peux volontiers travailler à la caisse. Peut-être que Marco peut s'occuper du dépôt, il est libre cet après-midi-là. Est-ce que vous pouvez adapter le planning et me tenir au courant ?"
+      },
       "stimulus": "Le planning de la semaine prochaine est faux : vous êtes inscrit deux fois au même moment. Parlez-en à votre supérieur.",
       "criteria": [
         "Décrit le problème précisément",
@@ -165,6 +186,9 @@
     "title": "Chez le dentiste : clarifier les coûts",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Avant de commencer, j'aimerais savoir combien coûte le traitement. Vous dites que j'ai besoin d'une couronne. Est-ce que vous pouvez me faire un devis ? Je sais que l'assurance de base ne paie normalement pas les soins dentaires. Mais j'ai une assurance complémentaire. Je voudrais d'abord envoyer le devis à mon assurance pour savoir combien elle prend en charge. Est-ce qu'il existe une solution moins chère ? Et est-ce que je peux payer en plusieurs fois si c'est cher ?"
+      },
       "stimulus": "Le dentiste propose un traitement. Vous voulez d'abord savoir ce qu'il coûte et ce que l'assurance paie. Renseignez-vous.",
       "criteria": [
         "Demande clairement les coûts",
@@ -188,6 +212,9 @@
     "title": "Montrer quelque chose à un collègue",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bienvenue dans l'équipe ! Je vais te montrer comment on réceptionne la marchandise le matin. D'abord, tu contrôles le bon de livraison : est-ce que le nombre de cartons est juste ? Ensuite, tu regardes si quelque chose est abîmé. Si oui, tu prends une photo et tu le notes sur le bon de livraison avant de signer. Après, les produits frais vont tout de suite dans la chambre froide, c'est très important, ils ne doivent pas rester dehors plus de dix minutes. Seulement à la fin, tu ranges les produits secs sur les étagères. Si tu as un doute, demande-moi."
+      },
       "stimulus": "Un nouveau collègue commence aujourd'hui. Expliquez-lui quelque chose de votre travail : ce qu'on fait, dans quel ordre, et à quoi il faut faire attention.",
       "criteria": [
         "Explique étape par étape",
@@ -211,6 +238,9 @@
     "title": "Refuser poliment une demande",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Ah, Marco, tu déménages ? Super ! J'aimerais vraiment t'aider, mais samedi je ne peux malheureusement pas. J'ai prévu depuis longtemps d'aller voir ma belle-mère à Neuchâtel avec ma famille. C'est son anniversaire, je ne peux pas déplacer ça. Je suis désolé. Mais si dimanche tu dois encore déballer des cartons ou monter des meubles, je passe volontiers l'après-midi. Et je peux te prêter ma perceuse si tu en as besoin."
+      },
       "stimulus": "Un collègue demande si vous pouvez l'aider à déménager samedi. Vous ne pouvez pas — vous avez déjà quelque chose de prévu. Refusez, mais restez en bons termes.",
       "criteria": [
         "Refuse clairement, sans détour",
@@ -234,6 +264,9 @@
     "title": "Redemander quand ça va vite",
     "prompt": "Parlez pendant au moins 60 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Excusez-moi, vous avez parlé très vite et je n'ai pas tout compris. Est-ce que je peux répéter ce que j'ai compris ? Je dois envoyer une copie du bail et les trois dernières fiches de salaire. C'est juste ? Et quel était le troisième document ? Ah, une attestation de domicile. Je l'obtiens où, à la commune ? Je dois tout envoyer jusqu'à quand, à la fin du mois ? Et à quelle adresse, par la poste ou par courriel ? Est-ce que vous pouvez me confirmer ça rapidement par courriel ? Comme ça, je suis sûre de ne rien oublier."
+      },
       "stimulus": "Au téléphone, quelqu'un vous explique rapidement quels documents envoyer. Vous n'avez compris que la moitié. Posez vos questions de façon à savoir vraiment quoi faire à la fin.",
       "criteria": [
         "Dit ouvertement que vous n'avez pas tout compris",
@@ -257,6 +290,9 @@
     "title": "Répondre lors de l'entretien annuel",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Merci pour votre retour franc. Je comprends ce que vous voulez dire, et vous avez en partie raison. Pour le projet d'octobre, j'ai posé mes questions trop tard, et nous avons dû refaire une partie du travail. Je le regrette. Mais j'aimerais aussi expliquer pourquoi je fais beaucoup de choses seul. Au début, je ne voulais déranger personne, parce que tout le monde avait beaucoup de travail. Et parfois, je ne savais pas à qui m'adresser. Ma proposition : nous pourrions faire un court point de dix minutes chaque lundi. Comme ça, je peux poser mes questions tôt. Et vous me dites pour quels sujets je dois venir directement vers vous ou vers une collègue précise. Ainsi, je reste autonome, mais sans malentendus."
+      },
       "stimulus": "Lors de l'entretien annuel, votre supérieure dit que vous posez vos questions trop tard et que vous faites trop de choses seul. Vous n'êtes pas entièrement d'accord. Répondez : ce qui est juste, ce que vous voyez autrement, et ce que vous proposez.",
       "criteria": [
         "Accepte ce qui est juste, sans se rabaisser",
@@ -281,6 +317,9 @@
     "title": "Clarifier une facture au téléphone",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Pedro Alves. Je vous appelle au sujet de la facture pour la réparation de ma voiture, numéro 2287. Vous avez facturé 480 francs. Mais lors du dépôt, nous avions convenu environ 300 francs. Vous dites qu'il y a eu plus de travail. C'est possible, mais vous ne m'avez pas appelé avant. Normalement, on informe le client quand ça devient beaucoup plus cher. J'aurais pu décider moi-même. Je suis prêt à payer une partie des frais supplémentaires, puisque le travail a été fait. Ma proposition : nous nous mettons d'accord sur 360 francs. Bon, 380 francs, ça me va. Est-ce que vous pouvez m'envoyer la facture corrigée par courriel ?"
+      },
       "stimulus": "Le garage a facturé 480 francs, alors qu'environ 300 étaient convenus. Au téléphone, on vous dit qu'il y a eu plus de travail. Clarifiez la situation et obtenez un accord.",
       "criteria": [
         "Présente les faits dans un ordre compréhensible",
@@ -305,6 +344,9 @@
     "title": "Raconter ses années ici",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je suis en Suisse depuis onze ans maintenant. Au début, beaucoup de choses étaient difficiles. Je parlais à peine français, et je ne comprenais pas l'accent d'ici. J'ai d'abord travaillé dans le nettoyage, alors que dans mon pays j'étais comptable. C'était dur pour moi. La solitude aussi, surtout le premier hiver. Aujourd'hui, beaucoup de choses ont changé. Je parle bien français et j'ai fait une formation continue. Maintenant, je travaille dans un bureau, à la comptabilité. Mes enfants ont grandi ici et parlent parfaitement français. Nous avons des amis, suisses et étrangers. Je me sens chez moi, mais ma famille me manque toujours. Honnêtement, ça a pris plus de temps que je pensais, mais ça en valait la peine."
+      },
       "stimulus": "Quelqu'un vous demande : « Vous êtes ici depuis plusieurs années — qu'est-ce qui a changé pour vous, qu'est-ce qui a été difficile, et qu'est-ce qui est différent aujourd'hui par rapport au début ? » Racontez honnêtement ; les difficultés ne sont pas une mauvaise réponse.",
       "criteria": [
         "Répond aux trois volets",
@@ -329,6 +371,9 @@
     "title": "Peser deux offres d'emploi",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "J'ai deux offres et je dois choisir. La première est dans mon village, j'y vais à vélo en dix minutes. Mais le salaire est 400 francs plus bas par mois. La deuxième paie mieux, mais je serais deux heures par jour sur la route, une heure aller et une heure retour. Il faut aussi compter l'abonnement de train, environ 200 francs par mois. Alors la différence n'est plus que de 200 francs. Et deux heures par jour, ça fait dix heures par semaine, du temps que je ne passe pas avec mes enfants. Bien sûr, un meilleur salaire est tentant, et la grande entreprise offre peut-être plus de formations. Malgré tout, je choisis le poste près de chez moi. Le temps en famille et moins de stress sont plus importants pour moi en ce moment."
+      },
       "stimulus": "Vous avez deux offres d'emploi : l'une plus proche de chez vous mais moins bien payée ; l'autre mieux payée mais avec une heure de trajet dans chaque sens. Pesez le pour et le contre, puis décidez.",
       "criteria": [
         "Traite réellement les deux offres",

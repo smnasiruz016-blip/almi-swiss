@@ -10,6 +10,9 @@
     "title": "Guten Tag sagen",
     "prompt": "Sprechen Sie mindestens 30 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Grüezi! Ich heisse Amina. Ich bin Ihre neue Nachbarin. Ich wohne im zweiten Stock, links. Ich wohne seit einer Woche hier. Freut mich!"
+      },
       "stimulus": "Sie treffen eine neue Nachbarin im Treppenhaus. Grüssen Sie, sagen Sie, wer Sie sind, wo Sie wohnen, und seit wann.",
       "criteria": [
         "Grüsst und nennt den Namen",
@@ -33,6 +36,9 @@
     "title": "Etwas kaufen",
     "prompt": "Sprechen Sie mindestens 30 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Grüezi. Ich möchte zwei Brote, bitte. Und vier Gipfeli. Was kostet das? Danke. Hier, bitte."
+      },
       "stimulus": "Sie sind in der Bäckerei. Sie möchten zwei Brote und vier Gipfeli. Fragen Sie auch, was es kostet.",
       "criteria": [
         "Sagt klar, was Sie möchten, und wie viel",
@@ -56,6 +62,9 @@
     "title": "Ihre Familie",
     "prompt": "Sprechen Sie mindestens 30 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Meine Familie ist gross. Ich habe einen Mann und zwei Kinder. Mein Sohn ist acht, meine Tochter ist fünf. Meine Eltern wohnen in Syrien. Mein Bruder wohnt in Deutschland."
+      },
       "stimulus": "Erzählen Sie von Ihrer Familie: Wer gehört dazu, wie alt sind die Kinder oder Geschwister, wo wohnen sie?",
       "criteria": [
         "Nennt mehrere Personen",
@@ -79,6 +88,9 @@
     "title": "Nach dem Weg fragen",
     "prompt": "Sprechen Sie mindestens 30 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Entschuldigung, wo ist der Bahnhof? Ah, geradeaus und dann links. Wie lange dauert es zu Fuss? Zehn Minuten. Vielen Dank!"
+      },
       "stimulus": "Sie suchen den Bahnhof. Fragen Sie jemanden auf der Strasse. Fragen Sie auch, wie lange es zu Fuss dauert.",
       "criteria": [
         "Spricht die Person höflich an",
@@ -102,6 +114,9 @@
     "title": "Ihr Tag",
     "prompt": "Sprechen Sie mindestens 30 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich stehe um halb sieben auf. Ich trinke Tee und esse Brot mit Käse. Dann nehme ich den Bus. Um acht Uhr bin ich im Deutschkurs."
+      },
       "stimulus": "Erzählen Sie, was Sie normalerweise am Morgen machen: Wann Sie aufstehen, was Sie essen, wie Sie zur Arbeit oder in den Kurs kommen.",
       "criteria": [
         "Erzählt der Reihe nach",
@@ -125,6 +140,9 @@
     "title": "Einen Termin am Telefon abmachen",
     "prompt": "Sprechen Sie mindestens 40 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Grüezi, hier ist Mira Petrović. Ich möchte einen Termin zum Haare schneiden. Haben Sie am Donnerstag Zeit? Um zehn Uhr? Nein, das passt mir leider nicht. Geht es am Nachmittag, um drei Uhr? Super, danke!"
+      },
       "stimulus": "Sie rufen beim Coiffeur an und möchten einen Termin. Sagen Sie, wer Sie sind, was Sie möchten und wann Sie Zeit haben. Der erste Vorschlag passt Ihnen nicht.",
       "criteria": [
         "Nennt Namen und Grund des Anrufs",
@@ -148,6 +166,9 @@
     "title": "Beim Arzt: Was haben Sie?",
     "prompt": "Sprechen Sie mindestens 40 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich bin erkältet. Ich habe Halsweh, Schnupfen und Husten. Ich habe auch ein bisschen Fieber. Das habe ich seit drei Tagen. Ich habe Tee getrunken und viel geschlafen. Aber es ist nicht besser."
+      },
       "stimulus": "Sie sind erkältet. Sagen Sie dem Arzt, was Sie haben, seit wann, und was Sie schon gemacht haben.",
       "criteria": [
         "Nennt mindestens zwei Beschwerden",
@@ -171,6 +192,9 @@
     "title": "Ein Zimmer beschreiben",
     "prompt": "Sprechen Sie mindestens 40 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Meine Wohnung hat drei Zimmer. Im Wohnzimmer steht ein grosses Sofa und ein Tisch. Im Schlafzimmer ist das Bett am Fenster. Die Küche ist klein. Mir gefällt der Balkon. Mir gefällt nicht, dass es im Winter kalt ist."
+      },
       "stimulus": "Beschreiben Sie Ihre Wohnung oder Ihr Zimmer: Wie viele Zimmer, was steht wo, was gefällt Ihnen, was nicht.",
       "criteria": [
         "Beschreibt mehrere Dinge",
@@ -194,6 +218,9 @@
     "title": "Etwas umtauschen",
     "prompt": "Sprechen Sie mindestens 40 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Grüezi. Ich habe diese Schuhe gestern gekauft. Sie sind leider zu klein. Hier ist die Quittung. Haben Sie die Schuhe eine Nummer grösser, in 40? Ich möchte sie umtauschen."
+      },
       "stimulus": "Sie haben Schuhe gekauft. Sie sind zu klein. Sie gehen in den Laden zurück. Erklären Sie das Problem und sagen Sie, was Sie möchten.",
       "criteria": [
         "Erklärt das Problem klar",
@@ -217,6 +244,9 @@
     "title": "Etwas ausleihen",
     "prompt": "Sprechen Sie mindestens 40 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Hallo Herr Müller. Ich möchte ein Bild aufhängen. Haben Sie eine Bohrmaschine? Darf ich sie für eine Stunde ausleihen? Ich bringe sie heute Abend zurück. Vielen Dank!"
+      },
       "stimulus": "Sie brauchen eine Bohrmaschine für eine Stunde. Fragen Sie Ihren Nachbarn.",
       "criteria": [
         "Fragt höflich",
@@ -240,6 +270,9 @@
     "title": "Bitte langsamer",
     "prompt": "Sprechen Sie mindestens 40 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Entschuldigung, Sie sprechen sehr schnell. Ich verstehe nicht alles. Können Sie bitte langsamer sprechen? Ich habe verstanden: Ich brauche ein Formular und ein Foto. Was brauche ich noch?"
+      },
       "stimulus": "Am Schalter spricht die Person sehr schnell, und Sie verstehen nicht alles. Sagen Sie das und bitten Sie um Hilfe. Sagen Sie auch, was Sie schon verstanden haben.",
       "criteria": [
         "Sagt offen, dass Sie nicht alles verstanden haben",
@@ -263,6 +296,9 @@
     "title": "Über Ihre Arbeit erzählen",
     "prompt": "Sprechen Sie mindestens 50 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich arbeite in einem Hotel in Luzern. Ich putze die Zimmer und mache die Betten. Ich arbeite mit drei Kolleginnen aus Portugal und Eritrea. Die Kolleginnen sind sehr nett. Schwierig ist, dass die Arbeit schwer ist und ich viel laufen muss."
+      },
       "stimulus": "Erzählen Sie von Ihrer Arbeit oder von einer Arbeit, die Sie früher gemacht haben: Was Sie machen oder gemacht haben, mit wem, was gut ist und was schwierig ist.",
       "criteria": [
         "Beantwortet alle Punkte",
@@ -287,6 +323,9 @@
     "title": "Etwas erklären",
     "prompt": "Sprechen Sie mindestens 50 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Das ist einfach. Der Kehricht kommt in den blauen Sack. Den kaufst du im Supermarkt. Am Dienstag stellst du den Sack vor das Haus. Glas und PET bringst du zum Container beim Bahnhof. Papier bündelst du und stellst es einmal im Monat raus."
+      },
       "stimulus": "Eine neue Nachbarin fragt Sie, wie das mit dem Abfall funktioniert. Erklären Sie ihr, was Sie in Ihrem Haus machen: wann was kommt, und wohin man was bringt.",
       "criteria": [
         "Erklärt Schritt für Schritt",
@@ -311,6 +350,9 @@
     "title": "Vergleichen: Stadt oder Dorf",
     "prompt": "Sprechen Sie mindestens 50 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich wohne lieber in der Stadt. In der Stadt gibt es viele Geschäfte und Busse. Ich brauche kein Auto. Das Dorf ist ruhig und schön, das gefällt mir. Aber im Dorf gibt es wenig Busse und wenig Arbeit."
+      },
       "stimulus": "Wohnen Sie lieber in der Stadt oder auf dem Land? Sagen Sie, was Ihnen gefällt und was nicht, und warum.",
       "criteria": [
         "Nennt beide Seiten, nicht nur eine",
@@ -335,6 +377,9 @@
     "title": "Ein Missverständnis klären",
     "prompt": "Sprechen Sie mindestens 50 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Entschuldigung, ich habe hier 14 Uhr aufgeschrieben. Am Telefon habe ich 14 Uhr verstanden. Vielleicht habe ich falsch gehört, das tut mir leid. Ist heute noch ein Termin frei? Oder kann ich morgen kommen?"
+      },
       "stimulus": "Sie hatten einen Termin um 14 Uhr, aber am Schalter sagt man, Ihr Termin sei um 11 Uhr gewesen. Sie haben es anders aufgeschrieben. Erklären Sie ruhig, was Sie verstanden haben, und fragen Sie, was jetzt möglich ist.",
       "criteria": [
         "Sagt ruhig, was Sie verstanden hatten",

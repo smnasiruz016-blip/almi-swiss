@@ -9,6 +9,9 @@
     "title": "Sagen, wo Sie arbeiten",
     "prompt": "Sprechen Sie mindestens 40 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich arbeite in einer Bäckerei in Aarau. Ich bin Verkäuferin und manchmal helfe ich auch in der Backstube. Ich arbeite dort seit drei Jahren. Meine Arbeitszeiten sind von sechs Uhr bis halb drei, von Montag bis Freitag, und jeden zweiten Samstag. Die frühen Morgen sind streng, aber am Nachmittag habe ich Zeit für meine Kinder."
+      },
       "stimulus": "Jemand fragt Sie nach Ihrer Arbeit. Sagen Sie, wo Sie arbeiten, was Sie machen, seit wann, und wie Ihre Arbeitszeiten sind.",
       "criteria": [
         "Beantwortet alle vier Punkte",
@@ -31,6 +34,9 @@
     "title": "Ein Paket aufgeben",
     "prompt": "Sprechen Sie mindestens 40 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Grüezi. Ich möchte dieses Paket nach Portugal schicken. Was kostet das? Und wie lange dauert es? Fünf bis acht Tage mit Economy, und mit Priority drei bis vier Tage, aber teurer. Es ist ein Geburtstagsgeschenk für meine Mutter, der Geburtstag ist in zehn Tagen. Dann nehme ich Economy, das reicht. Kann ich mit Karte bezahlen?"
+      },
       "stimulus": "Sie sind auf der Post und möchten ein Paket ins Ausland schicken. Fragen Sie nach Preis und Dauer, und entscheiden Sie sich dann.",
       "criteria": [
         "Sagt klar, was Sie möchten",
@@ -53,6 +59,9 @@
     "title": "Sich krankmelden am Telefon",
     "prompt": "Sprechen Sie mindestens 40 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Guten Morgen, hier ist Goran Ilić aus dem Lager. Ich muss mich leider krankmelden. Ich habe seit gestern Abend hohes Fieber und starke Halsschmerzen. Ich gehe heute zum Arzt. Ich denke, ich fehle zwei oder drei Tage. Wenn ich länger krank bin, bringe ich ein Arztzeugnis. Ich melde mich morgen wieder. Es tut mir leid."
+      },
       "stimulus": "Sie rufen bei der Arbeit an und melden sich krank. Sagen Sie, wer Sie sind, was Sie haben, und wie lange Sie voraussichtlich fehlen.",
       "criteria": [
         "Nennt Namen und Grund des Anrufs",
@@ -75,6 +84,9 @@
     "title": "Über Ihr Quartier sprechen",
     "prompt": "Sprechen Sie mindestens 40 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich wohne im Quartier Bümpliz in Bern. Hier gibt es viele Geschäfte, zwei grosse Supermärkte, eine Post und ein Hallenbad. Ich kaufe meistens am Samstag im Supermarkt ein und unter der Woche schnell im kleinen Laden an der Ecke. Mir gefällt, dass hier Menschen aus vielen Ländern wohnen und dass der Bahnhof nah ist."
+      },
       "stimulus": "Erzählen Sie, wo Sie wohnen: was es im Quartier gibt, wie Sie einkaufen, was Ihnen gefällt.",
       "criteria": [
         "Nennt mehrere Dinge im Quartier",
@@ -97,6 +109,9 @@
     "title": "Eine Auskunft am Schalter holen",
     "prompt": "Sprechen Sie mindestens 40 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Grüezi. Ich möchte meinen Ausländerausweis verlängern, er läuft in zwei Monaten ab. Was muss ich machen? Welche Unterlagen brauche ich? Den alten Ausweis, ein Passfoto und den Arbeitsvertrag, gut. Muss ich einen Termin abmachen, oder kann ich einfach mit den Unterlagen kommen? Und was kostet das?"
+      },
       "stimulus": "Sie brauchen eine Auskunft am Schalter. Sagen Sie, was Sie möchten, und fragen Sie, welche Unterlagen Sie brauchen.",
       "criteria": [
         "Sagt klar, worum es geht",
@@ -119,6 +134,9 @@
     "title": "Eine Wohnung besichtigen",
     "prompt": "Sprechen Sie mindestens 60 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Die Wohnung gefällt mir sehr. Ich habe noch ein paar Fragen. Wie hoch sind die Nebenkosten pro Monat, und ist die Heizung inbegriffen? Ab wann ist die Wohnung frei? Gehört ein Kellerabteil dazu, und gibt es einen Parkplatz? Ist die Waschküche für das ganze Haus, oder gibt es einen Waschplan? Kurz zu uns: Einziehen würden mein Mann, ich und unsere Tochter, sie ist sechs Jahre alt. Wir arbeiten beide und haben keine Haustiere."
+      },
       "stimulus": "Sie besichtigen eine Wohnung. Stellen Sie der Verwaltung Ihre Fragen: Nebenkosten, ab wann frei, was zur Wohnung gehört. Sagen Sie auch kurz, wer bei Ihnen einziehen würde.",
       "criteria": [
         "Stellt mindestens drei konkrete Fragen",
@@ -142,6 +160,9 @@
     "title": "Ein Problem bei der Arbeit ansprechen",
     "prompt": "Sprechen Sie mindestens 60 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Herr Huber, haben Sie kurz Zeit? Ich habe den Plan für nächste Woche angeschaut, und ich glaube, da ist ein Fehler. Am Mittwoch bin ich zweimal eingeteilt, von 14 bis 18 Uhr an der Kasse und gleichzeitig im Lager. Das geht natürlich nicht. Ich kann gerne an der Kasse arbeiten. Vielleicht kann Marco das Lager übernehmen, er hat an diesem Nachmittag frei. Können Sie den Plan bitte anpassen und mir Bescheid geben?"
+      },
       "stimulus": "Der Plan für nächste Woche stimmt nicht: Sie sind zweimal für dieselbe Zeit eingeteilt. Sprechen Sie Ihren Vorgesetzten darauf an.",
       "criteria": [
         "Beschreibt das Problem genau",
@@ -165,6 +186,9 @@
     "title": "Beim Zahnarzt: Kosten klären",
     "prompt": "Sprechen Sie mindestens 60 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bevor wir anfangen, möchte ich gern wissen, was die Behandlung kostet. Sie sagen, ich brauche eine Krone. Können Sie mir einen Kostenvoranschlag machen? Ich weiss, dass die Grundversicherung normalerweise keine Zahnbehandlungen bezahlt. Ich habe aber eine Zusatzversicherung. Ich möchte den Kostenvoranschlag zuerst meiner Versicherung schicken und fragen, wie viel sie übernimmt. Gibt es auch eine günstigere Lösung? Und kann ich in Raten bezahlen, wenn es teuer wird?"
+      },
       "stimulus": "Der Zahnarzt schlägt eine Behandlung vor. Sie möchten zuerst wissen, was sie kostet und was die Versicherung zahlt. Fragen Sie nach.",
       "criteria": [
         "Fragt klar nach den Kosten",
@@ -188,6 +212,9 @@
     "title": "Einem Kollegen etwas zeigen",
     "prompt": "Sprechen Sie mindestens 60 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Willkommen im Team! Ich zeige dir, wie wir am Morgen die Ware annehmen. Zuerst kontrollierst du den Lieferschein: Stimmt die Anzahl der Kisten? Dann schaust du, ob etwas kaputt ist. Wenn ja, machst du ein Foto und schreibst es auf den Lieferschein, bevor du unterschreibst. Danach kommt die Kühlware sofort in den Kühlraum, das ist ganz wichtig, sie darf nicht länger als zehn Minuten draussen stehen. Erst am Schluss räumst du die trockene Ware ins Regal. Wenn du unsicher bist, frag einfach."
+      },
       "stimulus": "Ein neuer Kollege beginnt heute. Erklären Sie ihm etwas aus Ihrer Arbeit: was man macht, in welcher Reihenfolge, und worauf man aufpassen muss.",
       "criteria": [
         "Erklärt Schritt für Schritt",
@@ -211,6 +238,9 @@
     "title": "Eine Bitte höflich ablehnen",
     "prompt": "Sprechen Sie mindestens 60 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Ach, Marco, du ziehst um? Schön für dich! Ich würde dir wirklich gern helfen, aber am Samstag kann ich leider nicht. Ich habe schon lange abgemacht, mit meiner Familie meine Schwiegermutter in Luzern zu besuchen. Sie hat Geburtstag, und das kann ich nicht verschieben. Es tut mir leid. Aber wenn du am Sonntag noch Kisten auspacken oder Möbel aufbauen musst, komme ich gern am Nachmittag vorbei. Und ich kann dir meinen Bohrer ausleihen, wenn du einen brauchst."
+      },
       "stimulus": "Ein Kollege fragt, ob Sie am Samstag beim Zügeln helfen. Sie können nicht — Sie haben schon etwas abgemacht. Sagen Sie ab, aber bleiben Sie im guten.",
       "criteria": [
         "Lehnt klar ab, ohne auszuweichen",
@@ -234,6 +264,9 @@
     "title": "Nachfragen, wenn es schnell geht",
     "prompt": "Sprechen Sie mindestens 60 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Entschuldigung, Sie haben sehr schnell gesprochen, und ich habe nicht alles verstanden. Darf ich wiederholen, was ich verstanden habe? Ich soll eine Kopie des Mietvertrags und die letzten drei Lohnabrechnungen schicken. Stimmt das? Und was war das dritte Dokument? Ah, eine Wohnsitzbestätigung. Wo bekomme ich die, bei der Gemeinde? Bis wann muss ich alles schicken, bis Ende Monat? Und an welche Adresse, per Post oder per E-Mail? Können Sie mir das bitte noch kurz per E-Mail bestätigen? Dann bin ich sicher, dass ich nichts vergesse."
+      },
       "stimulus": "Am Telefon erklärt Ihnen jemand schnell, welche Unterlagen Sie schicken müssen. Sie haben nur die Hälfte verstanden. Fragen Sie so nach, dass Sie am Schluss wirklich wissen, was zu tun ist.",
       "criteria": [
         "Sagt offen, dass Sie nicht alles verstanden haben",
@@ -257,6 +290,9 @@
     "title": "Im Mitarbeitergespräch antworten",
     "prompt": "Sprechen Sie mindestens 90 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Danke für Ihre offene Rückmeldung. Ich verstehe, was Sie meinen, und teilweise haben Sie recht. Beim Projekt im Oktober habe ich zu spät gefragt, und dann mussten wir einen Teil neu machen. Das tut mir leid. Ich möchte aber auch erklären, warum ich viel allein mache. Am Anfang wollte ich niemanden stören, weil alle so viel zu tun hatten. Und manchmal war mir nicht klar, wen ich fragen soll. Mein Vorschlag: Wir könnten jeden Montag ein kurzes Gespräch von zehn Minuten machen. Dann kann ich offene Fragen früh stellen. Und Sie sagen mir, bei welchen Themen ich mich direkt an Sie oder an eine bestimmte Kollegin wenden soll. So arbeite ich selbständig, aber ohne Missverständnisse."
+      },
       "stimulus": "Im Mitarbeitergespräch sagt Ihre Vorgesetzte, Sie würden zu spät nachfragen und zu viel allein machen. Sie sehen das teilweise anders. Antworten Sie: Was stimmt, was sehen Sie anders, und was schlagen Sie vor?",
       "criteria": [
         "Nimmt an, was stimmt, ohne sich klein zu machen",
@@ -281,6 +317,9 @@
     "title": "Eine Rechnung am Telefon klären",
     "prompt": "Sprechen Sie mindestens 90 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Guten Tag, hier ist Pedro Alves. Ich rufe wegen der Rechnung für meine Autoreparatur an, Nummer 2287. Sie haben 480 Franken verrechnet. Bei der Abgabe haben wir aber ungefähr 300 Franken abgemacht. Sie sagen, es war mehr Arbeit. Das kann sein, aber Sie haben mich vorher nicht angerufen. Normalerweise informiert man den Kunden, wenn es viel teurer wird. Dann hätte ich selbst entscheiden können. Ich bin bereit, einen Teil der Mehrkosten zu bezahlen, weil die Arbeit ja gemacht wurde. Mein Vorschlag: Wir einigen uns auf 360 Franken. Können Sie mir eine neue Rechnung schicken? Gut, 380 Franken, damit bin ich einverstanden. Bitte schicken Sie mir die korrigierte Rechnung per E-Mail."
+      },
       "stimulus": "Die Werkstatt hat 480 Franken verrechnet, abgemacht waren rund 300. Am Telefon sagt man Ihnen, es sei mehr Arbeit gewesen. Klären Sie das und erreichen Sie eine Abmachung.",
       "criteria": [
         "Stellt die Fakten in einer verständlichen Reihenfolge dar",
@@ -305,6 +344,9 @@
     "title": "Über die eigenen Jahre hier erzählen",
     "prompt": "Sprechen Sie mindestens 90 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich bin jetzt seit elf Jahren in der Schweiz. Am Anfang war vieles schwierig. Ich konnte kaum Deutsch, und Schweizerdeutsch habe ich gar nicht verstanden. Ich habe zuerst in der Reinigung gearbeitet, obwohl ich in meinem Land Buchhalterin war. Das war hart für mich. Auch die Einsamkeit war schwierig, besonders im ersten Winter. Heute ist vieles anders. Ich spreche gut Deutsch und habe eine Weiterbildung gemacht. Jetzt arbeite ich in einem Büro in der Buchhaltung. Meine Kinder sind hier aufgewachsen und sprechen perfekt Dialekt. Wir haben Freunde, Schweizer und Ausländer. Ich fühle mich zu Hause, aber ich vermisse meine Familie immer noch. Ehrlich gesagt: Es hat länger gedauert, als ich gedacht hatte, aber es hat sich gelohnt."
+      },
       "stimulus": "Jemand fragt Sie: «Sie sind schon einige Jahre hier — was hat sich für Sie verändert, was war schwierig, und was ist heute anders als am Anfang?» Erzählen Sie ehrlich; Schwierigkeiten sind keine falsche Antwort.",
       "criteria": [
         "Beantwortet alle drei Teile",
@@ -329,6 +371,9 @@
     "title": "Zwei Angebote abwägen",
     "prompt": "Sprechen Sie mindestens 90 Sekunden.",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich habe zwei Angebote und muss mich entscheiden. Das erste ist in meinem Dorf, ich kann mit dem Velo in zehn Minuten hingehen. Der Lohn ist aber 400 Franken pro Monat tiefer. Das zweite zahlt mehr, aber ich bin jeden Tag zwei Stunden unterwegs, eine Stunde hin und eine zurück. Dazu kommen die Kosten für das Zugabo, etwa 200 Franken im Monat. Dann ist der Unterschied nur noch 200 Franken. Und zwei Stunden pro Tag sind zehn Stunden pro Woche, Zeit, die mir mit meinen Kindern fehlt. Natürlich ist mehr Lohn verlockend, und die grössere Firma bietet vielleicht mehr Weiterbildung. Trotzdem entscheide ich mich für die Stelle in der Nähe. Zeit mit der Familie und weniger Stress sind mir im Moment wichtiger."
+      },
       "stimulus": "Sie haben zwei Stellenangebote: eines näher bei zu Hause, aber weniger Lohn; eines mit mehr Lohn, aber einer Stunde Arbeitsweg pro Richtung. Wägen Sie ab und entscheiden Sie sich.",
       "criteria": [
         "Behandelt wirklich beide Angebote",

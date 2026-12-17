@@ -11,6 +11,9 @@
     "title": "Goethe B1, Teil 1 — Gemeinsam planen: Ausflug der Klasse",
     "prompt": "Planen Sie die Sache gemeinsam mit Ihrem Partner (Teil 1).",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich schlage vor, dass wir an den Rheinfall fahren. Das ist nicht zu weit, und man kann gut wandern. Was meinst du? Als Datum finde ich Samstag, den 14. Juni, gut. Ah, Sara arbeitet am Samstag? Dann nehmen wir lieber den Sonntag, damit alle mitkommen können. Wir fahren mit dem Zug, mit einer Gruppenkarte ist es billiger. Die Kosten sind dann etwa 30 Franken pro Person. Das Essen nimmt jeder selbst mit. Einverstanden? Dann frage ich die Kursleiterin."
+      },
       "stimulus": "Sie planen mit Ihrem Kurs einen Ausflug. Sprechen Sie über Ziel, Datum, Anreise und Kosten — und reagieren Sie darauf, dass eine Person am Samstag arbeitet.",
       "criteria": [
         "Vorschläge machen",
@@ -34,6 +37,9 @@
     "title": "Goethe B1, Teil 1 — Gemeinsam planen: Geschenk für die Kursleiterin",
     "prompt": "Planen Sie die Sache gemeinsam mit Ihrem Partner (Teil 1).",
     "payload": {
+      "modelAnswer": {
+        "text": "Was meinst du, was schenken wir Frau Huber? Ich finde, ein Buch und Blumen wären schön. Oder lieber ein Gutschein für ein Restaurant? Gute Idee, das gefällt ihr sicher. Wie viel soll jeder geben? Ich schlage zehn Franken pro Person vor, wir sind zwölf, das macht 120 Franken. Ich kann den Gutschein am Mittwoch kaufen. Kannst du das Geld einsammeln? Wir übergeben das Geschenk am letzten Kurstag, nach der Pause. Und wir schreiben alle zusammen eine Karte."
+      },
       "stimulus": "Der Kurs endet und Sie möchten der Kursleiterin etwas schenken. Sprechen Sie über Idee, Betrag, wer es besorgt und wann Sie es übergeben.",
       "criteria": [
         "Vorschläge machen",
@@ -57,6 +63,9 @@
     "title": "Goethe B1, Teil 1 — Gemeinsam planen: Umzug am Wochenende",
     "prompt": "Planen Sie die Sache gemeinsam mit Ihrem Partner (Teil 1).",
     "payload": {
+      "modelAnswer": {
+        "text": "Okay, wann fangen wir am Samstag an? Ich finde acht Uhr gut, dann sind wir am Nachmittag fertig. Für den Transport können wir einen Lieferwagen mieten. Ich habe den Fahrausweis und kann fahren. Was denkst du? Gut. Für das Essen kaufe ich Brötchen und Getränke, du bringst Kaffee mit. Und wenn es regnet? Dann brauchen wir grosse Plastikfolien für die Möbel. Ich kann sie im Baumarkt besorgen. So sind wir gut vorbereitet."
+      },
       "stimulus": "Ein Bekannter zieht um und Sie helfen zu zweit. Planen Sie: Zeit, Transport, Verpflegung und was Sie tun, wenn es regnet.",
       "criteria": [
         "Vorschläge machen",
@@ -80,6 +89,9 @@
     "title": "Goethe B1, Teil 2 — Präsentation: Mein Weg zur Arbeit",
     "prompt": "Stellen Sie das Thema Ihrem Partner vor (Teil 2).",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich möchte euch heute meinen Weg zur Arbeit vorstellen. Ich wohne in Dietikon und arbeite in Zürich, in einem Spital. Jeden Morgen gehe ich zehn Minuten zu Fuss zum Bahnhof und nehme dann die S-Bahn. Die Fahrt dauert etwa zwanzig Minuten, und vom Hauptbahnhof nehme ich noch das Tram. Insgesamt bin ich fünfundvierzig Minuten unterwegs. Was gut ist: Ich kann im Zug lesen oder Deutsch üben. Was mühsam ist: Am Morgen ist der Zug sehr voll, oft muss ich stehen. Und wenn es eine Störung gibt, komme ich zu spät. In meinem Heimatland bin ich mit dem Auto gefahren, das war bequemer, aber im Stau habe ich viel Zeit verloren. Wenn ich etwas ändern könnte, würde ich näher bei der Arbeit wohnen oder mit dem Velo fahren, wenn das Wetter gut ist. Das wäre auch gesünder. Danke fürs Zuhören."
+      },
       "stimulus": "Stellen Sie vor, wie Sie zur Arbeit oder zum Kurs kommen: womit, wie lange, was gut und was mühsam ist — und was Sie ändern würden.",
       "criteria": [
         "Thema klar vorstellen",
@@ -103,6 +115,9 @@
     "title": "Goethe B1, Teil 2 — Präsentation: Ein Fest in meinem Herkunftsland",
     "prompt": "Stellen Sie das Thema Ihrem Partner vor (Teil 2).",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich möchte euch ein Fest aus meinem Herkunftsland vorstellen: Nouruz, das persische Neujahrsfest. Es findet am 20. oder 21. März statt, am ersten Frühlingstag. Ein paar Wochen vorher putzen alle das ganze Haus. Dann decken wir einen besonderen Tisch mit sieben Dingen, deren Namen auf Persisch mit dem Buchstaben S beginnen, zum Beispiel Äpfel, Knoblauch und grüne Sprossen. Am Neujahrstag besucht man die Familie, vor allem die ältesten Verwandten. Die Kinder bekommen Geld und Süssigkeiten. Wir essen Reis mit Kräutern und Fisch. Am dreizehnten Tag geht man ins Grüne und macht ein Picknick. Für mich bedeutet Nouruz Hoffnung und einen neuen Anfang. Hier in der Schweiz feiern wir kleiner, aber wir decken immer noch den Tisch. So lernen meine Kinder unsere Tradition kennen. In meinem Land ist es das wichtigste Fest des Jahres. Danke."
+      },
       "stimulus": "Stellen Sie ein Fest aus Ihrem Herkunftsland vor: wann es stattfindet, was man macht und isst, und was es Ihnen bedeutet.",
       "criteria": [
         "Thema klar vorstellen",
@@ -126,6 +141,9 @@
     "title": "Goethe B1, Teil 2 — Präsentation: Sprachen lernen im Alltag",
     "prompt": "Stellen Sie das Thema Ihrem Partner vor (Teil 2).",
     "payload": {
+      "modelAnswer": {
+        "text": "Mein Thema ist: Wie lerne ich im Alltag Deutsch? Ich besuche zweimal pro Woche einen Kurs, aber ich glaube, das Wichtigste passiert ausserhalb des Kurses. Erstens höre ich jeden Morgen beim Frühstück das Radio. Zuerst habe ich wenig verstanden, jetzt verstehe ich die Nachrichten fast ganz. Zweitens habe ich mein Handy auf Deutsch eingestellt. So lerne ich jeden Tag neue Wörter. Drittens spreche ich mit meinen Nachbarn, auch wenn ich Fehler mache. Schwierig ist für mich das Schweizerdeutsch. Die Leute sprechen Dialekt, und im Kurs lernen wir Hochdeutsch. Auch die Grammatik, besonders die Artikel, ist schwer. In meinem Land habe ich Englisch nur in der Schule gelernt, mit vielen Regeln und wenig Sprechen. Hier lerne ich mehr im Leben. Meine Empfehlung: Habt keine Angst vor Fehlern und sprecht so viel wie möglich. Danke für eure Aufmerksamkeit."
+      },
       "stimulus": "Stellen Sie vor, wie Sie im Alltag Deutsch lernen: was Ihnen hilft, was schwierig ist, und was Sie anderen empfehlen.",
       "criteria": [
         "Thema klar vorstellen",
@@ -149,6 +167,9 @@
     "title": "Goethe B1, Teil 3 — Rückfragen zur Präsentation: Arbeitsweg",
     "prompt": "Sprechen Sie über die Präsentation, die Sie gerade gehört haben (Teil 3).",
     "payload": {
+      "modelAnswer": {
+        "text": "Danke für deine Präsentation, sie war sehr interessant. Ich habe zwei Fragen. Warum fährst du nicht mit dem Velo, wenn das Wetter gut ist? Und kannst du nicht von zu Hause arbeiten? Bei mir ist es ganz anders: Ich wohne nur zehn Minuten von meiner Arbeit entfernt und gehe zu Fuss. Das ist sehr praktisch, aber dafür ist meine Wohnung teurer. Du hast also mehr Weg, aber eine günstigere Wohnung."
+      },
       "stimulus": "Ihr Partner hat seinen Arbeitsweg vorgestellt. Stellen Sie zwei Rückfragen, sagen Sie, wie es bei Ihnen ist, und vergleichen Sie.",
       "criteria": [
         "Rückfragen stellen",
@@ -172,6 +193,9 @@
     "title": "Goethe B1, Teil 3 — Rückfragen zur Präsentation: Fest",
     "prompt": "Sprechen Sie über die Präsentation, die Sie gerade gehört haben (Teil 3).",
     "payload": {
+      "modelAnswer": {
+        "text": "Vielen Dank, das war spannend! Ich habe eine Frage: Was bedeuten die grünen Sprossen auf dem Tisch? Und wie lange dauern die Feiertage? Bei uns in Eritrea gibt es auch ein Neujahrsfest im September, nach der Regenzeit. Man pflückt gelbe Blumen und die Kinder singen. Überrascht hat mich, dass man am dreizehnten Tag ein Picknick macht. Das finde ich eine schöne Idee."
+      },
       "stimulus": "Ihr Partner hat ein Fest vorgestellt. Fragen Sie nach Einzelheiten, erzählen Sie von einem ähnlichen Fest, und sagen Sie, was Sie überrascht hat.",
       "criteria": [
         "Rückfragen stellen",
@@ -195,6 +219,9 @@
     "title": "Goethe B1, Teil 3 — Rückfragen zur Präsentation: Lernen",
     "prompt": "Sprechen Sie über die Präsentation, die Sie gerade gehört haben (Teil 3).",
     "payload": {
+      "modelAnswer": {
+        "text": "Danke, deine Tipps finde ich gut. Wie lange hörst du jeden Tag Radio? In einem Punkt bin ich aber nicht ganz einverstanden: Ich glaube, der Kurs ist auch sehr wichtig, besonders für die Grammatik. Ohne Kurs macht man immer die gleichen Fehler. Meine Methode ist, dass ich jeden Abend fünf neue Wörter auf Karten schreibe. Am Wochenende wiederhole ich alle Karten."
+      },
       "stimulus": "Ihr Partner hat erzählt, wie er Deutsch lernt. Fragen Sie nach, widersprechen Sie höflich an einer Stelle, und nennen Sie Ihre eigene Methode.",
       "criteria": [
         "Rückfragen stellen",
@@ -218,6 +245,9 @@
     "title": "telc B1, Teil 1 — Kontaktaufnahme: Sich kennenlernen im Kurs",
     "prompt": "Lernen Sie Ihren Partner kennen (Teil 1).",
     "payload": {
+      "modelAnswer": {
+        "text": "Hallo, ich bin Ana. Ich komme aus Brasilien. Und du, woher kommst du? Ich wohne in Basel, und du? Ich arbeite als Pflegehelferin. Was machst du beruflich? In meiner Freizeit tanze ich gern. Was machst du gern?"
+      },
       "stimulus": "Sie treffen Ihren Prüfungspartner zum ersten Mal. Stellen Sie sich vor und fragen Sie nach Herkunft, Wohnort, Arbeit oder Studium und Freizeit.",
       "criteria": [
         "Sich vorstellen",
@@ -241,6 +271,9 @@
     "title": "telc B1, Teil 1 — Kontaktaufnahme: Neu in der Gemeinde",
     "prompt": "Lernen Sie Ihren Partner kennen (Teil 1).",
     "payload": {
+      "modelAnswer": {
+        "text": "Grüezi, ich heisse Omar. Ich wohne seit drei Monaten hier. Und Sie, seit wann wohnen Sie hier? Ich bin hierher gezogen, weil meine Arbeit in der Nähe ist. Warum haben Sie diese Gemeinde gewählt? Wie finden Sie den Alltag hier?"
+      },
       "stimulus": "Sie sind beide neu zugezogen. Stellen Sie sich vor und fragen Sie: seit wann hier, warum diese Gemeinde, wie der Alltag läuft.",
       "criteria": [
         "Sich vorstellen",
@@ -264,6 +297,9 @@
     "title": "telc B1, Teil 2 — Gespräch über ein Thema: Wohnen zur Miete",
     "prompt": "Sprechen Sie mit Ihrem Partner über das Thema (Teil 2).",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich finde, mieten ist für mich im Moment besser als kaufen. In der Schweiz sind Wohnungen sehr teuer, und man braucht viel Eigenkapital, mindestens zwanzig Prozent. Das habe ich nicht. Ausserdem bin ich flexibler: Wenn ich eine neue Stelle in einer anderen Stadt finde, kann ich einfach umziehen. Ein Beispiel: Mein Bruder hat ein Haus gekauft, und jetzt muss er jeden Monat viel zahlen und auch alle Reparaturen selbst bezahlen. Du sagst, beim Kaufen zahlt man Geld in die eigene Tasche und nicht dem Vermieter. Das stimmt, langfristig kann kaufen günstiger sein. Und im Alter hat man Sicherheit. Vielleicht kaufe ich später, wenn die Kinder gross sind. Aber im Moment bleibe ich lieber Mieter."
+      },
       "stimulus": "Thema: Mieten oder kaufen? Sagen Sie Ihre Meinung, begründen Sie sie mit einem Beispiel, und gehen Sie auf die Sicht Ihres Partners ein.",
       "criteria": [
         "Meinung sagen und begründen",
@@ -287,6 +323,9 @@
     "title": "telc B1, Teil 2 — Gespräch über ein Thema: Arbeiten von zu Hause",
     "prompt": "Sprechen Sie mit Ihrem Partner über das Thema (Teil 2).",
     "payload": {
+      "modelAnswer": {
+        "text": "Für mich hat Homeoffice mehr Vorteile als Nachteile. Ich spare jeden Tag eine Stunde Weg, und ich kann mich zu Hause besser konzentrieren, weil es im Büro oft laut ist. Ein Beispiel: Letzte Woche habe ich einen langen Bericht zu Hause geschrieben und war viel schneller als sonst. Du sagst, man ist zu Hause einsam und verliert den Kontakt mit den Kollegen. Das verstehe ich. Deshalb finde ich eine Mischung am besten: zwei Tage zu Hause, drei Tage im Büro. So hat man beides, Ruhe und Kontakt. Aber natürlich geht Homeoffice nicht in jedem Beruf, zum Beispiel in der Pflege oder im Verkauf."
+      },
       "stimulus": "Thema: Zu Hause arbeiten — Vorteil oder Nachteil? Sagen Sie Ihre Meinung mit Begründung und reagieren Sie auf einen Einwand.",
       "criteria": [
         "Meinung sagen und begründen",
@@ -310,6 +349,9 @@
     "title": "telc B1, Teil 3 — Gemeinsam planen: Kursabschluss feiern",
     "prompt": "Planen Sie die Sache gemeinsam (Teil 3).",
     "payload": {
+      "modelAnswer": {
+        "text": "Wo wollen wir feiern? Ich schlage vor, im Kursraum, dann kostet es nichts. Oder lieber in einem Restaurant? Gut, dann im Kursraum. Wann passt es? Am letzten Kurstag nach dem Unterricht, um 18 Uhr. Jeder bringt etwas zu essen aus seinem Land mit. Für Getränke sammeln wir fünf Franken pro Person. Und wenn nicht alle können? Dann machen wir Fotos und schicken sie in die Gruppe. Einverstanden?"
+      },
       "stimulus": "Ihr Kurs endet nächste Woche. Planen Sie zu zweit eine kleine Feier: wo, wann, Essen, Kosten — und was Sie tun, wenn nicht alle können.",
       "criteria": [
         "Vorschläge machen",
@@ -333,6 +375,9 @@
     "title": "telc B1, Teil 3 — Gemeinsam planen: Hilfe für eine Nachbarin",
     "prompt": "Planen Sie die Sache gemeinsam (Teil 3).",
     "payload": {
+      "modelAnswer": {
+        "text": "Was braucht Frau Brunner am meisten? Ich denke, Einkaufen und vielleicht Kochen. Ich kann am Montag und Mittwoch einkaufen, ich komme früh von der Arbeit. Kannst du am Dienstag und Freitag? Gut. Und wer geht mit ihr zum Arzt? Ich habe am Donnerstag frei, ich begleite sie. Am Wochenende kommt ihre Tochter. Wir machen eine Liste mit unseren Telefonnummern und hängen sie bei ihr auf. So kann sie uns anrufen."
+      },
       "stimulus": "Eine ältere Nachbarin braucht nach einem Spitalaufenthalt Unterstützung. Planen Sie zu zweit, wer was übernimmt und wie Sie sich abwechseln.",
       "criteria": [
         "Vorschläge machen",

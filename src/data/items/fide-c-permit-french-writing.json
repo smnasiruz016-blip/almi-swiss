@@ -9,6 +9,9 @@
     "title": "Formulaire : changer d'adresse",
     "prompt": "Écrivez 15 à 25 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Ma nouvelle adresse est chemin des Vignes 12, 1400 Yverdon. J'y habite à partir du 1er octobre. Merci d'envoyer mon courrier à cette adresse."
+      },
       "stimulus": "Vous avez déménagé. Le service du personnel a besoin de votre nouvelle adresse. Le formulaire a un champ libre : « Nouvelle adresse et à partir de quand ? »",
       "criteria": [
         "Donne la nouvelle adresse",
@@ -31,6 +34,9 @@
     "title": "SMS : je suis malade",
     "prompt": "Écrivez 15 à 25 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Monsieur Meier, j'ai beaucoup de fièvre et je ne peux pas travailler aujourd'hui. Je vais chez le médecin et je vous rappelle. Ana"
+      },
       "stimulus": "Vous êtes malade aujourd'hui et ne pouvez pas travailler. Écrivez un message court à votre supérieur.",
       "criteria": [
         "Dit que vous ne venez pas aujourd'hui",
@@ -53,6 +59,9 @@
     "title": "Note : aller chercher le colis",
     "prompt": "Écrivez 15 à 25 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chéri, va chercher mon colis à la poste de la gare, avant samedi midi. Prends l'avis de retrait jaune et ta carte d'identité. Merci !"
+      },
       "stimulus": "Vous ne pouvez pas aller chercher un colis vous-même. Écrivez une note à votre partenaire : où, jusqu'à quand, et ce qu'il faut prendre.",
       "criteria": [
         "Dit où est le colis",
@@ -75,6 +84,9 @@
     "title": "Formulaire : informations sur le travail",
     "prompt": "Écrivez 15 à 25 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je travaille chez Meier Transports à Bulle. J'y travaille depuis mars 2020. Je travaille quarante-deux heures par semaine."
+      },
       "stimulus": "Un formulaire demande : « Où travaillez-vous, depuis quand, et combien d'heures par semaine ? » Répondez en phrases entières.",
       "criteria": [
         "Donne le lieu de travail",
@@ -97,6 +109,9 @@
     "title": "Mot : l'artisan passe",
     "prompt": "Écrivez 15 à 25 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Salut Léa, jeudi l'électricien passe entre huit et dix heures. Moi, je travaille. Tu peux lui ouvrir la porte, s'il te plaît ? Merci ! Mira"
+      },
       "stimulus": "Jeudi, l'électricien passe entre huit et dix heures. Vous travaillez. Écrivez un mot à votre colocataire.",
       "criteria": [
         "Donne le jour et l'heure",
@@ -119,6 +134,9 @@
     "title": "Courriel court : demander des vacances",
     "prompt": "Écrivez 25 à 40 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Monsieur Wyss, j'aimerais prendre deux semaines de vacances en juillet, du 7 au 18 juillet. Est-ce possible ? J'organiserai mon travail avec l'équipe avant mon départ. Merci beaucoup et meilleures salutations, Tarek Haddad"
+      },
       "stimulus": "Vous voulez deux semaines de vacances en juillet. Écrivez un courriel court à votre supérieur.",
       "criteria": [
         "Donne les dates exactes",
@@ -142,6 +160,9 @@
     "title": "Courriel : déplacer un rendez-vous",
     "prompt": "Écrivez 25 à 40 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'ai rendez-vous mardi à 14h dans votre service. Malheureusement, je dois travailler ce jour-là. Pourriez-vous me proposer un autre rendez-vous, de préférence le matin ? Meilleures salutations, Selin Kaya"
+      },
       "stimulus": "Vous avez un rendez-vous mardi à 14h au service cantonal. Vous devez travailler. Demandez un autre rendez-vous.",
       "criteria": [
         "Rappelle l'ancien rendez-vous",
@@ -165,6 +186,9 @@
     "title": "Courriel court à la caisse",
     "prompt": "Écrivez 25 à 40 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, il y a six semaines, je vous ai envoyé une facture médicale de 230 francs. Je n'ai encore rien reçu. Avez-vous bien reçu la facture ? Numéro d'assuré : 778812. Meilleures salutations, Ivan Horvat"
+      },
       "stimulus": "Vous avez envoyé une facture et vous n'avez rien reçu depuis six semaines. Demandez où cela en est.",
       "criteria": [
         "Dit de quoi il s'agit",
@@ -188,6 +212,9 @@
     "title": "Message : échanger un horaire",
     "prompt": "Écrivez 25 à 40 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Salut Sandra, vendredi à 10h je dois aller chez le médecin. Est-ce que tu pourrais échanger ton horaire avec moi ? Je fais volontiers ton service du soir lundi. Merci beaucoup ! Fatima"
+      },
       "stimulus": "Vous devez aller chez le médecin vendredi. Demandez à une collègue d'échanger son horaire avec vous.",
       "criteria": [
         "Demande clairement l'échange",
@@ -211,6 +238,9 @@
     "title": "Courriel : se renseigner sur un cours",
     "prompt": "Écrivez 25 à 40 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, votre cours du soir de comptabilité m'intéresse. Quels jours et à quelle heure a-t-il lieu ? Combien de temps dure-t-il, et quel est le prix ? Merci et meilleures salutations, Rui Santos"
+      },
       "stimulus": "Un cours du soir vous intéresse. Demandez au centre de cours les horaires et le prix.",
       "criteria": [
         "Dit quel cours vous intéresse",
@@ -234,6 +264,9 @@
     "title": "Note pour l'équipe",
     "prompt": "Écrivez 25 à 40 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère équipe, la livraison arrive demain avec une heure de retard, à 9h au lieu de 8h. Commencez d'abord par remplir les rayons, s'il vous plaît. Merci ! Marco"
+      },
       "stimulus": "La livraison arrive demain une heure plus tard. Écrivez une note courte pour l'équipe.",
       "criteria": [
         "Dit ce qui change",
@@ -257,6 +290,9 @@
     "title": "Courriel : envoyer un document manquant",
     "prompt": "Écrivez 40 à 55 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, dans votre lettre du 3 mars, vous m'écrivez que mon contrat de travail actuel manque pour ma demande. Je vous l'envoie en pièce jointe. Mon dossier devrait maintenant être complet. Pourriez-vous m'indiquer la suite de la procédure et combien de temps elle prendra environ ? Meilleures salutations, Kemal Aydın"
+      },
       "stimulus": "Un service vous a écrit qu'il manque un document. Vous l'envoyez et vous voulez savoir ce qui se passe ensuite.",
       "criteria": [
         "Se réfère à la lettre (date ou référence)",
@@ -281,6 +317,9 @@
     "title": "Courriel : la facture est trop élevée",
     "prompt": "Écrivez 40 à 55 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, pour la réparation de ma voiture, vous m'avez facturé 480 francs. Lors du dépôt, nous avions convenu environ 300 francs. Vous ne m'avez pas informé que ce serait plus cher. Merci de m'expliquer ces frais supplémentaires et d'adapter la facture. Meilleures salutations, Pedro Alves"
+      },
       "stimulus": "Le garage a facturé 480 francs. Il était convenu environ 300. Écrivez au garage.",
       "criteria": [
         "Nomme la facture et le montant",
@@ -305,6 +344,9 @@
     "title": "Courriel : nouvelle place, question courte",
     "prompt": "Écrivez 40 à 55 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'ai vu que vous cherchez du personnel. Je m'appelle Daniel Mensah et j'ai travaillé cinq ans comme magasinier, avec un permis de cariste. J'aimerais savoir quels postes sont ouverts et si un temps partiel est possible. Comment puis-je postuler ? Meilleures salutations, Daniel Mensah"
+      },
       "stimulus": "Une entreprise cherche du personnel. Écrivez une demande courte : qui vous êtes, ce que vous avez fait, ce que vous voulez savoir.",
       "criteria": [
         "Dit à quoi vous répondez",
@@ -329,6 +371,9 @@
     "title": "Courriel : annoncer un sinistre",
     "prompt": "Écrivez 40 à 55 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, je souhaite annoncer un vol. La nuit dernière, mon vélo a été volé devant mon immeuble, au chemin du Lac 4, alors qu'il était attaché. C'est un vélo de ville noir, d'une valeur d'environ 800 francs. J'ai déposé plainte à la police. Police n° HR-5512. Meilleures salutations, Lena Bauer"
+      },
       "stimulus": "Votre vélo a été volé devant l'immeuble. Annoncez le sinistre à votre assurance.",
       "criteria": [
         "Dit ce qui s'est passé",

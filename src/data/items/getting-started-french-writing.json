@@ -10,6 +10,9 @@
     "title": "Se présenter en quelques mots",
     "prompt": "Écrivez 20 à 30 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je m'appelle Samira. Je viens d'Afghanistan. J'habite à Lausanne. Je suis mère de deux enfants. J'apprends le français et je travaille un peu dans une cuisine."
+      },
       "stimulus": "Au cours de français, chacun écrit quelque chose sur soi. Écrivez : votre nom, d'où vous venez, où vous habitez, ce que vous faites.",
       "criteria": [
         "Donne les quatre informations",
@@ -33,6 +36,9 @@
     "title": "Une liste de courses en phrases",
     "prompt": "Écrivez 20 à 30 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Salut Léa, achète deux litres de lait et un pain, s'il te plaît. J'ai aussi besoin de six œufs et d'un kilo de pommes. Merci ! Mira"
+      },
       "stimulus": "Votre colocataire va faire les courses. Écrivez-lui ce dont vous avez besoin et en quelle quantité. Écrivez des phrases, pas seulement des mots.",
       "criteria": [
         "Nomme au moins trois choses",
@@ -56,6 +62,9 @@
     "title": "SMS : j'arrive plus tard",
     "prompt": "Écrivez 20 à 30 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Salut Sara, le bus a du retard. J'arrive environ vingt minutes plus tard, vers 18h20. Tu m'attends au café ? À tout à l'heure !"
+      },
       "stimulus": "Vous avez rendez-vous avec une amie à 18h. Le bus a du retard. Écrivez-lui un message court.",
       "criteria": [
         "Dit que vous arrivez plus tard",
@@ -79,6 +88,9 @@
     "title": "Formulaire : quelques questions",
     "prompt": "Répondez en phrases entières. 20 à 30 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je veux apprendre le français parce que je veux travailler en Suisse. Je veux aussi parler avec les enseignants de mes enfants. J'ai six heures par semaine."
+      },
       "stimulus": "Vous vous inscrivez à un cours de français. Le formulaire demande : « Pourquoi voulez-vous apprendre le français ? Combien de temps avez-vous par semaine ? »",
       "criteria": [
         "Donne une raison",
@@ -102,6 +114,9 @@
     "title": "Un mot pour le voisin",
     "prompt": "Écrivez 20 à 30 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour Monsieur Keller, un colis pour vous est arrivé. Je l'ai pris. Vous pouvez venir le chercher ce soir. J'habite au premier étage. Ali"
+      },
       "stimulus": "Un colis pour votre voisin est arrivé. Vous l'avez pris. Écrivez-lui un mot.",
       "criteria": [
         "Dit que vous avez le colis",
@@ -125,6 +140,9 @@
     "title": "Courriel : prendre rendez-vous",
     "prompt": "Écrivez 40 à 60 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, je voudrais un rendez-vous pour une coupe et une couleur. Je suis libre le mardi et le jeudi après-midi, à partir de 14h. Est-ce que vous avez de la place ? Vous pouvez m'appeler au 079 123 45 67. Merci beaucoup ! Meilleures salutations, Elena Popescu"
+      },
       "stimulus": "Vous voulez un rendez-vous chez le coiffeur. Écrivez un courriel court : ce que vous voulez, quand vous êtes libre, et comment on peut vous joindre.",
       "criteria": [
         "Dit ce que vous voulez",
@@ -149,6 +167,9 @@
     "title": "Écrire une invitation",
     "prompt": "Écrivez 40 à 60 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère Sandra, samedi 12 avril, j'organise une petite fête chez moi. C'est mon anniversaire ! La fête commence à 18h. Il y aura des plats de mon pays et de la musique. Mon adresse est chemin des Roses 5. Tu viens ? Réponds-moi d'ici mercredi, s'il te plaît. Bises, Hoa"
+      },
       "stimulus": "Vous organisez une petite fête chez vous. Invitez une collègue.",
       "criteria": [
         "Dit de quelle fête il s'agit",
@@ -173,6 +194,9 @@
     "title": "Message à l'enseignante du cours",
     "prompt": "Écrivez 40 à 60 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère Madame Rochat, la semaine prochaine, je ne peux malheureusement pas venir au cours de français. Je dois travailler le mardi et le jeudi. Je suis désolé. Pouvez-vous m'envoyer les devoirs par courriel ? Comme ça, je peux étudier à la maison. Merci et meilleures salutations, Hamid"
+      },
       "stimulus": "La semaine prochaine, vous ne pouvez pas venir au cours de français parce que vous devez travailler. Écrivez à l'enseignante.",
       "criteria": [
         "Dit quand vous serez absent",
@@ -197,6 +221,9 @@
     "title": "Raconter son week-end",
     "prompt": "Écrivez 40 à 60 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Salut Nora, mon week-end était super ! Samedi, j'ai dormi longtemps. Après, je suis allée au parc avec mes enfants. Le soir, nous avons mangé une pizza. Dimanche, j'ai rendu visite à ma sœur. Nous avons cuisiné ensemble et bu un café. Et toi, qu'est-ce que tu as fait ? Bises, Selma"
+      },
       "stimulus": "Une amie vous demande ce que vous avez fait le week-end. Répondez-lui.",
       "criteria": [
         "Raconte au moins deux choses",
@@ -221,6 +248,9 @@
     "title": "Vendre quelque chose",
     "prompt": "Écrivez 40 à 60 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Vélo à vendre ! Je vends mon vélo. Il est rouge et il a trois ans. Il a 21 vitesses et une lumière. Le vélo est en bon état. Le prix est de 150 francs. Vous pouvez venir le voir le soir. Appelez-moi au 078 555 66 77. Merci, Tarik"
+      },
       "stimulus": "Vous voulez vendre votre vélo. Rédigez une petite annonce.",
       "criteria": [
         "Dit ce que vous vendez",
@@ -245,6 +275,9 @@
     "title": "Remercier pour un coup de main",
     "prompt": "Écrivez 40 à 60 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère Madame Graf, merci beaucoup d'avoir gardé mes enfants lundi ! Je devais aller d'urgence chez le médecin, et vous m'avez aidée tout de suite. Les enfants se sont bien amusés chez vous. Est-ce que je peux vous inviter dimanche pour un café et un gâteau ? Amitiés, Leyla"
+      },
       "stimulus": "Votre voisine a gardé vos enfants pendant que vous étiez chez le médecin. Écrivez-lui quelques lignes.",
       "criteria": [
         "Remercie clairement",
@@ -269,6 +302,9 @@
     "title": "Courriel à la régie : une lampe ne marche plus",
     "prompt": "Écrivez 60 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Madame, Monsieur, j'habite au chemin des Pins 10, au deuxième étage. Dans la cage d'escalier, la lampe entre le premier et le deuxième étage ne marche plus depuis une semaine. Le soir, il fait tout noir et on ne voit pas les marches. C'est dangereux, surtout pour les enfants et les personnes âgées de l'immeuble. Pouvez-vous réparer la lampe bientôt ? Merci beaucoup. Meilleures salutations, Amir Hosseini"
+      },
       "stimulus": "Dans la cage d'escalier, la lampe ne marche plus depuis une semaine. Le soir, il fait noir. Écrivez à la régie.",
       "criteria": [
         "Décrit le problème",
@@ -294,6 +330,9 @@
     "title": "Répondre à une invitation des voisins",
     "prompt": "Écrivez 60 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère famille Brunner, merci beaucoup pour l'invitation à la fête dans la cour ! Je viens avec plaisir. Malheureusement, je travaille jusqu'à 19h, donc j'arriverai seulement vers 19h30. J'espère que ce n'est pas un problème. Est-ce que je dois apporter quelque chose ? Je peux faire une salade ou un gâteau. Je me réjouis de passer la soirée avec tous les voisins ! Amitiés, Ana Lopes"
+      },
       "stimulus": "Vos voisins vous invitent à la fête dans la cour. Vous venez volontiers, mais plus tard, parce que vous travaillez jusqu'à 19h. Répondez.",
       "criteria": [
         "Remercie pour l'invitation",
@@ -319,6 +358,9 @@
     "title": "Petit message pour un extra le week-end",
     "prompt": "Écrivez 60 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, j'ai vu que vous cherchez quelqu'un pour aider le week-end. Je m'appelle Mariam Saleh et j'ai 24 ans. Dans mon pays, j'ai travaillé deux ans dans un café. Je préparais le café et je servais les clients. J'aime travailler avec les gens. Je suis disponible le samedi et le dimanche, toute la journée. Vous pouvez me joindre au 076 444 33 22. Meilleures salutations, Mariam Saleh"
+      },
       "stimulus": "Un café cherche quelqu'un pour aider le week-end. Écrivez un message court : qui vous êtes, ce que vous avez déjà fait, quand vous êtes disponible.",
       "criteria": [
         "Dit à quoi vous répondez",
@@ -344,6 +386,9 @@
     "title": "Raconter une excursion",
     "prompt": "Écrivez 60 à 80 mots.",
     "payload": {
+      "modelAnswer": {
+        "text": "Chère Léa, dimanche dernier, j'ai fait une excursion. Je suis allée à Gruyères avec mon mari et les enfants, en train. D'abord, nous avons visité le château. Ensuite, nous avons vu comment on fabrique le fromage. À midi, nous avons mangé une fondue au village. Il faisait beau et chaud. C'était une très belle journée, et le soir, les enfants étaient très fatigués ! Bises, Amina"
+      },
       "stimulus": "Écrivez à une amie au sujet d'une excursion : où vous êtes allé, avec qui, ce que vous avez fait et comment c'était.",
       "criteria": [
         "Répond aux quatre points",

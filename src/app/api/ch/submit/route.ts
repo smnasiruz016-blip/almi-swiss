@@ -38,5 +38,7 @@ export async function POST(req: Request): Promise<NextResponse> {
     correct: r.correct,
     selfScore: r.selfScore,
     answer: r.correctAnswer,
+    // RR-447b · after the attempt is saved, never before
+    modelAnswer: r.modelAnswer,
   });
 }

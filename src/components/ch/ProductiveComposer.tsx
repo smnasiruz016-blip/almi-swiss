@@ -4,7 +4,7 @@
 // stimulus + criteria, a writing textarea with a live length counter (or a
 // speaking notes area with timing guidance). Writing / Speaking answers get an
 // honest AI readiness estimate (CLEAR/BORDERLINE/BELOW) with feedback against the
-// exam's own criteria — NEVER an official Directorate / Ministry score. When AI
+// exam's own criteria — NEVER an official fide score. When AI
 // grading isn't available (key not provisioned yet, or a transient hiccup) it
 // falls back to a clearly-labelled self-rating.
 
@@ -19,6 +19,7 @@ import {
   gradeProductive,
   type ProductiveItem,
   type AiFeedback,
+  type ModelAnswer,
 } from "./shared";
 
 const RATINGS = ["CLEAR", "BORDERLINE", "BELOW"] as const;
@@ -38,6 +39,9 @@ function readDisplay(item: ProductiveItem): {
   charBand: { min: number; max: number } | null;
   minSeconds: number | null;
   prompts: string[];
+  wordRange: [number, number] | null;
+  prepSeconds: number | null;
+  part: string | null;
 } {
   const base = {
     stimulus: null as string | null,
@@ -45,12 +49,24 @@ function readDisplay(item: ProductiveItem): {
     charBand: null as { min: number; max: number } | null,
     minSeconds: null as number | null,
     prompts: [] as string[],
+    wordRange: null as [number, number] | null,
+    prepSeconds: null as number | null,
+    part: null as string | null,
   };
   switch (item.taskType) {
     case "WRITING_PROMPT":
     case "SPEAKING_PROMPT": {
       const p = item.payload as ProductivePayload;
-      return { ...base, stimulus: p.stimulus ?? null, criteria: p.criteria ?? [], charBand: p.charBand ?? null, minSeconds: p.minSeconds ?? null };
+      return {
+        ...base,
+        stimulus: p.stimulus ?? null,
+        criteria: p.criteria ?? [],
+        charBand: p.charBand ?? null,
+        minSeconds: p.minSeconds ?? null,
+        wordRange: p.wordRange ?? null,
+        prepSeconds: p.prepSeconds ?? null,
+        part: p.part ?? null,
+      };
     }
     default:
       return base;
@@ -78,6 +94,8 @@ export function ProductiveComposer({
   const [aiBusy, setAiBusy] = useState(false);
   const [aiError, setAiError] = useState<string | null>(null);
   const [selfRate, setSelfRate] = useState(false); // revealed when AI is unavailable
+  // RR-447b · the model answer arrives from the server only AFTER this task is submitted (AI-graded or self-rated).
+  const [model, setModel] = useState<ModelAnswer | null>(null);
 
   const item = items[step];
   const d = useMemo(() => readDisplay(item), [item]);
@@ -89,19 +107,12 @@ export function ProductiveComposer({
     if (aiBusy || saved || !canGrade) return;
     setAiBusy(true);
     setAiError(null);
-    const outcome = await gradeProductive({
-      exam: item.exam,
-      skill: item.skill,
-      taskType: item.taskType,
-      cefr: item.cefr,
-      title: item.title,
-      prompt: item.prompt,
-      criteria: d.criteria,
-      response: text,
-    });
+    // Only the task id and the answer: the route loads the task, its level and its criteria on the server.
+    const outcome = await gradeProductive({ itemId: item.id, response: text });
     setAiBusy(false);
     if (outcome.status === "graded") {
       setAi(outcome.feedback);
+      setModel(outcome.modelAnswer ?? null);
       setSaved(true);
       setRatings((prev) => [...prev, outcome.feedback.band]);
     } else if (outcome.status === "unavailable") {
@@ -114,11 +125,12 @@ export function ProductiveComposer({
   async function save() {
     if (saved || busy || rating === null) return;
     setBusy(true);
-    await submitAttempt({
+    const r = await submitAttempt({
       itemId: item.id,
       response: { text },
       selfScore: rating,
     });
+    setModel(r?.modelAnswer ?? null);
     setBusy(false);
     setSaved(true);
     setRatings((prev) => [...prev, rating]);
@@ -136,6 +148,7 @@ export function ProductiveComposer({
     setAi(null);
     setAiError(null);
     setSelfRate(false);
+    setModel(null);
   }
 
   if (done) {
@@ -150,6 +163,7 @@ export function ProductiveComposer({
   }
 
   const charCount = text.trim().length;
+  const wordCount = text.trim().split(/\s+/).filter(Boolean).length;
   const inBand = d.charBand ? charCount >= d.charBand.min && charCount <= d.charBand.max : true;
 
   return (
@@ -160,6 +174,7 @@ export function ProductiveComposer({
       </div>
 
       <div className="space-y-4 rounded-2xl border border-almi-bg-peach bg-almi-bg-peach/30 p-5">
+        {d.part ? <p className="text-xs font-bold uppercase tracking-wider text-almi-accent-deep">{d.part}</p> : null}
         <h3 className="text-base font-semibold text-almi-ink">{item.title}</h3>
         <p className="text-sm text-almi-text">{item.prompt}</p>
 
@@ -200,7 +215,11 @@ export function ProductiveComposer({
             className="mt-2 w-full rounded-xl border border-almi-bg-peach bg-almi-paper p-3 text-sm text-almi-text"
           />
           <div className="mt-1 flex flex-wrap justify-between gap-2 text-xs">
-            {writing && d.charBand ? (
+            {writing && d.wordRange ? (
+              <span className={wordCount >= d.wordRange[0] && wordCount <= d.wordRange[1] ? "text-almi-teal" : "text-almi-text-muted"}>
+                {wordCount} words · target {d.wordRange[0]}–{d.wordRange[1]}
+              </span>
+            ) : writing && d.charBand ? (
               <span className={inBand ? "text-almi-teal" : "text-almi-text-muted"}>
                 {charCount} characters · target {d.charBand.min}–{d.charBand.max}
               </span>
@@ -208,6 +227,7 @@ export function ProductiveComposer({
               <span className="text-almi-text-muted">{charCount} characters</span>
             ) : (
               <span className="text-almi-text-muted">
+                {d.prepSeconds ? `Preparation: ${d.prepSeconds} seconds. ` : ""}
                 {d.minSeconds ? `Aim to speak for at least ${d.minSeconds} seconds.` : "Practise aloud from your notes."}
               </span>
             )}
@@ -236,6 +256,15 @@ export function ProductiveComposer({
 
       {/* AI feedback result */}
       {ai && <AiFeedbackCard feedback={ai} />}
+
+      {/* RR-447b · shown only after this task was submitted; the page never carried it */}
+      {saved && model ? (
+        <div className="rounded-2xl border border-almi-teal/40 bg-almi-paper p-5 text-sm">
+          <p className="font-semibold text-almi-ink">Model answer</p>
+          <p className="mt-1 whitespace-pre-wrap text-almi-text">{model.text}</p>
+          <p className="mt-2 text-xs text-almi-text-muted">One good answer among many: compare the ideas and the structure, not the exact words.</p>
+        </div>
+      ) : null}
 
       {aiError && (
         <div className="rounded-xl bg-almi-accent/15 px-4 py-3 text-sm text-almi-ink">{aiError}</div>
@@ -296,7 +325,7 @@ function AiFeedbackCard({ feedback }: { feedback: AiFeedback }) {
         </div>
       )}
       <p className="text-xs text-almi-text-muted">
-        An honest practice estimate against the exam&apos;s criteria — not an official Directorate or Ministry result.
+        An honest practice estimate against the exam&apos;s criteria, not an official fide result.
       </p>
     </div>
   );
@@ -325,10 +354,10 @@ function Summary({
           {examName} · {SKILL_LABELS[skill].en} · practice estimate
         </p>
         <h2 className="mt-1 text-2xl font-semibold text-almi-ink">{label}</h2>
-        <p className="text-sm text-almi-text-muted">Your own self-rating across {ratings.length || "the"} task(s)</p>
+        <p className="text-sm text-almi-text-muted">The weakest estimate across {ratings.length || "the"} task(s)</p>
       </div>
       <p className="text-xs text-almi-text-muted">
-        This is a self-assessment for practice only — an estimate, not an official Directorate or Ministry result.
+        A practice estimate (AI feedback, or your own rating where AI feedback was not available), not an official fide result.
       </p>
       <button type="button" onClick={onReset} className="inline-flex min-h-[44px] items-center rounded-full bg-almi-coral px-6 py-2 text-sm font-semibold text-almi-ink hover:bg-almi-coral-deep">
         Practise again

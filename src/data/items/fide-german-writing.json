@@ -10,6 +10,9 @@
     "title": "Formular: Anmeldung bei der Gemeinde",
     "prompt": "Füllen Sie die fehlenden Angaben in ganzen Sätzen aus. Schreiben Sie 30–50 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich wohne seit dem 1. März in dieser Wohnung. Ich wohne hier mit meinem Mann und unseren zwei Kindern. Unsere Tochter ist sieben Jahre alt und unser Sohn ist vier. Vorher haben wir in Basel gewohnt."
+      },
       "stimulus": "Sie sind neu in Ihre Gemeinde gezogen. Auf dem Anmeldeformular gibt es ein freies Feld: «Bemerkungen: Seit wann wohnen Sie hier, und wer wohnt mit Ihnen in der Wohnung?»",
       "criteria": [
         "Nennt ein Einzugsdatum",
@@ -36,6 +39,9 @@
     "title": "SMS: Termin absagen",
     "prompt": "Schreiben Sie eine kurze Nachricht. 30–50 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Guten Tag. Hier ist Ana Pereira. Ich habe morgen um 15 Uhr einen Termin bei Frau Dr. Keller. Leider kann ich nicht kommen, weil ich arbeiten muss. Können Sie mir bitte einen neuen Termin geben? Am besten am Vormittag. Vielen Dank und freundliche Grüsse"
+      },
       "stimulus": "Sie haben morgen um 15 Uhr einen Termin bei der Zahnärztin, können aber nicht kommen, weil Sie arbeiten müssen. Schreiben Sie der Praxis eine Nachricht.",
       "criteria": [
         "Sagt den Termin klar ab und nennt Tag und Uhrzeit",
@@ -62,6 +68,9 @@
     "title": "Notiz an die Nachbarin",
     "prompt": "Schreiben Sie eine kurze Notiz. 30–50 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Bühler, wir sind vom 12. bis 19. Juli in den Ferien. Vielen Dank, dass Sie in dieser Zeit unseren Briefkasten leeren. Den Schlüssel lege ich Ihnen in den Briefkasten. Sie können die Post einfach bei Ihnen behalten. Herzliche Grüsse, Familie Rossi"
+      },
       "stimulus": "Sie fahren eine Woche in die Ferien. Ihre Nachbarin Frau Bühler hat angeboten, den Briefkasten zu leeren. Schreiben Sie ihr eine Notiz.",
       "criteria": [
         "Nennt den Zeitraum der Abwesenheit",
@@ -88,6 +97,9 @@
     "title": "E-Mail: Deutschkurs anmelden",
     "prompt": "Schreiben Sie eine kurze E-Mail. 40–60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich habe Ihr Inserat für den Deutschkurs am Abend in der Zeitung gesehen. Ich möchte mich gerne für den Kurs anmelden. Mein Niveau ist ungefähr A2. Was kostet der Kurs? Und an welchen Tagen findet er statt? Vielen Dank für Ihre Antwort. Freundliche Grüsse, Tarek Haddad"
+      },
       "stimulus": "Sie haben ein Inserat für einen Deutschkurs am Abend gesehen. Sie möchten sich anmelden und wissen, was der Kurs kostet.",
       "criteria": [
         "Bezieht sich auf das Inserat",
@@ -114,6 +126,9 @@
     "title": "Entschuldigung für die Schule",
     "prompt": "Schreiben Sie eine kurze Entschuldigung. 30–50 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Frau Graf, mein Sohn Elias Novak aus der Klasse 3a war gestern, am 14. November, krank. Er hatte Fieber und Halsschmerzen und musste zu Hause bleiben. Bitte entschuldigen Sie sein Fehlen. Freundliche Grüsse, Mirela Novak"
+      },
       "stimulus": "Ihr Sohn Elias war gestern krank und konnte nicht zur Schule. Die Lehrerin braucht eine schriftliche Entschuldigung.",
       "criteria": [
         "Nennt den Namen des Kindes und das Datum",
@@ -140,6 +155,9 @@
     "title": "E-Mail an die Hausverwaltung: Reparatur",
     "prompt": "Schreiben Sie eine E-Mail. 60–80 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich wohne an der Seestrasse 8, dritter Stock links. Seit zwei Wochen tropft der Wasserhahn in meiner Küche. Ich habe am 3. Mai schon angerufen, aber bis jetzt ist niemand gekommen. Das Wasser tropft Tag und Nacht. Bitte schicken Sie diese Woche einen Handwerker. Ich bin am Vormittag immer zu Hause. Vielen Dank. Freundliche Grüsse, Daniel Okafor"
+      },
       "stimulus": "Seit zwei Wochen tropft der Wasserhahn in Ihrer Küche. Sie haben schon einmal angerufen, aber niemand ist gekommen. Schreiben Sie der Hausverwaltung.",
       "criteria": [
         "Beschreibt das Problem konkret",
@@ -167,6 +185,9 @@
     "title": "Antwort auf eine Einladung",
     "prompt": "Schreiben Sie eine Antwort. 60–80 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebes Team vom Quartierverein, vielen Dank für die Einladung zum Sommerfest. Ich komme sehr gerne! Ich kann auch beim Aufbau helfen, aber erst ab 14 Uhr, weil ich am Vormittag arbeiten muss. Ich kann Tische tragen oder beim Grill helfen. Sagt mir bitte, wo ich mich um 14 Uhr melden soll. Ich freue mich auf das Fest. Viele Grüsse, Selin"
+      },
       "stimulus": "Der Quartierverein lädt zum Sommerfest ein und sucht Helferinnen und Helfer. Sie möchten kommen und beim Aufbau helfen, aber erst ab 14 Uhr — vorher arbeiten Sie.",
       "criteria": [
         "Sagt klar zu",
@@ -194,6 +215,9 @@
     "title": "E-Mail an die Lehrerin",
     "prompt": "Schreiben Sie eine E-Mail. 60–80 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Weber, leider kann ich am Elternabend am Donnerstag nicht kommen, weil ich an diesem Abend arbeiten muss. Das tut mir leid. Mich interessiert besonders das Schullager: Wann und wo findet es statt, was kostet es und was muss mein Sohn mitnehmen? Ich möchte meinen Sohn gut vorbereiten. Können Sie mir die Informationen per E-Mail schicken? Vielen Dank und freundliche Grüsse, Hana Petrović"
+      },
       "stimulus": "Sie können am Elternabend nicht teilnehmen, weil Sie an diesem Abend arbeiten. Sie möchten aber wissen, was besprochen wurde, besonders zum Schullager.",
       "criteria": [
         "Sagt ab und nennt den Grund",
@@ -221,6 +245,9 @@
     "title": "Anfrage an die Gemeinde",
     "prompt": "Schreiben Sie eine E-Mail. 60–80 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich heisse Luis Moreno und wohne seit elf Jahren in Ihrer Gemeinde, an der Dorfstrasse 4. Ich möchte ein Einbürgerungsgesuch einreichen. Welche Unterlagen brauche ich dafür? Muss ich einen Termin vereinbaren, oder kann ich die Unterlagen per Post schicken? Ich habe den Niederlassungsausweis C und arbeite in Ihrer Gemeinde. Vielen Dank für Ihre Antwort. Freundliche Grüsse, Luis Moreno"
+      },
       "stimulus": "Sie möchten wissen, welche Unterlagen Sie für ein Einbürgerungsgesuch brauchen und ob Sie einen Termin vereinbaren müssen.",
       "criteria": [
         "Nennt das Anliegen klar",
@@ -248,6 +275,9 @@
     "title": "Kurze Mitteilung im Treppenhaus",
     "prompt": "Schreiben Sie einen Aushang. 50–70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Nachbarinnen und Nachbarn, am Samstagabend feiere ich meinen Geburtstag in meiner Wohnung im zweiten Stock. Die Gäste kommen ab 19 Uhr. Es kann etwas lauter werden, aber ab 22 Uhr machen wir die Musik leiser. Wenn es Sie stört, klingeln Sie einfach bei mir oder rufen Sie an: 079 456 78 90. Danke für Ihr Verständnis! Amira, 2. Stock"
+      },
       "stimulus": "Sie feiern am Samstagabend Ihren Geburtstag und erwarten Gäste. Sie möchten die Nachbarn vorher informieren.",
       "criteria": [
         "Nennt Tag und ungefähre Zeit",
@@ -275,6 +305,9 @@
     "title": "Beschwerde über eine Rechnung",
     "prompt": "Schreiben Sie eine E-Mail. 60–90 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, am 10. Juni habe ich von Ihnen eine Rechnung über 89 Franken für ein Internet-Zusatzpaket erhalten. Dieses Paket habe ich nie bestellt und auch nie benutzt. Ich habe nur das normale Abonnement. Die Rechnungsnummer ist 77810. Bitte prüfen Sie die Rechnung und stornieren Sie sie. Bitte bestätigen Sie mir das schriftlich. Vielen Dank. Freundliche Grüsse, Peter Ivanov"
+      },
       "stimulus": "Sie haben eine Rechnung für eine Leistung erhalten, die Sie nie bestellt haben. Sie möchten, dass die Firma die Rechnung prüft und storniert.",
       "criteria": [
         "Nennt die Rechnung so, dass sie auffindbar ist (Datum oder Betrag)",
@@ -302,6 +335,9 @@
     "title": "Leserbrief: Sprachkurse am Abend",
     "prompt": "Schreiben Sie einen kurzen Leserbrief. 90–120 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "In Ihrer letzten Ausgabe stand: «Wer sich integrieren will, soll einem Verein beitreten.» Ich finde, das ist zu einfach gedacht. Viele Menschen arbeiten tagsüber und oft auch am Abend, zum Beispiel in der Pflege oder in Restaurants. Sie haben deshalb kaum Zeit für einen Verein. Ausserdem braucht man zuerst Deutsch, um im Verein mitzureden. Aber es fehlen bezahlbare Kurse zu passenden Zeiten, also am Abend oder am Wochenende. Natürlich können Vereine helfen, und ich bin selbst gern im Turnverein. Trotzdem sollte die Gemeinde zuerst mehr Abendkurse anbieten. Dann ist auch der Weg in einen Verein leichter. Fatma Yilmaz, Quartier Breite"
+      },
       "stimulus": "In der Quartierzeitung stand: «Wer sich integrieren will, soll einem Verein beitreten.» Sie finden das zu einfach gedacht — viele Berufstätige haben abends keine Zeit, und es fehlen bezahlbare Kurse zu passenden Zeiten. Schreiben Sie Ihre Meinung.",
       "criteria": [
         "Bezieht klar Stellung zur Aussage im Blatt",
@@ -329,6 +365,9 @@
     "title": "Bewerbung: kurzes Motivationsschreiben",
     "prompt": "Schreiben Sie ein kurzes Motivationsschreiben. 90–120 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, in der Gemeindezeitung habe ich gelesen, dass Sie eine Person für 20 Prozent an der Ausleihe suchen. Ich interessiere mich sehr für diese Stelle. In meinem Heimatland habe ich vier Jahre in einer Buchhandlung gearbeitet. Dort habe ich Kundinnen und Kunden beraten und Bücher sortiert. Ich arbeite gern mit Menschen und bleibe auch freundlich, wenn es viel zu tun hat. Mein Deutsch ist auf Niveau B1, und ich lerne weiter. Ausserdem lese ich viel und kenne Ihre Bibliothek gut, weil ich oft mit meinen Kindern komme. Gerne stelle ich mich persönlich vor. Freundliche Grüsse, Nadia Rahimi"
+      },
       "stimulus": "Die Gemeindebibliothek sucht eine Person für 20 Prozent an der Ausleihe. Kontakt mit Menschen ist wichtig, Deutschkenntnisse sind nötig. Sie möchten sich bewerben.",
       "criteria": [
         "Nennt die Stelle und woher man von ihr weiss",
@@ -356,6 +395,9 @@
     "title": "Erfahrungsbericht für die Quartierzeitung",
     "prompt": "Schreiben Sie einen kurzen Bericht. 90–120 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Als ich vor sechs Jahren in die Schweiz kam, war für mich die Sprache am schwierigsten. Im Kurs habe ich Hochdeutsch gelernt, aber auf der Strasse und bei der Arbeit haben alle Schweizerdeutsch gesprochen. Ich habe am Anfang fast nichts verstanden und mich oft allein gefühlt. Geholfen hat mir meine Nachbarin. Sie hat mich zum Kaffee eingeladen und langsam mit mir gesprochen. Später bin ich in einen Frauentreff gegangen. Dort habe ich Freundinnen gefunden und viel über das Leben hier gelernt. Heute verstehe ich Schweizerdeutsch gut. Mein Tipp: Haben Sie keine Angst, Fragen zu stellen. Die meisten Menschen helfen gern."
+      },
       "stimulus": "Die Quartierzeitung sammelt Berichte: «Was war für Sie am Anfang in der Schweiz am schwierigsten, und was hat geholfen?» Schreiben Sie über Ihre eigene Erfahrung.",
       "criteria": [
         "Erzählt eine konkrete eigene Erfahrung, nicht nur Allgemeines",
@@ -383,6 +425,9 @@
     "title": "Einsprache: Antwort auf einen Entscheid",
     "prompt": "Schreiben Sie eine sachliche Stellungnahme. 90–130 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, mit Ihrem Brief vom 5. September haben Sie mein Gesuch um einen Parkplatz im Quartier abgelehnt. Als Grund nennen Sie unvollständige Angaben. Dem muss ich widersprechen. Am 20. August habe ich das Gesuch am Schalter abgegeben, zusammen mit dem Fahrzeugausweis, dem Mietvertrag und der Wohnsitzbestätigung. Die Mitarbeiterin hat die Unterlagen kontrolliert und mir den Empfang bestätigt. Eine Kopie dieser Bestätigung lege ich bei. Ich bitte Sie deshalb, mein Gesuch noch einmal zu prüfen und den Entscheid zu ändern. Falls trotzdem etwas fehlt, teilen Sie mir bitte genau mit, welches Dokument. Freundliche Grüsse, Ömer Aydın"
+      },
       "stimulus": "Sie haben einen Brief erhalten: Ihr Gesuch um einen Parkplatz im Quartier wurde abgelehnt, weil Ihre Angaben angeblich unvollständig waren. Sie haben aber alle Unterlagen eingereicht. Schreiben Sie zurück.",
       "criteria": [
         "Nimmt Bezug auf den Entscheid und sein Datum",
@@ -411,6 +456,9 @@
     "title": "SMS: Ich hole das Kind später",
     "prompt": "Schreiben Sie eine kurze Nachricht an die Kita. 30 bis 50 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Guten Tag, hier ist die Mutter von Lina Berisha. Mein Zug hat Verspätung, deshalb komme ich etwa eine halbe Stunde später zur Kita, also um 18.30 Uhr. Ist das in Ordnung? Es tut mir leid. Vielen Dank und freundliche Grüsse, Arta Berisha"
+      },
       "stimulus": "Ihr Zug hat Verspätung. Sie kommen etwa eine halbe Stunde später zur Kita.",
       "charBand": {
         "min": 150,
@@ -437,6 +485,9 @@
     "title": "Notiz: Schlüssel abgeben",
     "prompt": "Schreiben Sie eine kurze Notiz. 30 bis 50 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Guten Tag Herr Huber, hier ist der Schlüssel für meine Wohnung im ersten Stock. Am Dienstag kommt der Servicemann für die Heizung, aber ich bin bei der Arbeit. Bitte geben Sie ihm den Schlüssel. Sie erreichen mich unter 076 222 33 44. Vielen Dank! Kim Nguyen"
+      },
       "stimulus": "Sie geben dem Hauswart einen Schlüssel, weil am Dienstag der Servicemann für die Heizung kommt. Sie sind an diesem Tag bei der Arbeit.",
       "charBand": {
         "min": 150,
@@ -463,6 +514,9 @@
     "title": "Zettel: Velo gefunden",
     "prompt": "Schreiben Sie einen kurzen Zettel für das Schwarze Brett. 30 bis 50 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Wem gehört dieses Velo? Vor unserem Haus steht seit zwei Wochen ein kleines rotes Kindervelo mit einem Korb. Es gehört niemandem im Haus. Bitte holen Sie es bis Ende Monat ab. Danach bringen wir es zur Polizei. Danke! Familie Schmid, Parterre"
+      },
       "stimulus": "Vor dem Haus steht seit zwei Wochen ein Kindervelo, das niemandem im Haus gehört.",
       "charBand": {
         "min": 150,
@@ -489,6 +543,9 @@
     "title": "Formular: Angaben zur Wohnung",
     "prompt": "Füllen Sie das freie Feld in ganzen Sätzen aus. 30 bis 50 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich wohne an der Lindenstrasse 15 in 8400 Winterthur. Ich wohne seit Januar 2023 in dieser Wohnung. Die Wohnung hat dreieinhalb Zimmer. Mit mir wohnen meine Frau und unsere Tochter. Sie ist zwei Jahre alt."
+      },
       "stimulus": "Formular der Gemeinde. Freies Feld: «Angaben zu Ihrer Wohnung — Adresse, seit wann Sie dort wohnen, wie viele Zimmer, wer sonst noch dort wohnt.»",
       "charBand": {
         "min": 150,
@@ -515,6 +572,9 @@
     "title": "SMS an die Nachbarin: Paket",
     "prompt": "Schreiben Sie eine kurze Nachricht. 30 bis 50 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Meier, vielen Dank, dass Sie mein Paket angenommen haben! Darf ich es heute Abend um 19 Uhr bei Ihnen abholen? Passt Ihnen das? Sonst komme ich gerne morgen. Liebe Grüsse, Sofia aus dem dritten Stock"
+      },
       "stimulus": "Ihre Nachbarin hat ein Paket für Sie angenommen. Sie möchten es abholen.",
       "charBand": {
         "min": 150,
@@ -541,6 +601,9 @@
     "title": "Mail: Kurs absagen",
     "prompt": "Schreiben Sie eine kurze E-Mail. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich bin für den Deutschkurs A2 am Montag und Mittwoch angemeldet. Leider kann ich nicht anfangen, weil sich meine Arbeitszeiten geändert haben. Ich arbeite jetzt am Abend. Gibt es einen Kurs am Vormittag oder einen späteren Kurs? Vielen Dank. Freundliche Grüsse, Jonas Abebe"
+      },
       "stimulus": "Sie sind für einen Deutschkurs angemeldet, können aber nicht anfangen, weil sich Ihre Arbeitszeiten geändert haben.",
       "charBand": {
         "min": 200,
@@ -567,6 +630,9 @@
     "title": "E-Mail an die Gemeinde: Unterlagen nachfragen",
     "prompt": "Schreiben Sie eine E-Mail. 60 bis 80 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich heisse Leila Karimi, wohne an der Kirchgasse 3 und möchte ein Gesuch um Familiennachzug einreichen. Auf Ihrer Website finde ich zwei Listen mit Unterlagen. Auf der einen Liste steht ein Strafregisterauszug, auf der anderen nicht. Welche Liste ist richtig? Brauche ich den Strafregisterauszug? Ich möchte die Unterlagen vollständig einreichen. Vielen Dank für Ihre Antwort. Freundliche Grüsse, Leila Karimi"
+      },
       "stimulus": "Sie wollen ein Gesuch einreichen und wissen nicht, welche Unterlagen dazugehören. Auf der Website finden Sie zwei verschiedene Listen.",
       "charBand": {
         "min": 320,
@@ -594,6 +660,9 @@
     "title": "E-Mail an die Krankenkasse: Ratenzahlung",
     "prompt": "Schreiben Sie eine E-Mail. 60 bis 80 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich habe von Ihnen eine Mahnung vom 2. Oktober über 340 Franken erhalten. Leider kann ich diesen Betrag im Moment nicht auf einmal bezahlen. Ich schlage vor, in drei Raten zu bezahlen: je 115 Franken Ende Oktober und Ende November, 110 Franken Ende Dezember. Ist das möglich? Vielen Dank für Ihre Antwort. Freundliche Grüsse, Ibrahim Diallo, Versichertennummer 123456"
+      },
       "stimulus": "Sie haben eine Mahnung über 340 Franken erhalten. Sie können den Betrag im Moment nicht auf einmal bezahlen, aber in drei Raten.",
       "charBand": {
         "min": 320,
@@ -621,6 +690,9 @@
     "title": "Aushang: Waschküche defekt",
     "prompt": "Schreiben Sie einen Aushang für die Waschküche. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Nachbarinnen und Nachbarn, der Tumbler in der Waschküche ist kaputt. Ich habe das der Verwaltung schon gemeldet. Die Reparatur dauert bis Ende Woche. Die Waschmaschine funktioniert normal, Sie können also waschen. Zum Trocknen gibt es die Leinen im Trocknungsraum. Bei Fragen klingeln Sie einfach bei uns. Danke und freundliche Grüsse, Familie Costa, 1. Stock"
+      },
       "stimulus": "Der Tumbler ist kaputt. Sie haben es der Verwaltung gemeldet; die Reparatur dauert bis Ende Woche. Die Waschmaschine läuft normal.",
       "charBand": {
         "min": 260,
@@ -647,6 +719,9 @@
     "title": "E-Mail an den Verein: mitmachen",
     "prompt": "Schreiben Sie eine E-Mail. 60 bis 80 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebes Team vom Quartierverein, im Quartierblatt habe ich gelesen, dass Sie Freiwillige für das Fest suchen. Ich helfe gerne! Ich kann am Samstagvormittag von 9 bis 12 Uhr kommen. Am Nachmittag geht es leider nicht, weil meine Tochter ein Fussballspiel hat. Was wird am Vormittag gebraucht? Ich kann zum Beispiel Tische aufstellen oder Kuchen backen. Ich freue mich darauf. Viele Grüsse, Marco Ferreira"
+      },
       "stimulus": "Sie haben gelesen, dass der Quartierverein Freiwillige für das Fest sucht. Sie können am Samstagvormittag helfen, aber nicht am Nachmittag.",
       "charBand": {
         "min": 320,
@@ -674,6 +749,9 @@
     "title": "Mail an die Verwaltung: Wasser abgestellt",
     "prompt": "Schreiben Sie eine E-Mail. 60 bis 80 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, am Dienstag, 12. März, war das Wasser in unserem Haus von 8 bis 13 Uhr abgestellt. Es gab keine Ankündigung. Ich arbeite von zu Hause aus und konnte mich deshalb nicht vorbereiten. Mit einer Information hätte ich Wasser bereitstellen können. Bitte hängen Sie das nächste Mal einige Tage vorher einen Zettel im Treppenhaus auf. Vielen Dank. Freundliche Grüsse, Aylin Demir"
+      },
       "stimulus": "Das Wasser war ohne Ankündigung einen halben Tag abgestellt. Sie arbeiten von zu Hause aus und hätten das gerne vorher gewusst.",
       "charBand": {
         "min": 320,
@@ -701,6 +779,9 @@
     "title": "Nachricht an die Kita: Betreuung",
     "prompt": "Schreiben Sie eine Nachricht. 60 bis 80 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebes Kita-Team, ab August brauche ich für meinen Sohn Noah einen zusätzlichen Betreuungstag, weil ich mehr arbeiten werde. Am liebsten wäre mir der Donnerstag. Wenn das nicht geht, wäre auch der Dienstag möglich. Ich weiss, dass die Plätze knapp sind. Wie geht es jetzt weiter? Muss ich ein Formular ausfüllen? Ich warte gerne auf Ihre Antwort. Vielen Dank und freundliche Grüsse, Elena Popescu"
+      },
       "stimulus": "Sie brauchen ab August einen zusätzlichen Betreuungstag, am liebsten Donnerstag. Sie wissen, dass die Plätze knapp sind.",
       "charBand": {
         "min": 320,
@@ -728,6 +809,9 @@
     "title": "E-Mail: Wohnsitzbestätigung bestellen",
     "prompt": "Schreiben Sie eine E-Mail an die Einwohnerdienste. 60 bis 80 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, meine Arbeitgeberin verlangt eine Wohnsitzbestätigung. Ich kann leider unter der Woche nicht an den Schalter kommen, weil ich arbeite. Meine Angaben: Samuel Mensah, Bahnhofstrasse 21, 3600 Thun, geboren am 4. Mai 1990. Können Sie mir die Bestätigung per Post schicken? Was kostet sie, und wie kann ich bezahlen? Ich bezahle gerne im Voraus. Vielen Dank. Freundliche Grüsse, Samuel Mensah"
+      },
       "stimulus": "Ihre Arbeitgeberin verlangt eine Wohnsitzbestätigung. Sie können unter der Woche nicht an den Schalter kommen.",
       "charBand": {
         "min": 320,
@@ -755,6 +839,9 @@
     "title": "Antwort auf eine Mahnung",
     "prompt": "Schreiben Sie eine E-Mail. 60 bis 90 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich habe Ihre Mahnung vom 8. April für die Rechnung Nr. 4521 über 156 Franken erhalten. Diese Rechnung habe ich bereits am 15. März per E-Banking bezahlt. Ich habe den Zahlungsbeleg und kann ihn Ihnen gerne schicken. Bitte prüfen Sie Ihre Unterlagen und streichen Sie die Mahnung. Bitte verrechnen Sie keine Mahngebühr. Vielen Dank. Freundliche Grüsse, Anna Kowalska"
+      },
       "stimulus": "Sie haben eine Mahnung für eine Rechnung bekommen, die Sie vor drei Wochen bezahlt haben. Sie haben den Beleg.",
       "charBand": {
         "min": 320,
@@ -782,6 +869,9 @@
     "title": "Aushang: Suche Mitfahrgelegenheit",
     "prompt": "Schreiben Sie einen Aushang. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Mitfahrgelegenheit gesucht! Ich wohne in Liestal und arbeite in Oberdorf. Mit dem Bus ist das schwierig. Ich suche jemanden, der am Morgen um 7 Uhr dorthin fährt und am Abend um 17 Uhr zurück. Ich bezahle gerne einen Teil vom Benzin. Bitte melden Sie sich bei Yusuf: 078 333 44 55. Vielen Dank!"
+      },
       "stimulus": "Sie arbeiten in einem Dorf, das schlecht mit dem Bus erreichbar ist, und suchen jemanden zum Mitfahren.",
       "charBand": {
         "min": 260,
@@ -808,6 +898,9 @@
     "title": "Leserbrief: Kurszeiten in der Gemeinde",
     "prompt": "Schreiben Sie einen kurzen Leserbrief. 90 bis 120 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Im letzten Gemeindeblatt stand: «Wer Deutsch lernen will, findet auch Zeit dafür.» Ich sehe das anders. In unserer Gemeinde finden alle Deutschkurse am Vormittag statt. Viele Menschen arbeiten aber genau dann, zum Beispiel im Verkauf, auf dem Bau oder in der Reinigung. Sie können nicht einfach freinehmen, weil sie sonst ihre Stelle verlieren. Andere haben kleine Kinder und keine Betreuung. Deshalb liegt das Problem nicht am Willen, sondern an den Kurszeiten. Ich bin sicher, dass viel mehr Leute kommen würden, wenn es auch Kurse am Abend oder am Samstag gäbe. Ich bitte die Gemeinde, das zu prüfen. Rahel Tesfaye, Oberdorf"
+      },
       "stimulus": "Im Gemeindeblatt stand: «Wer Deutsch lernen will, findet auch Zeit dafür.» In Ihrer Gemeinde finden alle Kurse am Vormittag statt.",
       "charBand": {
         "min": 500,
@@ -835,6 +928,9 @@
     "title": "Stellungnahme zur Wohnungsabnahme",
     "prompt": "Schreiben Sie eine sachliche Stellungnahme. 90 bis 120 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, Sie verlangen von mir 400 Franken für Löcher in der Wand der Wohnung an der Gartenstrasse 7. Damit bin ich nicht einverstanden. Bei der Wohnungsabgabe am 30. September haben wir gemeinsam das Protokoll unterschrieben. Darin steht ausdrücklich, dass die Dübellöcher fachgerecht verschlossen wurden. Es wurden keine weiteren Mängel festgehalten. Eine Kopie des Protokolls liegt bei. Ich bitte Sie deshalb, die Forderung zurückzuziehen und mir das schriftlich zu bestätigen. Falls Sie anderer Meinung sind, bitte ich um eine genaue Begründung mit Fotos. Freundliche Grüsse, Jovana Marković"
+      },
       "stimulus": "Nach der Wohnungsabgabe verlangt die Verwaltung 400 Franken für Löcher in der Wand. Im Protokoll steht, die Löcher seien fachgerecht verschlossen worden.",
       "charBand": {
         "min": 500,
@@ -862,6 +958,9 @@
     "title": "Leserbrief: Der Termin der Gemeindeversammlung",
     "prompt": "Schreiben Sie einen kurzen Leserbrief. 90 bis 120 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Im Gemeindeblatt standen zwei Meinungen zur tiefen Beteiligung an der Gemeindeversammlung. Die eine sagt, der Dienstagabend sei schuld. Die andere sagt, die Unterlagen seien zu schwer verständlich. Ich glaube, die zweite Meinung trifft eher zu. Auch ich habe die letzten Unterlagen gelesen und vieles nicht verstanden, obwohl ich gut Deutsch spreche. Wer nicht versteht, worüber abgestimmt wird, bleibt lieber zu Hause. Der Termin ist zwar für Familien nicht ideal, aber an einem anderen Abend wäre es ähnlich. Deshalb schlage ich vor, dass die Gemeinde zu jedem Geschäft eine kurze Zusammenfassung in einfacher Sprache schreibt. So könnten mehr Menschen mitreden. Edina Hoxha, Mitteldorf"
+      },
       "stimulus": "Zwei Meinungen stehen im Gemeindeblatt: die eine sagt, der Termin am Dienstagabend sei schuld an der tiefen Beteiligung; die andere sagt, es liege an den unverständlichen Unterlagen.",
       "charBand": {
         "min": 500,
@@ -889,6 +988,9 @@
     "title": "Bewerbung: Teilzeit im Quartierladen",
     "prompt": "Schreiben Sie ein kurzes Bewerbungsschreiben. 90 bis 120 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Frau Steiner, im Schaufenster Ihres Quartierladens habe ich gelesen, dass Sie eine Aushilfe für zwei Nachmittage pro Woche suchen. Ich bewerbe mich gerne für diese Stelle. In Portugal habe ich fünf Jahre in einem Lebensmittelgeschäft gearbeitet. Ich habe an der Kasse gearbeitet, Ware eingeräumt und Kundinnen beraten. In der Schweiz habe ich noch nicht in einem Laden gearbeitet, aber ich lerne schnell und kenne die Produkte aus meinem Alltag. Ich bin zuverlässig, freundlich und am Nachmittag flexibel, weil meine Kinder dann in der Schule sind. Über eine Einladung zu einem Gespräch würde ich mich sehr freuen. Freundliche Grüsse, Carla Mendes"
+      },
       "stimulus": "Der Quartierladen sucht eine Aushilfe für zwei Nachmittage pro Woche. Sie haben früher in einem Laden gearbeitet, allerdings nicht in der Schweiz.",
       "charBand": {
         "min": 500,
@@ -916,6 +1018,9 @@
     "title": "Einsprache gegen eine Gebühr",
     "prompt": "Schreiben Sie eine sachliche Einsprache. 90 bis 130 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, mit der Rechnung vom 14. Mai verlangen Sie von mir 60 Franken für eine Sperrgutabfuhr. Gegen diese Rechnung erhebe ich Einsprache. Ich habe keine Sperrgutabfuhr bestellt und auch kein Sperrgut hinausgestellt. Am selben Tag stand vor unserem Haus zwar Sperrgut, aber es gehörte nicht zu meiner Wohnung. Vielleicht ist es deshalb zu einer Verwechslung gekommen. Ich bitte Sie, die Angelegenheit zu prüfen und die Rechnung zu stornieren. Für Fragen bin ich gerne erreichbar, am besten unter 079 555 66 77. Vielen Dank für Ihre Bemühungen. Freundliche Grüsse, Goran Ilić, Rosenweg 9"
+      },
       "stimulus": "Sie haben eine Rechnung für eine Sperrgutabfuhr bekommen, die Sie nicht bestellt haben. Am selben Tag hat auch Ihr Nachbar Sperrgut hinausgestellt.",
       "charBand": {
         "min": 520,
@@ -944,6 +1049,9 @@
     "title": "E-Mail an die Nachbarn: Treppenhaus tauschen",
     "prompt": "Schreiben Sie eine kurze E-Mail. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Roth, diese Woche bin ich mit dem Treppenhaus an der Reihe. Leider bin ich bis Sonntag in den Ferien. Könnten wir bitte tauschen? Dann putze ich gerne in Ihrer Woche, also nächste Woche. Vielen Dank für Ihre Hilfe! Freundliche Grüsse, Mehmet Arslan"
+      },
       "stimulus": "Diese Woche sind Sie mit der Reinigung des Treppenhauses an der Reihe. Sie sind aber in den Ferien. Schreiben Sie Ihrer Nachbarin, Frau Roth, eine kurze E-Mail und bitten Sie sie, die Woche mit Ihnen zu tauschen.",
       "charBand": {
         "min": 200,
@@ -970,6 +1078,9 @@
     "title": "Mitteilung an die Gemeinde: neue Telefonnummer",
     "prompt": "Schreiben Sie eine kurze Nachricht. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich habe eine neue Telefonnummer. Meine Angaben: Svetlana Ivanova, Bergstrasse 10, 6300 Zug. Die neue Nummer ist 078 912 34 56. Bitte ändern Sie meine Angaben in Ihren Unterlagen. Vielen Dank. Freundliche Grüsse, Svetlana Ivanova"
+      },
       "stimulus": "Sie haben eine neue Telefonnummer. Schreiben Sie den Einwohnerdiensten Ihrer Gemeinde eine kurze Nachricht, damit man Sie erreichen kann.",
       "charBand": {
         "min": 200,
@@ -996,6 +1107,9 @@
     "title": "E-Mail: Termin für die Wohnungsübergabe",
     "prompt": "Schreiben Sie eine E-Mail. 50 bis 80 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich ziehe Ende Monat aus meiner Wohnung an der Feldstrasse 5 aus. Ich möchte gerne einen Termin für die Wohnungsübergabe vereinbaren. Möglich wäre für mich Montag, 29., am Vormittag oder Dienstag, 30., ab 14 Uhr. Was muss ich für die Übergabe vorbereiten? Vielen Dank für Ihre Antwort. Freundliche Grüsse, Ali Hosseini"
+      },
       "stimulus": "Sie ziehen Ende Monat aus. Schreiben Sie der Hausverwaltung eine E-Mail und bitten Sie um einen Termin für die Wohnungsübergabe. Schlagen Sie zwei mögliche Tage vor.",
       "charBand": {
         "min": 260,
@@ -1022,6 +1136,9 @@
     "title": "Antwort: Zusage zum Elternabend",
     "prompt": "Schreiben Sie eine Antwort. 40 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Brunner, vielen Dank für die Einladung zum Elternabend am Donnerstag um 19 Uhr. Ich komme gerne. Leider komme ich etwa zehn Minuten später, weil ich bis 18.30 Uhr arbeite. Gibt es Unterlagen, die ich mitnehmen kann? Freundliche Grüsse, Ewa Nowak"
+      },
       "stimulus": "Die Schule Ihres Kindes lädt zu einem Elternabend am Donnerstag um 19.00 Uhr ein. Antworten Sie der Lehrperson: Sie kommen, aber etwa zehn Minuten später. Fragen Sie, ob es Unterlagen zum Mitnehmen gibt.",
       "charBand": {
         "min": 200,
@@ -1048,6 +1165,9 @@
     "title": "Leserbrief: Öffnungszeiten der Sammelstelle",
     "prompt": "Schreiben Sie einen Leserbrief. 90 bis 130 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Redaktion, in Ihrer Zeitung wird über die Öffnungszeiten der Sammelstelle diskutiert. Ich möchte dazu meine Meinung sagen. Die Sammelstelle ist nur am Dienstag und Donnerstag am Nachmittag offen. Für viele Berufstätige ist das unmöglich. Ich arbeite zum Beispiel bis 18 Uhr und muss den Karton und das Grüngut wochenlang auf dem Balkon lagern. Ich schlage deshalb vor, die Sammelstelle zusätzlich am Samstagmorgen zu öffnen. Dann könnten alle ihre Abfälle bringen, und es gäbe weniger Karton auf der Strasse. Natürlich entscheidet die Gemeinde über die Zeiten, und vielleicht gibt es Gründe, die ich nicht kenne. Ich bitte sie aber, den Vorschlag zu prüfen. Freundliche Grüsse, Thi Lan Tran"
+      },
       "stimulus": "In Ihrer Quartierzeitung wird über die Öffnungszeiten der Sammelstelle diskutiert. Viele Berufstätige schaffen es nicht, den Karton und das Grüngut während der Woche zu bringen. Schreiben Sie einen Leserbrief: Begründen Sie Ihren Vorschlag und bleiben Sie sachlich. Beachten Sie, dass die Gemeinde über die Zeiten entscheidet.",
       "charBand": {
         "min": 520,
@@ -1075,6 +1195,9 @@
     "title": "Notiz an den Hauswart: Heizung",
     "prompt": "Schreiben Sie eine kurze Notiz. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Guten Tag Herr Frei, in meiner Wohnung im dritten Stock wird die Heizung seit Montag nicht mehr richtig warm. Die Heizkörper sind nur lauwarm. Könnten Sie bitte vorbeikommen? Ich bin jeden Tag ab 16 Uhr zu Hause. Vielen Dank und freundliche Grüsse, Ahmad Nazari"
+      },
       "stimulus": "In Ihrer Wohnung wird die Heizung nicht mehr richtig warm. Schreiben Sie dem Hauswart eine kurze Notiz: Beschreiben Sie das Problem und bitten Sie ihn, vorbeizukommen. Geben Sie an, wann Sie zu Hause sind.",
       "charBand": {
         "min": 200,
@@ -1101,6 +1224,9 @@
     "title": "Nachricht an den Teamleiter: später zur Schicht",
     "prompt": "Schreiben Sie eine kurze Nachricht. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Hallo Herr Wyss, es tut mir leid, aber mein Zug hat Verspätung. Ich komme heute etwa zwanzig Minuten später zur Schicht, also um 7.20 Uhr. Ich kann die Zeit am Abend nachholen. Ich melde mich, wenn ich da bin. Danke für Ihr Verständnis. Gruss, Fatima Hassan"
+      },
       "stimulus": "Sie kommen heute wegen einer Zugverspätung etwa zwanzig Minuten zu spät zur Schicht. Schreiben Sie Ihrem Teamleiter eine kurze Nachricht: Entschuldigen Sie sich, nennen Sie den Grund und sagen Sie, wann Sie da sind.",
       "charBand": {
         "min": 200,
@@ -1127,6 +1253,9 @@
     "title": "E-Mail an die Krankenkasse: Adressänderung",
     "prompt": "Schreiben Sie eine E-Mail. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich bin umgezogen. Meine neue Adresse ist: Kirchweg 12, 4500 Solothurn. Mein Name ist Pedro Alves, meine Versichertennummer ist 987654. Ich wohne seit dem 1. September dort. Meine alte Adresse war Bahnhofweg 3, 4500 Solothurn. Bitte schicken Sie die Post ab sofort an die neue Adresse. Vielen Dank. Freundliche Grüsse, Pedro Alves"
+      },
       "stimulus": "Sie sind umgezogen. Schreiben Sie Ihrer Krankenkasse eine kurze E-Mail und teilen Sie Ihre neue Adresse mit. Bitten Sie darum, die Post künftig an die neue Adresse zu schicken.",
       "charBand": {
         "min": 260,
@@ -1153,6 +1282,9 @@
     "title": "Anmeldung: Kind für den Mittagstisch",
     "prompt": "Schreiben Sie eine E-Mail. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich möchte meinen Sohn Adam Rahman aus der Klasse 2a für den Mittagstisch anmelden. Er soll am Montag, Dienstag und Donnerstag teilnehmen. Er isst alles, hat keine Allergien und beginnt ab Februar. Was kostet ein Mittagessen, und wie bezahle ich? Vielen Dank für Ihre Antwort. Freundliche Grüsse, Nasrin Rahman"
+      },
       "stimulus": "Die Schule bietet einen Mittagstisch an. Schreiben Sie der Schule eine kurze E-Mail und melden Sie Ihr Kind an. Sagen Sie, an welchen Tagen Ihr Kind teilnehmen soll, und fragen Sie nach den Kosten.",
       "charBand": {
         "min": 260,
@@ -1179,6 +1311,9 @@
     "title": "Beschwerde an die Hausverwaltung: wiederholter Lärm",
     "prompt": "Schreiben Sie eine sachliche Beschwerde. 90 bis 130 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich wohne an der Wiesenstrasse 14 im zweiten Stock. Seit etwa sechs Wochen gibt es in der Wohnung neben mir fast jede Nacht laute Musik, oft bis zwei oder drei Uhr morgens. Ich muss um sechs Uhr aufstehen und kann kaum noch schlafen. Vor drei Wochen habe ich freundlich mit den Nachbarn gesprochen und sie um Rücksicht gebeten. Leider hat sich seither nichts geändert. Ich bitte Sie deshalb, die Nachbarn schriftlich an die Hausordnung und die Nachtruhe ab 22 Uhr zu erinnern. Bitte informieren Sie mich, was Sie unternehmen. Vielen Dank. Freundliche Grüsse, Ana Ribeiro"
+      },
       "stimulus": "Seit mehreren Wochen gibt es in der Nachbarwohnung fast jede Nacht laute Musik. Sie haben schon einmal freundlich mit den Nachbarn gesprochen, ohne Erfolg. Schreiben Sie der Hausverwaltung eine sachliche Beschwerde: Schildern Sie das Problem, was Sie schon versucht haben, und was Sie erwarten.",
       "charBand": {
         "min": 520,
@@ -1206,6 +1341,9 @@
     "title": "SMS an die Nachbarin: Schlüssel hinterlegen",
     "prompt": "Schreiben Sie eine kurze SMS. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Meyer, morgen Nachmittag kommt ein Handwerker in meine Wohnung, zwischen 14 und 16 Uhr. Leider bin ich bei der Arbeit. Darf ich Ihnen heute Abend den Schlüssel bringen, damit Sie ihn hereinlassen? Das wäre sehr nett. Vielen Dank! Liebe Grüsse, Nora"
+      },
       "stimulus": "Ein Handwerker kommt morgen Nachmittag in Ihre Wohnung, aber Sie sind bei der Arbeit. Schreiben Sie Ihrer Nachbarin, Frau Meyer, eine kurze SMS: Fragen Sie, ob Sie ihr den Schlüssel geben dürfen, damit sie den Handwerker hereinlässt.",
       "charBand": {
         "min": 200,
@@ -1232,6 +1370,9 @@
     "title": "E-Mail an die Vorgesetzte: Ferienwunsch",
     "prompt": "Schreiben Sie eine kurze E-Mail. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Zimmermann, ich möchte gerne im Juli zwei Wochen Ferien nehmen, vom 7. bis 18. Juli. Ist das möglich? Ich organisiere meine Arbeit vorher und informiere meine Kolleginnen. Wenn das nicht passt, bin ich auch flexibel. Vielen Dank für Ihre Antwort. Freundliche Grüsse, Mariam Saleh"
+      },
       "stimulus": "Sie möchten im Juli zwei Wochen Ferien nehmen. Schreiben Sie Ihrer Vorgesetzten eine kurze E-Mail: Nennen Sie die gewünschten Daten und fragen Sie, ob das möglich ist.",
       "charBand": {
         "min": 200,
@@ -1258,6 +1399,9 @@
     "title": "E-Mail an die Hausverwaltung: Namensschild",
     "prompt": "Schreiben Sie eine E-Mail. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich bin am 1. Juni in die Wohnung an der Burgstrasse 3, zweiter Stock rechts, eingezogen. Am Briefkasten und an der Wohnungstür fehlt noch mein Namensschild. Bitte bringen Sie beide Schilder an. Mein Name wird so geschrieben: Nguyen Van Minh. Vielen Dank. Freundliche Grüsse, Nguyen Van Minh"
+      },
       "stimulus": "Sie sind neu eingezogen. Am Briefkasten und an der Wohnungstür fehlt noch Ihr Namensschild. Schreiben Sie der Hausverwaltung eine kurze E-Mail und bitten Sie darum, die Schilder anzubringen.",
       "charBand": {
         "min": 260,
@@ -1284,6 +1428,9 @@
     "title": "Formular: Angaben zum Kind",
     "prompt": "Füllen Sie die Angaben in ganzen Sätzen aus. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Mein Kind heisst Lea Haddad und ist zwei Jahre alt. Sie soll am Montag, Mittwoch und Freitag in die Kita kommen. Sie spricht Arabisch und ein bisschen Deutsch. Im Notfall können Sie ihre Grossmutter, Samira Haddad, anrufen. Ihre Nummer ist 079 765 43 21."
+      },
       "stimulus": "Sie melden Ihr Kind in der Kita an. Füllen Sie die fehlenden Angaben in ganzen Sätzen aus: Name und Alter des Kindes, gewünschte Betreuungstage und eine Person für Notfälle.",
       "charBand": {
         "min": 200,
@@ -1310,6 +1457,9 @@
     "title": "E-Mail an die Gemeinde: zu viel bezahlte Gebühr",
     "prompt": "Schreiben Sie eine sachliche E-Mail. 90 bis 130 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, am 3. März habe ich am Schalter der Einwohnerdienste eine Identitätskarte beantragt und die Gebühr von 70 Franken bar bezahlt. Die Quittung habe ich noch. Am 20. März habe ich dann eine Rechnung über denselben Betrag erhalten. Ich habe sie aus Versehen am 25. März per E-Banking bezahlt. Damit habe ich die Gebühr zweimal bezahlt. Ich bitte Sie deshalb, mir die 70 Franken auf das Konto zurückzuerstatten, von dem ich die Rechnung bezahlt habe. Eine Kopie der Quittung und des Zahlungsbelegs lege ich bei. Vielen Dank für Ihre Hilfe. Freundliche Grüsse, Rui Santos"
+      },
       "stimulus": "Sie haben eine Gebühr für einen Ausweis zweimal bezahlt — einmal am Schalter und einmal später per Rechnung. Schreiben Sie der Gemeinde eine sachliche E-Mail: Schildern Sie, was passiert ist, und bitten Sie um Rückerstattung des zu viel bezahlten Betrags.",
       "charBand": {
         "min": 520,
@@ -1337,6 +1487,9 @@
     "title": "Notiz an die Nachbarin: Ihr Paket ist bei mir",
     "prompt": "Schreiben Sie eine kurze Notiz. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Keller, heute hat der Postbote ein Paket für Sie bei mir abgegeben, weil Sie nicht zu Hause waren. Sie können es heute Abend ab 18 Uhr oder morgen den ganzen Tag bei mir abholen. Ich wohne im ersten Stock. Liebe Grüsse, Jamal"
+      },
       "stimulus": "Der Postbote hat ein Paket für Ihre Nachbarin, Frau Keller, bei Ihnen abgegeben, weil sie nicht zu Hause war. Schreiben Sie ihr eine kurze Notiz: Sagen Sie, dass das Paket bei Ihnen ist, und wann sie es abholen kann.",
       "charBand": {
         "min": 200,
@@ -1363,6 +1516,9 @@
     "title": "E-Mail an die Kursleitung: eine Stunde nachholen",
     "prompt": "Schreiben Sie eine kurze E-Mail. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Kunz, entschuldigen Sie bitte, dass ich letzten Mittwoch nicht im Kurs war. Mein Kind war krank. Was haben Sie in dieser Stunde gemacht? Kann ich die Übungen zu Hause nachholen? Ich möchte nichts verpassen. Vielen Dank und freundliche Grüsse, Hamid"
+      },
       "stimulus": "Sie haben letzte Woche eine Stunde im Deutschkurs verpasst. Schreiben Sie der Kursleitung eine kurze E-Mail: Entschuldigen Sie sich, fragen Sie, was Sie verpasst haben, und ob Sie es nachholen können.",
       "charBand": {
         "min": 200,
@@ -1389,6 +1545,9 @@
     "title": "E-Mail an den Verein: Mitgliedschaft kündigen",
     "prompt": "Schreiben Sie eine E-Mail. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebes Vorstandsteam, leider habe ich wegen meiner neuen Arbeit keine Zeit mehr für das Training. Deshalb kündige ich meine Mitgliedschaft im Turnverein auf Ende des Jahres. Vielen Dank für die schöne Zeit! Ich habe viele nette Menschen kennengelernt und komme gerne einmal an ein Fest. Bitte bestätigen Sie mir die Kündigung. Sportliche Grüsse, Daniela Costa"
+      },
       "stimulus": "Sie sind Mitglied in einem Sportverein, haben aber keine Zeit mehr. Schreiben Sie dem Verein eine kurze E-Mail und kündigen Sie Ihre Mitgliedschaft auf Ende des Jahres. Bedanken Sie sich für die schöne Zeit.",
       "charBand": {
         "min": 260,
@@ -1415,6 +1574,9 @@
     "title": "Nachricht an den Hauswart: Container ist voll",
     "prompt": "Schreiben Sie eine kurze Nachricht. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Guten Tag Herr Gerber, der Container für Karton im Hof ist seit letztem Freitag voll. Niemand kann mehr etwas hineinlegen, und jetzt steht Karton daneben auf dem Boden. Könnten Sie bitte dafür sorgen, dass er geleert wird? Vielen Dank! Freundliche Grüsse, Familie Okoro"
+      },
       "stimulus": "Der Container für Karton im Hof ist seit Tagen voll, und niemand kann mehr etwas hineinlegen. Schreiben Sie dem Hauswart eine kurze Nachricht: Beschreiben Sie das Problem und bitten Sie darum, dass der Container geleert wird.",
       "charBand": {
         "min": 200,
@@ -1441,6 +1603,9 @@
     "title": "Leserbrief: ein Spielplatz im Quartier",
     "prompt": "Schreiben Sie einen Leserbrief. 90 bis 130 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Redaktion, in Ihrer Zeitung wird über einen Spielplatz in unserem Quartier diskutiert. Ich möchte dazu etwas sagen. In unserem Quartier wohnen viele Familien mit kleinen Kindern, aber der nächste gute Spielplatz ist zwanzig Minuten zu Fuss entfernt. Deshalb spielen viele Kinder auf dem Parkplatz, und das ist gefährlich. Ein Spielplatz wäre auch ein Treffpunkt für Eltern aus verschiedenen Ländern. Ich schlage vor, die Wiese hinter dem Schulhaus zu nutzen. Dort hätte es Platz für Schaukeln, einen Sandkasten und ein paar Bänke. Natürlich entscheidet die Gemeinde, und es gibt sicher Kosten. Ich hoffe aber, dass sie den Vorschlag prüft. Freundliche Grüsse, Ayşe Kaya"
+      },
       "stimulus": "In Ihrem Quartier gibt es viele Kinder, aber keinen guten Spielplatz. In der Quartierzeitung wird darüber diskutiert. Schreiben Sie einen Leserbrief: Begründen Sie, warum ein Spielplatz wichtig wäre, machen Sie einen Vorschlag und bleiben Sie sachlich. Beachten Sie, dass die Gemeinde darüber entscheidet.",
       "charBand": {
         "min": 520,
@@ -1468,6 +1633,9 @@
     "title": "SMS an den Vermieter: Wasserschaden",
     "prompt": "Schreiben Sie eine kurze SMS. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Guten Tag Herr Bachmann, dringend: In meinem Badezimmer läuft Wasser aus der Wand, und es wird immer mehr. Der Boden ist schon nass. Was soll ich tun? Kann sofort jemand kommen? Bitte rufen Sie mich an: 076 111 22 33. Danke! Lina Bauer, Wohnung 4"
+      },
       "stimulus": "In Ihrem Badezimmer läuft Wasser aus der Wand, und es wird immer mehr. Schreiben Sie Ihrem Vermieter sofort eine kurze SMS: Beschreiben Sie das Problem, sagen Sie, dass es dringend ist, und fragen Sie, was Sie tun sollen.",
       "charBand": {
         "min": 200,
@@ -1494,6 +1662,9 @@
     "title": "E-Mail an die Schule: Kind einen Tag abmelden",
     "prompt": "Schreiben Sie eine kurze E-Mail. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Ammann, mein Sohn Yanis kann am nächsten Freitag, 21. März, nicht in die Schule kommen, weil wir zu einer Familienfeier nach Lyon reisen. Ich melde ihn für diesen Tag ab. Muss er etwas nachholen? Freundliche Grüsse, Samia Benali"
+      },
       "stimulus": "Ihr Kind kann am nächsten Freitag nicht in die Schule, weil Sie zu einer Familienfeier reisen. Schreiben Sie der Lehrperson eine kurze E-Mail: Melden Sie Ihr Kind für diesen Tag ab und fragen Sie, ob es etwas nachholen muss.",
       "charBand": {
         "min": 200,
@@ -1520,6 +1691,9 @@
     "title": "E-Mail an die Bibliothek: Ausweis verloren",
     "prompt": "Schreiben Sie eine E-Mail. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, leider habe ich meinen Bibliotheksausweis verloren. Mein Name ist Oksana Melnyk, Kundennummer 20451. Bitte sperren Sie den alten Ausweis. Kann ich einen neuen Ausweis bekommen? Und kostet das etwas? Ich habe noch zwei Bücher ausgeliehen, die ich nächste Woche zurückbringe. Vielen Dank für Ihre Antwort. Freundliche Grüsse, Oksana Melnyk"
+      },
       "stimulus": "Sie haben Ihren Bibliotheksausweis verloren. Schreiben Sie der Bibliothek eine kurze E-Mail: Melden Sie den Verlust, fragen Sie, ob Sie einen neuen Ausweis bekommen und ob das etwas kostet.",
       "charBand": {
         "min": 260,
@@ -1546,6 +1720,9 @@
     "title": "Notiz an das Team: Kaffeekasse",
     "prompt": "Schreiben Sie eine kurze Notiz. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebes Team, unsere Kaffeekasse im Pausenraum ist fast leer. Bitte denkt daran, etwas einzuzahlen, damit wir weiterhin Kaffee und Milch kaufen können. Das Geld kommt in die blaue Dose neben der Kaffeemaschine. Schon zwei Franken pro Woche helfen. Vielen Dank an alle! Gruss, Ivana"
+      },
       "stimulus": "Im Pausenraum gibt es eine gemeinsame Kaffeekasse, aber sie ist fast leer. Schreiben Sie eine kurze Notiz an das Team: Erinnern Sie freundlich daran, etwas einzuzahlen, und sagen Sie, wo das Geld hinkommt.",
       "charBand": {
         "min": 200,
@@ -1572,6 +1749,9 @@
     "title": "Beschwerde an die Verwaltung: die Reparatur wurde nicht gemacht",
     "prompt": "Schreiben Sie eine sachliche E-Mail. 90 bis 130 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, am 10. Oktober habe ich Ihnen telefonisch und per E-Mail gemeldet, dass das Fenster in meinem Schlafzimmer nicht mehr richtig schliesst. Sie haben mir damals eine Reparatur innerhalb einer Woche versprochen. Leider ist seither nichts passiert. Jetzt wird es draussen kalt, und durch das Fenster kommt kalte Luft. Das Zimmer wird nicht mehr warm, und ich muss mehr heizen. Ich bitte Sie deshalb, mir bis Ende dieser Woche einen konkreten Termin für die Reparatur zu nennen. Ich bin am Vormittag meistens zu Hause. Vielen Dank für Ihre rasche Antwort. Freundliche Grüsse, Kofi Asante, Sonnenweg 6"
+      },
       "stimulus": "Vor drei Wochen haben Sie der Hausverwaltung gemeldet, dass Ihr Fenster nicht mehr richtig schliesst. Man hat eine Reparatur versprochen, aber nichts ist passiert, und jetzt wird es kalt. Schreiben Sie eine sachliche E-Mail: Erinnern Sie an Ihre Meldung, schildern Sie die Folgen und bitten Sie um einen konkreten Termin.",
       "charBand": {
         "min": 520,
@@ -1599,6 +1779,9 @@
     "title": "SMS an eine Freundin: später treffen",
     "prompt": "Schreiben Sie eine kurze SMS. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Hallo Sara, es tut mir leid, ich muss länger arbeiten. Ich komme etwa eine halbe Stunde später, also um halb vier. Sollen wir uns direkt im Café am Bahnhof treffen? Dann kannst du schon drinnen warten. Bis später! Liebe Grüsse, Mina"
+      },
       "stimulus": "Sie sind mit Ihrer Freundin Sara um 15 Uhr verabredet, kommen aber wegen der Arbeit etwa eine halbe Stunde später. Schreiben Sie ihr eine kurze SMS: Sagen Sie Bescheid, entschuldigen Sie sich und schlagen Sie vor, wo Sie sich treffen.",
       "charBand": {
         "min": 200,
@@ -1625,6 +1808,9 @@
     "title": "E-Mail an den Nachbarn: Werkzeug leihen",
     "prompt": "Schreiben Sie eine kurze E-Mail. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Lieber Herr Sutter, ich möchte in meinem Wohnzimmer ein Bild aufhängen und brauche dafür eine Bohrmaschine. Dürfte ich Ihre Bohrmaschine kurz ausleihen? Ich bringe sie noch am gleichen Abend zurück. Passt es Ihnen am Samstagvormittag? Vielen Dank! Freundliche Grüsse, Kenan Yıldız"
+      },
       "stimulus": "Sie möchten ein Bild aufhängen und brauchen eine Bohrmaschine. Schreiben Sie Ihrem Nachbarn, Herrn Sutter, eine kurze E-Mail: Fragen Sie höflich, ob Sie seine Bohrmaschine kurz ausleihen dürfen, und sagen Sie, wann Sie sie zurückbringen.",
       "charBand": {
         "min": 200,
@@ -1651,6 +1837,9 @@
     "title": "E-Mail an die Praxis: Termin bestätigen und Frage",
     "prompt": "Schreiben Sie eine E-Mail. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, vielen Dank für den Termin am nächsten Montag, 12. Mai, um 8.30 Uhr bei Dr. Lehmann. Ich bestätige den Termin gerne. Ich habe noch eine Frage: Muss ich für die Blutuntersuchung nüchtern kommen? Und darf ich am Morgen meine Medikamente nehmen? Bitte geben Sie mir kurz Bescheid. Freundliche Grüsse, Beatriz Lima"
+      },
       "stimulus": "Sie haben von Ihrer Arztpraxis einen Termin für nächsten Montag bekommen. Schreiben Sie eine kurze E-Mail: Bestätigen Sie den Termin und fragen Sie, ob Sie nüchtern kommen müssen.",
       "charBand": {
         "min": 260,
@@ -1677,6 +1866,9 @@
     "title": "Aushang: Möbel zu verschenken",
     "prompt": "Schreiben Sie einen Aushang. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Zu verschenken! Ich habe ein graues Sofa für drei Personen und einen kleinen runden Holztisch. Beide sind in gutem Zustand, nur das Sofa hat einen kleinen Fleck. Die Möbel sind gratis, man muss sie nur selbst abholen. Bei Interesse rufen Sie mich an oder schreiben Sie eine SMS: 079 222 11 00. Ali, 3. Stock"
+      },
       "stimulus": "Sie haben ein Sofa und einen kleinen Tisch, die Sie nicht mehr brauchen und verschenken möchten. Schreiben Sie einen kurzen Aushang für das schwarze Brett: Beschreiben Sie die Möbel, sagen Sie, dass sie gratis sind, und wie man Sie erreicht.",
       "charBand": {
         "min": 260,
@@ -1703,6 +1895,9 @@
     "title": "E-Mail an die Gemeinde: einen Saal für ein Fest mieten",
     "prompt": "Schreiben Sie eine E-Mail. 90 bis 130 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, meine Tochter wird im Juni zehn Jahre alt, und wir möchten ihren Geburtstag feiern. Dafür würden wir gerne einen kleinen Saal im Gemeindehaus mieten, am liebsten am Samstag, 14. Juni, von 14 bis 18 Uhr. Wir erwarten etwa 25 Gäste, davon 15 Kinder. Was kostet die Miete für einen Nachmittag? Gibt es eine Küche, die wir benutzen dürfen? Und welche Bedingungen gelten, zum Beispiel für die Reinigung oder die Lautstärke? Bitte geben Sie mir Bescheid, ob der Saal an diesem Tag frei ist. Vielen Dank für Ihre Antwort. Freundliche Grüsse, Mohammed Al-Sayed"
+      },
       "stimulus": "Sie möchten für den Geburtstag Ihres Kindes einen kleinen Saal im Gemeindehaus mieten. Schreiben Sie der Gemeinde eine E-Mail: Nennen Sie den Anlass, das gewünschte Datum und die Zahl der Gäste, und fragen Sie nach den Kosten und den Bedingungen.",
       "charBand": {
         "min": 520,
@@ -1730,6 +1925,9 @@
     "title": "Notiz an die Nachbarin: Ruhe wegen Prüfung",
     "prompt": "Schreiben Sie eine kurze Notiz. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Hofmann, nächste Woche habe ich eine wichtige Prüfung und muss jeden Abend lernen. Darf ich Sie bitten, am Abend von Montag bis Donnerstag etwas leiser zu sein? Das würde mir sehr helfen. Vielen Dank für Ihr Verständnis! Liebe Grüsse, Ravi aus dem zweiten Stock"
+      },
       "stimulus": "Sie haben nächste Woche eine wichtige Prüfung und müssen viel lernen. Schreiben Sie Ihrer Nachbarin eine freundliche Notiz: Bitten Sie sie, am Abend etwas leiser zu sein, und erklären Sie kurz, warum.",
       "charBand": {
         "min": 200,
@@ -1756,6 +1954,9 @@
     "title": "E-Mail an die Sprachschule: Anmeldung zur Prüfung",
     "prompt": "Schreiben Sie eine kurze E-Mail. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich besuche bei Ihnen den Deutschkurs B1 am Dienstagabend. Ich möchte mich für die Prüfung am Ende des Kurses anmelden. Wann findet die Prüfung statt, und was kostet sie? Vielen Dank. Freundliche Grüsse, Amina Yusuf"
+      },
       "stimulus": "Sie besuchen einen Deutschkurs und möchten sich für die Prüfung am Ende anmelden. Schreiben Sie der Sprachschule eine kurze E-Mail: Melden Sie sich für die Prüfung an und fragen Sie nach dem Datum und den Kosten.",
       "charBand": {
         "min": 200,
@@ -1782,6 +1983,9 @@
     "title": "E-Mail an die Verwaltung: Schlüssel verloren",
     "prompt": "Schreiben Sie eine E-Mail. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, leider habe ich gestern den Schlüssel zu meiner Wohnung an der Talstrasse 2, erster Stock, verloren. Ich habe noch einen zweiten Schlüssel. Wie kann ich einen neuen Schlüssel bekommen? Und was kostet das? Muss ich den Schlüssel bei Ihnen abholen? Vielen Dank für Ihre Antwort. Freundliche Grüsse, Lukas Horvat"
+      },
       "stimulus": "Sie haben den Schlüssel zu Ihrer Wohnung verloren. Schreiben Sie der Hausverwaltung eine kurze E-Mail: Melden Sie den Verlust, fragen Sie, wie Sie einen neuen Schlüssel bekommen und was das kostet.",
       "charBand": {
         "min": 260,
@@ -1808,6 +2012,9 @@
     "title": "Nachricht an die Kita: Grossvater holt das Kind ab",
     "prompt": "Schreiben Sie eine kurze Nachricht. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebes Kita-Team, heute kann ich meine Tochter Elif leider nicht selbst abholen. Ihr Grossvater, Herr Ahmet Demir, kommt um etwa 17 Uhr. Ich bin damit einverstanden, dass er Elif mitnimmt. Er bringt seinen Ausweis mit. Bei Fragen erreichen Sie mich unter 078 444 55 66. Vielen Dank und freundliche Grüsse, Zeynep Demir"
+      },
       "stimulus": "Heute können Sie Ihr Kind nicht selbst von der Kita abholen. Der Grossvater kommt stattdessen. Schreiben Sie der Kita eine kurze Nachricht: Sagen Sie, wer das Kind abholt, wann, und dass Sie einverstanden sind.",
       "charBand": {
         "min": 260,
@@ -1834,6 +2041,9 @@
     "title": "E-Mail an die Schule: Bitte um ein Gespräch",
     "prompt": "Schreiben Sie eine E-Mail. 90 bis 130 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Marti, ich möchte Sie um ein persönliches Gespräch über meinen Sohn David bitten. In den letzten Wochen ist er nach der Schule oft traurig und will nicht über den Tag sprechen. Am Morgen sagt er manchmal, er habe Bauchweh. Bei den Hausaufgaben in Mathematik braucht er mehr Hilfe als früher. Ich weiss nicht, ob es mit dem Unterricht oder mit den anderen Kindern zu tun hat. Deshalb möchte ich gerne mit Ihnen sprechen und gemeinsam eine Lösung finden. Möglich wäre für mich Dienstag, 18. März, ab 16 Uhr, oder Donnerstag, 20. März, um 17 Uhr. Vielen Dank und freundliche Grüsse, Irina Petrova"
+      },
       "stimulus": "Ihr Kind hat in der Schule Schwierigkeiten und ist unglücklich. Schreiben Sie der Lehrperson eine E-Mail und bitten Sie um ein persönliches Gespräch: Schildern Sie kurz und sachlich, was Sie beobachten, und schlagen Sie zwei mögliche Termine vor.",
       "charBand": {
         "min": 520,
@@ -1861,6 +2071,9 @@
     "title": "SMS an den Vermieter: Termin bestätigen",
     "prompt": "Schreiben Sie eine kurze SMS. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Guten Tag Herr Kessler, vielen Dank für Ihre Nachricht. Der Termin am Donnerstag um 16 Uhr passt mir gut. Ich werde zu Hause sein, damit Sie die Heizung anschauen können. Falls Sie später kommen, schreiben Sie mir bitte kurz. Freundliche Grüsse, Hassan Ali, 2. Stock"
+      },
       "stimulus": "Der Vermieter hat vorgeschlagen, am Donnerstag um 16 Uhr die Heizung anzuschauen. Das passt Ihnen. Schreiben Sie ihm eine kurze SMS: Bestätigen Sie den Termin und sagen Sie, dass Sie zu Hause sein werden.",
       "charBand": {
         "min": 200,
@@ -1887,6 +2100,9 @@
     "title": "E-Mail an einen Freund: beim Umzug helfen",
     "prompt": "Schreiben Sie eine kurze E-Mail. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Hallo Ali, nächsten Samstag ziehe ich um. Hast du Zeit, mir zu helfen? Wir beginnen um 9 Uhr an meiner alten Adresse, Bachstrasse 4. Wir müssen die Möbel und die Kisten in den Lieferwagen tragen. Am Mittag gibt es Pizza für alle. Sag mir bitte bis Mittwoch Bescheid. Danke und bis bald! Yusuf"
+      },
       "stimulus": "Sie ziehen am nächsten Samstag um und brauchen Hilfe. Schreiben Sie Ihrem Freund Ali eine kurze E-Mail: Fragen Sie, ob er helfen kann, sagen Sie, wann und wo, und was zu tun ist.",
       "charBand": {
         "min": 200,
@@ -1913,6 +2129,9 @@
     "title": "E-Mail an die Gemeinde: Öffnungszeiten fragen",
     "prompt": "Schreiben Sie eine E-Mail. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich bin vor Kurzem in Ihre Gemeinde gezogen und möchte meinen Hund am Schalter anmelden. Leider finde ich die Öffnungszeiten nicht. Wann ist der Schalter offen? Brauche ich einen Termin, oder kann ich einfach vorbeikommen? Und welche Dokumente muss ich mitbringen? Vielen Dank für Ihre Antwort. Freundliche Grüsse, Clara Silva"
+      },
       "stimulus": "Sie möchten am Schalter der Gemeinde etwas anmelden, kennen aber die Öffnungszeiten nicht. Schreiben Sie eine kurze E-Mail: Fragen Sie nach den Öffnungszeiten und ob Sie einen Termin brauchen.",
       "charBand": {
         "min": 260,
@@ -1939,6 +2158,9 @@
     "title": "Notiz an die Nachbarin: Blumen giessen",
     "prompt": "Schreiben Sie eine kurze Notiz. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Egli, wir fahren vom 3. bis 10. August in die Ferien. Könnten Sie in dieser Zeit bitte die Blumen auf unserem Balkon giessen? Am besten jeden zweiten Abend. Die Giesskanne steht neben der Balkontür. Den Wohnungsschlüssel lege ich Ihnen am Freitag in den Briefkasten. Vielen herzlichen Dank! Liebe Grüsse, Familie Haddad"
+      },
       "stimulus": "Sie fahren eine Woche in die Ferien. Schreiben Sie Ihrer Nachbarin eine kurze Notiz: Bitten Sie sie, während dieser Zeit Ihre Blumen auf dem Balkon zu giessen, und sagen Sie, wo der Schlüssel ist.",
       "charBand": {
         "min": 260,
@@ -1965,6 +2187,9 @@
     "title": "E-Mail an den Verein: einen Anlass vorschlagen",
     "prompt": "Schreiben Sie eine E-Mail. 90 bis 130 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Mitglieder des Vorstands, ich möchte einen Vorschlag für unseren Quartierverein machen. Wie wäre es mit einem Spielnachmittag für Familien, zum Beispiel an einem Sonntag im Herbst im Gemeinschaftsraum? Familien könnten Brett- und Kartenspiele mitbringen, und für die kleineren Kinder gäbe es eine Malecke. Ich finde die Idee gut, weil in unserem Quartier viele Familien wohnen, die sich kaum kennen. Beim Spielen kommt man leicht ins Gespräch, auch wenn man noch nicht so gut Deutsch spricht. Ausserdem kostet so ein Anlass wenig. Ich helfe gerne bei der Organisation, beim Einrichten des Raums und beim Kuchenverkauf. Was halten Sie davon? Freundliche Grüsse, Rosa Díaz"
+      },
       "stimulus": "Sie sind in einem Quartierverein. Sie möchten vorschlagen, einen gemeinsamen Spielnachmittag für Familien zu organisieren. Schreiben Sie dem Vorstand eine E-Mail: Beschreiben Sie die Idee, begründen Sie sie und bieten Sie an, mitzuhelfen.",
       "charBand": {
         "min": 520,
@@ -1992,6 +2217,9 @@
     "title": "SMS an eine Freundin: ins Kino gehen",
     "prompt": "Schreiben Sie eine kurze SMS. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Hallo Mira! Hast du am Freitagabend Zeit? Ich möchte gerne ins Kino gehen. Im Kino Capitol läuft der neue Film mit Tom Hanks um 20 Uhr. Wollen wir uns um 19.30 Uhr vor dem Kino treffen? Dann können wir noch Popcorn kaufen. Sag mir einfach Bescheid! Liebe Grüsse, Nora"
+      },
       "stimulus": "Sie möchten am Freitagabend mit Ihrer Freundin Mira ins Kino gehen. Schreiben Sie ihr eine kurze SMS: Fragen Sie, ob sie Zeit hat, schlagen Sie einen Film und eine Zeit vor und wo Sie sich treffen.",
       "charBand": {
         "min": 200,
@@ -2018,6 +2246,9 @@
     "title": "E-Mail an den Chef: Termin während der Arbeit",
     "prompt": "Schreiben Sie eine kurze E-Mail. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Guten Tag Herr Lüthi, ich habe nächsten Dienstag um 10 Uhr einen wichtigen Arzttermin. Deshalb muss ich kurz von der Arbeit weg, etwa von 9.30 bis 11.30 Uhr. Ich kann die zwei Stunden am Mittwoch oder Donnerstag am Abend nachholen. Ist das für Sie in Ordnung? Freundliche Grüsse, Petra Novak"
+      },
       "stimulus": "Sie haben nächsten Dienstag um 10 Uhr einen wichtigen Arzttermin und müssen dafür kurz von der Arbeit weg. Schreiben Sie Ihrem Chef eine kurze E-Mail: Informieren Sie ihn, sagen Sie, wie lange Sie weg sind, und bieten Sie an, die Zeit nachzuholen.",
       "charBand": {
         "min": 200,
@@ -2044,6 +2275,9 @@
     "title": "E-Mail an die Kita: Kind ist krank",
     "prompt": "Schreiben Sie eine E-Mail. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebes Kita-Team, mein Sohn Luca ist leider krank. Er hat seit gestern Abend Fieber und Husten. Deshalb kann er heute nicht in die Kita kommen. Ich bleibe mit ihm zu Hause und gehe morgen zum Kinderarzt. Ich melde mich bei Ihnen, sobald er wieder gesund ist. Vielen Dank und freundliche Grüsse, Andrea Rossi"
+      },
       "stimulus": "Ihr Kind ist krank und kann heute nicht in die Kita. Schreiben Sie der Kita eine kurze E-Mail: Melden Sie Ihr Kind ab, nennen Sie kurz den Grund und sagen Sie, dass Sie sich melden, wenn es wieder gesund ist.",
       "charBand": {
         "min": 260,
@@ -2070,6 +2304,9 @@
     "title": "Notiz an das Team: Sitzung verschoben",
     "prompt": "Schreiben Sie eine kurze Notiz. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebes Team, die Teamsitzung von morgen um 9 Uhr muss leider verschoben werden, weil unsere Chefin nicht da ist. Die neue Sitzung ist am Donnerstag um 9 Uhr im gleichen Raum. Bitte bestätigt mir kurz per E-Mail oder im Chat, dass ihr kommen könnt. Wenn jemand am Donnerstag nicht kann, sagt es mir bitte bis heute Abend. Danke! Gruss, Tamara"
+      },
       "stimulus": "Die Teamsitzung von morgen 9 Uhr muss verschoben werden, weil die Chefin nicht da ist. Schreiben Sie eine kurze Notiz an das Team: Sagen Sie, dass die Sitzung verschoben wird, nennen Sie den neuen Zeitpunkt (Donnerstag 9 Uhr) und bitten Sie um kurze Bestätigung.",
       "charBand": {
         "min": 260,
@@ -2096,6 +2333,9 @@
     "title": "E-Mail an die Verwaltung: um einen Veloabstellplatz bitten",
     "prompt": "Schreiben Sie eine E-Mail. 90 bis 130 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich wohne seit April an der Hofstrasse 18 im dritten Stock. In unserem Haus gibt es nur zehn Veloabstellplätze, aber viel mehr Velos. Alle Plätze sind besetzt, und ich habe keinen Platz für mein Velo. Im Moment muss ich es jeden Tag in die Wohnung tragen, und das ist mühsam und beschädigt das Treppenhaus. Ich brauche das Velo jeden Tag für den Weg zur Arbeit. Deshalb bitte ich Sie um einen Abstellplatz oder eine andere Lösung, zum Beispiel einen Veloständer im Hof. Gibt es eine Warteliste, auf die ich mich setzen lassen kann? Vielen Dank für Ihre Antwort. Freundliche Grüsse, Jonas Weber"
+      },
       "stimulus": "In Ihrem Haus gibt es zu wenige Veloabstellplätze, und Sie haben keinen. Schreiben Sie der Hausverwaltung eine E-Mail: Schildern Sie die Situation, bitten Sie um einen Abstellplatz oder eine Lösung und fragen Sie, ob es eine Warteliste gibt.",
       "charBand": {
         "min": 520,
@@ -2123,6 +2363,9 @@
     "title": "Postkarte aus den Ferien",
     "prompt": "Schreiben Sie eine kurze Postkarte. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Lena, viele Grüsse aus Grindelwald! Wir sind seit drei Tagen hier in den Bergen. Jeden Tag machen wir eine Wanderung, und gestern sind wir mit der Gondel auf den First gefahren. Das Wetter ist sonnig und warm, nur am Abend wird es kühl. Ich freue mich schon, dich nächste Woche wiederzusehen! Liebe Grüsse, Amina"
+      },
       "stimulus": "Sie sind in den Ferien in den Bergen. Schreiben Sie Ihrer Freundin Lena eine kurze Postkarte: Sagen Sie, wo Sie sind, was Sie machen, wie das Wetter ist, und dass Sie sich freuen, sie bald wiederzusehen.",
       "charBand": {
         "min": 200,
@@ -2149,6 +2392,9 @@
     "title": "Formular: Angaben für den Sportverein",
     "prompt": "Füllen Sie die Angaben in ganzen Sätzen aus. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Mein Name ist Tarik Mansour. Ich möchte gerne Volleyball spielen. Ich habe früher in meinem Heimatland im Verein gespielt. Ich habe zweimal pro Woche Zeit, am liebsten am Dienstag- und Donnerstagabend. Für Rückfragen erreichen Sie mich unter der Nummer 079 888 77 66."
+      },
       "stimulus": "Sie melden sich bei einem Sportverein an. Füllen Sie die fehlenden Angaben in ganzen Sätzen aus: Ihr Name, welche Sportart Sie machen möchten, wie oft Sie Zeit haben und eine Telefonnummer für Rückfragen.",
       "charBand": {
         "min": 200,
@@ -2175,6 +2421,9 @@
     "title": "Einladung zum Geburtstag",
     "prompt": "Schreiben Sie eine Einladung. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Familie Meier, unser Sohn Emil wird sieben Jahre alt, und wir machen ein kleines Fest. Wir laden Jan herzlich ein! Das Fest ist am Mittwoch, 15. Mai, von 14 bis 17 Uhr bei uns zu Hause, Gartenweg 8. Wir spielen im Garten und essen Kuchen. Bitte sagen Sie uns bis Freitag, ob Jan kommen kann. Herzliche Grüsse, Familie Kovač"
+      },
       "stimulus": "Ihr Kind hat bald Geburtstag und Sie machen ein kleines Fest. Schreiben Sie eine Einladung an die Eltern eines Freundes: Nennen Sie den Anlass, Datum und Zeit, den Ort und bitten Sie um eine kurze Antwort, ob das Kind kommt.",
       "charBand": {
         "min": 260,
@@ -2201,6 +2450,9 @@
     "title": "Eine kurze Bewertung schreiben",
     "prompt": "Schreiben Sie eine kurze Bewertung. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich habe den Deutschkurs A2 am Abend besucht und war sehr zufrieden. Die Lehrerin war geduldig und hat alles gut erklärt. Besonders gut fand ich die vielen Gespräche in kleinen Gruppen. Verbessern könnte man den Kursraum, denn er war oft zu warm und etwas eng. Ich empfehle den Kurs gerne weiter und besuche bald den nächsten. Mariana, Bern"
+      },
       "stimulus": "Sie haben einen Deutschkurs besucht und waren zufrieden. Schreiben Sie eine kurze Bewertung für die Webseite der Sprachschule: Sagen Sie, was Ihnen gefallen hat, was man verbessern könnte, und ob Sie den Kurs weiterempfehlen.",
       "charBand": {
         "min": 260,
@@ -2227,6 +2479,9 @@
     "title": "E-Mail an das Kundencenter: eine falsche Rechnung",
     "prompt": "Schreiben Sie eine sachliche E-Mail. 90 bis 130 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, heute habe ich die Rechnung für mein Handyabo für den Monat Oktober erhalten. Meine Kundennummer ist 5543210. Normalerweise bezahle ich jeden Monat 39 Franken. Diesmal beträgt die Rechnung aber 187 Franken. Ich habe mein Handy wie immer benutzt, war nicht im Ausland und habe keine zusätzlichen Dienste bestellt. Auf der Rechnung steht ein Posten «Zusatzdienste» über 148 Franken, den ich nicht verstehe. Ich bitte Sie deshalb, die Rechnung zu prüfen und zu korrigieren. Bitte schicken Sie mir danach eine neue Rechnung. Bis dahin bezahle ich den normalen Betrag von 39 Franken. Vielen Dank. Freundliche Grüsse, Ahmed Benali"
+      },
       "stimulus": "Sie haben eine Rechnung für Ihr Handyabo bekommen, die viel höher ist als sonst. Sie haben nichts anders gemacht als sonst. Schreiben Sie dem Kundencenter eine sachliche E-Mail: Schildern Sie das Problem, nennen Sie Ihre Kundennummer und die Beträge und bitten Sie um Prüfung und Korrektur.",
       "charBand": {
         "min": 520,
@@ -2254,6 +2509,9 @@
     "title": "Dankeskarte an die Nachbarin",
     "prompt": "Schreiben Sie eine kurze Dankeskarte. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Schneider, vielen herzlichen Dank für Ihre Hilfe, als ich letzte Woche krank war! Sie haben für mich eingekauft und mir sogar Suppe gebracht. Das war sehr lieb. Jetzt geht es mir wieder gut. Darf ich Sie nächste Woche zum Kaffee und Kuchen einladen? Herzliche Grüsse, Leyla"
+      },
       "stimulus": "Ihre Nachbarin hat Ihnen geholfen, als Sie krank waren — sie hat für Sie eingekauft. Schreiben Sie ihr eine kurze Dankeskarte: Bedanken Sie sich, sagen Sie, wofür, und bieten Sie an, sich zu revanchieren.",
       "charBand": {
         "min": 200,
@@ -2280,6 +2538,9 @@
     "title": "Kleinanzeige: Suche einen Tisch",
     "prompt": "Schreiben Sie eine Kleinanzeige. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Suche Küchentisch! Ich suche einen gebrauchten Küchentisch aus Holz für vier Personen. Er sollte ungefähr 120 cm lang und 80 cm breit sein. Ich bezahle bis 50 Franken und hole den Tisch selbst ab. Bitte rufen Sie mich an oder schreiben Sie eine SMS: 076 555 44 33. Danke! Pavel"
+      },
       "stimulus": "Sie suchen einen gebrauchten Küchentisch. Schreiben Sie eine kurze Kleinanzeige für das schwarze Brett: Sagen Sie, was Sie suchen, wie gross er sein soll, wie viel Sie ungefähr bezahlen möchten und wie man Sie erreicht.",
       "charBand": {
         "min": 200,
@@ -2306,6 +2567,9 @@
     "title": "Wegbeschreibung für einen Gast",
     "prompt": "Schreiben Sie eine kurze Wegbeschreibung. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Wenn du aus dem Bahnhof kommst, gehst du links zur Bushaltestelle. Du nimmst den Bus Nummer 3 Richtung Spital und fährst vier Stationen bis «Rosengarten». Dort steigst du aus und gehst geradeaus bis zur Bäckerei. Bei der Bäckerei gehst du rechts in die Blumenstrasse. Unser Haus ist das dritte auf der linken Seite, Nummer 12. Klingle bei «Haddad». Bis bald!"
+      },
       "stimulus": "Ein Gast kommt zum ersten Mal zu Ihnen nach Hause und fragt nach dem Weg vom Bahnhof. Schreiben Sie ihm eine kurze Wegbeschreibung: Beschreiben Sie den Weg vom Bahnhof zu Ihrer Wohnung Schritt für Schritt.",
       "charBand": {
         "min": 260,
@@ -2332,6 +2596,9 @@
     "title": "Nachricht in der Klassen-Chatgruppe",
     "prompt": "Schreiben Sie eine kurze Nachricht. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Hallo zusammen! Wie ihr wisst, verlässt uns Frau Huber Ende Schuljahr. Ich möchte ihr im Namen aller Eltern ein Geschenk machen, zum Beispiel einen Gutschein und einen Blumenstrauss. Ich schlage 10 Franken pro Familie vor. Bitte gebt das Geld bis nächsten Freitag euren Kindern in einem Couvert mit, oder schickt es mir per TWINT. Danke! Liebe Grüsse, Sara"
+      },
       "stimulus": "In der Chatgruppe der Eltern organisieren Sie ein Geschenk für die Lehrerin, die geht. Schreiben Sie eine kurze Nachricht an die Gruppe: Erklären Sie die Idee, schlagen Sie einen Betrag vor und sagen Sie, bis wann und wie man das Geld gibt.",
       "charBand": {
         "min": 260,
@@ -2358,6 +2625,9 @@
     "title": "E-Mail an die Volkshochschule: Kursinformationen",
     "prompt": "Schreiben Sie eine E-Mail. 90 bis 130 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich interessiere mich für einen Computerkurs an Ihrer Volkshochschule. Ich möchte lernen, wie man mit Word und Excel arbeitet und wie man E-Mails mit Anhang schreibt. Das brauche ich für meine Stellensuche. Ich habe deshalb einige Fragen. Wann beginnt der nächste Kurs, und wie lange dauert er? Was kostet der Kurs? Welche Vorkenntnisse braucht man? Ich kann mit dem Handy umgehen, aber mit dem Computer habe ich wenig Erfahrung. Ausserdem arbeite ich tagsüber. Gibt es auch Kurse am Abend? Vielen Dank im Voraus für Ihre Antwort. Freundliche Grüsse, Nikola Petrović"
+      },
       "stimulus": "Sie interessieren sich für einen Computerkurs an der Volkshochschule. Schreiben Sie eine E-Mail: Fragen Sie nach dem nächsten Kursbeginn, den Kosten, den Vorkenntnissen, die man braucht, und ob es Kurse am Abend gibt.",
       "charBand": {
         "min": 520,
@@ -2385,6 +2655,9 @@
     "title": "Absage einer Einladung",
     "prompt": "Schreiben Sie eine kurze Nachricht. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Katrin, vielen Dank für die Einladung zu deinem Geburtstagsfest am Samstag! Ich habe mich sehr gefreut. Leider kann ich nicht kommen, weil ich an diesem Abend arbeiten muss. Das tut mir wirklich leid. Ich wünsche dir einen wunderschönen Geburtstag und ein tolles Fest! Wir feiern bald zusammen nach. Liebe Grüsse, Selma"
+      },
       "stimulus": "Ihre Freundin hat Sie zu ihrem Geburtstagsfest am Samstag eingeladen. Sie können leider nicht kommen, weil Sie arbeiten müssen. Schreiben Sie ihr eine kurze Nachricht: Sagen Sie höflich ab, nennen Sie den Grund und wünschen Sie ihr etwas Schönes.",
       "charBand": {
         "min": 200,
@@ -2411,6 +2684,9 @@
     "title": "Entschuldigung: Das Kind hat die Aufgaben vergessen",
     "prompt": "Schreiben Sie eine kurze Entschuldigung. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Roth, mein Sohn Milan hat gestern seine Hausaufgaben zu Hause vergessen. Er hat sie am Abend gemacht, aber am Morgen hatten wir es sehr eilig, und das Heft blieb auf dem Tisch liegen. Er bringt die Aufgaben heute mit. Entschuldigen Sie bitte. Freundliche Grüsse, Dragana Ilić"
+      },
       "stimulus": "Ihr Kind hat gestern die Hausaufgaben zu Hause vergessen. Schreiben Sie der Lehrperson eine kurze Entschuldigung: Erklären Sie, was passiert ist, und sagen Sie, dass Ihr Kind die Aufgaben heute mitbringt.",
       "charBand": {
         "min": 200,
@@ -2437,6 +2713,9 @@
     "title": "Bericht: unser Quartierfest",
     "prompt": "Schreiben Sie einen kurzen Bericht. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Letzten Samstag feierten wir auf dem Schulhausplatz unser Quartierfest. Es gab Essen aus vielen Ländern, Musik und Spiele für die Kinder. Am Abend spielte eine Band. Ungefähr 300 Personen kamen, mehr als letztes Jahr. Besonders schön war, dass sich viele Nachbarn zum ersten Mal kennengelernt haben. Ein grosses Dankeschön an alle Helferinnen und Helfer, die das Fest möglich gemacht haben!"
+      },
       "stimulus": "In Ihrem Quartier war letztes Wochenende ein Fest. Schreiben Sie einen kurzen Bericht für die Quartierzeitung: Sagen Sie, was es gab, wie viele Leute kamen, was gut war, und danken Sie den Helfern.",
       "charBand": {
         "min": 260,
@@ -2463,6 +2742,9 @@
     "title": "Eine Erinnerung schreiben",
     "prompt": "Schreiben Sie eine kurze Nachricht. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Hallo Marco, nur eine kurze Erinnerung: Morgen um 9 Uhr haben wir die wichtige Besprechung mit dem neuen Kunden. Sie findet im Sitzungszimmer im zweiten Stock statt. Bitte bring die Offerte und die Zahlen vom letzten Monat mit. Die Chefin möchte pünktlich beginnen. Danke und bis morgen! Viele Grüsse, Daria"
+      },
       "stimulus": "Ihr Kollege hat vergessen, dass morgen um 9 Uhr eine wichtige Besprechung ist. Schreiben Sie ihm eine kurze Nachricht: Erinnern Sie ihn an die Besprechung, nennen Sie Zeit und Ort und sagen Sie, was er mitbringen soll.",
       "charBand": {
         "min": 260,
@@ -2489,6 +2771,9 @@
     "title": "E-Mail an den Arbeitgeber: um eine Bescheinigung bitten",
     "prompt": "Schreiben Sie eine E-Mail. 90 bis 130 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich arbeite seit März 2021 als Logistikmitarbeiter in Ihrer Firma. Für die Verlängerung meiner Aufenthaltsbewilligung beim Migrationsamt brauche ich eine Bescheinigung meines Arbeitgebers. Darauf sollte stehen, dass ich bei Ihnen angestellt bin, seit wann ich hier arbeite und mit welchem Pensum. Ich arbeite zu 100 Prozent und habe einen unbefristeten Vertrag. Bitte unterschreiben Sie die Bescheinigung und versehen Sie sie mit dem Firmenstempel. Ich brauche sie bis spätestens 15. Juni, weil das Migrationsamt mir eine Frist gesetzt hat. Sie können sie mir per Post schicken oder ich hole sie im Büro ab. Vielen Dank für Ihre Hilfe. Freundliche Grüsse, Kwame Boateng"
+      },
       "stimulus": "Sie brauchen für eine Anmeldung eine Bescheinigung Ihres Arbeitgebers, dass Sie dort arbeiten. Schreiben Sie der Personalabteilung eine E-Mail: Erklären Sie, wofür Sie die Bescheinigung brauchen, was darauf stehen soll (seit wann, Pensum) und bis wann Sie sie benötigen.",
       "charBand": {
         "min": 520,
@@ -2516,6 +2801,9 @@
     "title": "Zusage zu einer Einladung",
     "prompt": "Schreiben Sie eine kurze Nachricht. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Sandra, vielen Dank für die Einladung zu deinem Abschiedsessen am Freitag! Ich komme sehr gerne. Soll ich etwas mitbringen, zum Beispiel einen Salat oder ein Dessert? Sag mir einfach, was noch fehlt. Ich freue mich auf den Abend mit dir und dem ganzen Team! Liebe Grüsse, Hoa"
+      },
       "stimulus": "Eine Kollegin hat Sie zu ihrem Abschiedsessen am nächsten Freitag eingeladen. Sie kommen gern. Schreiben Sie ihr eine kurze Nachricht: Sagen Sie zu, fragen Sie, ob Sie etwas mitbringen sollen, und freuen Sie sich.",
       "charBand": {
         "min": 200,
@@ -2542,6 +2830,9 @@
     "title": "Kurze Reklamation: falsche Ware",
     "prompt": "Schreiben Sie eine kurze Nachricht. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich habe bei Ihnen eine blaue Tasche bestellt, Bestellnummer 4471-889. Heute habe ich das Paket bekommen, aber darin ist eine schwarze Tasche. Ich möchte gerne die blaue Tasche haben. Bitte sagen Sie mir, wie ich die schwarze Tasche zurückschicken kann. Freundliche Grüsse, Elif Şahin"
+      },
       "stimulus": "Sie haben online eine blaue Tasche bestellt, aber eine schwarze bekommen. Schreiben Sie dem Onlineshop eine kurze Nachricht: Beschreiben Sie das Problem, nennen Sie Ihre Bestellnummer und sagen Sie, was Sie möchten.",
       "charBand": {
         "min": 200,
@@ -2568,6 +2859,9 @@
     "title": "Nachricht an die Vermieterin: einen Besichtigungstermin",
     "prompt": "Schreiben Sie eine kurze Nachricht. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Baumann, gerne können Sie die Wohnung den neuen Interessenten zeigen. Ich bin am Dienstag ab 17 Uhr oder am Samstagvormittag zwischen 10 und 12 Uhr zu Hause. Welche Zeit passt Ihnen besser? Wie lange dauert die Besichtigung ungefähr? Ich räume die Wohnung vorher gerne etwas auf. Freundliche Grüsse, Omar Farouk"
+      },
       "stimulus": "Ihre Vermieterin möchte die Wohnung neuen Interessenten zeigen, weil Sie ausziehen. Schreiben Sie ihr eine kurze Nachricht: Schlagen Sie zwei mögliche Zeiten vor, an denen Sie zu Hause sind, und fragen Sie, wie lange die Besichtigung dauert.",
       "charBand": {
         "min": 260,
@@ -2594,6 +2888,9 @@
     "title": "Kommentar in einem Forum",
     "prompt": "Schreiben Sie einen kurzen Kommentar. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Ich finde den neuen Veloweg eine sehr gute Idee. Ich fahre jeden Tag mit dem Velo zur Arbeit, und auf der Hauptstrasse ist es wegen der vielen Autos gefährlich. Mit einem eigenen Veloweg wären auch Kinder sicherer auf dem Schulweg. Natürlich verstehe ich, dass einige Parkplätze wegfallen. Trotzdem ist die Sicherheit wichtiger. Freundliche Grüsse, Ana"
+      },
       "stimulus": "In einem Onlineforum für Ihr Quartier wird über einen neuen Veloweg diskutiert. Schreiben Sie einen kurzen Kommentar: Sagen Sie Ihre Meinung, nennen Sie einen Grund und bleiben Sie höflich.",
       "charBand": {
         "min": 260,
@@ -2620,6 +2917,9 @@
     "title": "E-Mail an die Bibliothek: eine Veranstaltung vorschlagen",
     "prompt": "Schreiben Sie eine E-Mail. 90 bis 130 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich besuche Ihre Bibliothek oft mit meinen zwei Kindern und schätze das Angebot sehr. Heute möchte ich Ihnen eine Idee vorschlagen. Könnte die Bibliothek einmal im Monat eine Vorlesestunde für Kinder anbieten, zum Beispiel am Mittwochnachmittag? Viele Kinder in unserem Quartier wachsen mit einer anderen Sprache auf. Beim Zuhören lernen sie spielerisch Deutsch und entdecken die Freude an Büchern. Für die Eltern wäre es eine gute Gelegenheit, andere Familien kennenzulernen. Ich helfe gerne mit, zum Beispiel beim Vorlesen in einfacher Sprache oder beim Einrichten des Raums. Ich würde mich über eine Antwort freuen. Freundliche Grüsse, Hana Yousef"
+      },
       "stimulus": "Sie besuchen oft die Gemeindebibliothek. Sie möchten vorschlagen, dass die Bibliothek einmal im Monat eine Vorlesestunde für Kinder anbietet. Schreiben Sie eine E-Mail: Beschreiben Sie die Idee, begründen Sie sie und bieten Sie an, mitzuhelfen.",
       "charBand": {
         "min": 520,
@@ -2647,6 +2947,9 @@
     "title": "Kurze Bewerbung: Zeitungen austragen",
     "prompt": "Schreiben Sie eine kurze Bewerbung. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Guten Tag, ich habe Ihren Aushang gesehen und interessiere mich für die Stelle als Zeitungsverträgerin. Ich stehe gerne früh auf und bin zuverlässig und pünktlich. Ich wohne im Quartier und kenne die Strassen gut. Sie erreichen mich jeden Tag ab 14 Uhr unter 079 321 65 43. Freundliche Grüsse, Mihaela Popa"
+      },
       "stimulus": "Sie haben einen Aushang gesehen: Man sucht jemanden, der am frühen Morgen Zeitungen austrägt. Schreiben Sie eine kurze Bewerbung: Sagen Sie, dass Sie sich interessieren, warum Sie geeignet sind, und wann Sie erreichbar sind.",
       "charBand": {
         "min": 200,
@@ -2673,6 +2976,9 @@
     "title": "Nachricht an die Nachbarin: Werkzeug zurückgeben",
     "prompt": "Schreiben Sie eine kurze Nachricht. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Graf, vielen Dank, dass ich Ihre Leiter ausleihen durfte! Ich konnte damit endlich die Lampe im Wohnzimmer aufhängen. Ich möchte die Leiter heute Abend um 18.30 Uhr zurückbringen. Passt Ihnen diese Zeit? Sonst komme ich gerne morgen. Liebe Grüsse, Ibrahim"
+      },
       "stimulus": "Sie haben von Ihrer Nachbarin eine Leiter ausgeliehen und möchten sie zurückgeben. Schreiben Sie ihr eine kurze Nachricht: Bedanken Sie sich, sagen Sie, wann Sie die Leiter zurückbringen, und fragen Sie, ob die Zeit passt.",
       "charBand": {
         "min": 200,
@@ -2699,6 +3005,9 @@
     "title": "E-Mail an die Kita: Ferien mitteilen",
     "prompt": "Schreiben Sie eine E-Mail. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebes Kita-Team, wir machen in zwei Wochen Ferien. Unsere Tochter Mila kommt deshalb vom Montag, 7. Juli, bis Freitag, 11. Juli, nicht in die Kita. Am Montag, 14. Juli, ist sie wieder ganz normal da. Müssen wir für diese Woche trotzdem bezahlen? Vielen Dank für Ihre Antwort. Freundliche Grüsse, Familie Popović"
+      },
       "stimulus": "Ihr Kind geht in die Kita. In zwei Wochen machen Sie eine Woche Ferien, in der Ihr Kind nicht kommt. Schreiben Sie der Kita eine kurze E-Mail: Nennen Sie die genauen Tage und fragen Sie, ob Sie in dieser Woche trotzdem bezahlen müssen.",
       "charBand": {
         "min": 260,
@@ -2725,6 +3034,9 @@
     "title": "Aushang: Katze entlaufen",
     "prompt": "Schreiben Sie einen Aushang. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Katze vermisst! Unsere Katze Luna ist seit gestern Abend weg. Sie ist klein, grau mit weissen Pfoten und trägt ein rotes Halsband. Sie ist scheu. Bitte schauen Sie in Ihrem Keller oder in der Garage nach. Wenn Sie sie sehen, rufen Sie bitte an: 078 123 98 76. Vielen Dank! Familie Lopez"
+      },
       "stimulus": "Ihre Katze ist seit gestern weg. Schreiben Sie einen kurzen Aushang für das Quartier: Beschreiben Sie die Katze, sagen Sie, seit wann sie weg ist, und wie man Sie erreicht, wenn jemand sie findet.",
       "charBand": {
         "min": 200,
@@ -2751,6 +3063,9 @@
     "title": "E-Mail an die Gemeinde: Termin für die Einbürgerungsberatung",
     "prompt": "Schreiben Sie eine E-Mail. 90 bis 130 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich überlege, ein Einbürgerungsgesuch zu stellen, und möchte mich vorher gerne beraten lassen. Darf ich Sie um einen Termin für ein Beratungsgespräch bitten? Zu meiner Situation: Ich lebe seit zwölf Jahren in der Schweiz, davon sieben Jahre in Ihrer Gemeinde. Ich habe die Niederlassungsbewilligung C, arbeite als Pflegefachfrau und bin verheiratet. Mein Mann möchte sich vielleicht auch einbürgern lassen. Ich habe vor einem Jahr den fide-Test gemacht. Welche Unterlagen soll ich zum Gespräch mitbringen? Ich bin am Montag und Freitag flexibel. Vielen Dank für Ihre Antwort. Freundliche Grüsse, Shirin Ahmadi, Lindenweg 7"
+      },
       "stimulus": "Sie überlegen, ein Einbürgerungsgesuch zu stellen, und möchten sich zuerst beraten lassen. Schreiben Sie den Einwohnerdiensten eine E-Mail: Bitten Sie um einen Beratungstermin, erklären Sie kurz Ihre Situation und fragen Sie, welche Unterlagen Sie zum Gespräch mitbringen sollen.",
       "charBand": {
         "min": 520,
@@ -2778,6 +3093,9 @@
     "title": "Glückwunschkarte zur Hochzeit",
     "prompt": "Schreiben Sie eine kurze Karte. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Julia, lieber Samuel, herzliche Gratulation zu eurer Hochzeit! Wir freuen uns sehr für euch. Für eure gemeinsame Zukunft wünschen wir euch viel Liebe, Gesundheit und Glück. Wir freuen uns schon riesig auf das Fest und darauf, mit euch zu tanzen! Alles Liebe, Ana und Pedro"
+      },
       "stimulus": "Freunde von Ihnen heiraten bald. Schreiben Sie ihnen eine kurze Glückwunschkarte: Gratulieren Sie zur Hochzeit, wünschen Sie ihnen etwas Schönes für die Zukunft und sagen Sie, dass Sie sich auf das Fest freuen.",
       "charBand": {
         "min": 200,
@@ -2804,6 +3122,9 @@
     "title": "SMS an den Vermieter: ausgesperrt",
     "prompt": "Schreiben Sie eine kurze SMS. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Guten Abend Herr Müller, es ist dringend: Ich habe die Wohnungstür zugezogen und den Schlüssel drinnen vergessen. Jetzt komme ich nicht mehr in die Wohnung. Haben Sie einen Ersatzschlüssel? Kann ich ihn heute noch bei Ihnen abholen? Bitte rufen Sie mich an: 076 987 12 34. Danke! Lena Weiss, Wohnung 3"
+      },
       "stimulus": "Sie haben die Wohnungstür hinter sich zugezogen und den Schlüssel drinnen vergessen. Sie kommen nicht mehr hinein. Schreiben Sie dem Vermieter eine kurze SMS: Erklären Sie das Problem, sagen Sie, dass es dringend ist, und fragen Sie, ob er einen Ersatzschlüssel hat.",
       "charBand": {
         "min": 200,
@@ -2830,6 +3151,9 @@
     "title": "E-Mail an die Schule: einen Ausflug bezahlen",
     "prompt": "Schreiben Sie eine E-Mail. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Meier, vielen Dank für die Information zum Klassenausflug. Meine Tochter Amira freut sich sehr. Wie soll ich die 30 Franken bezahlen, und bis wann? Kann ich Amira das Geld in einem Couvert mitgeben, oder soll ich es überweisen? Vielen Dank im Voraus für Ihre Antwort. Freundliche Grüsse, Rania Saleh"
+      },
       "stimulus": "Ihr Kind macht mit der Klasse einen Ausflug, der 30 Franken kostet. Schreiben Sie der Lehrperson eine kurze E-Mail: Fragen Sie, wie und bis wann Sie den Betrag bezahlen sollen, und ob Sie das Geld dem Kind mitgeben können.",
       "charBand": {
         "min": 260,
@@ -2856,6 +3180,9 @@
     "title": "Notiz an die Familie: Anweisungen",
     "prompt": "Schreiben Sie eine kurze Notiz. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Hallo zusammen, ich komme heute erst um 19.30 Uhr nach Hause. Im Kühlschrank ist Lasagne. Ihr müsst sie nur 30 Minuten im Ofen warm machen, bei 180 Grad. Bitte kauft noch Milch und Brot ein, das Geld liegt auf dem Tisch. Und räumt bitte euer Zimmer auf. Danke, bis später! Mama"
+      },
       "stimulus": "Sie kommen heute später nach Hause. Schreiben Sie Ihrer Familie eine kurze Notiz: Sagen Sie, wann Sie kommen, was es zum Essen gibt und was zu Hause noch erledigt werden soll (zum Beispiel einkaufen oder aufräumen).",
       "charBand": {
         "min": 260,
@@ -2882,6 +3209,9 @@
     "title": "E-Mail an die Verwaltung: der Lift ist oft defekt",
     "prompt": "Schreiben Sie eine sachliche E-Mail. 90 bis 130 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, in unserem Haus an der Waldstrasse 22 ist der Lift in den letzten sechs Wochen mindestens fünfmal ausgefallen, zuletzt vom 2. bis 5. November. Jedes Mal wurde er repariert, aber nach wenigen Tagen funktionierte er wieder nicht. Für viele Bewohnerinnen und Bewohner ist das ein grosses Problem. Im fünften Stock wohnt zum Beispiel eine ältere Dame, die die Treppe kaum schafft. Sie konnte mehrere Tage nicht einkaufen. Auch Familien mit Kinderwagen haben grosse Mühe. Ich bitte Sie deshalb, den Lift gründlich prüfen zu lassen und das Problem endgültig zu lösen. Bitte informieren Sie die Bewohner über die geplanten Massnahmen. Freundliche Grüsse, Tomás García"
+      },
       "stimulus": "In Ihrem Haus ist der Lift in den letzten Wochen immer wieder ausgefallen. Für ältere Bewohner ist das ein Problem. Schreiben Sie der Hausverwaltung eine sachliche E-Mail: Schildern Sie die Situation, nennen Sie die Folgen und bitten Sie darum, das Problem endlich zu lösen.",
       "charBand": {
         "min": 520,
@@ -2909,6 +3239,9 @@
     "title": "Genesungswünsche an einen Kollegen",
     "prompt": "Schreiben Sie eine kurze Karte. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Lieber Stefan, wir haben gehört, dass du krank bist. Wir wünschen dir gute Besserung und hoffen, dass es dir bald wieder besser geht! Im Team vermissen wir dich, besonders in der Kaffeepause. Wenn du etwas brauchst, zum Beispiel Einkäufe, sag es einfach. Herzliche Grüsse, Mirela und das ganze Team"
+      },
       "stimulus": "Ein Kollege ist krank und schon eine Woche nicht bei der Arbeit. Schreiben Sie ihm eine kurze Karte: Wünschen Sie ihm gute Besserung, sagen Sie, dass Sie ihn im Team vermissen, und bieten Sie Hilfe an.",
       "charBand": {
         "min": 200,
@@ -2935,6 +3268,9 @@
     "title": "SMS an die Freundin: Kind abholen",
     "prompt": "Schreiben Sie eine kurze SMS. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Hallo Sabine, ich stecke bei der Arbeit fest und schaffe es heute nicht rechtzeitig. Kannst du bitte Leo um 15.30 Uhr vor dem Schulhaus Rosenau abholen? Er kann bei dir warten, ich komme um 17 Uhr zu dir. Ich sage der Lehrerin Bescheid. Tausend Dank, du bist ein Schatz! Leila"
+      },
       "stimulus": "Sie stecken bei der Arbeit fest und können Ihr Kind heute nicht rechtzeitig von der Schule abholen. Schreiben Sie Ihrer Freundin eine kurze SMS: Fragen Sie, ob sie Ihr Kind abholen kann, sagen Sie wann und wo, und bedanken Sie sich.",
       "charBand": {
         "min": 200,
@@ -2961,6 +3297,9 @@
     "title": "E-Mail an den Verein: einen Vorschlag",
     "prompt": "Schreiben Sie eine E-Mail. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Vorstandsmitglieder, ich habe einen Vorschlag für unseren Verein. Wie wäre es, wenn wir einmal im Jahr einen gemeinsamen Ausflug machen, zum Beispiel eine Wanderung oder einen Besuch in einem Museum? So lernen sich die Mitglieder besser kennen, auch die neuen. Was haltet ihr davon? Ich helfe gerne bei der Planung. Viele Grüsse, Kemal"
+      },
       "stimulus": "Sie sind in einem Verein. Sie möchten vorschlagen, dass der Verein einmal im Jahr einen Ausflug macht. Schreiben Sie eine kurze E-Mail an den Vorstand: Machen Sie den Vorschlag, nennen Sie einen Grund und fragen Sie, was die anderen davon halten.",
       "charBand": {
         "min": 260,
@@ -2987,6 +3326,9 @@
     "title": "Aushang: Wohnung gesucht",
     "prompt": "Schreiben Sie einen Aushang. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Wohnung gesucht! Wir sind eine Familie mit zwei Kindern und suchen im Quartier eine 4½-Zimmer-Wohnung. Die Miete sollte nicht mehr als 2'200 Franken betragen. Wir suchen ab 1. Oktober oder später. Wir sind ruhig und zuverlässig. Bitte melden Sie sich bei Familie Osman: 079 456 12 30. Vielen Dank!"
+      },
       "stimulus": "Sie suchen eine grössere Wohnung im Quartier. Schreiben Sie einen kurzen Aushang für das schwarze Brett: Sagen Sie, was Sie suchen (Zimmer, ungefähre Miete), ab wann, und wie man Sie erreicht.",
       "charBand": {
         "min": 200,
@@ -3013,6 +3355,9 @@
     "title": "E-Mail an die Gemeinde: Frage zum Abfallkalender",
     "prompt": "Schreiben Sie eine E-Mail. 90 bis 130 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich bin am 1. März in Ihre Gemeinde gezogen und wohne jetzt an der Mühlegasse 5. Leider kenne ich die Abfuhrtage noch nicht, und ich möchte die Abfälle richtig entsorgen. Deshalb habe ich einige Fragen. An welchem Tag wird der Kehricht abgeholt? Wann werden Karton und Grüngut abgeholt, und wo muss ich sie hinstellen? Wo bekomme ich die offiziellen Gebührensäcke, zum Beispiel im Supermarkt oder bei der Gemeinde? Gibt es einen Abfallkalender, den Sie mir per Post oder per E-Mail schicken können? Gibt es ihn vielleicht auch als App? Vielen Dank für Ihre Hilfe. Freundliche Grüsse, Abdi Mohamed"
+      },
       "stimulus": "Sie sind neu in die Gemeinde gezogen und kennen die Abfuhrtage nicht. Schreiben Sie den Einwohnerdiensten eine E-Mail: Fragen Sie, wann Kehricht, Karton und Grüngut abgeholt werden, wo Sie die offiziellen Gebührensäcke bekommen und ob es einen Abfallkalender gibt.",
       "charBand": {
         "min": 520,
@@ -3040,6 +3385,9 @@
     "title": "Dankeskarte nach einem Besuch",
     "prompt": "Schreiben Sie eine kurze Karte. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Sandra, lieber Michael, vielen herzlichen Dank für das schöne Wochenende bei euch in Luzern! Wir haben uns bei euch sehr wohl gefühlt. Besonders gefallen hat uns die Schifffahrt auf dem See und euer feines Fondue. Jetzt müsst ihr unbedingt einmal zu uns nach Basel kommen! Herzliche Grüsse, Maria und Luis"
+      },
       "stimulus": "Sie haben das Wochenende bei Freunden in einer anderen Stadt verbracht. Schreiben Sie ihnen eine kurze Dankeskarte: Bedanken Sie sich für die Gastfreundschaft, sagen Sie, was Ihnen besonders gefallen hat, und laden Sie sie zu sich ein.",
       "charBand": {
         "min": 200,
@@ -3066,6 +3414,9 @@
     "title": "SMS an den Kollegen: Schicht übernehmen?",
     "prompt": "Schreiben Sie eine kurze SMS. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Hallo Dario, ich bin leider krank und habe Fieber. Am Samstag kann ich deshalb nicht zur Arbeit kommen. Könntest du vielleicht meine Schicht von 7 bis 15 Uhr übernehmen? Ich weiss, das ist kurzfristig. Ich übernehme gerne einmal eine Schicht für dich. Danke vielmals! Gruss, Senad"
+      },
       "stimulus": "Sie sind am Samstag krank und können nicht zur Arbeit. Schreiben Sie einem Kollegen eine kurze SMS: Erklären Sie die Situation, fragen Sie höflich, ob er Ihre Schicht übernehmen kann, und bieten Sie an, sich zu revanchieren.",
       "charBand": {
         "min": 200,
@@ -3092,6 +3443,9 @@
     "title": "E-Mail an die Nachbarn: ein Fest ankündigen",
     "prompt": "Schreiben Sie eine kurze E-Mail. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Nachbarinnen und Nachbarn, am nächsten Samstag feiere ich meinen 40. Geburtstag in meiner Wohnung im ersten Stock. Es kann etwas lauter werden. Das Fest dauert ungefähr bis Mitternacht, danach sind wir ruhig. Sie sind herzlich eingeladen, ab 19 Uhr kurz vorbeizukommen und mit uns anzustossen! Danke für Ihr Verständnis. Herzliche Grüsse, Ricardo"
+      },
       "stimulus": "Sie feiern am nächsten Samstag Ihren Geburtstag und rechnen mit etwas Lärm. Schreiben Sie den Nachbarn eine kurze E-Mail oder Notiz: Kündigen Sie das Fest an, sagen Sie, bis wann es ungefähr dauert, und laden Sie die Nachbarn ein, kurz vorbeizukommen.",
       "charBand": {
         "min": 260,
@@ -3118,6 +3472,9 @@
     "title": "Aushang: Gefundener Schlüssel",
     "prompt": "Schreiben Sie einen Aushang. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Schlüssel gefunden! Heute Morgen habe ich vor dem Haus Lindenstrasse 10 einen Schlüsselbund gefunden. Er hat drei Schlüssel und einen kleinen blauen Anhänger. Wenn es Ihr Schlüssel ist, klingeln Sie bei Familie Nowak im zweiten Stock oder rufen Sie an: 076 777 88 99. Bitte beschreiben Sie den Anhänger kurz."
+      },
       "stimulus": "Sie haben vor Ihrem Haus einen Schlüsselbund gefunden. Schreiben Sie einen kurzen Aushang für das schwarze Brett: Sagen Sie, was Sie gefunden haben und wo, und wie sich die Besitzerin oder der Besitzer bei Ihnen melden kann.",
       "charBand": {
         "min": 200,
@@ -3144,6 +3501,9 @@
     "title": "E-Mail an die Versicherung: einen Schaden melden",
     "prompt": "Schreiben Sie eine E-Mail. 90 bis 130 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich möchte einen Wasserschaden melden. Meine Policennummer ist HR-204-5567. Gestern Abend, am 12. Januar, ist in meiner Wohnung an der Feldstrasse 3 unter dem Spülbecken in der Küche ein Rohr geplatzt. Das Wasser ist in die Küche und ins Wohnzimmer gelaufen. Dabei wurden der Parkettboden und ein grosser Teppich stark beschädigt. Der Hauswart hat das Wasser sofort abgestellt und die Verwaltung informiert. Ich habe Fotos von den Schäden gemacht. Wie melde ich den Schaden offiziell? Gibt es ein Formular? Und was soll ich jetzt tun: Darf ich den nassen Teppich schon entsorgen, oder muss jemand von Ihnen ihn zuerst ansehen? Vielen Dank für Ihre rasche Antwort. Freundliche Grüsse, Ines Duarte"
+      },
       "stimulus": "In Ihrer Wohnung ist ein Wasserschaden entstanden: Ein Rohr ist geplatzt und hat den Boden und einen Teppich beschädigt. Schreiben Sie Ihrer Hausratversicherung eine E-Mail: Beschreiben Sie, was passiert ist, was beschädigt wurde, und fragen Sie, wie Sie den Schaden melden und was Sie jetzt tun sollen.",
       "charBand": {
         "min": 520,
@@ -3171,6 +3531,9 @@
     "title": "Einladung zum Kaffee",
     "prompt": "Schreiben Sie eine kurze Einladung. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Liebe Frau Wenger, ich bin vor zwei Wochen in die Wohnung neben Ihnen eingezogen. Ich möchte Sie gerne besser kennenlernen. Darf ich Sie am Sonntagnachmittag um 15 Uhr zu einem Kaffee und einem Stück Kuchen zu mir einladen? Passt Ihnen diese Zeit? Ich würde mich sehr freuen! Herzliche Grüsse, Meryem"
+      },
       "stimulus": "Sie sind vor Kurzem in Ihre Wohnung eingezogen und möchten die Nachbarin näher kennenlernen. Schreiben Sie ihr eine kurze Einladung: Laden Sie sie am Sonntagnachmittag zu einem Kaffee zu Ihnen ein und fragen Sie, ob ihr die Zeit passt.",
       "charBand": {
         "min": 200,
@@ -3197,6 +3560,9 @@
     "title": "SMS an die Vermieterin: Heizung kalt",
     "prompt": "Schreiben Sie eine kurze SMS. 40 bis 60 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Guten Tag Frau Kunz, seit gestern Morgen wird die Heizung in meiner Wohnung nicht mehr warm. Alle Heizkörper sind kalt, und in der Wohnung sind nur noch 16 Grad. Kann bitte bald jemand vorbeikommen? Ich bin ab 15 Uhr zu Hause. Vielen Dank! Freundliche Grüsse, Ali Karimi, 2. Stock"
+      },
       "stimulus": "Seit gestern wird Ihre Heizung nicht mehr warm, und es ist kalt in der Wohnung. Schreiben Sie Ihrer Vermieterin eine kurze SMS: Beschreiben Sie das Problem, sagen Sie, seit wann es ist, und fragen Sie, ob bald jemand vorbeikommen kann.",
       "charBand": {
         "min": 200,
@@ -3223,6 +3589,9 @@
     "title": "E-Mail an den Sportverein: das Kind anmelden",
     "prompt": "Schreiben Sie eine E-Mail. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, mein Sohn Noel ist neun Jahre alt und möchte gerne Fussball spielen. Ich möchte ihn deshalb bei Ihrem Verein anmelden. Er hat noch nie in einem Verein gespielt. An welchen Tagen und um welche Zeit ist das Training für Kinder in seinem Alter? Was kostet der Mitgliederbeitrag? Freundliche Grüsse, Bekim Krasniqi"
+      },
       "stimulus": "Ihr Kind möchte Fussball spielen. Schreiben Sie dem Sportverein eine kurze E-Mail: Melden Sie Ihr Kind an, nennen Sie das Alter, und fragen Sie, wann das Training ist und was es kostet.",
       "charBand": {
         "min": 260,
@@ -3249,6 +3618,9 @@
     "title": "Notiz an den Partner: Abendessen",
     "prompt": "Schreiben Sie eine kurze Notiz. 50 bis 70 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Hallo Schatz, ich komme heute erst um 19 Uhr nach Hause. Kannst du bitte schon mit dem Abendessen beginnen? Wir machen Spaghetti mit Tomatensauce. Die Spaghetti sind im Schrank links, die Tomaten und die Zwiebeln liegen im Kühlschrank. Du kannst auch einen Salat machen. Danke, ich freue mich auf das Essen! Kuss, Ana"
+      },
       "stimulus": "Sie kommen heute später nach Hause und möchten, dass Ihr Partner mit dem Abendessen beginnt. Schreiben Sie eine kurze Notiz: Sagen Sie, was gekocht werden soll, wo die Zutaten sind, und wann Sie kommen.",
       "charBand": {
         "min": 260,
@@ -3275,6 +3647,9 @@
     "title": "E-Mail an die Bibliothek: verlängern und reservieren",
     "prompt": "Schreiben Sie eine E-Mail. 90 bis 130 Wörter.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich habe bei Ihnen das Buch «Deutsch im Alltag» ausgeliehen. Die Leihfrist endet am 20. Mai, aber ich brauche das Buch noch für meinen Deutschkurs. Ich bitte Sie deshalb, die Leihfrist um drei Wochen zu verlängern. Meine Kundennummer ist 30127. Ausserdem möchte ich das Buch «Die Schweiz verstehen» reservieren. Im Katalog steht, dass es im Moment ausgeliehen ist. Können Sie es für mich reservieren? Und wie werde ich benachrichtigt, wenn es zurück ist, per E-Mail oder per SMS? Vielen Dank für Ihre Hilfe. Freundliche Grüsse, Daniel Mekonnen"
+      },
       "stimulus": "Sie haben ein Buch aus der Bibliothek, das Sie noch länger brauchen. Ausserdem möchten Sie ein anderes Buch reservieren, das gerade ausgeliehen ist. Schreiben Sie der Bibliothek eine E-Mail: Bitten Sie um eine Verlängerung des ersten Buches, fragen Sie nach dem zweiten Buch und wie Sie benachrichtigt werden, wenn es frei ist.",
       "charBand": {
         "min": 520,
@@ -3287,6 +3662,116 @@
         "Bleibt höflich und klar",
         "Passende Anrede und Gruss"
       ]
+    },
+    "answer": null,
+    "maxPoints": 0
+  },
+  {
+    "language": "DE",
+    "track": "CITIZENSHIP",
+    "exam": "FIDE",
+    "skill": "WRITING",
+    "taskType": "WRITING_PROMPT",
+    "difficulty": "FOUNDATION",
+    "cefr": "A1",
+    "title": "CH-GE-W-MA-1",
+    "prompt": "Schreiben Sie 15 bis 40 Wörter.",
+    "payload": {
+      "stimulus": "Sie melden Ihr Kind für den Mittagstisch der Schule an. Füllen Sie die Angaben aus: Name des Kindes, Klasse, Tage, Allergien, Telefonnummer der Eltern.",
+      "criteria": [
+        "all fields",
+        "short and clear"
+      ],
+      "wordRange": [
+        15,
+        40
+      ],
+      "kind": "formular",
+      "part": "Schreiben A1–A2",
+      "mockForm": "A",
+      "modelAnswer": {
+        "text": "Name des Kindes: Leyla Demir. Klasse: 2b. Tage: Montag, Dienstag und Donnerstag. Allergien: keine, aber sie isst kein Schweinefleisch. Telefon der Mutter: 079 123 45 67.",
+        "markingPoints": [
+          "all fields",
+          "short and clear"
+        ]
+      }
+    },
+    "answer": null,
+    "maxPoints": 0
+  },
+  {
+    "language": "DE",
+    "track": "CITIZENSHIP",
+    "exam": "FIDE",
+    "skill": "WRITING",
+    "taskType": "WRITING_PROMPT",
+    "difficulty": "CORE",
+    "cefr": "A2",
+    "title": "CH-GE-W-MA-2",
+    "prompt": "Schreiben Sie 35 bis 60 Wörter.",
+    "payload": {
+      "stimulus": "Sie können morgen nicht zum Deutschkurs kommen. Schreiben Sie eine kurze Nachricht an Ihre Kursleiterin: Warum nicht? Wann kommen Sie wieder? Bitten Sie um die Hausaufgaben.",
+      "criteria": [
+        "greeting/closing",
+        "reason",
+        "when back",
+        "request"
+      ],
+      "wordRange": [
+        35,
+        60
+      ],
+      "kind": "nachricht",
+      "part": "Schreiben A2",
+      "mockForm": "A",
+      "modelAnswer": {
+        "text": "Liebe Frau Meier, leider kann ich morgen nicht in den Kurs kommen, weil ich einen Termin beim Arzt habe. Am Donnerstag bin ich wieder da. Können Sie mir bitte die Hausaufgaben per E-Mail schicken? Vielen Dank und freundliche Grüsse, Ahmed",
+        "markingPoints": [
+          "greeting/closing",
+          "reason",
+          "when back",
+          "request"
+        ]
+      }
+    },
+    "answer": null,
+    "maxPoints": 0
+  },
+  {
+    "language": "DE",
+    "track": "CITIZENSHIP",
+    "exam": "FIDE",
+    "skill": "WRITING",
+    "taskType": "WRITING_PROMPT",
+    "difficulty": "STRETCH",
+    "cefr": "B1",
+    "title": "CH-GE-W-MA-3",
+    "prompt": "Schreiben Sie 80 bis 130 Wörter.",
+    "payload": {
+      "stimulus": "In Ihrem Wohnhaus funktioniert die Waschmaschine seit zwei Wochen nicht. Schreiben Sie der Hausverwaltung: Beschreiben Sie das Problem, erklären Sie, warum es wichtig ist, und schlagen Sie eine Lösung vor.",
+      "criteria": [
+        "formal greeting/closing",
+        "problem described",
+        "why it matters",
+        "clear request / solution"
+      ],
+      "wordRange": [
+        80,
+        130
+      ],
+      "kind": "e-mail",
+      "part": "Schreiben B1",
+      "mockForm": "A",
+      "modelAnswer": {
+        "text": "Sehr geehrte Damen und Herren, ich wohne an der Bahnhofstrasse 12 im zweiten Stock. Seit zwei Wochen funktioniert die Waschmaschine im Keller nicht mehr. Sie startet, aber nach ein paar Minuten bleibt sie stehen. Das ist für uns ein grosses Problem, weil wir drei kleine Kinder haben und fast jeden Tag waschen müssen. Im Moment gehen wir in den Waschsalon, und das ist teuer. Könnten Sie bitte so schnell wie möglich einen Techniker schicken? Ich bin am Morgen meistens zu Hause. Vielen Dank für Ihre Hilfe. Freundliche Grüsse, Maria Santos",
+        "markingPoints": [
+          "formal greeting/closing",
+          "problem described",
+          "why it matters",
+          "clear request / solution"
+        ]
+      }
     },
     "answer": null,
     "maxPoints": 0

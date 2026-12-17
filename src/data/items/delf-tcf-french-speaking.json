@@ -10,6 +10,9 @@
     "title": "Se présenter (cours)",
     "prompt": "Parlez pendant au moins 30 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour à tous ! Je m'appelle Nadia, je viens du Maroc. Je parle arabe, un peu d'anglais et je parle français, mais pas encore très bien. J'apprends le français parce que je veux travailler comme infirmière en Suisse."
+      },
       "stimulus": "Présentez-vous dans un nouveau cours : nom, origine, langues, pourquoi vous apprenez le français.",
       "criteria": [
         "Répond aux quatre points",
@@ -33,6 +36,9 @@
     "title": "Décrire une photo",
     "prompt": "Parlez pendant au moins 30 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Sur cette photo, il y a mes deux filles et moi. Elle a été prise l'été dernier au bord du lac Léman, à Vevey. Nous mangeons une glace et nous rions. Elle me plaît parce que c'était une journée parfaite, simple et heureuse."
+      },
       "stimulus": "Décrivez une photo de votre téléphone : qui est dessus, où elle a été prise, quand, et pourquoi elle vous plaît.",
       "criteria": [
         "Décrit ce qu'on voit",
@@ -56,6 +62,9 @@
     "title": "Arriver à l'hôtel",
     "prompt": "Parlez pendant au moins 30 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonsoir. Je m'appelle Karim Benali. J'ai réservé une chambre double pour deux nuits. Le petit-déjeuner est servi à quelle heure ? Il est compris dans le prix ? Et quel est le mot de passe du wifi, s'il vous plaît ?"
+      },
       "stimulus": "Vous arrivez à l'hôtel. Dites qui vous êtes, que vous avez réservé, et demandez pour le petit-déjeuner et le wifi.",
       "criteria": [
         "Donne son nom et la réservation",
@@ -79,6 +88,9 @@
     "title": "Parler de votre semaine",
     "prompt": "Parlez pendant au moins 30 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Du lundi au vendredi, je travaille dans un magasin. Le mardi et le jeudi soir, je vais au cours de français. Le mercredi, je fais du sport. Le samedi, je fais les courses. Je préfère le dimanche, parce que je vois ma famille."
+      },
       "stimulus": "Racontez à quoi ressemble votre semaine : ce que vous faites quels jours, et ce que vous préférez.",
       "criteria": [
         "Nomme plusieurs jours et activités",
@@ -102,6 +114,9 @@
     "title": "Commander au café",
     "prompt": "Parlez pendant au moins 30 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour. Je voudrais un café crème, s'il vous plaît, et une part de tarte aux pommes. Est-ce qu'on peut payer par carte ici ? Parfait, merci beaucoup !"
+      },
       "stimulus": "Vous êtes au café. Commandez une boisson et une part de gâteau. Demandez si on peut payer par carte.",
       "criteria": [
         "Commande clairement",
@@ -125,6 +140,9 @@
     "title": "Organiser quelque chose ensemble",
     "prompt": "Parlez pendant au moins 50 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Pour la sortie de classe, je propose d'aller à Zermatt. Les élèves pourraient voir le Cervin. Qu'est-ce que tu en penses ? Ah, tu trouves que c'est trop cher ? C'est vrai, le train coûte beaucoup. Alors, pourquoi pas le Creux du Van ? C'est moins loin et presque gratuit, on peut y faire une belle randonnée. Pour la date, je propose un mercredi de mai, le 14. Pour le trajet, on prend le train jusqu'à Noiraigue, puis on marche. D'accord ?"
+      },
       "stimulus": "Vous organisez une sortie de classe avec une collègue. Faites des propositions pour la destination, la date et le trajet, et réagissez à une objection (la destination est trop chère).",
       "criteria": [
         "Fait des propositions concrètes",
@@ -149,6 +167,9 @@
     "title": "Raconter une expérience de voyage",
     "prompt": "Parlez pendant au moins 50 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "L'année dernière, je voulais aller à Barcelone en avion. Mais à l'aéroport, on m'a dit que mon vol était annulé à cause d'une grève. J'étais vraiment fâchée, car j'avais déjà réservé l'hôtel. J'ai demandé au guichet, et ils m'ont proposé un vol le lendemain matin. J'ai dormi dans un hôtel près de l'aéroport, payé par la compagnie. Finalement, je suis arrivée avec un jour de retard, mais le voyage était super quand même."
+      },
       "stimulus": "Racontez un voyage qui ne s'est pas passé comme prévu : ce qui est arrivé, ce que vous avez fait, comment ça s'est terminé.",
       "criteria": [
         "Raconte au passé",
@@ -173,6 +194,9 @@
     "title": "Recommander quelque chose",
     "prompt": "Parlez pendant au moins 50 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Si tu as une journée à Porto, je te conseille de commencer le matin par la vieille ville, la Ribeira, au bord du fleuve. C'est très beau et il n'y a pas encore beaucoup de touristes. Ensuite, tu traverses le grand pont de fer à pied pour avoir une vue magnifique. À midi, mange une francesinha, c'est notre spécialité. L'après-midi, visite une cave à vin. Et le soir, regarde le coucher du soleil au jardin du Morro. Comme ça, tu vois l'essentiel sans te presser."
+      },
       "stimulus": "Quelqu'un visite votre ville d'origine pour la première fois et a une journée. Proposez un programme et justifiez-le.",
       "criteria": [
         "Fait plusieurs propositions concrètes",
@@ -197,6 +221,9 @@
     "title": "Régler quelque chose au téléphone",
     "prompt": "Parlez pendant au moins 50 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Bonjour, ici Elif Şahin. J'ai commandé un pantalon sur votre site, commande numéro 4471. J'avais choisi la taille 38, mais j'ai reçu la taille 44. C'est beaucoup trop grand. Je voudrais l'échanger contre la bonne taille, la 38. Est-ce que je dois renvoyer le colis ? Et est-ce que les frais de retour sont à ma charge ? Comme c'est votre erreur, je pense que c'est à vous de payer. Merci de m'envoyer une étiquette de retour par courriel."
+      },
       "stimulus": "Vous avez commandé quelque chose en ligne, mais vous avez reçu la mauvaise taille. Téléphonez, expliquez le problème et dites ce que vous voulez.",
       "criteria": [
         "Explique le problème clairement et brièvement",
@@ -221,6 +248,9 @@
     "title": "Parler de ses habitudes",
     "prompt": "Parlez pendant au moins 50 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Normalement, le matin, je mange du pain avec de l'huile d'olive et des olives, comme en Syrie. À midi, je mange souvent un sandwich au travail, parce que je n'ai pas beaucoup de temps. Le soir, je cuisine pour toute la famille, souvent du riz avec des légumes. Depuis que je vis ici, mes habitudes ont un peu changé. Je mange plus de fromage et de pommes de terre, et je mange plus vite à midi. Mais le soir et le week-end, je garde la cuisine de mon pays. C'est important pour moi."
+      },
       "stimulus": "Parlez de vos habitudes alimentaires : ce que vous mangez normalement, si cela a changé depuis que vous vivez ici, et pourquoi.",
       "criteria": [
         "Répond aux trois points",
@@ -245,6 +275,9 @@
     "title": "Contredire poliment",
     "prompt": "Parlez pendant au moins 50 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je comprends ton idée, les applications de traduction sont vraiment pratiques. Moi aussi, je les utilise parfois. Mais je ne suis pas d'accord qu'on n'a plus besoin d'apprendre les langues. D'abord, une application ne comprend pas toujours le sens, l'humour ou les sentiments. Ensuite, quand on parle avec quelqu'un, on ne veut pas regarder son téléphone tout le temps. Et puis, apprendre une langue, c'est aussi comprendre une culture et se faire des amis. Pour un travail ou une amitié, rien ne remplace une vraie conversation."
+      },
       "stimulus": "Quelqu'un dit : « On n'a plus besoin d'apprendre les langues, il y a les applications de traduction. » Vous n'êtes pas d'accord. Répondez.",
       "criteria": [
         "Contredit clairement mais poliment",
@@ -269,6 +302,9 @@
     "title": "Défendre un avis : la semaine de quatre jours",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je suis plutôt pour la semaine de quatre jours, à salaire égal. Premièrement, beaucoup de gens sont fatigués et stressés. Avec un jour de plus pour se reposer, ils seraient en meilleure santé et moins souvent malades. Deuxièmement, plusieurs études montrent que les employés reposés travaillent de façon plus concentrée, donc la productivité ne baisse pas forcément. Troisièmement, ce jour libre permettrait de passer plus de temps en famille ou de faire du bénévolat. L'objection principale, c'est le coût pour les entreprises : qui va payer si on travaille moins ? C'est un vrai problème, surtout pour les petites entreprises et pour des métiers comme les soins, où il faut une présence continue. Je pense donc qu'il faut l'introduire progressivement, d'abord là où c'est possible, et l'évaluer. Mais l'idée me semble bonne pour l'avenir."
+      },
       "stimulus": "Faut-il travailler quatre jours par semaine, à salaire égal ? Donnez votre avis, justifiez-le, et répondez à l'objection principale.",
       "criteria": [
         "Prend clairement position et la tient",
@@ -294,6 +330,9 @@
     "title": "Décrire un graphique",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Ce graphique présente les résultats d'un sondage sur la façon dont les gens s'informent. La grande majorité, soixante-deux pour cent des personnes interrogées, lit les actualités chaque jour sur son téléphone. C'est de loin le moyen le plus utilisé. En deuxième position viennent la radio et la télévision, avec vingt-quatre pour cent, donc environ une personne sur quatre. Le journal papier n'est plus choisi que par neuf pour cent des gens. Enfin, cinq pour cent ne suivent pas du tout les actualités. Ce qui me frappe, c'est l'écart énorme entre le téléphone et le journal papier. À mon avis, cela s'explique par le fait que le téléphone est gratuit, rapide et toujours avec nous. Mais le risque, c'est de lire seulement des titres et de croire de fausses informations."
+      },
       "stimulus": "Un sondage montre : 62 % des personnes interrogées lisent les actualités chaque jour sur leur téléphone, 24 % à la radio ou à la télévision, 9 % dans un journal papier, 5 % pas du tout. Décrivez les chiffres et dites ce que vous en pensez.",
       "criteria": [
         "Cite correctement les chiffres principaux",
@@ -319,6 +358,9 @@
     "title": "Résoudre un problème : trop peu de temps",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "Je t'entends, ça a l'air vraiment épuisant. Raconte-moi, à quoi ressemble une journée normale pour toi ? Et ton mari, est-ce qu'il partage les tâches à la maison ? D'accord. Je ne veux pas te dire ce que tu dois faire, mais j'ai quelques idées, tu me dis si ça te parle. Peut-être que vous pourriez faire une liste des tâches ensemble et mieux les répartir. Les enfants peuvent aussi aider un peu, mettre la table par exemple. Ensuite, tu pourrais réserver un moment fixe par semaine rien que pour toi, même une heure, le mercredi soir par exemple, et le noter dans l'agenda comme un rendez-vous. Et si tu veux, on va nager ensemble le samedi matin, ça te ferait du bien. Qu'est-ce qui te semble possible ?"
+      },
       "stimulus": "Une amie dit qu'entre le travail et la famille, elle n'a plus de temps pour elle. Écoutez, posez des questions, et faites des propositions — sans lui faire la leçon.",
       "criteria": [
         "Montre de la compréhension avant de conseiller",
@@ -344,6 +386,9 @@
     "title": "Parler d'une évolution",
     "prompt": "Parlez pendant au moins 90 secondes.",
     "payload": {
+      "modelAnswer": {
+        "text": "En vingt ans, la façon de lire les actualités a beaucoup changé. Avant, on lisait le journal le matin ou on regardait le téléjournal le soir. Aujourd'hui, la plupart des gens lisent les nouvelles sur leur téléphone, à tout moment. Ce qui s'est amélioré, c'est la rapidité : on sait tout de suite ce qui se passe dans le monde, et souvent gratuitement. On peut aussi lire des médias de plusieurs pays. Ce qui s'est dégradé, c'est la qualité de l'attention. On lit souvent seulement les titres, et les fausses informations circulent très vite sur les réseaux sociaux. Moi, je lis les actualités sur mon téléphone le matin dans le train, mais j'essaie de choisir des sources sérieuses, comme la RTS. Et le week-end, j'aime encore lire un journal papier au café."
+      },
       "stimulus": "Comment la façon de lire les actualités a-t-elle changé en vingt ans ? Qu'est-ce qui s'est amélioré, qu'est-ce qui s'est dégradé ? Dites aussi comment vous faites vous-même.",
       "criteria": [
         "Décrit une évolution, pas seulement un état",

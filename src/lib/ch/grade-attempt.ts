@@ -13,6 +13,7 @@ import type { TasteUser } from "@/lib/billing/taste";
 import { prisma } from "@/lib/prisma";
 import { gradeObjective } from "@/lib/ch/grading";
 import { getItemById } from "@/lib/ch/items";
+import { modelAnswerOf, type ModelAnswerOut } from "./client-item";
 import { isObjectiveTask, isFreeSkill } from "@/lib/ch/types";
 import type { ObjectiveAnswer } from "@/lib/ch/types";
 
@@ -34,6 +35,8 @@ export type GradeOutcome =
       selfScore: number | string | null;
       /** The item's correct answer — callers reveal this ONLY on the practice path. */
       correctAnswer: ObjectiveAnswer | null;
+      /** RR-447b · a productive task's model answer, for the reply to a SUBMITTED answer (practice route only). */
+      modelAnswer: ModelAnswerOut | null;
     };
 
 /** RR-397: `opts.freeTime` lets a free account inside its 48 hours (no card) submit a productive answer for SELF-rating (no AI).
@@ -101,5 +104,6 @@ export async function gradeAttempt(
     correct,
     selfScore,
     correctAnswer: objective ? item.answer : null,
+    modelAnswer: objective ? null : modelAnswerOf(item),
   };
 }

@@ -11,6 +11,7 @@ import { examBySlug, SKILL_LABELS, goalCefrFor } from "@/lib/ch/registry";
 import { isFreeSkill } from "@/lib/ch/types";
 import type { SwissSkill } from "@/lib/ch/types";
 import { pickPractice, runSeed, stableItemId } from "@/lib/ch/items";
+import { clientPayload } from "@/lib/ch/client-item";
 import { PracticeRunner } from "@/components/ch/PracticeRunner";
 import { ProductiveComposer } from "@/components/ch/ProductiveComposer";
 
@@ -84,7 +85,7 @@ export default async function SkillRunnerPage({
             skill: it.skill,
             taskType: it.taskType,
             cefr: it.cefr,
-            payload: it.payload,
+            payload: clientPayload(it, "practice"),
             maxPoints: it.maxPoints,
           }))}
         />
@@ -101,7 +102,7 @@ export default async function SkillRunnerPage({
             skill: it.skill,
             taskType: it.taskType,
             cefr: it.cefr,
-            payload: it.payload,
+            payload: clientPayload(it, "practice"),
           }))}
         />
       )}

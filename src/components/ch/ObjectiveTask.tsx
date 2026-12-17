@@ -13,8 +13,7 @@ import type {
   OrderingPayload,
 } from "@/lib/ch/types";
 import type { RunnerItem } from "./shared";
-import { TtsAudio } from "./TtsAudio";
-import type { SwissLanguage } from "@/lib/ch/types";
+import { PracticeAudio } from "./PracticeAudio";
 
 export function ObjectiveTask({
   item,
@@ -40,24 +39,20 @@ export function ObjectiveTask({
   }
 }
 
-// `language` is threaded from the item rather than defaulted, so a listening task can
-// never be spoken in a language other than the one it is written in.
+// RR-447 · a listening task plays its committed clip (audioUrl), recorded in the language it is written in. The timed
+// mock renders its own play-once player and serves no transcript, so a mock item has neither field here.
 function Stimulus({
   passage,
   transcript,
-  language,
   audioUrl,
 }: {
   passage?: string;
   transcript?: string;
-  language: SwissLanguage;
   audioUrl?: string;
 }) {
   return (
     <>
-      {transcript ? (
-        <TtsAudio transcript={transcript} language={language} audioUrl={audioUrl} />
-      ) : null}
+      {audioUrl || transcript ? <PracticeAudio audioUrl={audioUrl} transcript={transcript} /> : null}
       {passage ? (
         <p className="whitespace-pre-wrap rounded-xl border border-almi-bg-peach bg-almi-paper p-4 text-sm text-almi-text">
           {passage}
@@ -80,7 +75,7 @@ function McqTask({
   const [picked, setPicked] = useState<number | null>(null);
   return (
     <div className="space-y-3">
-      <Stimulus passage={p.passage} transcript={p.transcript} language={item.language} audioUrl={p.audioUrl} />
+      <Stimulus passage={p.passage} transcript={p.transcript} audioUrl={p.audioUrl} />
       <p className="font-medium text-almi-ink">{p.question}</p>
       <div className="space-y-2">
         {p.options.map((opt, i) => (
@@ -127,7 +122,7 @@ function MatchingTask({
   }
   return (
     <div className="space-y-3">
-      <Stimulus passage={p.passage} transcript={p.transcript} language={item.language} audioUrl={p.audioUrl} />
+      <Stimulus passage={p.passage} transcript={p.transcript} audioUrl={p.audioUrl} />
       <p className="text-sm text-almi-text-muted">{p.instructions}</p>
       <div className="space-y-2">
         {p.left.map((prompt, li) => (

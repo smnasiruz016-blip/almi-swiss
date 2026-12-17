@@ -9,14 +9,13 @@ import type {
   CefrLevel,
   ObjectiveAnswer,
 } from "@/lib/ch/types";
-import { LANGUAGE_TTS } from "@/lib/ch/types";
 
 export interface RunnerItem {
   /** Stable server id (hash of language|track|exam|skill|title). Posted back so the
    *  server re-loads the item and grades against its OWN key — the answer never ships. */
   id: string;
   /** Which national language this item is set in. Required: the runner cannot pick a
-   *  TTS voice, or label a skill, without it — and guessing is the is-IS bug.  hygiene-allow
+   *  clip, or label a skill, without it — and guessing is the is-IS bug.  hygiene-allow
    */
   language: SwissLanguage;
   title: string;
@@ -43,31 +42,17 @@ export interface SubmitResult {
   /** The correct answer, returned by the server ONLY on the practice path (for the
    *  post-submit reveal). The mock path leaves this undefined — no key. */
   answer?: ObjectiveAnswer | null;
-}
-
-/** The BCP-47 voice tag for listening audio, for the language the item is SET IN.
- *
- *  ⚠️ THIS FUNCTION TOOK NO ARGUMENT AND RETURNED "sv-SE" WHEN THIS REPO WAS FORKED.  hygiene-allow
- *  That is not a stale string — it is the same bug the fork-hygiene gate's own header
- *  documents from two generations ago: almi-norwegian inherited ttsLang() → "is-IS"  hygiene-allow
- *  and read every Norwegian transcript aloud in an Icelandic voice. Here it would  hygiene-allow
- *  have read every German fide transcript in a Swedish voice, and nothing would have  hygiene-allow
- *  thrown: the label says German, the audio is Swedish, and only a user notices.  hygiene-allow
- *
- *  An argument-less accessor was CORRECT in a one-language country and is
- *  structurally unable to be correct here. So the language is now required, and the
- *  tag comes from LANGUAGE_TTS — where de-DE is deliberate: the recognised tests are
- *  set in Standard German, not Swiss-German dialect. */
-export function ttsLang(language: SwissLanguage): string {
-  return LANGUAGE_TTS[language];
+  /** RR-447b · a productive task's model answer, returned by the practice route after the attempt is saved. */
+  modelAnswer?: ModelAnswer | null;
 }
 
 /** POST a graded/echoed attempt to the submit API. DB-optional, never throws. The
- *  endpoint chooses the reveal policy server-side: "/api/ch/submit" (practice) returns
- *  the correct answer post-submit; "/api/ch/mock/submit" withholds it. */
+ *  practice route returns the correct answer (objective) or the model answer (productive)
+ *  AFTER the attempt is saved. The timed mock does not use this: it posts the whole
+ *  sitting once, at Finish (/api/ch/mock/submit). */
 export async function submitAttempt(
   body: unknown,
-  endpoint: "/api/ch/submit" | "/api/ch/mock/submit" = "/api/ch/submit",
+  endpoint: "/api/ch/submit" = "/api/ch/submit",
 ): Promise<SubmitResult | null> {
   try {
     const res = await fetch(endpoint, {
@@ -84,6 +69,13 @@ export async function submitAttempt(
 
 export type ProductiveBand = "CLEAR" | "BORDERLINE" | "BELOW";
 
+/** RR-447b · a task's model answer, sent by the server only AFTER the learner has submitted (practice) or finished
+ *  (mock). The page that serves the task never carries it. */
+export interface ModelAnswer {
+  text: string;
+  markingPoints?: string[];
+}
+
 export interface AiFeedback {
   band: ProductiveBand;
   summary: string;
@@ -92,36 +84,27 @@ export interface AiFeedback {
 }
 
 export type GradeOutcome =
-  | { status: "graded"; feedback: AiFeedback }
+  | { status: "graded"; feedback: AiFeedback; modelAnswer?: ModelAnswer | null }
   | { status: "unavailable" } // key not provisioned / model hiccup → self-rate
   | { status: "error"; message: string };
 
 /**
- * Request honest AI feedback on a productive answer. Returns "unavailable" (not
- * an error) when the key isn't provisioned yet, so the caller falls back to the
- * self-rating flow. Never throws.
+ * Request honest AI feedback on a productive answer. Returns "unavailable" (not an error) when the key isn't provisioned
+ * yet, so the caller falls back to the self-rating flow. Never throws.
+ *
+ * RR-447 · posts ONLY { itemId, response }. The route loads the task, its level and its criteria on the server by id; it
+ * has refused any request without an itemId since the grader was made server-authoritative, and this helper still
+ * posted exam/skill/title/criteria with NO itemId, so every "Get AI feedback" press came back 400 "Missing itemId".
  */
-export async function gradeProductive(body: {
-  exam: SwissExam;
-  skill: SwissSkill;
-  taskType: SwissTaskType;
-  /** The task's level, so the grader judges at it. Omitted → the route judges against
-   *  the criteria alone and assumes no level; it must never fall back to the exam's
-   *  "A1–B1" range. */
-  cefr?: CefrLevel;
-  title: string;
-  prompt: string;
-  criteria: string[];
-  response: string;
-}): Promise<GradeOutcome> {
+export async function gradeProductive(body: { itemId: string; response: string }): Promise<GradeOutcome> {
   try {
     const res = await fetch("/api/ch/grade", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(body),
+      body: JSON.stringify({ itemId: body.itemId, response: body.response }),
     });
     const data = (await res.json().catch(() => null)) as
-      | ({ ok?: boolean; available?: boolean; error?: string } & Partial<AiFeedback>)
+      | ({ ok?: boolean; available?: boolean; error?: string; modelAnswer?: ModelAnswer | null } & Partial<AiFeedback>)
       | null;
     if (!res.ok || !data) {
       return { status: "error", message: data?.error ?? "Could not get feedback right now." };
@@ -135,6 +118,7 @@ export async function gradeProductive(body: {
         strengths: data.strengths ?? [],
         improvements: data.improvements ?? [],
       },
+      modelAnswer: data.modelAnswer ?? null,
     };
   } catch {
     return { status: "unavailable" };

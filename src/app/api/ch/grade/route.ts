@@ -16,6 +16,7 @@ import { prisma } from "@/lib/prisma";
 import { getAnthropicClient, recordCost } from "@/lib/ai/anthropic-client";
 import { MODELS } from "@/lib/ai/models";
 import { getItemById } from "@/lib/ch/items";
+import { modelAnswerOf } from "@/lib/ch/client-item";
 // ONE prompt assembly, shared with scripts/items/productive-metered.mts. A harness
 // that rebuilt this would be proving a grader that does not ship.
 import { buildGradePrompt, parseFeedback } from "@/lib/ch/productive-prompt";
@@ -176,5 +177,6 @@ export async function POST(req: Request): Promise<NextResponse> {
     }
   }
 
-  return NextResponse.json({ ok: true, available: true, ...feedback });
+  // RR-447b · the model answer is part of the reply to a SUBMITTED answer, never of the page that serves the task.
+  return NextResponse.json({ ok: true, available: true, ...feedback, modelAnswer: modelAnswerOf(item) });
 }
