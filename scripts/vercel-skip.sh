@@ -11,4 +11,7 @@
 #
 # The script's exit status is `git diff --quiet`'s: 0 when nothing outside the
 # excluded paths changed (skip), 1 when real source changed (build).
+# RR-451: a Redeploy of the SAME commit (previous sha = this sha) always builds. Without this line a dashboard Redeploy,
+# the only way to apply new environment variables, had no diff and was cancelled after 2 s.
+if [ -n "${VERCEL_GIT_PREVIOUS_SHA:-}" ] && [ "${VERCEL_GIT_PREVIOUS_SHA}" = "${VERCEL_GIT_COMMIT_SHA:-}" ]; then exit 1; fi
 git diff --quiet "${VERCEL_GIT_PREVIOUS_SHA:-HEAD^}" HEAD -- . ':(exclude)*.md' ':(exclude)docs/**' ':(exclude)**/*.test.ts' ':(exclude)**/*.test.tsx' ':(exclude)**/*.spec.ts' ':(exclude).github/**' ':(exclude)README*' ':(exclude)LICENSE*' ':(exclude).vscode/**'
