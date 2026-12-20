@@ -1,0 +1,4913 @@
+{
+ "meta": {
+  "product": "AlmiSwiss",
+  "language": "German (Swiss Standard German)",
+  "pack_version": "2026-12-18",
+  "content_owner": "AlmiWorld — original content",
+  "originality": "All texts, transcripts, items and model answers are original AlmiWorld writing. No fide official sample task, Lernkarte or commercial item was copied. Only the public structure of the test was used.",
+  "not_affiliated": "AlmiSwiss is not affiliated with fide or the State Secretariat for Migration (SEM). Mock results are practice estimates, not fide results.",
+  "official_structure_source": {
+   "url": "https://fide-info.ch/doc/3151/fide_Test_Handbuch_D.pdf",
+   "title": "fide Test Handbook (May 2026)",
+   "read": "2026-12-18",
+   "summary": {
+    "oral_speaking": "≈15 min individual interview, 2 examiners. A1: picture sequence (4 pictures) + reacting to a person. A2: picture with topic + simulated phone call (book/change/cancel) + open questions. B1: open questions on experiences, opinions, hypothetical situations.",
+    "oral_listening": "≈15 min. 6 items per level in two blocks of three, each block one situation; each text played max. twice. A1 & A2: choose 1 of 3 illustrations. B1: spoken answers to open questions.",
+    "oral_weighting": "Speaking 2/3 + Listening 1/3 = ONE oral level.",
+    "written": "60 min group test. Route A1–A2 = modules 1–3 (tasks 1–6); route A2–B1 = modules 4–6 (tasks 7–12). Reading and writing weighted together = ONE written level.",
+    "module_weights_pct": {
+     "A1-A2": {
+      "M1": 27,
+      "M2": 33.5,
+      "M3": 39.5
+     },
+     "A2-B1": {
+      "M4": 32,
+      "M5": 25.5,
+      "M6": 42.5
+     }
+    },
+    "task_points": {
+     "T1": "4 items x 0/1/2",
+     "T2": "5 fields x 0/1",
+     "T3": "5 items x 0/0.5/1",
+     "T4": "5 fields x 0/1 + 3 additions x 0/1/2",
+     "T5": "5 items x 0/1",
+     "T6": "content max 8 + language max 6",
+     "T7": "as T5",
+     "T8": "as T6 (different language scale)",
+     "T9": "2 x 0/3",
+     "T10": "3 points x 0/1.5/3",
+     "T11": "4 x 0/2 (plus 1 example)",
+     "T12": "content max 8 + language max 9"
+    },
+    "thresholds_pct": {
+     "oral": {
+      "A1-A2": {
+       "A1": 26,
+       "A2": 65
+      },
+      "A2-B1": {
+       "A2": 43,
+       "B1": 79
+      }
+     },
+     "written": {
+      "A1-A2": {
+       "A1": 39,
+       "A2": 76
+      },
+      "A2-B1": {
+       "A2": 39,
+       "B1": 73
+      }
+     }
+    },
+    "max_level": "B1 (fide does not certify B2)",
+    "route_choice": "Examiners recommend a route; the candidate decides."
+   }
+  },
+  "authoring_notes": [
+   "Picture options in listening items are captions that specify the illustration to draw. In the app the candidate sees only the picture; captions may be used as alt text.",
+   "Speaking image_brief_en fields are illustration specs (English) for the designer.",
+   "Suggested writing lengths are AlmiSwiss guidance only; the handbook read on 2026-12-18 gives no official word counts.",
+   "Phone numbers in model answers are placeholders (079 000 00 00 / example.ch).",
+   "Audio: pre-render with free Edge voices listed per line (voice field). Each text may be played at most twice in the mock, as in the official format.",
+   "Word count definition used in this pack: whitespace-separated tokens that contain at least one letter or digit."
+  ],
+  "voices": {
+   "F": "de-CH-LeniNeural",
+   "M": "de-CH-JanNeural"
+  }
+ },
+ "mocks": [
+  {
+   "id": "DE-M1",
+   "route": "A1-A2",
+   "title": "Neu in Uster",
+   "setting": "Zügeln, Anmeldung bei der Gemeinde, Bahnhof, Arztpraxis",
+   "oral": {
+    "speaking": {
+     "duration_min_approx": 15,
+     "tasks": [
+      {
+       "level": "A1",
+       "part": "A1-1",
+       "type": "picture_sequence",
+       "topic": "Ein Samstag",
+       "image_briefs_en": [
+        "A woman wakes up; alarm clock shows 8:00; sunny bedroom.",
+        "The same woman at a supermarket checkout with bread, milk and apples.",
+        "She rides a bicycle to a park; a small boy rides next to her.",
+        "Evening: she cooks in a kitchen; a man and the boy set the table."
+       ],
+       "instruction": "Sehen Sie die vier Bilder an. Erzählen Sie: Was macht die Frau am Samstag?",
+       "model_answer": "Das ist eine Frau. Sie heisst vielleicht Ana. Am Samstag steht sie um acht Uhr auf. Dann geht sie einkaufen. Sie kauft Brot, Milch und Äpfel. Am Nachmittag fährt sie mit dem Velo in den Park. Ihr Sohn fährt auch Velo. Am Abend kocht sie. Ihr Mann und ihr Sohn decken den Tisch. Die Familie isst zusammen.",
+       "id": "DE-M1-S1",
+       "model_answer_words": 57
+      },
+      {
+       "level": "A1",
+       "part": "A1-2",
+       "type": "react_to_person",
+       "image_brief_en": "A friendly older man stands at the mailboxes in the entrance of an apartment building and waves.",
+       "turns": [
+        {
+         "examiner": "Grüezi! Ich bin Herr Baumann aus dem ersten Stock. Wohnen Sie neu hier?",
+         "model_answer": "Grüezi Herr Baumann. Ja, ich wohne seit zwei Wochen hier, im dritten Stock. Ich heisse Samira Okafor.",
+         "model_answer_words": 17,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Willkommen! Woher kommen Sie?",
+         "model_answer": "Danke. Ich komme aus Nigeria. Jetzt wohne ich mit meinem Mann in Uster.",
+         "model_answer_words": 13,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Und was arbeiten Sie?",
+         "model_answer": "Ich arbeite in einer Bäckerei. Ich fange sehr früh an, um fünf Uhr.",
+         "model_answer_words": 13,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Brauchen Sie Hilfe mit dem Briefkasten? Ihr Name fehlt noch.",
+         "model_answer": "Ja, bitte. Wo bekomme ich ein Namensschild? Beim Hauswart?",
+         "model_answer_words": 9,
+         "examiner_voice": "de-CH-JanNeural"
+        }
+       ],
+       "id": "DE-M1-S2"
+      },
+      {
+       "level": "A2",
+       "part": "A2-1",
+       "type": "picture_topic",
+       "topic": "Wohnen: die Waschküche",
+       "image_brief_en": "Shared laundry room in a Swiss apartment building: two washing machines, a drying rack, a laundry schedule on the wall. A woman with a full basket looks at the schedule; a man takes clothes out of a machine.",
+       "instruction": "Thema Wohnen. Beschreiben Sie das Bild. Erzählen Sie dann: Wie ist das bei Ihnen?",
+       "model_answer": "Auf dem Bild sehe ich eine Waschküche. Es gibt zwei Waschmaschinen und einen Wäscheständer. An der Wand hängt ein Waschplan. Eine Frau hat einen vollen Korb mit Wäsche und schaut auf den Plan. Ich glaube, sie möchte waschen, aber ein Mann nimmt noch seine Kleider aus der Maschine. Bei uns ist es ähnlich. Wir haben im Haus eine Waschküche für sechs Familien. Mein Waschtag ist der Dienstag. Das ist manchmal schwierig, weil ich am Dienstag lange arbeite. Dann frage ich die Nachbarin, ob wir tauschen können.",
+       "id": "DE-M1-S3",
+       "model_answer_words": 86
+      },
+      {
+       "level": "A2",
+       "part": "A2-2",
+       "type": "phone_call",
+       "goal": "book",
+       "role_card": "Sie sind neu in Uster und müssen sich bei der Einwohnerkontrolle anmelden. Rufen Sie an und vereinbaren Sie einen Termin. Sie arbeiten bis 17 Uhr. Am Dienstag- und am Donnerstagmorgen haben Sie frei.",
+       "turns": [
+        {
+         "examiner": "Gemeindeverwaltung Uster, Einwohnerkontrolle, Brunner, grüezi.",
+         "model_answer": "Grüezi Frau Brunner, hier ist Samira Okafor. Ich bin neu in Uster und möchte mich anmelden. Kann ich einen Termin bekommen?",
+         "model_answer_words": 21,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Gern. Passt es Ihnen am Montag um 15 Uhr?",
+         "model_answer": "Leider nein, am Montag arbeite ich bis 17 Uhr. Geht es auch am Dienstag oder am Donnerstag am Morgen?",
+         "model_answer_words": 19,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Am Donnerstag um 9.30 Uhr ist noch etwas frei.",
+         "model_answer": "Ja, das passt sehr gut. Was muss ich mitbringen?",
+         "model_answer_words": 9,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Bitte bringen Sie Ihren Pass, den Mietvertrag und ein Passfoto mit.",
+         "model_answer": "Gut, Pass, Mietvertrag und Foto. Vielen Dank. Also bis Donnerstag um halb zehn. Auf Wiederhören.",
+         "model_answer_words": 15,
+         "examiner_voice": "de-CH-JanNeural"
+        }
+       ],
+       "id": "DE-M1-S4"
+      },
+      {
+       "level": "A2",
+       "part": "A2-3",
+       "type": "open_questions",
+       "topic": "Alltag und Gewohnheiten",
+       "turns": [
+        {
+         "examiner": "Wie kommen Sie normalerweise zur Arbeit?",
+         "model_answer": "Meistens fahre ich mit dem Bus. Das dauert etwa zwanzig Minuten. Im Sommer nehme ich manchmal das Velo, weil das gesund ist.",
+         "model_answer_words": 22,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Was haben Sie letztes Wochenende gemacht?",
+         "model_answer": "Am Samstag habe ich eingekauft und die Wohnung geputzt. Am Sonntag waren wir am See. Wir haben ein Picknick gemacht.",
+         "model_answer_words": 20,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Was kochen Sie gern?",
+         "model_answer": "Ich koche gern Reis mit Gemüse und Poulet. Das ist ein Rezept von meiner Mutter. Meine Kinder essen es sehr gern.",
+         "model_answer_words": 21,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Wie haben Sie Ihre Wohnung gefunden?",
+         "model_answer": "Ein Kollege von der Arbeit hat mir von der Wohnung erzählt. Ich habe dann angerufen und die Wohnung besichtigt. Nach zwei Wochen habe ich den Vertrag bekommen.",
+         "model_answer_words": 27,
+         "examiner_voice": "de-CH-LeniNeural"
+        }
+       ],
+       "id": "DE-M1-S5"
+      }
+     ]
+    },
+    "listening": {
+     "duration_min_approx": 15,
+     "max_plays_per_text": 2,
+     "blocks": [
+      {
+       "level": "A1",
+       "situation": "Am Bahnhof",
+       "items": [
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Lautsprecher",
+           "gender": "F",
+           "text": "Achtung, eine Gleisänderung. Der Zug nach Luzern fährt heute nicht auf Gleis 4, sondern auf Gleis 7.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Auf welchem Gleis fährt der Zug nach Luzern?",
+         "reason_en": "The announcement changes the platform from 4 to 7.",
+         "evidence": "sondern auf Gleis 7",
+         "id": "DE-M1-L01",
+         "item_number_official_style": 1,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Schild: Gleis 4"
+          },
+          {
+           "label": "B",
+           "text": "Schild: Gleis 1"
+          },
+          {
+           "label": "C",
+           "text": "Schild: Gleis 7"
+          }
+         ],
+         "key": "C"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Kunde",
+           "gender": "M",
+           "text": "Ein Billett nach Zürich, bitte. Einfach, mit Halbtax.",
+           "voice": "de-CH-JanNeural"
+          },
+          {
+           "speaker": "Verkäuferin",
+           "gender": "F",
+           "text": "Das macht 6 Franken 40.",
+           "voice": "de-CH-LeniNeural"
+          },
+          {
+           "speaker": "Kunde",
+           "gender": "M",
+           "text": "Hier sind 10 Franken.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Wie viel kostet das Billett?",
+         "reason_en": "The seller names the price 6 Franken 40; 10 Franken is what he pays with.",
+         "evidence": "Das macht 6 Franken 40",
+         "id": "DE-M1-L02",
+         "item_number_official_style": 2,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Preisschild: Fr. 10.–"
+          },
+          {
+           "label": "B",
+           "text": "Preisschild: Fr. 4.60"
+          },
+          {
+           "label": "C",
+           "text": "Preisschild: Fr. 6.40"
+          }
+         ],
+         "key": "C"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Frau",
+           "gender": "F",
+           "text": "Entschuldigung, wo ist hier das WC?",
+           "voice": "de-CH-LeniNeural"
+          },
+          {
+           "speaker": "Mann",
+           "gender": "M",
+           "text": "Gehen Sie geradeaus. Das WC ist links, neben dem Kiosk.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Wo ist das WC?",
+         "reason_en": "The man says the toilet is next to the kiosk.",
+         "evidence": "neben dem Kiosk",
+         "id": "DE-M1-L03",
+         "item_number_official_style": 3,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "WC neben einem Kiosk"
+          },
+          {
+           "label": "B",
+           "text": "WC neben einem Café"
+          },
+          {
+           "label": "C",
+           "text": "WC neben einem Billettautomaten"
+          }
+         ],
+         "key": "A"
+        }
+       ]
+      },
+      {
+       "level": "A1",
+       "situation": "In der neuen Wohnung",
+       "items": [
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Hauswart",
+           "gender": "M",
+           "text": "Der Kehricht kommt am Dienstag. Bitte stellen Sie die Säcke am Dienstagmorgen raus, nicht schon am Montagabend.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Wann stellt man die Abfallsäcke raus?",
+         "reason_en": "Bags go out on Tuesday morning, not Monday evening.",
+         "evidence": "am Dienstagmorgen raus",
+         "id": "DE-M1-L04",
+         "item_number_official_style": 4,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Kalenderblatt: Montag, Abend"
+          },
+          {
+           "label": "B",
+           "text": "Kalenderblatt: Dienstag, Morgen"
+          },
+          {
+           "label": "C",
+           "text": "Kalenderblatt: Freitag, Morgen"
+          }
+         ],
+         "key": "B"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Nachbarin",
+           "gender": "F",
+           "text": "Familie Huber wäscht am Samstag. Ihr Waschtag ist der Mittwoch.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Wann kann die neue Mieterin waschen?",
+         "reason_en": "Her own laundry day is Wednesday; Saturday belongs to the Huber family.",
+         "evidence": "Ihr Waschtag ist der Mittwoch",
+         "id": "DE-M1-L05",
+         "item_number_official_style": 5,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Kalenderblatt: Mittwoch"
+          },
+          {
+           "label": "B",
+           "text": "Kalenderblatt: Sonntag"
+          },
+          {
+           "label": "C",
+           "text": "Kalenderblatt: Samstag"
+          }
+         ],
+         "key": "A"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Freund",
+           "gender": "M",
+           "text": "Hallo, ich komme heute um halb sieben. Ich nehme den Bus, nicht das Velo. Es regnet so stark.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Wie kommt der Freund?",
+         "reason_en": "He takes the bus because of the rain.",
+         "evidence": "Ich nehme den Bus",
+         "id": "DE-M1-L06",
+         "item_number_official_style": 6,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Ein Mann im Auto"
+          },
+          {
+           "label": "B",
+           "text": "Ein Mann im Bus"
+          },
+          {
+           "label": "C",
+           "text": "Ein Mann auf dem Velo"
+          }
+         ],
+         "key": "B"
+        }
+       ]
+      },
+      {
+       "level": "A2",
+       "situation": "Bei der Gemeinde",
+       "items": [
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Mann",
+           "gender": "M",
+           "text": "Grüezi, ich möchte mich anmelden. Was brauchen Sie von mir?",
+           "voice": "de-CH-JanNeural"
+          },
+          {
+           "speaker": "Angestellte",
+           "gender": "F",
+           "text": "Ihren Pass, den Mietvertrag und ein Passfoto. Die Geburtsurkunde brauchen wir heute nicht.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Was muss der Mann mitbringen?",
+         "reason_en": "She lists passport, rental contract and photo; the birth certificate is not needed.",
+         "evidence": "Ihren Pass, den Mietvertrag und ein Passfoto",
+         "id": "DE-M1-L07",
+         "item_number_official_style": 7,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Pass, Mietvertrag und Passfoto"
+          },
+          {
+           "label": "B",
+           "text": "Pass, Geburtsurkunde und Passfoto"
+          },
+          {
+           "label": "C",
+           "text": "Mietvertrag und Geburtsurkunde"
+          }
+         ],
+         "key": "A"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Telefonansage",
+           "gender": "F",
+           "text": "Die Einwohnerkontrolle ist von Montag bis Freitag von 8 bis 11.30 Uhr geöffnet. Am Donnerstag sind wir zusätzlich von 14 bis 18.30 Uhr für Sie da.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "An welchem Tag kann man auch am Abend kommen?",
+         "reason_en": "Only Thursday has extra afternoon/evening hours.",
+         "evidence": "Am Donnerstag sind wir zusätzlich von 14 bis 18.30 Uhr",
+         "id": "DE-M1-L08",
+         "item_number_official_style": 8,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Kalenderblatt: Donnerstag, 14–18.30 Uhr"
+          },
+          {
+           "label": "B",
+           "text": "Kalenderblatt: Freitag, 14–18.30 Uhr"
+          },
+          {
+           "label": "C",
+           "text": "Kalenderblatt: Montag, 14–18.30 Uhr"
+          }
+         ],
+         "key": "A"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Mann",
+           "gender": "M",
+           "text": "Kann ich die Gebührensäcke für den Kehricht hier bei Ihnen kaufen?",
+           "voice": "de-CH-JanNeural"
+          },
+          {
+           "speaker": "Angestellte",
+           "gender": "F",
+           "text": "Nein, leider nicht. Die bekommen Sie im Laden oder am Postschalter.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Wo kauft man die Gebührensäcke?",
+         "reason_en": "The clerk says the bags are sold in a shop or at the post counter, not at the municipality.",
+         "evidence": "im Laden oder am Postschalter",
+         "id": "DE-M1-L09",
+         "item_number_official_style": 9,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Der Schalter der Gemeinde"
+          },
+          {
+           "label": "B",
+           "text": "Die Wohnung des Hauswarts"
+          },
+          {
+           "label": "C",
+           "text": "Ein Laden mit Kasse"
+          }
+         ],
+         "key": "C"
+        }
+       ]
+      },
+      {
+       "level": "A2",
+       "situation": "Termin beim Arzt",
+       "items": [
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Praxis",
+           "gender": "F",
+           "text": "Sie sind mit der Praxis Dr. Meier verbunden. Unsere Praxis ist bis Ende Woche geschlossen. In dringenden Fällen rufen Sie bitte den ärztlichen Notfalldienst an. Die Nummer finden Sie auf unserer Website.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Was soll man in einem dringenden Fall machen?",
+         "reason_en": "The message tells urgent cases to phone the emergency doctor service.",
+         "evidence": "rufen Sie bitte den ärztlichen Notfalldienst an",
+         "id": "DE-M1-L10",
+         "item_number_official_style": 10,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Eine Person schreibt der Praxis eine E-Mail"
+          },
+          {
+           "label": "B",
+           "text": "Eine Person wartet vor der geschlossenen Praxis"
+          },
+          {
+           "label": "C",
+           "text": "Eine Person telefoniert mit dem Notfalldienst"
+          }
+         ],
+         "key": "C"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Praxisassistentin",
+           "gender": "F",
+           "text": "Herr Rossi, Sie haben am Montag um 9 Uhr einen Termin. Leider ist die Ärztin am Montag krank. Können Sie am Mittwoch um 10.15 Uhr kommen?",
+           "voice": "de-CH-LeniNeural"
+          },
+          {
+           "speaker": "Herr Rossi",
+           "gender": "M",
+           "text": "Am Mittwoch um Viertel nach zehn? Ja, das geht.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Wann ist der neue Termin?",
+         "reason_en": "Monday is cancelled; he accepts Wednesday at quarter past ten.",
+         "evidence": "am Mittwoch um 10.15 Uhr",
+         "id": "DE-M1-L11",
+         "item_number_official_style": 11,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Kalenderblatt: Montag, 9.00 Uhr"
+          },
+          {
+           "label": "B",
+           "text": "Kalenderblatt: Mittwoch, 10.15 Uhr"
+          },
+          {
+           "label": "C",
+           "text": "Kalenderblatt: Mittwoch, 9.15 Uhr"
+          }
+         ],
+         "key": "B"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Apotheker",
+           "gender": "M",
+           "text": "Nehmen Sie eine Tablette dreimal am Tag, immer nach dem Essen. Nicht auf leeren Magen, bitte.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Wann nimmt die Frau die Tabletten?",
+         "reason_en": "The pharmacist says after meals, never on an empty stomach.",
+         "evidence": "immer nach dem Essen",
+         "id": "DE-M1-L12",
+         "item_number_official_style": 12,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Voller Teller, daneben eine Tablette (vor dem Essen)"
+          },
+          {
+           "label": "B",
+           "text": "Teller leer, daneben eine Tablette (nach dem Essen)"
+          },
+          {
+           "label": "C",
+           "text": "Bett und Mond, daneben eine Tablette (in der Nacht)"
+          }
+         ],
+         "key": "B"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "written": {
+    "duration_min": 60,
+    "modules": [
+     {
+      "module": "M1",
+      "level": "A1",
+      "weight_pct": 27,
+      "tasks": [
+       {
+        "announcement": "Quartierfest Grüntal\nAm Samstag feiern wir beim Schulhaus Grüntal!\nZeit: 11 bis 17 Uhr\nEs gibt Grillwürste, Getränke und ein Kinderprogramm. Kinderschminken ab 13 Uhr.\nBitte bringen Sie einen Salat oder einen Kuchen mit.\nEintritt frei. Bei Regen findet das Fest in der Turnhalle statt.\nDer Quartierverein",
+        "message_frame": "Hallo Mira! Am Samstag ist ein Quartierfest beim Schulhaus. Es beginnt um (1) ___ Uhr. Für die Kinder gibt es ab 13 Uhr (2) ___. Wir sollen (3) ___ mitbringen. Wenn es regnet, ist das Fest in der (4) ___. Kommst du mit? Liebe Grüsse, Lina",
+        "items": [
+         {
+          "prompt": "(1) Beginn",
+          "key": "11",
+          "reason_en": "Time line says 11 to 17 Uhr.",
+          "evidence": "11 bis 17 Uhr",
+          "id": "DE-M1-T1-1"
+         },
+         {
+          "prompt": "(2) Programm ab 13 Uhr",
+          "key": "Kinderschminken",
+          "reason_en": "Face painting starts at 13 Uhr.",
+          "evidence": "Kinderschminken ab 13 Uhr",
+          "id": "DE-M1-T1-2"
+         },
+         {
+          "prompt": "(3) mitbringen",
+          "key": "einen Salat oder einen Kuchen",
+          "reason_en": "Guests are asked to bring a salad or a cake.",
+          "evidence": "einen Salat oder einen Kuchen",
+          "also_accept": [
+           "Salat",
+           "Kuchen"
+          ],
+          "id": "DE-M1-T1-3"
+         },
+         {
+          "prompt": "(4) bei Regen",
+          "key": "Turnhalle",
+          "reason_en": "In rain the party moves to the gym.",
+          "evidence": "in der Turnhalle statt",
+          "id": "DE-M1-T1-4"
+         }
+        ],
+        "id": "DE-M1-T1",
+        "task": "T1"
+       },
+       {
+        "instruction": "Sie möchten in Ihrer Gemeinde einen Velokurs für Erwachsene besuchen. Füllen Sie das Formular aus.",
+        "form_fields": [
+         "Name",
+         "Vorname",
+         "Adresse",
+         "Telefon",
+         "Kurstag (Samstag oder Sonntag)"
+        ],
+        "model_persona": "Samira Okafor, Seestrasse 12, 8610 Uster",
+        "model_answer": {
+         "Name": "Okafor",
+         "Vorname": "Samira",
+         "Adresse": "Seestrasse 12, 8610 Uster",
+         "Telefon": "079 000 00 00 (Beispiel)",
+         "Kurstag (Samstag oder Sonntag)": "Samstag"
+        },
+        "id": "DE-M1-T2",
+        "task": "T2"
+       }
+      ]
+     },
+     {
+      "module": "M2",
+      "level": "A2",
+      "weight_pct": 33.5,
+      "tasks": [
+       {
+        "instruction": "Lesen Sie den Text. Unterstreichen Sie die Informationen 1 bis 5.",
+        "text": "Ludothek Uster – Spiele ausleihen statt kaufen\nIn der Ludothek können Familien Spiele, Puzzles und Fahrzeuge für Kinder ausleihen. Die Ludothek ist am Mittwoch von 14 bis 18 Uhr und am Samstag von 9.30 bis 12 Uhr offen. Ein Abo kostet 30 Franken pro Jahr. Sie dürfen ein Spiel drei Wochen behalten. Für die erste Ausleihe bringen Sie bitte einen Ausweis mit. Ein Kindervelo kostet 5 Franken pro Woche. In den Sommerferien ist die Ludothek geschlossen.",
+        "items": [
+         {
+          "prompt": "1 Öffnungszeit am Mittwoch",
+          "key": "von 14 bis 18 Uhr",
+          "reason_en": "Wednesday hours.",
+          "evidence": "am Mittwoch von 14 bis 18 Uhr",
+          "id": "DE-M1-T3-1"
+         },
+         {
+          "prompt": "2 Preis für ein Jahr",
+          "key": "30 Franken pro Jahr",
+          "reason_en": "The annual subscription price.",
+          "evidence": "30 Franken pro Jahr",
+          "id": "DE-M1-T3-2"
+         },
+         {
+          "prompt": "3 Wie lange man ein Spiel behalten darf",
+          "key": "drei Wochen",
+          "reason_en": "Loan period for a game.",
+          "evidence": "ein Spiel drei Wochen behalten",
+          "id": "DE-M1-T3-3"
+         },
+         {
+          "prompt": "4 Was man beim ersten Mal mitbringen muss",
+          "key": "einen Ausweis",
+          "reason_en": "ID needed for the first loan.",
+          "evidence": "bringen Sie bitte einen Ausweis mit",
+          "id": "DE-M1-T3-4"
+         },
+         {
+          "prompt": "5 Wann die Ludothek geschlossen ist",
+          "key": "In den Sommerferien",
+          "reason_en": "Closed in the summer holidays.",
+          "evidence": "In den Sommerferien ist die Ludothek geschlossen",
+          "id": "DE-M1-T3-5"
+         }
+        ],
+        "id": "DE-M1-T3",
+        "task": "T3"
+       },
+       {
+        "instruction": "Ihr Sohn Tomi (3 Jahre) soll in die Kita Sonnenblume gehen. Füllen Sie das Formular aus und schreiben Sie zu jedem Punkt einen Satz.",
+        "form_fields": [
+         "Name des Kindes",
+         "Geburtsdatum",
+         "Name der Mutter / des Vaters",
+         "Telefon",
+         "Gewünschte Tage"
+        ],
+        "additions": [
+         "Allergien oder Krankheiten des Kindes",
+         "Welche Sprachen spricht das Kind?",
+         "Wer holt das Kind ab?"
+        ],
+        "model_answer": {
+         "Name des Kindes": "Tomi Okafor",
+         "Geburtsdatum": "3. März 2024 (Beispiel)",
+         "Name der Mutter / des Vaters": "Samira Okafor",
+         "Telefon": "079 000 00 00 (Beispiel)",
+         "Gewünschte Tage": "Montag und Donnerstag"
+        },
+        "model_additions": [
+         "Tomi hat eine Allergie gegen Nüsse.",
+         "Er spricht Englisch und ein bisschen Deutsch.",
+         "Ich hole Tomi ab. Am Donnerstag holt ihn mein Mann ab."
+        ],
+        "id": "DE-M1-T4",
+        "task": "T4"
+       }
+      ]
+     },
+     {
+      "module": "M3",
+      "level": "A2",
+      "weight_pct": 39.5,
+      "tasks": [
+       {
+        "instruction": "Sie suchen eine Wohnung. Lesen Sie die zwei Inserate und ergänzen Sie die Liste.",
+        "ads": [
+         "Wohnung A – Uster Zentrum\n3½-Zimmer-Wohnung, 2. Stock mit Lift, Balkon. Mietzins Fr. 1850.– plus Fr. 220.– Nebenkosten. Frei ab 1. April. Keine Haustiere. Besichtigung: Tel. an Frau Graf, abends.",
+         "Wohnung B – Nänikon\n3-Zimmer-Wohnung im Erdgeschoss mit Gartensitzplatz. Mietzins Fr. 1620.– inkl. Nebenkosten. Katze erlaubt. Frei ab 1. Mai. Parkplatz in der Tiefgarage Fr. 120.– pro Monat."
+        ],
+        "items": [
+         {
+          "prompt": "Wohnung A: Nebenkosten",
+          "key": "Fr. 220.–",
+          "reason_en": "Ad A lists 220 francs service charges.",
+          "evidence": "plus Fr. 220.– Nebenkosten",
+          "also_accept": [
+           "220"
+          ],
+          "id": "DE-M1-T5-1"
+         },
+         {
+          "prompt": "Wohnung A: Wann frei?",
+          "key": "1. April",
+          "reason_en": "Ad A is free from 1 April.",
+          "evidence": "Frei ab 1. April",
+          "id": "DE-M1-T5-2"
+         },
+         {
+          "prompt": "Wohnung B: Stockwerk",
+          "key": "Erdgeschoss",
+          "reason_en": "Ad B is on the ground floor.",
+          "evidence": "im Erdgeschoss",
+          "id": "DE-M1-T5-3"
+         },
+         {
+          "prompt": "Wohnung B: Haustiere?",
+          "key": "Katze erlaubt",
+          "reason_en": "Ad B allows a cat.",
+          "evidence": "Katze erlaubt",
+          "also_accept": [
+           "Ja, eine Katze"
+          ],
+          "id": "DE-M1-T5-4"
+         },
+         {
+          "prompt": "Wohnung B: Preis Parkplatz",
+          "key": "Fr. 120.– pro Monat",
+          "reason_en": "Parking costs 120 per month.",
+          "evidence": "Fr. 120.– pro Monat",
+          "also_accept": [
+           "120"
+          ],
+          "id": "DE-M1-T5-5"
+         }
+        ],
+        "id": "DE-M1-T5",
+        "task": "T5"
+       },
+       {
+        "incoming": "Liebe Frau Okafor\nWir laden Sie zum Elterngespräch für Tomi ein. Termin: Dienstag, 16 Uhr, in der Kita Sonnenblume. Bitte bestätigen Sie den Termin.\nFreundliche Grüsse\nRegula Steiner, Kitaleiterin",
+        "leitpunkte": [
+         "Danken Sie für die Einladung.",
+         "Sie können am Dienstag um 16 Uhr nicht. Sagen Sie warum.",
+         "Schlagen Sie einen anderen Termin vor."
+        ],
+        "model_answer": "Liebe Frau Steiner\nVielen Dank für die Einladung zum Elterngespräch. Leider kann ich am Dienstag um 16 Uhr nicht kommen, weil ich bis 17 Uhr arbeite. Geht es auch am Donnerstag? Ich habe am Donnerstagmorgen frei und kann um 9 Uhr oder um 10 Uhr kommen. Mein Mann kommt auch mit.\nFreundliche Grüsse\nSamira Okafor",
+        "id": "DE-M1-T6",
+        "task": "T6",
+        "model_answer_words": 55
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "DE-M2",
+   "route": "A1-A2",
+   "title": "Familie und Gesundheit in Luzern",
+   "setting": "Kita, Hausarztpraxis, Einkaufen, ÖV",
+   "oral": {
+    "speaking": {
+     "duration_min_approx": 15,
+     "tasks": [
+      {
+       "level": "A1",
+       "part": "A1-1",
+       "type": "picture_sequence",
+       "topic": "Ein Morgen mit Kind",
+       "image_briefs_en": [
+        "A father helps a small girl put on her jacket and shoes in a hallway; clock shows 7:15.",
+        "Father and girl walk on the pavement (sidewalk) past a bus stop; it is raining, they have an umbrella.",
+        "At the door of a day-care centre, a carer greets the girl; the father waves goodbye.",
+        "The father at work in a warehouse, scanning boxes."
+       ],
+       "instruction": "Sehen Sie die Bilder an. Erzählen Sie: Was macht der Vater am Morgen?",
+       "model_answer": "Das ist ein Vater mit seiner Tochter. Es ist Viertel nach sieben. Das Mädchen zieht die Jacke und die Schuhe an. Dann gehen sie zu Fuss auf dem Trottoir. Es regnet, sie haben einen Schirm. Sie gehen in die Kita. Eine Frau sagt Hallo. Dann geht der Vater zur Arbeit. Er arbeitet in einem Lager.",
+       "id": "DE-M2-S1",
+       "model_answer_words": 55
+      },
+      {
+       "level": "A1",
+       "part": "A1-2",
+       "type": "react_to_person",
+       "image_brief_en": "A smiling receptionist behind the desk of a doctor's practice, holding a form and a pen.",
+       "turns": [
+        {
+         "examiner": "Grüezi. Sind Sie zum ersten Mal bei uns?",
+         "model_answer": "Grüezi. Ja, ich bin zum ersten Mal hier. Ich habe um zehn Uhr einen Termin.",
+         "model_answer_words": 15,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Wie ist Ihr Name, bitte?",
+         "model_answer": "Mein Name ist Daniel Mekonnen. Mekonnen schreibt man M-E-K-O-N-N-E-N.",
+         "model_answer_words": 9,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Haben Sie Ihre Krankenkassenkarte dabei?",
+         "model_answer": "Ja, hier ist meine Karte.",
+         "model_answer_words": 5,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Danke. Bitte nehmen Sie noch einen Moment Platz.",
+         "model_answer": "Gut, danke. Wo ist das Wartezimmer?",
+         "model_answer_words": 6,
+         "examiner_voice": "de-CH-JanNeural"
+        }
+       ],
+       "id": "DE-M2-S2"
+      },
+      {
+       "level": "A2",
+       "part": "A2-1",
+       "type": "picture_topic",
+       "topic": "Einkaufen",
+       "image_brief_en": "Inside a Swiss supermarket (no brand names): a woman with a child in the shopping trolley compares two packets at a shelf with a yellow 'Aktion' sign; in the background a self-scanning checkout.",
+       "instruction": "Thema Einkaufen. Beschreiben Sie das Bild. Erzählen Sie dann: Wie kaufen Sie ein?",
+       "model_answer": "Das Bild zeigt einen Supermarkt. Eine Frau steht vor einem Regal. Ihr Kind sitzt im Einkaufswagen. Die Frau hat zwei Packungen in der Hand und vergleicht die Preise. Dort ist ein Schild mit Aktion, also ist etwas billiger. Hinten sieht man eine Kasse zum Selberscannen. Ich kaufe meistens am Samstag ein, weil ich dann Zeit habe. Ich schaue auch oft nach Aktionen, denn das Essen in der Schweiz ist teuer. Gemüse kaufe ich gern auf dem Markt.",
+       "id": "DE-M2-S3",
+       "model_answer_words": 77
+      },
+      {
+       "level": "A2",
+       "part": "A2-2",
+       "type": "phone_call",
+       "goal": "change",
+       "role_card": "Sie haben am Freitag um 8.30 Uhr einen Termin bei Ihrer Hausärztin. Ihr Kind ist krank und Sie können nicht kommen. Rufen Sie an und verschieben Sie den Termin auf nächste Woche.",
+       "turns": [
+        {
+         "examiner": "Hausarztpraxis am Kasernenplatz, Sie sprechen mit Frau Wyss.",
+         "model_answer": "Grüezi Frau Wyss, hier ist Daniel Mekonnen. Ich habe am Freitag um halb neun einen Termin bei Frau Dr. Kunz.",
+         "model_answer_words": 20,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Ja, ich sehe den Termin. Was kann ich für Sie tun?",
+         "model_answer": "Ich möchte den Termin leider verschieben. Meine Tochter ist krank und ich muss zu Hause bleiben.",
+         "model_answer_words": 16,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Kein Problem. Nächste Woche hätte ich Dienstag um 14 Uhr oder Mittwoch um 8 Uhr.",
+         "model_answer": "Mittwoch um acht passt besser, dann kann ich nachher noch zur Arbeit.",
+         "model_answer_words": 12,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Gut, dann Mittwoch um 8 Uhr. Gute Besserung für Ihre Tochter!",
+         "model_answer": "Danke vielmals. Also Mittwoch um acht Uhr. Auf Wiederhören.",
+         "model_answer_words": 9,
+         "examiner_voice": "de-CH-JanNeural"
+        }
+       ],
+       "id": "DE-M2-S4"
+      },
+      {
+       "level": "A2",
+       "part": "A2-3",
+       "type": "open_questions",
+       "topic": "Familie und Freizeit",
+       "turns": [
+        {
+         "examiner": "Erzählen Sie von Ihrer Familie.",
+         "model_answer": "Ich bin verheiratet und wir haben zwei Kinder. Mein Sohn ist sieben und geht in die erste Klasse. Meine Tochter ist drei und geht zweimal pro Woche in die Kita.",
+         "model_answer_words": 30,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Was machen Sie mit den Kindern am Sonntag?",
+         "model_answer": "Am Sonntag gehen wir oft auf den Spielplatz oder in den Wald. Wenn es regnet, spielen wir zu Hause oder besuchen Freunde.",
+         "model_answer_words": 22,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Wo kaufen Sie am liebsten ein?",
+         "model_answer": "Ich kaufe am liebsten im grossen Laden in der Nähe ein. Er ist nicht weit und hat lange offen. Gewürze kaufe ich in einem kleinen Laden in der Stadt.",
+         "model_answer_words": 29,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Wann waren Sie das letzte Mal beim Arzt?",
+         "model_answer": "Das war im Winter. Ich hatte Fieber und Halsschmerzen. Die Ärztin hat mir Medikamente gegeben und nach einer Woche war ich wieder gesund.",
+         "model_answer_words": 23,
+         "examiner_voice": "de-CH-LeniNeural"
+        }
+       ],
+       "id": "DE-M2-S5"
+      }
+     ]
+    },
+    "listening": {
+     "duration_min_approx": 15,
+     "max_plays_per_text": 2,
+     "blocks": [
+      {
+       "level": "A1",
+       "situation": "Im Bus und im Tram",
+       "items": [
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Ansage",
+           "gender": "F",
+           "text": "Nächster Halt: Kantonsspital. Bitte steigen Sie hinten aus.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Wo ist der nächste Halt?",
+         "reason_en": "The stop announced is the cantonal hospital.",
+         "evidence": "Nächster Halt: Kantonsspital",
+         "id": "DE-M2-L01",
+         "item_number_official_style": 1,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Haltestellenschild: Bahnhof"
+          },
+          {
+           "label": "B",
+           "text": "Haltestellenschild: Schulhaus"
+          },
+          {
+           "label": "C",
+           "text": "Haltestellenschild: Kantonsspital"
+          }
+         ],
+         "key": "C"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Mann",
+           "gender": "M",
+           "text": "Entschuldigung, fährt dieser Bus zum Bahnhof?",
+           "voice": "de-CH-JanNeural"
+          },
+          {
+           "speaker": "Frau",
+           "gender": "F",
+           "text": "Nein, nehmen Sie die Nummer 8. Die fährt zum Bahnhof.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Welcher Bus fährt zum Bahnhof?",
+         "reason_en": "The woman says to take number 8.",
+         "evidence": "nehmen Sie die Nummer 8",
+         "id": "DE-M2-L02",
+         "item_number_official_style": 2,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Bus mit der Nummer 8"
+          },
+          {
+           "label": "B",
+           "text": "Bus mit der Nummer 3"
+          },
+          {
+           "label": "C",
+           "text": "Bus mit der Nummer 18"
+          }
+         ],
+         "key": "A"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Kontrolleurin",
+           "gender": "F",
+           "text": "Guten Tag, Ihr Billett bitte.",
+           "voice": "de-CH-LeniNeural"
+          },
+          {
+           "speaker": "Fahrgast",
+           "gender": "M",
+           "text": "Ich habe ein Abo. Hier, bitte.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Was zeigt der Mann?",
+         "reason_en": "He shows a season ticket (Abo).",
+         "evidence": "Ich habe ein Abo",
+         "id": "DE-M2-L03",
+         "item_number_official_style": 3,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Eine Abo-Karte"
+          },
+          {
+           "label": "B",
+           "text": "Ein Papierbillett"
+          },
+          {
+           "label": "C",
+           "text": "Einen Pass"
+          }
+         ],
+         "key": "A"
+        }
+       ]
+      },
+      {
+       "level": "A1",
+       "situation": "In der Kita",
+       "items": [
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Betreuerin",
+           "gender": "F",
+           "text": "Bitte geben Sie Ihrem Kind morgen Gummistiefel mit. Wir gehen in den Wald.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Was braucht das Kind morgen?",
+         "reason_en": "The carer asks for rubber boots because of a forest trip.",
+         "evidence": "Gummistiefel mit",
+         "id": "DE-M2-L04",
+         "item_number_official_style": 4,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Sonnenhut"
+          },
+          {
+           "label": "B",
+           "text": "Badehose und Badetuch"
+          },
+          {
+           "label": "C",
+           "text": "Gummistiefel"
+          }
+         ],
+         "key": "C"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Vater",
+           "gender": "M",
+           "text": "Ich hole Lea heute schon um drei Uhr ab, nicht um fünf.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Wann holt der Vater Lea ab?",
+         "reason_en": "He will pick her up at three, not five.",
+         "evidence": "um drei Uhr ab",
+         "id": "DE-M2-L05",
+         "item_number_official_style": 5,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Uhr: 17.00"
+          },
+          {
+           "label": "B",
+           "text": "Uhr: 15.00"
+          },
+          {
+           "label": "C",
+           "text": "Uhr: 13.00"
+          }
+         ],
+         "key": "B"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Betreuerin",
+           "gender": "F",
+           "text": "Lea hat heute gut gegessen. Am Nachmittag hat sie lange geschlafen.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Was hat Lea am Nachmittag gemacht?",
+         "reason_en": "The carer says she slept a long time in the afternoon.",
+         "evidence": "Am Nachmittag hat sie lange geschlafen",
+         "id": "DE-M2-L06",
+         "item_number_official_style": 6,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Ein Kind malt am Tisch"
+          },
+          {
+           "label": "B",
+           "text": "Ein Kind schläft auf einer Matratze"
+          },
+          {
+           "label": "C",
+           "text": "Ein Kind spielt im Sand"
+          }
+         ],
+         "key": "B"
+        }
+       ]
+      },
+      {
+       "level": "A2",
+       "situation": "Einkaufen",
+       "items": [
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Ansage",
+           "gender": "F",
+           "text": "Liebe Kundinnen und Kunden, heute in Aktion: Erdbeeren aus der Region, 500 Gramm für nur 3 Franken 90. Das Angebot gilt nur heute.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Was ist heute billiger?",
+         "reason_en": "Local strawberries are on special at 3.90.",
+         "evidence": "Erdbeeren aus der Region, 500 Gramm für nur 3 Franken 90",
+         "id": "DE-M2-L07",
+         "item_number_official_style": 7,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Schale Erdbeeren, Fr. 9.30"
+          },
+          {
+           "label": "B",
+           "text": "Schale Kirschen, Fr. 3.90"
+          },
+          {
+           "label": "C",
+           "text": "Schale Erdbeeren, Fr. 3.90"
+          }
+         ],
+         "key": "C"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Kunde",
+           "gender": "M",
+           "text": "Ich möchte diese Schuhe zurückgeben. Sie sind zu klein.",
+           "voice": "de-CH-JanNeural"
+          },
+          {
+           "speaker": "Verkäuferin",
+           "gender": "F",
+           "text": "Haben Sie die Quittung? Dann bekommen Sie das Geld zurück. Oder möchten Sie lieber eine grössere Nummer?",
+           "voice": "de-CH-LeniNeural"
+          },
+          {
+           "speaker": "Kunde",
+           "gender": "M",
+           "text": "Lieber eine grössere Nummer, bitte.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Was bekommt der Kunde?",
+         "reason_en": "He prefers a bigger size rather than a refund.",
+         "evidence": "Lieber eine grössere Nummer",
+         "id": "DE-M2-L08",
+         "item_number_official_style": 8,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Einen Gutschein"
+          },
+          {
+           "label": "B",
+           "text": "Die gleichen Schuhe eine Nummer grösser"
+          },
+          {
+           "label": "C",
+           "text": "Das Geld zurück"
+          }
+         ],
+         "key": "B"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Frau",
+           "gender": "F",
+           "text": "Hat der Laden am Sonntag offen?",
+           "voice": "de-CH-LeniNeural"
+          },
+          {
+           "speaker": "Mann",
+           "gender": "M",
+           "text": "Nein, am Sonntag ist zu. Aber der Laden im Bahnhof hat jeden Tag bis 21 Uhr offen.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Wo kann die Frau am Sonntag einkaufen?",
+         "reason_en": "The shop in the station opens every day.",
+         "evidence": "der Laden im Bahnhof hat jeden Tag bis 21 Uhr offen",
+         "id": "DE-M2-L09",
+         "item_number_official_style": 9,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Markt auf dem Platz"
+          },
+          {
+           "label": "B",
+           "text": "Laden im Bahnhof"
+          },
+          {
+           "label": "C",
+           "text": "Laden im Quartier"
+          }
+         ],
+         "key": "B"
+        }
+       ]
+      },
+      {
+       "level": "A2",
+       "situation": "Krank sein",
+       "items": [
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Mann",
+           "gender": "M",
+           "text": "Grüezi, hier ist Mehmet Aydin. Ich bin heute krank und kann nicht zur Arbeit kommen. Ich habe Fieber. Ich gehe am Nachmittag zum Arzt und bringe dann ein Arztzeugnis.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Was macht Herr Aydin am Nachmittag?",
+         "reason_en": "He says he will see the doctor in the afternoon.",
+         "evidence": "Ich gehe am Nachmittag zum Arzt",
+         "id": "DE-M2-L10",
+         "item_number_official_style": 10,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Er geht in eine Arztpraxis"
+          },
+          {
+           "label": "B",
+           "text": "Er geht in die Apotheke"
+          },
+          {
+           "label": "C",
+           "text": "Er geht zur Arbeit"
+          }
+         ],
+         "key": "A"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Ärztin",
+           "gender": "F",
+           "text": "Sie haben eine Grippe. Bleiben Sie drei Tage zu Hause und trinken Sie viel Tee.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Was soll der Patient trinken?",
+         "reason_en": "The doctor recommends a lot of tea.",
+         "evidence": "trinken Sie viel Tee",
+         "id": "DE-M2-L11",
+         "item_number_official_style": 11,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Tasse Tee"
+          },
+          {
+           "label": "B",
+           "text": "Glas Milch"
+          },
+          {
+           "label": "C",
+           "text": "Flasche Cola"
+          }
+         ],
+         "key": "A"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Apotheker",
+           "gender": "M",
+           "text": "Diese Salbe ist für die Haut. Zweimal am Tag dünn auftragen, am Morgen und am Abend.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Wie oft braucht man die Salbe?",
+         "reason_en": "Twice a day, morning and evening.",
+         "evidence": "am Morgen und am Abend",
+         "id": "DE-M2-L12",
+         "item_number_official_style": 12,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Drei Uhren (dreimal am Tag)"
+          },
+          {
+           "label": "B",
+           "text": "Nur Sonne (nur am Morgen)"
+          },
+          {
+           "label": "C",
+           "text": "Sonne und Mond (morgens und abends)"
+          }
+         ],
+         "key": "C"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "written": {
+    "duration_min": 60,
+    "modules": [
+     {
+      "module": "M1",
+      "level": "A1",
+      "weight_pct": 27,
+      "tasks": [
+       {
+        "announcement": "Kinderflohmarkt im Gemeinschaftszentrum\nVerkaufen und kaufen Sie Kinderkleider, Spielsachen und Bücher!\nWann: Sonntag, 10 bis 15 Uhr\nWo: Gemeinschaftszentrum Maihof, grosser Saal\nEin Tisch kostet 10 Franken. Anmeldung bis Mittwoch per E-Mail.\nIm Café gibt es Kaffee und Kuchen.",
+        "message_frame": "Hoi Elif! Am Sonntag ist ein Kinderflohmarkt im (1) ___. Er dauert von 10 bis (2) ___ Uhr. Ein Tisch kostet (3) ___. Man muss sich bis (4) ___ anmelden. Machen wir zusammen einen Tisch? Gruss, Daniel",
+        "items": [
+         {
+          "prompt": "(1) Ort",
+          "key": "Gemeinschaftszentrum Maihof",
+          "reason_en": "Place of the flea market.",
+          "evidence": "Gemeinschaftszentrum Maihof",
+          "also_accept": [
+           "Gemeinschaftszentrum"
+          ],
+          "id": "DE-M2-T1-1"
+         },
+         {
+          "prompt": "(2) Ende",
+          "key": "15",
+          "reason_en": "It ends at 15 Uhr.",
+          "evidence": "10 bis 15 Uhr",
+          "id": "DE-M2-T1-2"
+         },
+         {
+          "prompt": "(3) Preis Tisch",
+          "key": "10 Franken",
+          "reason_en": "A table costs 10 francs.",
+          "evidence": "Ein Tisch kostet 10 Franken",
+          "id": "DE-M2-T1-3"
+         },
+         {
+          "prompt": "(4) Anmeldung bis",
+          "key": "Mittwoch",
+          "reason_en": "Registration deadline is Wednesday.",
+          "evidence": "Anmeldung bis Mittwoch",
+          "id": "DE-M2-T1-4"
+         }
+        ],
+        "id": "DE-M2-T1",
+        "task": "T1"
+       },
+       {
+        "instruction": "Sie möchten eine Kundenkarte für die Stadtbibliothek. Füllen Sie das Formular aus.",
+        "form_fields": [
+         "Name",
+         "Vorname",
+         "Geburtsdatum",
+         "Strasse, Nr.",
+         "PLZ, Ort"
+        ],
+        "model_persona": "Daniel Mekonnen, Bruchstrasse 40, 6003 Luzern",
+        "model_answer": {
+         "Name": "Mekonnen",
+         "Vorname": "Daniel",
+         "Geburtsdatum": "14.09.1990 (Beispiel)",
+         "Strasse, Nr.": "Bruchstrasse 40",
+         "PLZ, Ort": "6003 Luzern"
+        },
+        "id": "DE-M2-T2",
+        "task": "T2"
+       }
+      ]
+     },
+     {
+      "module": "M2",
+      "level": "A2",
+      "weight_pct": 33.5,
+      "tasks": [
+       {
+        "instruction": "Lesen Sie die Information der Gemeinde. Unterstreichen Sie die Informationen 1 bis 5.",
+        "text": "Mütter- und Väterberatung\nHaben Sie Fragen zum Schlafen, Essen oder zur Entwicklung Ihres Babys? Die Mütter- und Väterberatung hilft Ihnen gratis. Die Beratung ist für Familien mit Kindern bis fünf Jahre. Sie findet jeden Dienstag von 13.30 bis 16.30 Uhr im Pfarreisaal statt. Sie brauchen keinen Termin. Bringen Sie bitte das Gesundheitsheft Ihres Kindes mit. Sie können auch telefonisch eine Beratung bekommen, am Montag bis Freitag von 8 bis 10 Uhr. Eine Dolmetscherin können Sie im Voraus bestellen.",
+        "items": [
+         {
+          "prompt": "1 Was die Beratung kostet",
+          "key": "gratis",
+          "reason_en": "The counselling is free.",
+          "evidence": "hilft Ihnen gratis",
+          "id": "DE-M2-T3-1"
+         },
+         {
+          "prompt": "2 Bis zu welchem Alter",
+          "key": "Kindern bis fünf Jahre",
+          "reason_en": "Age limit of the children.",
+          "evidence": "mit Kindern bis fünf Jahre",
+          "id": "DE-M2-T3-2"
+         },
+         {
+          "prompt": "3 Wo die Beratung stattfindet",
+          "key": "im Pfarreisaal",
+          "reason_en": "Location of the counselling.",
+          "evidence": "im Pfarreisaal statt",
+          "id": "DE-M2-T3-3"
+         },
+         {
+          "prompt": "4 Was man mitbringen muss",
+          "key": "das Gesundheitsheft Ihres Kindes",
+          "reason_en": "Item to bring.",
+          "evidence": "das Gesundheitsheft Ihres Kindes mit",
+          "id": "DE-M2-T3-4"
+         },
+         {
+          "prompt": "5 Zeit für die Telefonberatung",
+          "key": "am Montag bis Freitag von 8 bis 10 Uhr",
+          "reason_en": "Phone counselling hours.",
+          "evidence": "am Montag bis Freitag von 8 bis 10 Uhr",
+          "id": "DE-M2-T3-5"
+         }
+        ],
+        "id": "DE-M2-T3",
+        "task": "T3"
+       },
+       {
+        "instruction": "Sie möchten Ihren Sohn (7 Jahre) für den Schwimmkurs der Gemeinde anmelden. Füllen Sie das Formular aus und schreiben Sie zu jedem Punkt einen Satz.",
+        "form_fields": [
+         "Name des Kindes",
+         "Alter",
+         "Klasse",
+         "Telefon Eltern",
+         "Kurs (Anfänger / Fortgeschrittene)"
+        ],
+        "additions": [
+         "Kann Ihr Kind schon ein bisschen schwimmen?",
+         "Hat Ihr Kind gesundheitliche Probleme?",
+         "Wie kommt Ihr Kind zum Hallenbad?"
+        ],
+        "model_answer": {
+         "Name des Kindes": "Noah Mekonnen",
+         "Alter": "7",
+         "Klasse": "1. Klasse",
+         "Telefon Eltern": "079 000 00 00 (Beispiel)",
+         "Kurs (Anfänger / Fortgeschrittene)": "Anfänger"
+        },
+        "model_additions": [
+         "Noah kann noch nicht schwimmen, aber er spielt gern im Wasser.",
+         "Er hat Asthma und braucht manchmal sein Spray.",
+         "Ich bringe ihn mit dem Bus zum Hallenbad."
+        ],
+        "id": "DE-M2-T4",
+        "task": "T4"
+       }
+      ]
+     },
+     {
+      "module": "M3",
+      "level": "A2",
+      "weight_pct": 39.5,
+      "tasks": [
+       {
+        "instruction": "Sie suchen einen Platz in einer Kita. Lesen Sie die zwei Inserate und ergänzen Sie die Liste.",
+        "ads": [
+         "Kita Regenbogen, Luzern-Würzenbach\nFür Kinder von 3 Monaten bis zum Kindergarten. Offen Montag bis Freitag, 6.45 bis 18.30 Uhr. Freie Plätze am Montag und Freitag. Mittagessen frisch gekocht. Ein Tag kostet Fr. 128.–; die Stadt gibt Betreuungsgutscheine.",
+         "Spielgruppe Zwergli, Kriens\nFür Kinder ab 2½ Jahren. Zwei Vormittage pro Woche, 8.30 bis 11.30 Uhr. Wir spielen viel draussen, auch bei Regen. Preis: Fr. 210.– pro Monat. Znüni bitte selber mitgeben."
+        ],
+        "items": [
+         {
+          "prompt": "Kita Regenbogen: Öffnungszeit am Abend bis",
+          "key": "18.30 Uhr",
+          "reason_en": "Closing time.",
+          "evidence": "6.45 bis 18.30 Uhr",
+          "id": "DE-M2-T5-1"
+         },
+         {
+          "prompt": "Kita Regenbogen: freie Tage",
+          "key": "Montag und Freitag",
+          "reason_en": "Days with free places.",
+          "evidence": "Freie Plätze am Montag und Freitag",
+          "id": "DE-M2-T5-2"
+         },
+         {
+          "prompt": "Kita Regenbogen: Preis pro Tag",
+          "key": "Fr. 128.–",
+          "reason_en": "Price per day.",
+          "evidence": "Ein Tag kostet Fr. 128.–",
+          "also_accept": [
+           "128"
+          ],
+          "id": "DE-M2-T5-3"
+         },
+         {
+          "prompt": "Spielgruppe Zwergli: Alter",
+          "key": "ab 2½ Jahren",
+          "reason_en": "Minimum age.",
+          "evidence": "Für Kinder ab 2½ Jahren",
+          "id": "DE-M2-T5-4"
+         },
+         {
+          "prompt": "Spielgruppe Zwergli: Was muss man mitgeben?",
+          "key": "Znüni",
+          "reason_en": "Parents give the morning snack.",
+          "evidence": "Znüni bitte selber mitgeben",
+          "id": "DE-M2-T5-5"
+         }
+        ],
+        "id": "DE-M2-T5",
+        "task": "T5"
+       },
+       {
+        "incoming": "Guten Tag Herr Mekonnen\nIhre Tochter Lea hat am Mittwoch um 10.30 Uhr einen Termin für die Kontrolle beim Kinderarzt. Bitte geben Sie uns Bescheid, ob der Termin passt.\nFreundliche Grüsse\nPraxis Dr. Hofer",
+        "leitpunkte": [
+         "Sagen Sie, dass der Termin nicht passt.",
+         "Fragen Sie nach einem Termin am Nachmittag.",
+         "Fragen Sie, was Sie mitbringen müssen."
+        ],
+        "model_answer": "Guten Tag\nVielen Dank für Ihre Nachricht. Leider passt der Termin am Mittwoch um 10.30 Uhr nicht, weil ich am Morgen arbeiten muss. Haben Sie vielleicht einen Termin am Nachmittag? Ab 14 Uhr kann ich immer kommen. Muss ich etwas mitbringen, zum Beispiel das Impfbüchlein?\nFreundliche Grüsse\nDaniel Mekonnen",
+        "id": "DE-M2-T6",
+        "task": "T6",
+        "model_answer_words": 49
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "DE-M3",
+   "route": "A1-A2",
+   "title": "Arbeit und Velo in St. Gallen",
+   "setting": "Arbeitsplatz Restaurant/Reinigung, Velo, Post, Freizeit",
+   "oral": {
+    "speaking": {
+     "duration_min_approx": 15,
+     "tasks": [
+      {
+       "level": "A1",
+       "part": "A1-1",
+       "type": "picture_sequence",
+       "topic": "Ein Arbeitstag",
+       "image_briefs_en": [
+        "A young man unlocks his bicycle in front of an apartment building; early morning.",
+        "He arrives at a restaurant kitchen and puts on a white apron.",
+        "He washes vegetables and cuts carrots at a steel counter.",
+        "Afternoon: he sits in a park with a sandwich and a phone, smiling."
+       ],
+       "instruction": "Sehen Sie die Bilder an. Erzählen Sie: Was macht der Mann heute?",
+       "model_answer": "Der Mann fährt am Morgen mit dem Velo zur Arbeit. Er arbeitet in einem Restaurant. In der Küche zieht er eine Schürze an. Er wäscht Gemüse und schneidet Rüebli. Am Nachmittag hat er Pause. Er sitzt im Park, isst ein Sandwich und telefoniert.",
+       "id": "DE-M3-S1",
+       "model_answer_words": 43
+      },
+      {
+       "level": "A1",
+       "part": "A1-2",
+       "type": "react_to_person",
+       "image_brief_en": "A woman behind a post office counter smiles at the viewer; a parcel lies on the scale.",
+       "turns": [
+        {
+         "examiner": "Grüezi, was darf es sein?",
+         "model_answer": "Grüezi. Ich möchte dieses Paket nach Portugal schicken.",
+         "model_answer_words": 8,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Gern. Möchten Sie es normal oder express schicken?",
+         "model_answer": "Normal, bitte. Es ist nicht dringend.",
+         "model_answer_words": 6,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Das macht 38 Franken. Zahlen Sie bar oder mit Karte?",
+         "model_answer": "Mit Karte, bitte.",
+         "model_answer_words": 3,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Brauchen Sie noch Briefmarken?",
+         "model_answer": "Ja, bitte, zehn Briefmarken für die Schweiz.",
+         "model_answer_words": 7,
+         "examiner_voice": "de-CH-JanNeural"
+        }
+       ],
+       "id": "DE-M3-S2"
+      },
+      {
+       "level": "A2",
+       "part": "A2-1",
+       "type": "picture_topic",
+       "topic": "Arbeit",
+       "image_brief_en": "Office cleaning at night: a woman with a cleaning trolley vacuums an open-plan office; through the window city lights; a colleague empties waste bins.",
+       "instruction": "Thema Arbeit. Beschreiben Sie das Bild. Erzählen Sie dann von Ihrer Arbeit oder Ihrer Arbeitssuche.",
+       "model_answer": "Auf dem Bild ist es Abend, draussen sieht man die Lichter der Stadt. Zwei Personen putzen ein Büro. Die Frau saugt den Boden und neben ihr steht ein Wagen mit Putzmitteln. Ein Mann leert die Abfalleimer. Ich denke, die Arbeit ist anstrengend, aber das Team arbeitet gut zusammen. Ich arbeite auch im Reinigungsdienst, in einer Schule. Ich beginne um 16 Uhr, wenn die Kinder nach Hause gehen. Meine Arbeit gefällt mir, aber ich möchte später gern eine Ausbildung machen.",
+       "id": "DE-M3-S3",
+       "model_answer_words": 79
+      },
+      {
+       "level": "A2",
+       "part": "A2-2",
+       "type": "phone_call",
+       "goal": "cancel",
+       "role_card": "Sie haben morgen um 18 Uhr einen Termin in der Velowerkstatt (Service für Ihr Velo). Sie müssen morgen länger arbeiten. Rufen Sie an, sagen Sie den Termin ab und fragen Sie, wann Sie das Velo bringen können.",
+       "turns": [
+        {
+         "examiner": "Velowerkstatt Rad und Tat, Hasler, grüezi.",
+         "model_answer": "Grüezi Herr Hasler, hier ist Luis Moreira. Ich habe morgen um 18 Uhr einen Termin für den Velo-Service.",
+         "model_answer_words": 18,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Ja, genau, Moreira, um sechs.",
+         "model_answer": "Leider muss ich den Termin absagen. Ich muss morgen länger arbeiten.",
+         "model_answer_words": 11,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Schade. Möchten Sie einen neuen Termin?",
+         "model_answer": "Ja, gern. Kann ich das Velo vielleicht am Samstagmorgen bringen?",
+         "model_answer_words": 10,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Samstag ab 9 Uhr geht. Dann ist es am Dienstag fertig.",
+         "model_answer": "Super, dann bringe ich es am Samstag um neun. Vielen Dank und auf Wiederhören.",
+         "model_answer_words": 14,
+         "examiner_voice": "de-CH-JanNeural"
+        }
+       ],
+       "id": "DE-M3-S4"
+      },
+      {
+       "level": "A2",
+       "part": "A2-3",
+       "type": "open_questions",
+       "topic": "Arbeit und Freizeit",
+       "turns": [
+        {
+         "examiner": "Was haben Sie in Ihrem Heimatland gearbeitet?",
+         "model_answer": "In Portugal habe ich als Kellner in einem Hotel gearbeitet. Ich war dort fünf Jahre. Die Arbeit hat mir gefallen.",
+         "model_answer_words": 20,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Wie sieht ein normaler Arbeitstag bei Ihnen aus?",
+         "model_answer": "Ich stehe um sechs auf und fahre mit dem Velo zur Arbeit. Ich arbeite von sieben bis vier, mit einer Stunde Mittagspause.",
+         "model_answer_words": 22,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Was machen Sie nach der Arbeit?",
+         "model_answer": "Nach der Arbeit gehe ich oft joggen oder ich treffe Freunde. Zweimal pro Woche besuche ich einen Deutschkurs.",
+         "model_answer_words": 18,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Fahren Sie gern Velo? Warum?",
+         "model_answer": "Ja, sehr gern. Velofahren ist günstig und gesund. Nur im Winter nehme ich den Bus, weil es kalt und rutschig ist.",
+         "model_answer_words": 21,
+         "examiner_voice": "de-CH-LeniNeural"
+        }
+       ],
+       "id": "DE-M3-S5"
+      }
+     ]
+    },
+    "listening": {
+     "duration_min_approx": 15,
+     "max_plays_per_text": 2,
+     "blocks": [
+      {
+       "level": "A1",
+       "situation": "Auf der Post",
+       "items": [
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Angestellte",
+           "gender": "F",
+           "text": "Ihr Paket wiegt 3 Kilo. Das kostet 9 Franken 70.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Wie schwer ist das Paket?",
+         "reason_en": "The clerk says it weighs 3 kilos.",
+         "evidence": "Ihr Paket wiegt 3 Kilo",
+         "id": "DE-M3-L01",
+         "item_number_official_style": 1,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Waage zeigt 3 kg"
+          },
+          {
+           "label": "B",
+           "text": "Waage zeigt 30 kg"
+          },
+          {
+           "label": "C",
+           "text": "Waage zeigt 13 kg"
+          }
+         ],
+         "key": "A"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Kunde",
+           "gender": "M",
+           "text": "Ich möchte bitte eine Briefmarke für diesen Brief nach Italien.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Wohin schickt der Mann den Brief?",
+         "reason_en": "The letter goes to Italy.",
+         "evidence": "nach Italien",
+         "id": "DE-M3-L02",
+         "item_number_official_style": 2,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Brief mit Flagge Frankreich"
+          },
+          {
+           "label": "B",
+           "text": "Brief mit Flagge Spanien"
+          },
+          {
+           "label": "C",
+           "text": "Brief mit Flagge Italien"
+          }
+         ],
+         "key": "C"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Angestellte",
+           "gender": "F",
+           "text": "Die Post ist am Samstag nur bis 12 Uhr offen.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Bis wann ist die Post am Samstag offen?",
+         "reason_en": "Saturday opening ends at noon.",
+         "evidence": "nur bis 12 Uhr offen",
+         "id": "DE-M3-L03",
+         "item_number_official_style": 3,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Uhr: 10.00"
+          },
+          {
+           "label": "B",
+           "text": "Uhr: 17.00"
+          },
+          {
+           "label": "C",
+           "text": "Uhr: 12.00"
+          }
+         ],
+         "key": "C"
+        }
+       ]
+      },
+      {
+       "level": "A1",
+       "situation": "Am Arbeitsplatz",
+       "items": [
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Chef",
+           "gender": "M",
+           "text": "Morgen beginnst du um sechs Uhr, nicht um sieben. Wir haben viele Gäste.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Wann beginnt die Arbeit morgen?",
+         "reason_en": "The boss moves the start to six.",
+         "evidence": "Morgen beginnst du um sechs Uhr",
+         "id": "DE-M3-L04",
+         "item_number_official_style": 4,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Uhr: 7.00"
+          },
+          {
+           "label": "B",
+           "text": "Uhr: 6.00"
+          },
+          {
+           "label": "C",
+           "text": "Uhr: 16.00"
+          }
+         ],
+         "key": "B"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Kollegin",
+           "gender": "F",
+           "text": "Die Schürzen sind im Schrank links, neben der Tür.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Wo sind die Schürzen?",
+         "reason_en": "Aprons are in the cupboard next to the door.",
+         "evidence": "im Schrank links, neben der Tür",
+         "id": "DE-M3-L05",
+         "item_number_official_style": 5,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Tisch in der Mitte der Küche"
+          },
+          {
+           "label": "B",
+           "text": "Schrank neben einer Tür"
+          },
+          {
+           "label": "C",
+           "text": "Schrank unter einem Fenster"
+          }
+         ],
+         "key": "B"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Kollege",
+           "gender": "M",
+           "text": "Ich esse am Mittag immer Suppe und ein Stück Brot.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Was isst der Kollege am Mittag?",
+         "reason_en": "He says soup and a piece of bread.",
+         "evidence": "immer Suppe und ein Stück Brot",
+         "id": "DE-M3-L06",
+         "item_number_official_style": 6,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Suppe und Brot"
+          },
+          {
+           "label": "B",
+           "text": "Salat mit Poulet"
+          },
+          {
+           "label": "C",
+           "text": "Pizza"
+          }
+         ],
+         "key": "A"
+        }
+       ]
+      },
+      {
+       "level": "A2",
+       "situation": "Velo und Verkehr",
+       "items": [
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Polizistin",
+           "gender": "F",
+           "text": "Sie fahren hier auf dem Trottoir. Das ist nicht erlaubt. Bitte fahren Sie auf der Strasse oder auf dem Veloweg.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Wo darf der Mann Velo fahren?",
+         "reason_en": "Riding on the pavement is forbidden; road or bike lane is allowed.",
+         "evidence": "auf der Strasse oder auf dem Veloweg",
+         "id": "DE-M3-L07",
+         "item_number_official_style": 7,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Velo auf dem Trottoir"
+          },
+          {
+           "label": "B",
+           "text": "Velo auf einem Veloweg"
+          },
+          {
+           "label": "C",
+           "text": "Velo im Park auf dem Rasen"
+          }
+         ],
+         "key": "B"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Verkäufer",
+           "gender": "M",
+           "text": "Dieses Velo ist gebraucht, aber in gutem Zustand. Es kostet 350 Franken. Das Schloss schenke ich Ihnen dazu.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Was bekommt die Kundin gratis?",
+         "reason_en": "The seller gives the lock for free.",
+         "evidence": "Das Schloss schenke ich Ihnen dazu",
+         "id": "DE-M3-L08",
+         "item_number_official_style": 8,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Eine Velolampe"
+          },
+          {
+           "label": "B",
+           "text": "Ein Velohelm"
+          },
+          {
+           "label": "C",
+           "text": "Ein Schloss"
+          }
+         ],
+         "key": "C"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Frau",
+           "gender": "F",
+           "text": "Hast du mein Velo gesehen? Ich habe es gestern vor dem Bahnhof parkiert.",
+           "voice": "de-CH-LeniNeural"
+          },
+          {
+           "speaker": "Mann",
+           "gender": "M",
+           "text": "Am Bahnhof räumt die Stadt am Montag die Velos weg, die falsch stehen. Schau mal im Veloparking unter dem Bahnhof.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Wo soll die Frau ihr Velo suchen?",
+         "reason_en": "He suggests the bike parking under the station.",
+         "evidence": "im Veloparking unter dem Bahnhof",
+         "id": "DE-M3-L09",
+         "item_number_official_style": 9,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Velos in einem Parking unter dem Bahnhof"
+          },
+          {
+           "label": "B",
+           "text": "Velos vor einem Laden"
+          },
+          {
+           "label": "C",
+           "text": "Velos vor einer Schule"
+          }
+         ],
+         "key": "A"
+        }
+       ]
+      },
+      {
+       "level": "A2",
+       "situation": "Freizeit",
+       "items": [
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Ansage",
+           "gender": "F",
+           "text": "Das Hallenbad ist wegen Reinigung bis Sonntag geschlossen. Das Freibad ist ab heute offen.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Was ist ab heute offen?",
+         "reason_en": "The outdoor pool opens today; the indoor pool is closed.",
+         "evidence": "Das Freibad ist ab heute offen",
+         "id": "DE-M3-L10",
+         "item_number_official_style": 10,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Freibad mit Sonne"
+          },
+          {
+           "label": "B",
+           "text": "Hallenbad mit Rutschbahn"
+          },
+          {
+           "label": "C",
+           "text": "Eisbahn"
+          }
+         ],
+         "key": "A"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Mann",
+           "gender": "M",
+           "text": "Wir spielen jeden Donnerstagabend Fussball in der Turnhalle. Komm doch mit! Du brauchst nur Hallenschuhe.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Was braucht man für das Fussballspiel?",
+         "reason_en": "Only indoor shoes are needed.",
+         "evidence": "Du brauchst nur Hallenschuhe",
+         "id": "DE-M3-L11",
+         "item_number_official_style": 11,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Ein Trikot"
+          },
+          {
+           "label": "B",
+           "text": "Hallenschuhe"
+          },
+          {
+           "label": "C",
+           "text": "Fussballschuhe mit Stollen"
+          }
+         ],
+         "key": "B"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Frau",
+           "gender": "F",
+           "text": "Für die Wanderung am Samstag nehmen wir den Zug um 8.12 Uhr. Wir treffen uns um acht beim Billettautomaten.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Wo treffen sich die Leute?",
+         "reason_en": "They meet at the ticket machine.",
+         "evidence": "beim Billettautomaten",
+         "id": "DE-M3-L12",
+         "item_number_official_style": 12,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Bei einer Bushaltestelle"
+          },
+          {
+           "label": "B",
+           "text": "Bei einem Kiosk"
+          },
+          {
+           "label": "C",
+           "text": "Bei einem Billettautomaten"
+          }
+         ],
+         "key": "C"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "written": {
+    "duration_min": 60,
+    "modules": [
+     {
+      "module": "M1",
+      "level": "A1",
+      "weight_pct": 27,
+      "tasks": [
+       {
+        "announcement": "Velobörse St. Gallen\nGebrauchte Velos kaufen und verkaufen\nSamstag auf dem Marktplatz, 9 bis 14 Uhr\nVelos bringen: 8 bis 10 Uhr. Gebühr: 10 % vom Verkaufspreis.\nGratis-Check: Unsere Mechaniker prüfen Bremsen und Licht.\nNur Barzahlung oder TWINT.",
+        "message_frame": "Hoi Fatma, am Samstag ist eine Velobörse auf dem (1) ___. Wir müssen das alte Velo zwischen 8 und (2) ___ Uhr bringen. Die Mechaniker prüfen gratis die (3) ___ und das Licht. Man kann bar oder mit (4) ___ bezahlen. Bis bald, Luis",
+        "items": [
+         {
+          "prompt": "(1) Ort",
+          "key": "Marktplatz",
+          "reason_en": "The bike sale is on the market square.",
+          "evidence": "auf dem Marktplatz",
+          "id": "DE-M3-T1-1"
+         },
+         {
+          "prompt": "(2) Velos bringen bis",
+          "key": "10",
+          "reason_en": "Bikes must be brought from 8 to 10.",
+          "evidence": "Velos bringen: 8 bis 10 Uhr",
+          "id": "DE-M3-T1-2"
+         },
+         {
+          "prompt": "(3) Gratis-Check",
+          "key": "Bremsen",
+          "reason_en": "Brakes and lights are checked free.",
+          "evidence": "prüfen Bremsen und Licht",
+          "id": "DE-M3-T1-3"
+         },
+         {
+          "prompt": "(4) Zahlung",
+          "key": "TWINT",
+          "reason_en": "Cash or TWINT only.",
+          "evidence": "Nur Barzahlung oder TWINT",
+          "id": "DE-M3-T1-4"
+         }
+        ],
+        "id": "DE-M3-T1",
+        "task": "T1"
+       },
+       {
+        "instruction": "Sie möchten eine Parkkarte für Ihr Velo im Veloparking am Bahnhof. Füllen Sie das Formular aus.",
+        "form_fields": [
+         "Name",
+         "Vorname",
+         "E-Mail",
+         "Natelnummer",
+         "Abo (Monat / Jahr)"
+        ],
+        "model_persona": "Luis Moreira, St. Gallen",
+        "model_answer": {
+         "Name": "Moreira",
+         "Vorname": "Luis",
+         "E-Mail": "luis.moreira@example.ch",
+         "Natelnummer": "078 000 00 00 (Beispiel)",
+         "Abo (Monat / Jahr)": "Jahr"
+        },
+        "id": "DE-M3-T2",
+        "task": "T2"
+       }
+      ]
+     },
+     {
+      "module": "M2",
+      "level": "A2",
+      "weight_pct": 33.5,
+      "tasks": [
+       {
+        "instruction": "Lesen Sie die Information für neue Mitarbeitende. Unterstreichen Sie die Informationen 1 bis 5.",
+        "text": "Willkommen im Team der Kantine Lerchenfeld!\nIhre Arbeitskleidung bekommen Sie am ersten Tag beim Empfang. Die Kleidung waschen wir für Sie; legen Sie sie am Freitag in den grauen Korb. Das Mittagessen für Mitarbeitende kostet 7 Franken. Ihre Pause dauert 30 Minuten. Wenn Sie krank sind, rufen Sie bis 6.30 Uhr Ihre Teamleiterin an. Ein Arztzeugnis brauchen wir ab dem dritten Krankheitstag.",
+        "items": [
+         {
+          "prompt": "1 Wo man die Arbeitskleidung bekommt",
+          "key": "beim Empfang",
+          "reason_en": "Clothes are handed out at reception.",
+          "evidence": "am ersten Tag beim Empfang",
+          "id": "DE-M3-T3-1"
+         },
+         {
+          "prompt": "2 Wohin man die schmutzige Kleidung legt",
+          "key": "in den grauen Korb",
+          "reason_en": "Dirty clothes go in the grey basket.",
+          "evidence": "in den grauen Korb",
+          "id": "DE-M3-T3-2"
+         },
+         {
+          "prompt": "3 Preis des Mittagessens",
+          "key": "7 Franken",
+          "reason_en": "Staff lunch price.",
+          "evidence": "kostet 7 Franken",
+          "id": "DE-M3-T3-3"
+         },
+         {
+          "prompt": "4 Bis wann man bei Krankheit anruft",
+          "key": "bis 6.30 Uhr",
+          "reason_en": "Deadline to report sick.",
+          "evidence": "rufen Sie bis 6.30 Uhr Ihre Teamleiterin an",
+          "id": "DE-M3-T3-4"
+         },
+         {
+          "prompt": "5 Ab wann man ein Arztzeugnis braucht",
+          "key": "ab dem dritten Krankheitstag",
+          "reason_en": "When a doctor's note is required.",
+          "evidence": "ab dem dritten Krankheitstag",
+          "id": "DE-M3-T3-5"
+         }
+        ],
+        "id": "DE-M3-T3",
+        "task": "T3"
+       },
+       {
+        "instruction": "Sie möchten bei einem Verein Fussball spielen. Füllen Sie das Formular aus und schreiben Sie zu jedem Punkt einen Satz.",
+        "form_fields": [
+         "Name",
+         "Vorname",
+         "Geburtsjahr",
+         "Telefon",
+         "Position (wenn bekannt)"
+        ],
+        "additions": [
+         "Wo und wie lange haben Sie schon Fussball gespielt?",
+         "Wann haben Sie Zeit für das Training?",
+         "Was möchten Sie im Verein sonst noch machen?"
+        ],
+        "model_answer": {
+         "Name": "Moreira",
+         "Vorname": "Luis",
+         "Geburtsjahr": "1995",
+         "Telefon": "078 000 00 00 (Beispiel)",
+         "Position (wenn bekannt)": "Verteidiger"
+        },
+        "model_additions": [
+         "Ich habe in Portugal zehn Jahre in einem kleinen Club gespielt.",
+         "Ich habe am Dienstag und Donnerstag ab 18 Uhr Zeit.",
+         "Ich möchte gern auch beim Vereinsfest helfen."
+        ],
+        "id": "DE-M3-T4",
+        "task": "T4"
+       }
+      ]
+     },
+     {
+      "module": "M3",
+      "level": "A2",
+      "weight_pct": 39.5,
+      "tasks": [
+       {
+        "instruction": "Sie suchen eine Stelle. Lesen Sie die zwei Inserate und ergänzen Sie die Liste.",
+        "ads": [
+         "Hilfskoch/Hilfsköchin 80 %\nRestaurant Linde, St. Gallen. Arbeitszeit: Dienstag bis Samstag, Zimmerstunde am Nachmittag. Sonntag und Montag frei. Erfahrung in der Küche erwünscht. Stellenantritt: 1. Juni. Bewerbung per E-Mail an Herrn Keller.",
+         "Reinigungsmitarbeiter/in 50 %\nFirma Blitzblank, Gossau. Einsatz am Abend, Montag bis Freitag, 18 bis 22 Uhr. Führerausweis Kategorie B nötig. Wir bieten Arbeitskleidung und gute Einarbeitung. Telefonieren Sie Frau Bühler."
+        ],
+        "items": [
+         {
+          "prompt": "Restaurant Linde: freie Tage",
+          "key": "Sonntag und Montag",
+          "reason_en": "Days off at the restaurant.",
+          "evidence": "Sonntag und Montag frei",
+          "id": "DE-M3-T5-1"
+         },
+         {
+          "prompt": "Restaurant Linde: Beginn der Stelle",
+          "key": "1. Juni",
+          "reason_en": "Start date.",
+          "evidence": "Stellenantritt: 1. Juni",
+          "id": "DE-M3-T5-2"
+         },
+         {
+          "prompt": "Restaurant Linde: Bewerbung wie?",
+          "key": "per E-Mail",
+          "reason_en": "How to apply.",
+          "evidence": "Bewerbung per E-Mail",
+          "id": "DE-M3-T5-3"
+         },
+         {
+          "prompt": "Blitzblank: Arbeitszeit",
+          "key": "18 bis 22 Uhr",
+          "reason_en": "Evening working hours.",
+          "evidence": "18 bis 22 Uhr",
+          "id": "DE-M3-T5-4"
+         },
+         {
+          "prompt": "Blitzblank: Was ist nötig?",
+          "key": "Führerausweis Kategorie B",
+          "reason_en": "Requirement for the job.",
+          "evidence": "Führerausweis Kategorie B nötig",
+          "id": "DE-M3-T5-5"
+         }
+        ],
+        "id": "DE-M3-T5",
+        "task": "T5"
+       },
+       {
+        "incoming": "Hallo Luis\nKannst du am Freitag ab 15 Uhr für Ivana arbeiten? Sie ist krank. Bitte antworte mir bis morgen.\nGruss\nPeter Keller, Küchenchef",
+        "leitpunkte": [
+         "Sagen Sie, ob Sie am Freitag arbeiten können.",
+         "Sie können erst ab 16 Uhr. Erklären Sie warum.",
+         "Fragen Sie, bis wann Sie arbeiten müssen."
+        ],
+        "model_answer": "Hallo Peter\nDanke für deine Nachricht. Ja, ich kann am Freitag arbeiten, aber erst ab 16 Uhr. Ich habe am Freitag bis halb vier Deutschkurs und brauche danach zwanzig Minuten mit dem Velo. Bis wann muss ich am Abend bleiben? Ich hoffe, Ivana geht es bald besser.\nGruss\nLuis",
+        "id": "DE-M3-T6",
+        "task": "T6",
+        "model_answer_words": 49
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "DE-M4",
+   "route": "A2-B1",
+   "title": "Zügeln nach Winterthur",
+   "setting": "Wohnungswechsel, Krankenkasse, Schule",
+   "oral": {
+    "speaking": {
+     "duration_min_approx": 15,
+     "tasks": [
+      {
+       "level": "A2",
+       "part": "A2-1",
+       "type": "picture_topic",
+       "topic": "Zügeln",
+       "image_brief_en": "Moving day in front of a Swiss apartment block: a small rental van, boxes on the pavement, two friends carry a sofa, a child holds a plant, a neighbour watches from a balcony.",
+       "instruction": "Thema Zügeln. Beschreiben Sie das Bild. Erzählen Sie dann von einem Umzug, den Sie erlebt haben.",
+       "model_answer": "Auf dem Bild sieht man einen Zügeltag. Vor dem Haus steht ein kleiner Lieferwagen und auf dem Trottoir sind viele Kartonschachteln. Zwei Männer tragen ein Sofa, das sieht schwer aus. Ein Kind hält eine Pflanze und hilft auch mit. Eine Nachbarin schaut vom Balkon zu. Ich bin vor zwei Jahren gezügelt, von Basel nach Winterthur. Freunde haben mir geholfen und wir haben einen Lieferwagen gemietet. Am Abend haben wir zusammen Pizza gegessen. Es war anstrengend, aber auch lustig.",
+       "id": "DE-M4-S1",
+       "model_answer_words": 78
+      },
+      {
+       "level": "A2",
+       "part": "A2-2",
+       "type": "phone_call",
+       "goal": "book",
+       "role_card": "Sie brauchen einen Termin für die Wohnungsabgabe in Ihrer alten Wohnung. Rufen Sie die Verwaltung an. Sie können nur am Ende des Monats, am Vormittag. Fragen Sie auch, ob Sie die Wohnung selbst reinigen dürfen.",
+       "turns": [
+        {
+         "examiner": "Immobilien Wehrli, Sie sprechen mit Herrn Frei.",
+         "model_answer": "Grüezi Herr Frei, hier ist Ayla Demir von der Wohnung an der Rosenstrasse 5. Ich ziehe aus und brauche einen Termin für die Wohnungsabgabe.",
+         "model_answer_words": 24,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Ja, Frau Demir. Wann wäre es Ihnen recht?",
+         "model_answer": "Am liebsten am Ende des Monats, am Vormittag. Geht es am 30. um 9 Uhr?",
+         "model_answer_words": 15,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Am 30. um 9 Uhr habe ich schon einen Termin. Um 10.30 Uhr wäre möglich.",
+         "model_answer": "Gut, dann um halb elf. Darf ich die Wohnung selbst reinigen oder muss ich eine Firma nehmen?",
+         "model_answer_words": 17,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Sie dürfen selbst reinigen. Es muss einfach alles sauber sein, auch die Fenster und der Backofen.",
+         "model_answer": "Alles klar, vielen Dank. Dann sehen wir uns am 30. um halb elf. Auf Wiederhören.",
+         "model_answer_words": 15,
+         "examiner_voice": "de-CH-JanNeural"
+        }
+       ],
+       "id": "DE-M4-S2"
+      },
+      {
+       "level": "A2",
+       "part": "A2-3",
+       "type": "open_questions",
+       "topic": "Wohnen",
+       "turns": [
+        {
+         "examiner": "Wie wohnen Sie jetzt?",
+         "model_answer": "Ich wohne in einer 3½-Zimmer-Wohnung mit meinem Mann und unserer Tochter. Die Wohnung ist im zweiten Stock und hat einen kleinen Balkon.",
+         "model_answer_words": 22,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Was gefällt Ihnen in Ihrem Quartier?",
+         "model_answer": "Mir gefällt, dass es ruhig ist und viele Bäume hat. Die Schule und der Laden sind ganz nah.",
+         "model_answer_words": 18,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Was ist für Sie in einer Wohnung wichtig?",
+         "model_answer": "Für mich ist wichtig, dass die Wohnung hell ist und genug Platz hat. Eine Waschmaschine in der Wohnung wäre auch schön.",
+         "model_answer_words": 21,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Haben Sie gute Kontakte zu Ihren Nachbarn?",
+         "model_answer": "Ja, mit unserer Nachbarin trinke ich manchmal Kaffee. Wenn wir in den Ferien sind, giesst sie unsere Pflanzen.",
+         "model_answer_words": 18,
+         "examiner_voice": "de-CH-LeniNeural"
+        }
+       ],
+       "id": "DE-M4-S3"
+      },
+      {
+       "level": "B1",
+       "part": "B1",
+       "type": "discussion",
+       "topic": "Wohnungssuche in der Schweiz",
+       "turns": [
+        {
+         "examiner": "Viele Leute sagen, es ist schwierig, in der Schweiz eine Wohnung zu finden. Welche Erfahrungen haben Sie gemacht?",
+         "model_answer": "Ich habe ähnliche Erfahrungen gemacht. Bei unserer Wohnungssuche haben wir mehr als zwanzig Bewerbungen geschickt. Bei den Besichtigungen waren oft dreissig oder vierzig Leute. Am Ende hat uns eine Kollegin geholfen, weil sie den Verwalter kannte. Ich glaube, Kontakte sind hier sehr wichtig.",
+         "model_answer_words": 43,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Was würden Sie einer Familie raten, die neu in die Schweiz kommt und eine Wohnung sucht?",
+         "model_answer": "Ich würde ihr raten, früh mit der Suche anzufangen und alle Unterlagen bereit zu haben, also den Betreibungsauszug, eine Kopie vom Ausweis und die Lohnabrechnungen. Ausserdem sollte sie auch in kleineren Gemeinden suchen, denn dort sind die Mieten oft günstiger und die Verbindungen mit dem Zug sind gut.",
+         "model_answer_words": 48,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Lieber in der Stadt oder auf dem Land wohnen – was meinen Sie?",
+         "model_answer": "Das kommt auf die Lebenssituation an. Für junge Leute ist die Stadt praktisch, weil man alles zu Fuss oder mit dem Tram erreicht. Mit Kindern finde ich das Land schöner, weil es mehr Natur und weniger Verkehr gibt. Ich persönlich wohne lieber am Stadtrand, dort habe ich beides.",
+         "model_answer_words": 48,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Stellen Sie sich vor, Sie hätten Probleme mit lauten Nachbarn. Was würden Sie tun?",
+         "model_answer": "Zuerst würde ich freundlich mit den Nachbarn sprechen. Vielleicht wissen sie gar nicht, dass man sie so gut hört. Wenn das nichts hilft, würde ich die Hausordnung zeigen und dann der Verwaltung schreiben. Die Polizei würde ich nur rufen, wenn es in der Nacht wirklich sehr laut ist.",
+         "model_answer_words": 48,
+         "examiner_voice": "de-CH-JanNeural"
+        }
+       ],
+       "id": "DE-M4-S4"
+      },
+      {
+       "level": "B1",
+       "part": "B1",
+       "type": "discussion",
+       "topic": "Gesundheit und Krankenkasse",
+       "turns": [
+        {
+         "examiner": "Wie haben Sie Ihre Krankenkasse ausgewählt?",
+         "model_answer": "Ich habe im Internet die Prämien verglichen. Dann habe ich eine Kasse gewählt, die nicht zu teuer ist und einen guten Kundendienst hat. Eine Freundin hat mir auch erklärt, was die Franchise ist.",
+         "model_answer_words": 33,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Was finden Sie am Gesundheitssystem in der Schweiz gut, was weniger gut?",
+         "model_answer": "Gut finde ich, dass die Ärztinnen und Ärzte sehr genau sind und man nicht lange warten muss. Weniger gut finde ich, dass die Prämien jedes Jahr steigen. Für Familien mit wenig Geld ist das eine grosse Belastung, auch wenn es Prämienverbilligung gibt.",
+         "model_answer_words": 42,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Was machen Sie selbst, um gesund zu bleiben?",
+         "model_answer": "Ich versuche, jeden Tag zu Fuss zu gehen, und ich nehme die Treppe statt den Lift. Ausserdem koche ich frisch und esse viel Gemüse. Am Wochenende gehen wir oft wandern.",
+         "model_answer_words": 30,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Wenn Sie Gesundheitsministerin wären: Was würden Sie ändern?",
+         "model_answer": "Wenn ich Gesundheitsministerin wäre, würde ich mehr für die Prävention machen, zum Beispiel mehr Sport in der Schule. Ich würde auch dafür sorgen, dass Informationen in mehreren Sprachen erhältlich sind, damit alle Leute ihre Rechte kennen.",
+         "model_answer_words": 36,
+         "examiner_voice": "de-CH-LeniNeural"
+        }
+       ],
+       "id": "DE-M4-S5"
+      }
+     ]
+    },
+    "listening": {
+     "duration_min_approx": 15,
+     "max_plays_per_text": 2,
+     "blocks": [
+      {
+       "level": "A2",
+       "situation": "Der Umzug",
+       "items": [
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Mann",
+           "gender": "M",
+           "text": "Der Lieferwagen ist für Samstag reserviert. Wir holen ihn um sieben Uhr in Töss ab und müssen ihn um 18 Uhr zurückbringen.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Wann bringen sie den Lieferwagen zurück?",
+         "reason_en": "He says they must return it at 18 Uhr.",
+         "evidence": "um 18 Uhr zurückbringen",
+         "id": "DE-M4-L07",
+         "item_number_official_style": 7,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Uhr: 7.00"
+          },
+          {
+           "label": "B",
+           "text": "Uhr: 8.00"
+          },
+          {
+           "label": "C",
+           "text": "Uhr: 18.00"
+          }
+         ],
+         "key": "C"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Frau",
+           "gender": "F",
+           "text": "Kannst du bitte die Bücher in die kleinen Schachteln packen? Die grossen sind für die Kleider.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Wohin kommen die Bücher?",
+         "reason_en": "Books go into the small boxes; large ones are for clothes.",
+         "evidence": "die Bücher in die kleinen Schachteln",
+         "id": "DE-M4-L08",
+         "item_number_official_style": 8,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Kleine Kartonschachteln"
+          },
+          {
+           "label": "B",
+           "text": "Plastiksäcke"
+          },
+          {
+           "label": "C",
+           "text": "Grosse Kartonschachteln"
+          }
+         ],
+         "key": "A"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Mann",
+           "gender": "M",
+           "text": "Ich habe den Strom und das Internet schon abgemeldet. Bei der Gemeinde melde ich uns morgen um.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Was macht der Mann morgen?",
+         "reason_en": "Power and internet are done; tomorrow he registers the move with the municipality.",
+         "evidence": "Bei der Gemeinde melde ich uns morgen um",
+         "id": "DE-M4-L09",
+         "item_number_official_style": 9,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Er holt den Lieferwagen"
+          },
+          {
+           "label": "B",
+           "text": "Er geht zum Schalter der Gemeinde"
+          },
+          {
+           "label": "C",
+           "text": "Er ruft die Internetfirma an"
+          }
+         ],
+         "key": "B"
+        }
+       ]
+      },
+      {
+       "level": "A2",
+       "situation": "Die neue Schule",
+       "items": [
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Lehrerin",
+           "gender": "F",
+           "text": "Die Kinder brauchen für den Sportunterricht Turnschuhe mit heller Sohle, sonst gibt es Streifen auf dem Boden.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Welche Schuhe braucht das Kind?",
+         "reason_en": "The teacher asks for light-soled gym shoes.",
+         "evidence": "Turnschuhe mit heller Sohle",
+         "id": "DE-M4-L10",
+         "item_number_official_style": 10,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Gummistiefel"
+          },
+          {
+           "label": "B",
+           "text": "Turnschuhe mit schwarzer Sohle"
+          },
+          {
+           "label": "C",
+           "text": "Turnschuhe mit heller Sohle"
+          }
+         ],
+         "key": "C"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Vater",
+           "gender": "M",
+           "text": "Geht meine Tochter am Mittag nach Hause?",
+           "voice": "de-CH-JanNeural"
+          },
+          {
+           "speaker": "Lehrerin",
+           "gender": "F",
+           "text": "Das können Sie wählen. Es gibt einen Mittagstisch im Schulhaus. Dort essen die Kinder zusammen und eine Betreuerin ist dabei.",
+           "voice": "de-CH-LeniNeural"
+          },
+          {
+           "speaker": "Vater",
+           "gender": "M",
+           "text": "Gut, dann melde ich sie für den Mittagstisch an.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Wo isst die Tochter am Mittag?",
+         "reason_en": "The father registers her for the school lunch table.",
+         "evidence": "dann melde ich sie für den Mittagstisch an",
+         "id": "DE-M4-L11",
+         "item_number_official_style": 11,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Kind isst zu Hause mit dem Vater"
+          },
+          {
+           "label": "B",
+           "text": "Kinder essen zusammen im Schulhaus"
+          },
+          {
+           "label": "C",
+           "text": "Kind isst im Restaurant"
+          }
+         ],
+         "key": "B"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Lehrerin",
+           "gender": "F",
+           "text": "Der Elternabend ist am Donnerstag um 19.30 Uhr im Zimmer 12. Eine Übersetzerin ist da.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Wo ist der Elternabend?",
+         "reason_en": "The parents' evening is in room 12.",
+         "evidence": "im Zimmer 12",
+         "id": "DE-M4-L12",
+         "item_number_official_style": 12,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Schulzimmer mit Nummer 12"
+          },
+          {
+           "label": "B",
+           "text": "Turnhalle mit Sprossenwand"
+          },
+          {
+           "label": "C",
+           "text": "Lehrerzimmer"
+          }
+         ],
+         "key": "A"
+        }
+       ]
+      },
+      {
+       "level": "B1",
+       "situation": "Radio Region: Neues aus der Stadt",
+       "items": [
+        {
+         "format": "open_spoken",
+         "transcript": [
+          {
+           "speaker": "Moderatorin",
+           "gender": "F",
+           "text": "Ab dem ersten Juli stehen in allen Quartieren von Winterthur neue Container für Kunststoff. Bis jetzt konnte man nur PET-Flaschen in die Läden zurückbringen. Neu dürfen auch Joghurtbecher und andere Verpackungen aus Plastik in die Container. Die Stadt hofft, dass die Leute so weniger Gebührensäcke brauchen.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Was darf man ab Juli neu in die Container werfen?",
+         "key": "Joghurtbecher und andere Plastikverpackungen.",
+         "reason_en": "The report says yoghurt pots and other plastic packaging may now go in.",
+         "evidence": "Neu dürfen auch Joghurtbecher und andere Verpackungen aus Plastik in die Container",
+         "id": "DE-M4-L13",
+         "item_number_official_style": 13,
+         "max_plays": 2
+        },
+        {
+         "format": "open_spoken",
+         "transcript": [
+          {
+           "speaker": "Reporter",
+           "gender": "M",
+           "text": "Nicht alle sind mit den neuen Containern zufrieden. An der Wülflingerstrasse haben Anwohnerinnen und Anwohner Unterschriften gesammelt. Sie befürchten Lärm, wenn die Container am Abend geleert werden. Die Stadt hat nun versprochen, nur zwischen 7 und 19 Uhr zu leeren.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Warum sind einige Anwohner unzufrieden?",
+         "key": "Sie haben Angst vor Lärm, wenn die Container am Abend geleert werden.",
+         "reason_en": "Residents fear noise from evening emptying.",
+         "evidence": "Sie befürchten Lärm, wenn die Container am Abend geleert werden",
+         "id": "DE-M4-L14",
+         "item_number_official_style": 14,
+         "max_plays": 2
+        },
+        {
+         "format": "open_spoken",
+         "transcript": [
+          {
+           "speaker": "Moderatorin",
+           "gender": "F",
+           "text": "Und noch eine Meldung für Velofahrende: Die Velostation am Hauptbahnhof bleibt bis Ende Monat geschlossen, weil sie vergrössert wird. In dieser Zeit stehen provisorische Veloständer auf dem Parkplatz beim Stadthaus. Wer ein Jahresabo hat, bekommt einen Monat gratis dazu.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Wo kann man das Velo abstellen, solange die Velostation geschlossen ist?",
+         "key": "Bei den provisorischen Veloständern auf dem Parkplatz beim Stadthaus.",
+         "reason_en": "Temporary racks are on the car park by the city hall.",
+         "evidence": "provisorische Veloständer auf dem Parkplatz beim Stadthaus",
+         "id": "DE-M4-L15",
+         "item_number_official_style": 15,
+         "max_plays": 2
+        }
+       ]
+      },
+      {
+       "level": "B1",
+       "situation": "Gespräch mit der Krankenkasse",
+       "items": [
+        {
+         "format": "open_spoken",
+         "transcript": [
+          {
+           "speaker": "Berater",
+           "gender": "M",
+           "text": "Krankenkasse Helvia, Sie sprechen mit Herrn Odermatt.",
+           "voice": "de-CH-JanNeural"
+          },
+          {
+           "speaker": "Frau Demir",
+           "gender": "F",
+           "text": "Grüezi, ich bin umgezogen und habe eine Frage. Ändert sich meine Prämie, wenn ich jetzt in Winterthur wohne?",
+           "voice": "de-CH-LeniNeural"
+          },
+          {
+           "speaker": "Berater",
+           "gender": "M",
+           "text": "Ja, die Prämie hängt von der Region ab. In Winterthur bezahlen Sie ab nächstem Monat etwa 15 Franken weniger pro Monat. Schicken Sie uns bitte die neue Adresse über das Kundenportal, dann bekommen Sie eine neue Police.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Warum ändert sich die Prämie von Frau Demir?",
+         "key": "Weil sie in eine andere Region (nach Winterthur) gezogen ist; die Prämie hängt von der Region ab.",
+         "reason_en": "Premiums depend on the region and she moved.",
+         "evidence": "die Prämie hängt von der Region ab",
+         "id": "DE-M4-L16",
+         "item_number_official_style": 16,
+         "max_plays": 2
+        },
+        {
+         "format": "open_spoken",
+         "transcript": [
+          {
+           "speaker": "Frau Demir",
+           "gender": "F",
+           "text": "Eine Kollegin sagt, eine andere Krankenkasse ist günstiger. Kann ich sofort wechseln?",
+           "voice": "de-CH-LeniNeural"
+          },
+          {
+           "speaker": "Berater",
+           "gender": "M",
+           "text": "Bei der Grundversicherung geht das nicht sofort, sondern auf Anfang nächstes Jahr. Ihre Kündigung muss bis Ende November bei uns sein, am besten mit eingeschriebenem Brief.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Bis wann muss die Kündigung bei der Krankenkasse sein?",
+         "key": "Bis Ende November (Wechsel auf Anfang nächstes Jahr).",
+         "reason_en": "The adviser says the notice must arrive by the end of November.",
+         "evidence": "Ihre Kündigung muss bis Ende November bei uns sein",
+         "id": "DE-M4-L17",
+         "item_number_official_style": 17,
+         "max_plays": 2
+        },
+        {
+         "format": "open_spoken",
+         "transcript": [
+          {
+           "speaker": "Frau Demir",
+           "gender": "F",
+           "text": "Noch etwas: Meine Tochter braucht eine Zahnspange. Bezahlt das die Grundversicherung?",
+           "voice": "de-CH-LeniNeural"
+          },
+          {
+           "speaker": "Berater",
+           "gender": "M",
+           "text": "Nein, die Grundversicherung bezahlt das normalerweise nicht. Mit einer Zusatzversicherung für Zähne bekommen Sie einen Teil zurück. Ich schicke Ihnen gern eine Offerte.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Was schickt der Berater Frau Demir?",
+         "key": "Eine Offerte für eine Zusatzversicherung (für Zähne).",
+         "reason_en": "He offers to send a quote for supplementary dental insurance.",
+         "evidence": "Ich schicke Ihnen gern eine Offerte",
+         "id": "DE-M4-L18",
+         "item_number_official_style": 18,
+         "max_plays": 2
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "written": {
+    "duration_min": 60,
+    "modules": [
+     {
+      "module": "M4",
+      "level": "A2-B1",
+      "weight_pct": 32,
+      "tasks": [
+       {
+        "instruction": "Sie möchten einen Deutschkurs besuchen. Lesen Sie die zwei Inserate und ergänzen Sie die Liste.",
+        "ads": [
+         "Sprachschule Lingua, Winterthur\nDeutsch B1 – Abendkurs. Dienstag und Donnerstag, 18.30–20.30 Uhr. Dauer: 12 Wochen. Preis: Fr. 690.– inkl. Buch. Kursbeginn: 3. Mai. Einstufungstest gratis.",
+         "Verein Brücke, Winterthur-Töss\nDeutsch A2–B1 mit Kinderbetreuung. Freitag, 9–11 Uhr. Kosten: Fr. 120.– pro Semester; die Gemeinde bezahlt einen Teil. Anmeldung persönlich im Büro, Montag 14–17 Uhr."
+        ],
+        "items": [
+         {
+          "prompt": "Lingua: Kurstage",
+          "key": "Dienstag und Donnerstag",
+          "reason_en": "Course days.",
+          "evidence": "Dienstag und Donnerstag",
+          "id": "DE-M4-T7-1"
+         },
+         {
+          "prompt": "Lingua: Was ist im Preis inbegriffen?",
+          "key": "das Buch",
+          "reason_en": "The price includes the book.",
+          "evidence": "inkl. Buch",
+          "also_accept": [
+           "Buch"
+          ],
+          "id": "DE-M4-T7-2"
+         },
+         {
+          "prompt": "Lingua: Was ist gratis?",
+          "key": "Einstufungstest",
+          "reason_en": "The placement test is free.",
+          "evidence": "Einstufungstest gratis",
+          "id": "DE-M4-T7-3"
+         },
+         {
+          "prompt": "Brücke: besonderes Angebot",
+          "key": "Kinderbetreuung",
+          "reason_en": "Childcare is provided.",
+          "evidence": "mit Kinderbetreuung",
+          "id": "DE-M4-T7-4"
+         },
+         {
+          "prompt": "Brücke: Wie anmelden?",
+          "key": "persönlich im Büro, Montag 14–17 Uhr",
+          "reason_en": "Registration in person.",
+          "evidence": "Anmeldung persönlich im Büro",
+          "also_accept": [
+           "persönlich im Büro"
+          ],
+          "id": "DE-M4-T7-5"
+         }
+        ],
+        "id": "DE-M4-T7",
+        "task": "T7"
+       },
+       {
+        "incoming": "Sehr geehrte Frau Demir\nDer Elektriker kommt am Montag zwischen 8 und 12 Uhr, um den Backofen in Ihrer Wohnung zu reparieren. Bitte bestätigen Sie den Termin oder schlagen Sie einen anderen vor.\nFreundliche Grüsse\nRoland Gisler, Hauswart",
+        "leitpunkte": [
+         "Bedanken Sie sich und sagen Sie, dass Sie am Montag nicht zu Hause sind.",
+         "Schlagen Sie eine Lösung vor (z. B. Schlüssel oder anderer Tag).",
+         "Beschreiben Sie das Problem mit dem Backofen genauer."
+        ],
+        "model_answer": "Sehr geehrter Herr Gisler\nVielen Dank für Ihre Nachricht. Leider bin ich am Montagmorgen nicht zu Hause, weil ich arbeiten muss. Ich könnte Ihnen den Schlüssel am Sonntagabend in den Briefkasten legen. Oder könnte der Elektriker am Mittwochnachmittag kommen? Dann bin ich ab 13 Uhr da. Zum Problem: Der Backofen wird seit einer Woche nicht mehr heiss und das Licht funktioniert auch nicht.\nFreundliche Grüsse\nAyla Demir",
+        "id": "DE-M4-T8",
+        "task": "T8",
+        "model_answer_words": 67
+       }
+      ]
+     },
+     {
+      "module": "M5",
+      "level": "B1",
+      "weight_pct": 25.5,
+      "tasks": [
+       {
+        "text_title": "So melden Sie Ihren Umzug in der Schweiz",
+        "parts": [
+         {
+          "text": "Teil A – Vor dem Umzug\nWenn Sie innerhalb der Schweiz umziehen, müssen Sie sich in der alten Gemeinde abmelden. Das geht in vielen Gemeinden online, in anderen am Schalter. Sie bekommen dann eine Abmeldebestätigung. Bewahren Sie diese gut auf, denn die neue Gemeinde kann sie verlangen. Kündigen Sie Ihre Wohnung rechtzeitig; die Kündigungsfrist steht im Mietvertrag.",
+          "item": {
+           "reason_en": "Two statements match the text; the confirmation is kept for the new municipality, not sent to the landlord.",
+           "evidence": [
+            "Das geht in vielen Gemeinden online",
+            "die Kündigungsfrist steht im Mietvertrag"
+           ],
+           "id": "DE-M4-T9-1",
+           "summaries": [
+            {
+             "label": "A",
+             "text": "In vielen Gemeinden kann man sich online abmelden."
+            },
+            {
+             "label": "B",
+             "text": "Die Kündigungsfrist findet man im Mietvertrag."
+            },
+            {
+             "label": "C",
+             "text": "Die Abmeldebestätigung muss man sofort der Verwaltung schicken."
+            }
+           ],
+           "key": [
+            "A",
+            "B"
+           ],
+           "false_summary": "C"
+          }
+         },
+         {
+          "text": "Teil B – Nach dem Umzug\nMelden Sie sich innerhalb von 14 Tagen bei der neuen Gemeinde an. Bringen Sie Ihren Ausweis, die Aufenthaltsbewilligung und den Mietvertrag mit. Informieren Sie auch die Krankenkasse, die Bank und den Arbeitgeber über die neue Adresse. Für Ihr Auto müssen Sie den Fahrzeugausweis ändern lassen, wenn Sie in einen anderen Kanton ziehen.",
+          "item": {
+           "reason_en": "The vehicle permit only changes when moving to another canton.",
+           "evidence": [
+            "innerhalb von 14 Tagen",
+            "wenn Sie in einen anderen Kanton ziehen"
+           ],
+           "id": "DE-M4-T9-2",
+           "summaries": [
+            {
+             "label": "A",
+             "text": "Auch die Krankenkasse braucht die neue Adresse."
+            },
+            {
+             "label": "B",
+             "text": "Nach dem Umzug hat man 14 Tage Zeit für die Anmeldung."
+            },
+            {
+             "label": "C",
+             "text": "Den Fahrzeugausweis muss man bei jedem Umzug ändern."
+            }
+           ],
+           "key": [
+            "A",
+            "B"
+           ],
+           "false_summary": "C"
+          }
+         }
+        ],
+        "id": "DE-M4-T9",
+        "task": "T9"
+       },
+       {
+        "situation": "Sie haben Ihre Steuererklärung noch nicht fertig, weil Ihnen Unterlagen von der Bank fehlen. Die Frist ist Ende März. Schreiben Sie dem Steueramt Ihrer Gemeinde.",
+        "leitpunkte": [
+         "Grund für Ihr Schreiben",
+         "Warum Sie mehr Zeit brauchen",
+         "Bitte um eine neue Frist (Datum)"
+        ],
+        "model_answer": "Ayla Demir\nRosenstrasse 5\n8400 Winterthur\n\nSteueramt Winterthur\n\nWinterthur, 20. März\n\nGesuch um Fristerstreckung für die Steuererklärung\n\nSehr geehrte Damen und Herren\n\nIch schreibe Ihnen, weil ich meine Steuererklärung nicht bis Ende März einreichen kann. Ich habe von meiner Bank noch keinen Zinsausweis bekommen, obwohl ich ihn schon zweimal verlangt habe. Ohne dieses Dokument ist meine Steuererklärung nicht vollständig.\n\nDeshalb bitte ich Sie, mir die Frist bis zum 31. Mai zu verlängern. Sobald ich die Unterlagen habe, schicke ich Ihnen alles zusammen.\n\nVielen Dank für Ihr Verständnis.\n\nFreundliche Grüsse\nAyla Demir",
+        "id": "DE-M4-T10",
+        "task": "T10",
+        "model_answer_words": 91
+       }
+      ]
+     },
+     {
+      "module": "M6",
+      "level": "B1",
+      "weight_pct": 42.5,
+      "tasks": [
+       {
+        "instruction": "Lesen Sie die Texte. Welche Aussage (a, b oder c) passt zum Text?",
+        "example": {
+         "text": "Zu verschenken: Kinderbett aus Holz mit Matratze, guter Zustand. Muss in Seen abgeholt werden. Nur am Wochenende. Tel. ab 18 Uhr.",
+         "statements": [
+          {
+           "label": "A",
+           "text": "Das Bett kostet wenig."
+          },
+          {
+           "label": "B",
+           "text": "Man muss das Bett selbst holen."
+          },
+          {
+           "label": "C",
+           "text": "Man kann jederzeit anrufen."
+          }
+         ],
+         "answer": "B"
+        },
+        "texts": [
+         {
+          "text": "Hausordnung – Waschküche\nDie Waschküche darf von Montag bis Samstag von 7 bis 21 Uhr benützt werden. Am Sonntag bleibt sie geschlossen. Bitte reinigen Sie nach dem Waschen das Flusensieb des Tumblers.",
+          "reason_en": "The laundry is closed on Sundays.",
+          "evidence": "Am Sonntag bleibt sie geschlossen",
+          "id": "DE-M4-T11-1",
+          "options": [
+           {
+            "label": "A",
+            "text": "Der Hauswart reinigt das Flusensieb."
+           },
+           {
+            "label": "B",
+            "text": "Man darf bis Mitternacht waschen."
+           },
+           {
+            "label": "C",
+            "text": "Am Sonntag kann man nicht waschen."
+           }
+          ],
+          "key": "C"
+         },
+         {
+          "text": "Mittagstisch Oberwinterthur\nFür Schulkinder vom Kindergarten bis zur 6. Klasse. Anmeldung jeweils für ein ganzes Semester. Kosten je nach Einkommen der Eltern, maximal Fr. 14.– pro Mittag.",
+          "reason_en": "The price depends on the parents' income.",
+          "evidence": "Kosten je nach Einkommen der Eltern",
+          "id": "DE-M4-T11-2",
+          "options": [
+           {
+            "label": "A",
+            "text": "Der Preis hängt vom Einkommen ab."
+           },
+           {
+            "label": "B",
+            "text": "Nur Kindergartenkinder dürfen kommen."
+           },
+           {
+            "label": "C",
+            "text": "Man kann sich für einzelne Tage anmelden."
+           }
+          ],
+          "key": "A"
+         },
+         {
+          "text": "Achtung Velofahrende!\nWegen Bauarbeiten ist die Unterführung beim Bahnhof bis Ende August gesperrt. Bitte benützen Sie die Velobrücke beim Busdepot. Fussgänger können die Unterführung weiter benützen.",
+          "reason_en": "Only cyclists are diverted; pedestrians may still use it.",
+          "evidence": "Fussgänger können die Unterführung weiter benützen",
+          "id": "DE-M4-T11-3",
+          "options": [
+           {
+            "label": "A",
+            "text": "Die Velobrücke ist bis August geschlossen."
+           },
+           {
+            "label": "B",
+            "text": "Fussgänger dürfen weiter durch die Unterführung."
+           },
+           {
+            "label": "C",
+            "text": "Die Unterführung ist für alle gesperrt."
+           }
+          ],
+          "key": "B"
+         },
+         {
+          "text": "Sprachcafé in der Bibliothek\nJeden zweiten Mittwoch, 17–18.30 Uhr. Deutsch sprechen mit Freiwilligen, ohne Anmeldung. Tee und Kaffee offeriert. Kinder sind willkommen; es gibt eine Spielecke.",
+          "reason_en": "No registration is needed.",
+          "evidence": "ohne Anmeldung",
+          "id": "DE-M4-T11-4",
+          "options": [
+           {
+            "label": "A",
+            "text": "Man kann ohne Anmeldung kommen."
+           },
+           {
+            "label": "B",
+            "text": "Kaffee kostet einen Franken."
+           },
+           {
+            "label": "C",
+            "text": "Das Sprachcafé findet jede Woche statt."
+           }
+          ],
+          "key": "A"
+         }
+        ],
+        "id": "DE-M4-T11",
+        "task": "T11"
+       },
+       {
+        "incoming": "Hoi Ayla\nWie geht es dir in der neuen Wohnung? Wir müssen auch zügeln, weil unser Haus renoviert wird. Ich habe keine Ahnung, wie man das organisiert. Hast du einen Tipp für mich? Sollen wir eine Zügelfirma nehmen oder alles selber machen?\nLiebe Grüsse\nNadia",
+        "leitpunkte": [
+         "Erzählen Sie kurz von Ihrem Umzug.",
+         "Geben Sie Nadia einen Rat: Firma oder selber? Begründen Sie.",
+         "Bieten Sie Hilfe an."
+        ],
+        "model_answer": "Hoi Nadia\nDanke für deine Nachricht! Uns geht es gut in der neuen Wohnung, sie ist heller und grösser als die alte. Unser Umzug war anstrengend: Wir haben alles selber gemacht und waren am Abend total müde.\n\nIch würde dir raten, eine Zügelfirma nur für die schweren Möbel zu nehmen, zum Beispiel für das Sofa und die Waschmaschine. Das kostet weniger als ein kompletter Umzug, und niemand hat danach Rückenschmerzen. Die Schachteln könnt ihr selber packen und transportieren. Fang am besten zwei Wochen vorher an zu packen, dann wird es nicht so stressig.\n\nWenn du willst, komme ich am Wochenende vorbei und helfe dir beim Packen. Ich habe auch noch viele Kartonschachteln, die kann ich dir bringen.\n\nLiebe Grüsse\nAyla",
+        "id": "DE-M4-T12",
+        "task": "T12",
+        "model_answer_words": 120
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "DE-M5",
+   "route": "A2-B1",
+   "title": "Arbeit und Weiterbildung in Bern",
+   "setting": "Stellensuche, RAV, Weiterbildung, Abfall",
+   "oral": {
+    "speaking": {
+     "duration_min_approx": 15,
+     "tasks": [
+      {
+       "level": "A2",
+       "part": "A2-1",
+       "type": "picture_topic",
+       "topic": "Abfall und Recycling",
+       "image_brief_en": "A municipal recycling point: containers for glass (green, brown, white), a man throws bottles, a woman puts tied newspapers on a pile, a sign with collection times.",
+       "instruction": "Thema Abfall. Beschreiben Sie das Bild. Erzählen Sie dann: Wie trennen Sie den Abfall?",
+       "model_answer": "Das ist eine Sammelstelle für Recycling. Es gibt Container für Glas, für grünes, braunes und weisses Glas. Ein Mann wirft Flaschen in einen Container. Eine Frau bringt Zeitungen, sie sind mit einer Schnur zusammengebunden. Auf einem Schild stehen die Zeiten. Bei uns trennen wir den Abfall auch. Glas und Alu bringe ich zur Sammelstelle. Das Altpapier stellen wir einmal im Monat vor das Haus. Den Rest werfen wir in den Gebührensack. Am Anfang war das kompliziert, aber jetzt ist es normal für mich.",
+       "id": "DE-M5-S1",
+       "model_answer_words": 83
+      },
+      {
+       "level": "A2",
+       "part": "A2-2",
+       "type": "phone_call",
+       "goal": "change",
+       "role_card": "Sie haben am Donnerstag um 14 Uhr ein Beratungsgespräch beim RAV. Am Donnerstag haben Sie ein Vorstellungsgespräch bei einer Firma. Rufen Sie an und verschieben Sie den Termin.",
+       "turns": [
+        {
+         "examiner": "RAV Bern Ost, Sie sprechen mit Frau Zaugg.",
+         "model_answer": "Grüezi Frau Zaugg, hier ist Karim Haddad. Ich habe am Donnerstag um 14 Uhr ein Gespräch bei Herrn Burri.",
+         "model_answer_words": 19,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Ja, ich sehe es. Gibt es ein Problem?",
+         "model_answer": "Ich muss den Termin leider verschieben, weil ich am Donnerstag ein Vorstellungsgespräch habe. Es ist bei einer Logistikfirma in Ostermundigen.",
+         "model_answer_words": 20,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Das ist natürlich wichtig. Herr Burri hat am Freitag um 10 Uhr oder am Montag um 15 Uhr Zeit.",
+         "model_answer": "Dann nehme ich lieber Freitag um 10 Uhr. Soll ich die Unterlagen vom Vorstellungsgespräch mitbringen?",
+         "model_answer_words": 15,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Ja, bringen Sie die Stellenanzeige und Ihre Bewerbung mit.",
+         "model_answer": "Gut, das mache ich. Vielen Dank, Frau Zaugg. Auf Wiederhören.",
+         "model_answer_words": 10,
+         "examiner_voice": "de-CH-JanNeural"
+        }
+       ],
+       "id": "DE-M5-S2"
+      },
+      {
+       "level": "A2",
+       "part": "A2-3",
+       "type": "open_questions",
+       "topic": "Arbeit",
+       "turns": [
+        {
+         "examiner": "Welche Arbeit machen Sie oder möchten Sie machen?",
+         "model_answer": "Ich habe als Lagerist gearbeitet. Jetzt suche ich eine Stelle in der Logistik, am liebsten mit einem Staplerausweis.",
+         "model_answer_words": 18,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Wie suchen Sie eine Stelle?",
+         "model_answer": "Ich suche im Internet auf Stellenportalen und ich frage Freunde. Ich habe auch meinen Lebenslauf beim RAV abgegeben.",
+         "model_answer_words": 18,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Was war Ihre erste Arbeit in der Schweiz?",
+         "model_answer": "Meine erste Arbeit war in einer Gärtnerei. Ich habe Pflanzen eingepackt und Lieferungen vorbereitet. Dort habe ich viel Deutsch gelernt.",
+         "model_answer_words": 20,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Was machen Sie in den Ferien?",
+         "model_answer": "In den Ferien besuchen wir oft meine Familie. Wenn wir hierbleiben, machen wir Ausflüge in die Berge.",
+         "model_answer_words": 17,
+         "examiner_voice": "de-CH-LeniNeural"
+        }
+       ],
+       "id": "DE-M5-S3"
+      },
+      {
+       "level": "B1",
+       "part": "B1",
+       "type": "discussion",
+       "topic": "Weiterbildung und Beruf",
+       "turns": [
+        {
+         "examiner": "Haben Sie in der Schweiz schon eine Weiterbildung oder einen Kurs gemacht? Erzählen Sie.",
+         "model_answer": "Ja, letztes Jahr habe ich einen Kurs für Staplerfahrer gemacht. Der Kurs hat drei Tage gedauert und am Ende gab es eine Prüfung. Am Anfang hatte ich Angst wegen der Fachwörter, aber der Kursleiter hat alles gut erklärt. Seit ich den Ausweis habe, bekomme ich mehr Antworten auf meine Bewerbungen.",
+         "model_answer_words": 50,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Viele Leute sagen, ein Diplom aus dem Ausland ist in der Schweiz wenig wert. Was meinen Sie dazu?",
+         "model_answer": "Ich verstehe diese Meinung, denn viele Arbeitgeber kennen die ausländischen Diplome nicht. Trotzdem finde ich es wichtig, das Diplom anerkennen zu lassen. Manchmal muss man noch eine Prüfung oder ein Praktikum machen. Das kostet Zeit, aber danach hat man bessere Chancen und meistens auch einen besseren Lohn.",
+         "model_answer_words": 47,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Was ist für Sie wichtiger: ein hoher Lohn oder eine Arbeit, die Spass macht?",
+         "model_answer": "Für mich ist eine Mischung wichtig. Natürlich braucht man genug Geld, weil das Leben in der Schweiz teuer ist. Aber wenn ich jeden Tag unzufrieden zur Arbeit gehe, werde ich krank. Darum würde ich lieber etwas weniger verdienen und ein gutes Team haben.",
+         "model_answer_words": 43,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Stellen Sie sich vor, Sie könnten noch einmal einen Beruf lernen. Welchen würden Sie wählen und warum?",
+         "model_answer": "Wenn ich noch einmal wählen könnte, würde ich Pflegefachmann werden. Ich helfe gern anderen Menschen und in der Pflege findet man immer Arbeit. Ausserdem ist der Beruf sehr abwechslungsreich.",
+         "model_answer_words": 29,
+         "examiner_voice": "de-CH-JanNeural"
+        }
+       ],
+       "id": "DE-M5-S4"
+      },
+      {
+       "level": "B1",
+       "part": "B1",
+       "type": "discussion",
+       "topic": "Umwelt im Alltag",
+       "turns": [
+        {
+         "examiner": "Was machen Sie im Alltag für die Umwelt?",
+         "model_answer": "Ich trenne den Abfall und kaufe möglichst Produkte aus der Region. Kurze Wege mache ich zu Fuss oder mit dem Velo. Ausserdem habe ich immer eine eigene Einkaufstasche dabei, damit ich keine Plastiksäcke brauche.",
+         "model_answer_words": 34,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "In der Schweiz bezahlt man für den Kehrichtsack eine Gebühr. Finden Sie das gut?",
+         "model_answer": "Am Anfang fand ich das komisch, weil es das in meinem Heimatland nicht gibt. Heute finde ich es sinnvoll, denn wer weniger Abfall produziert, bezahlt weniger. Das motiviert die Leute, mehr zu recyceln. Für Familien mit Babys ist es aber teuer wegen der Windeln.",
+         "model_answer_words": 44,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Wie war das mit dem Abfall in Ihrem Herkunftsland?",
+         "model_answer": "In meiner Stadt hat man fast nichts getrennt. Der Abfall wurde jeden Tag abgeholt und kostete nichts extra. Inzwischen gibt es dort auch Projekte für Recycling, aber noch nicht überall.",
+         "model_answer_words": 30,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Wenn Sie Gemeindepräsident wären: Was würden Sie für die Umwelt in Ihrer Gemeinde tun?",
+         "model_answer": "Ich würde mehr sichere Velowege bauen, damit auch Kinder mit dem Velo zur Schule fahren können. Ausserdem würde ich eine Sammelstelle für Kleider und Elektrogeräte in jedem Quartier einrichten. Und ich würde die Leute besser informieren, auch in verschiedenen Sprachen.",
+         "model_answer_words": 40,
+         "examiner_voice": "de-CH-LeniNeural"
+        }
+       ],
+       "id": "DE-M5-S5"
+      }
+     ]
+    },
+    "listening": {
+     "duration_min_approx": 15,
+     "max_plays_per_text": 2,
+     "blocks": [
+      {
+       "level": "A2",
+       "situation": "Auf dem RAV",
+       "items": [
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Beraterin",
+           "gender": "F",
+           "text": "Wie besprochen: Sie schicken mir jeden Monat bis zum fünften Ihre Arbeitsbemühungen. Mindestens acht Bewerbungen pro Monat.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Wie viele Bewerbungen muss der Mann pro Monat schreiben?",
+         "reason_en": "Minimum eight applications per month; the fifth is the deadline date.",
+         "evidence": "Mindestens acht Bewerbungen pro Monat",
+         "id": "DE-M5-L07",
+         "item_number_official_style": 7,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Zahl 5"
+          },
+          {
+           "label": "B",
+           "text": "Zahl 8"
+          },
+          {
+           "label": "C",
+           "text": "Zahl 18"
+          }
+         ],
+         "key": "B"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Mann",
+           "gender": "M",
+           "text": "Muss ich die Bewerbungen ausdrucken?",
+           "voice": "de-CH-JanNeural"
+          },
+          {
+           "speaker": "Beraterin",
+           "gender": "F",
+           "text": "Nein, Sie können alles online im Portal eintragen. Papier brauchen wir nicht mehr.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Wie gibt der Mann die Bewerbungen ab?",
+         "reason_en": "Everything is entered online in the portal.",
+         "evidence": "alles online im Portal eintragen",
+         "id": "DE-M5-L08",
+         "item_number_official_style": 8,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Person bringt Papiere zum Schalter"
+          },
+          {
+           "label": "B",
+           "text": "Person schickt einen Brief"
+          },
+          {
+           "label": "C",
+           "text": "Person tippt am Computer"
+          }
+         ],
+         "key": "C"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Beraterin",
+           "gender": "F",
+           "text": "Nächste Woche beginnt Ihr Bewerbungskurs. Er findet jeden Morgen von 8.30 bis 11.30 Uhr statt.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Wann ist der Kurs?",
+         "reason_en": "The course runs every morning.",
+         "evidence": "jeden Morgen von 8.30 bis 11.30 Uhr",
+         "id": "DE-M5-L09",
+         "item_number_official_style": 9,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Mond am Abend, 18.30–21.30 Uhr"
+          },
+          {
+           "label": "B",
+           "text": "Sonne am Nachmittag, 13.30–16.30 Uhr"
+          },
+          {
+           "label": "C",
+           "text": "Sonne am Morgen, 8.30–11.30 Uhr"
+          }
+         ],
+         "key": "C"
+        }
+       ]
+      },
+      {
+       "level": "A2",
+       "situation": "Abfall richtig entsorgen",
+       "items": [
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Hauswart",
+           "gender": "M",
+           "text": "Karton dürfen Sie nicht in den Kehrichtsack werfen. Die Kartonsammlung ist jeden zweiten Mittwoch.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Wann ist die Kartonsammlung?",
+         "reason_en": "Cardboard is collected every second Wednesday.",
+         "evidence": "jeden zweiten Mittwoch",
+         "id": "DE-M5-L10",
+         "item_number_official_style": 10,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Kalender: jeder Montag"
+          },
+          {
+           "label": "B",
+           "text": "Kalender: jeder zweite Mittwoch"
+          },
+          {
+           "label": "C",
+           "text": "Kalender: jeder zweite Freitag"
+          }
+         ],
+         "key": "B"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Frau",
+           "gender": "F",
+           "text": "Wohin bringe ich die alten Batterien?",
+           "voice": "de-CH-LeniNeural"
+          },
+          {
+           "speaker": "Mann",
+           "gender": "M",
+           "text": "Die kannst du einfach im Laden zurückgeben, dort gibt es eine Box.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Wohin bringt die Frau die Batterien?",
+         "reason_en": "Batteries go back to a box in the shop.",
+         "evidence": "im Laden zurückgeben",
+         "id": "DE-M5-L11",
+         "item_number_official_style": 11,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Kehrichtsack vor dem Haus"
+          },
+          {
+           "label": "B",
+           "text": "Glascontainer"
+          },
+          {
+           "label": "C",
+           "text": "Box für Batterien in einem Laden"
+          }
+         ],
+         "key": "C"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Ansage",
+           "gender": "F",
+           "text": "Der Werkhof ist am Samstag von 9 bis 12 Uhr offen. Sperrgut bis 30 Kilo ist gratis.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Was ist im Werkhof gratis?",
+         "reason_en": "Bulky waste up to 30 kg is free.",
+         "evidence": "Sperrgut bis 30 Kilo ist gratis",
+         "id": "DE-M5-L12",
+         "item_number_official_style": 12,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Sperrgut bis 30 kg (z. B. ein Stuhl)"
+          },
+          {
+           "label": "B",
+           "text": "Sperrgut über 30 kg (z. B. ein Schrank)"
+          },
+          {
+           "label": "C",
+           "text": "Gebührensäcke"
+          }
+         ],
+         "key": "A"
+        }
+       ]
+      },
+      {
+       "level": "B1",
+       "situation": "Ein Vorstellungsgespräch",
+       "items": [
+        {
+         "format": "open_spoken",
+         "transcript": [
+          {
+           "speaker": "Frau Lüthi",
+           "gender": "F",
+           "text": "Herr Haddad, warum möchten Sie bei uns arbeiten?",
+           "voice": "de-CH-LeniNeural"
+          },
+          {
+           "speaker": "Herr Haddad",
+           "gender": "M",
+           "text": "Ich habe gelesen, dass Ihre Firma ein neues Lager in Ostermundigen eröffnet. Ich habe vier Jahre Erfahrung im Lager und ich kann gut mit Scannern arbeiten. Ausserdem wohne ich nur zehn Minuten entfernt, also bin ich auch bei Frühschicht pünktlich.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Warum ist es für Herrn Haddad leicht, pünktlich zu sein?",
+         "key": "Weil er nur zehn Minuten entfernt wohnt.",
+         "reason_en": "He lives ten minutes away.",
+         "evidence": "wohne ich nur zehn Minuten entfernt",
+         "id": "DE-M5-L13",
+         "item_number_official_style": 13,
+         "max_plays": 2
+        },
+        {
+         "format": "open_spoken",
+         "transcript": [
+          {
+           "speaker": "Frau Lüthi",
+           "gender": "F",
+           "text": "Bei uns arbeitet man im Schichtbetrieb, auch am Samstag. Ist das ein Problem?",
+           "voice": "de-CH-LeniNeural"
+          },
+          {
+           "speaker": "Herr Haddad",
+           "gender": "M",
+           "text": "Schichtarbeit ist kein Problem. Am Samstag kann ich auch arbeiten, aber nicht jeden. Meine Frau arbeitet jeden zweiten Samstag im Spital, dann muss ich bei den Kindern bleiben.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Warum kann Herr Haddad nicht jeden Samstag arbeiten?",
+         "key": "Weil seine Frau jeden zweiten Samstag im Spital arbeitet und er dann bei den Kindern bleiben muss.",
+         "reason_en": "His wife works every second Saturday and he looks after the children.",
+         "evidence": "Meine Frau arbeitet jeden zweiten Samstag im Spital",
+         "id": "DE-M5-L14",
+         "item_number_official_style": 14,
+         "max_plays": 2
+        },
+        {
+         "format": "open_spoken",
+         "transcript": [
+          {
+           "speaker": "Frau Lüthi",
+           "gender": "F",
+           "text": "Gut. Wir melden uns bis Ende nächster Woche. Wenn es klappt, würden Sie zuerst einen Schnuppertag bei uns machen.",
+           "voice": "de-CH-LeniNeural"
+          },
+          {
+           "speaker": "Herr Haddad",
+           "gender": "M",
+           "text": "Sehr gern. Vielen Dank für das Gespräch.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Was macht Herr Haddad zuerst, wenn es klappt?",
+         "key": "Einen Schnuppertag in der Firma.",
+         "reason_en": "A trial day comes first.",
+         "evidence": "würden Sie zuerst einen Schnuppertag bei uns machen",
+         "id": "DE-M5-L15",
+         "item_number_official_style": 15,
+         "max_plays": 2
+        }
+       ]
+      },
+      {
+       "level": "B1",
+       "situation": "Informationsabend: Lehre für Erwachsene",
+       "items": [
+        {
+         "format": "open_spoken",
+         "transcript": [
+          {
+           "speaker": "Kursleiter",
+           "gender": "M",
+           "text": "Willkommen zum Informationsabend. In der Schweiz kann man auch mit dreissig oder vierzig Jahren noch einen Berufsabschluss machen. Wer schon fünf Jahre Berufserfahrung hat, davon mindestens drei im gewünschten Beruf, kann den Abschluss oft in kürzerer Zeit machen. Man besucht dann nicht die ganze Lehre, sondern bereitet sich gezielt auf die Prüfung vor.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Wer kann den Abschluss in kürzerer Zeit machen?",
+         "key": "Personen mit fünf Jahren Berufserfahrung, davon mindestens drei im gewünschten Beruf.",
+         "reason_en": "Experience shortens the path.",
+         "evidence": "Wer schon fünf Jahre Berufserfahrung hat, davon mindestens drei im gewünschten Beruf",
+         "id": "DE-M5-L16",
+         "item_number_official_style": 16,
+         "max_plays": 2
+        },
+        {
+         "format": "open_spoken",
+         "transcript": [
+          {
+           "speaker": "Teilnehmerin",
+           "gender": "F",
+           "text": "Ich spreche Deutsch auf Niveau A2. Reicht das für die Berufsschule?",
+           "voice": "de-CH-LeniNeural"
+          },
+          {
+           "speaker": "Kursleiter",
+           "gender": "M",
+           "text": "Ehrlich gesagt ist das knapp. Wir empfehlen mindestens Niveau B1, denn in der Berufsschule gibt es viele Texte und Fachwörter. Viele Teilnehmende besuchen deshalb vorher einen Deutschkurs.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Warum empfiehlt der Kursleiter mindestens Niveau B1?",
+         "key": "Weil es in der Berufsschule viele Texte und Fachwörter gibt.",
+         "reason_en": "Vocational school involves many texts and technical words.",
+         "evidence": "denn in der Berufsschule gibt es viele Texte und Fachwörter",
+         "id": "DE-M5-L17",
+         "item_number_official_style": 17,
+         "max_plays": 2
+        },
+        {
+         "format": "open_spoken",
+         "transcript": [
+          {
+           "speaker": "Kursleiter",
+           "gender": "M",
+           "text": "Viele fragen mich nach dem Geld. Während der Ausbildung verdient man weniger. Für Familien gibt es aber Stipendien vom Kanton. Sprechen Sie auch mit Ihrem Arbeitgeber; manche Firmen bezahlen einen Teil der Kosten.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Welche finanzielle Hilfe gibt es für Familien?",
+         "key": "Stipendien vom Kanton (und manchmal hilft der Arbeitgeber).",
+         "reason_en": "The canton offers grants to families.",
+         "evidence": "Für Familien gibt es aber Stipendien vom Kanton",
+         "id": "DE-M5-L18",
+         "item_number_official_style": 18,
+         "max_plays": 2
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "written": {
+    "duration_min": 60,
+    "modules": [
+     {
+      "module": "M4",
+      "level": "A2-B1",
+      "weight_pct": 32,
+      "tasks": [
+       {
+        "instruction": "Sie suchen gebrauchte Möbel. Lesen Sie die zwei Inserate und ergänzen Sie die Liste.",
+        "ads": [
+         "Zu verkaufen: Esstisch mit 4 Stühlen\nHolz, 160 × 90 cm, kleine Kratzer. Fr. 150.–. Abholung in Bern-Bümpliz, 3. Stock ohne Lift. Lieferung gegen Fr. 40.– möglich. Bitte nur SMS.",
+         "Bürgerbrocki Köniz\nSecondhand-Möbel, Geschirr und Kleider. Öffnungszeiten: Mittwoch bis Samstag 10–17 Uhr. Gratis-Abholung Ihrer Möbel ab drei Stück. Mit dem Erlös unterstützen wir Arbeitsplätze für Menschen mit Beeinträchtigung."
+        ],
+        "items": [
+         {
+          "prompt": "Esstisch: Preis",
+          "key": "Fr. 150.–",
+          "reason_en": "Table price.",
+          "evidence": "Fr. 150.–",
+          "also_accept": [
+           "150"
+          ],
+          "id": "DE-M5-T7-1"
+         },
+         {
+          "prompt": "Esstisch: Kosten Lieferung",
+          "key": "Fr. 40.–",
+          "reason_en": "Delivery cost.",
+          "evidence": "Lieferung gegen Fr. 40.–",
+          "also_accept": [
+           "40"
+          ],
+          "id": "DE-M5-T7-2"
+         },
+         {
+          "prompt": "Esstisch: Kontakt",
+          "key": "nur SMS",
+          "reason_en": "Contact only by text message.",
+          "evidence": "Bitte nur SMS",
+          "id": "DE-M5-T7-3"
+         },
+         {
+          "prompt": "Brocki: geöffnet an welchen Tagen?",
+          "key": "Mittwoch bis Samstag",
+          "reason_en": "Opening days.",
+          "evidence": "Mittwoch bis Samstag 10–17 Uhr",
+          "also_accept": [
+           "Mittwoch bis Samstag"
+          ],
+          "id": "DE-M5-T7-4"
+         },
+         {
+          "prompt": "Brocki: Wann ist die Abholung gratis?",
+          "key": "ab drei Stück",
+          "reason_en": "Free collection from three items.",
+          "evidence": "Gratis-Abholung Ihrer Möbel ab drei Stück",
+          "id": "DE-M5-T7-5"
+         }
+        ],
+        "id": "DE-M5-T7",
+        "task": "T7"
+       },
+       {
+        "incoming": "Guten Tag Herr Haddad\nVielen Dank für Ihre Bewerbung. Wir möchten Sie gern kennenlernen. Können Sie am Dienstag um 9 Uhr zu einem Gespräch kommen?\nFreundliche Grüsse\nAndrea Lüthi, Personalabteilung, Logistik AG",
+        "leitpunkte": [
+         "Bedanken Sie sich für die Einladung.",
+         "Sie haben am Dienstag um 9 Uhr einen Kurs. Schlagen Sie eine andere Zeit vor.",
+         "Fragen Sie, welche Unterlagen Sie mitbringen sollen."
+        ],
+        "model_answer": "Sehr geehrte Frau Lüthi\nHerzlichen Dank für die Einladung zum Gespräch. Ich freue mich sehr. Leider habe ich am Dienstagmorgen bis 11.30 Uhr einen Bewerbungskurs. Wäre es möglich, am Dienstagnachmittag ab 14 Uhr oder am Mittwoch zu kommen? Ich bin sehr flexibel. Bitte teilen Sie mir auch mit, welche Unterlagen ich mitbringen soll, zum Beispiel Zeugnisse oder den Staplerausweis.\nFreundliche Grüsse\nKarim Haddad",
+        "id": "DE-M5-T8",
+        "task": "T8",
+        "model_answer_words": 63
+       }
+      ]
+     },
+     {
+      "module": "M5",
+      "level": "B1",
+      "weight_pct": 25.5,
+      "tasks": [
+       {
+        "text_title": "Arbeitslos – was nun?",
+        "parts": [
+         {
+          "text": "Teil A – Die ersten Schritte\nWenn Sie Ihre Stelle verlieren, melden Sie sich so früh wie möglich beim RAV an, am besten schon während der Kündigungsfrist. Die Anmeldung können Sie online machen. Danach bekommen Sie einen Termin für ein erstes Beratungsgespräch. Wählen Sie ausserdem eine Arbeitslosenkasse; sie zahlt die Taggelder aus.",
+          "item": {
+           "reason_en": "Only the registration is online; the counselling is an appointment, not said to be online.",
+           "evidence": [
+            "am besten schon während der Kündigungsfrist",
+            "sie zahlt die Taggelder aus"
+           ],
+           "id": "DE-M5-T9-1",
+           "summaries": [
+            {
+             "label": "A",
+             "text": "Man sollte sich schon während der Kündigungsfrist anmelden."
+            },
+            {
+             "label": "B",
+             "text": "Das erste Beratungsgespräch findet online statt."
+            },
+            {
+             "label": "C",
+             "text": "Die Arbeitslosenkasse zahlt das Geld aus."
+            }
+           ],
+           "key": [
+            "A",
+            "C"
+           ],
+           "false_summary": "B"
+          }
+         },
+         {
+          "text": "Teil B – Während der Arbeitslosigkeit\nSie müssen jeden Monat zeigen, dass Sie eine Stelle suchen. Tragen Sie Ihre Bewerbungen bis zum fünften Tag des folgenden Monats ein. Wenn Sie Kurse besuchen, die das RAV bezahlt, gilt das auch als Teil Ihrer Arbeit. Ferien sind möglich, aber Sie müssen sie vorher melden.",
+          "item": {
+           "reason_en": "The RAV pays for its courses.",
+           "evidence": [
+            "bis zum fünften Tag des folgenden Monats",
+            "die das RAV bezahlt"
+           ],
+           "id": "DE-M5-T9-2",
+           "summaries": [
+            {
+             "label": "A",
+             "text": "Kurse vom RAV muss man selbst bezahlen."
+            },
+            {
+             "label": "B",
+             "text": "Die Bewerbungen muss man bis zum fünften Tag des nächsten Monats eintragen."
+            },
+            {
+             "label": "C",
+             "text": "Ferien muss man im Voraus melden."
+            }
+           ],
+           "key": [
+            "B",
+            "C"
+           ],
+           "false_summary": "A"
+          }
+         }
+        ],
+        "id": "DE-M5-T9",
+        "task": "T9"
+       },
+       {
+        "situation": "Ihre Gemeinde hat Ihnen eine Rechnung für die Kehrichtgebühr geschickt. Die Rechnung ist für eine Wohnung mit 5 Personen, Sie wohnen aber zu zweit. Schreiben Sie der Gemeindeverwaltung.",
+        "leitpunkte": [
+         "Grund für Ihr Schreiben",
+         "Erklären Sie den Fehler",
+         "Bitten Sie um eine korrigierte Rechnung"
+        ],
+        "model_answer": "Karim Haddad\nWaldeggstrasse 22\n3072 Ostermundigen\n\nGemeindeverwaltung Ostermundigen\nAbteilung Finanzen\n\nOstermundigen, 12. Februar\n\nRechnung Grundgebühr Kehricht – Rechnungsnummer 2027-4471\n\nSehr geehrte Damen und Herren\n\nIch habe Ihre Rechnung für die Grundgebühr Kehricht erhalten und glaube, dass sie einen Fehler enthält. Auf der Rechnung steht, dass in unserer Wohnung fünf Personen leben. Wir sind aber nur zwei Personen, meine Frau und ich. Die früheren Mieter hatten drei Kinder; vielleicht wurden ihre Angaben nicht geändert.\n\nIch bitte Sie deshalb, die Angaben zu kontrollieren und mir eine korrigierte Rechnung zu schicken. Die Bestätigung unserer Anmeldung lege ich bei.\n\nBesten Dank im Voraus.\n\nFreundliche Grüsse\nKarim Haddad\n\nBeilage: Anmeldebestätigung",
+        "id": "DE-M5-T10",
+        "task": "T10",
+        "model_answer_words": 104
+       }
+      ]
+     },
+     {
+      "module": "M6",
+      "level": "B1",
+      "weight_pct": 42.5,
+      "tasks": [
+       {
+        "instruction": "Lesen Sie die Texte. Welche Aussage (a, b oder c) passt zum Text?",
+        "example": {
+         "text": "Gesucht: Babysitterin für zwei Kinder (4 und 6), Dienstagabend, ca. 3 Stunden. Fr. 18.– pro Stunde. Bern-Wankdorf.",
+         "statements": [
+          {
+           "label": "A",
+           "text": "Die Familie sucht jemanden für jeden Tag."
+          },
+          {
+           "label": "B",
+           "text": "Die Babysitterin bekommt Fr. 18.– pro Stunde."
+          },
+          {
+           "label": "C",
+           "text": "Die Kinder sind Babys."
+          }
+         ],
+         "answer": "B"
+        },
+        "texts": [
+         {
+          "text": "Weiterbildung Pflegehelfer/in SRK\n120 Stunden Theorie plus 12 Tage Praktikum in einem Heim. Voraussetzung: Deutsch mündlich B1. Der Kurs ist auch berufsbegleitend möglich.",
+          "reason_en": "The course can be done alongside work.",
+          "evidence": "auch berufsbegleitend möglich",
+          "id": "DE-M5-T11-1",
+          "options": [
+           {
+            "label": "A",
+            "text": "Man kann den Kurs neben der Arbeit machen."
+           },
+           {
+            "label": "B",
+            "text": "Das Praktikum dauert 120 Stunden."
+           },
+           {
+            "label": "C",
+            "text": "Man braucht schriftlich B1."
+           }
+          ],
+          "key": "A"
+         },
+         {
+          "text": "Häckseldienst der Gemeinde\nGrössere Mengen Äste schneiden wir bei Ihnen zu Hause klein. Anmeldung bis Freitag vor dem Einsatz. Die ersten 15 Minuten sind gratis, danach Fr. 2.– pro Minute.",
+          "reason_en": "The first 15 minutes are free.",
+          "evidence": "Die ersten 15 Minuten sind gratis",
+          "id": "DE-M5-T11-2",
+          "options": [
+           {
+            "label": "A",
+            "text": "Man muss die Äste zur Gemeinde bringen."
+           },
+           {
+            "label": "B",
+            "text": "Eine kurze Arbeit kostet nichts."
+           },
+           {
+            "label": "C",
+            "text": "Man kann sich am gleichen Tag anmelden."
+           }
+          ],
+          "key": "B"
+         },
+         {
+          "text": "Stellenmarkt der Region\nDie Jobbörse findet dieses Jahr nicht im Kursaal, sondern in der Festhalle statt. Bringen Sie mehrere Lebensläufe mit. Der Eintritt ist frei, die Parkplätze sind beschränkt.",
+          "reason_en": "It moved from the Kursaal to the Festhalle.",
+          "evidence": "nicht im Kursaal, sondern in der Festhalle",
+          "id": "DE-M5-T11-3",
+          "options": [
+           {
+            "label": "A",
+            "text": "Für die Jobbörse muss man Eintritt bezahlen."
+           },
+           {
+            "label": "B",
+            "text": "Es hat genug Parkplätze für alle."
+           },
+           {
+            "label": "C",
+            "text": "Der Ort der Jobbörse hat sich geändert."
+           }
+          ],
+          "key": "C"
+         },
+         {
+          "text": "Information Abfallkalender\nDie Grünabfuhr findet von März bis November jeden Montag statt. Im Dezember, Januar und Februar holen wir Grüngut nur am ersten Montag des Monats ab.",
+          "reason_en": "In winter it is collected only once a month.",
+          "evidence": "nur am ersten Montag des Monats",
+          "id": "DE-M5-T11-4",
+          "options": [
+           {
+            "label": "A",
+            "text": "Im Winter wird Grüngut seltener abgeholt."
+           },
+           {
+            "label": "B",
+            "text": "Im Dezember gibt es keine Grünabfuhr."
+           },
+           {
+            "label": "C",
+            "text": "Grüngut wird das ganze Jahr jeden Montag abgeholt."
+           }
+          ],
+          "key": "A"
+         }
+        ],
+        "id": "DE-M5-T11",
+        "task": "T11"
+       },
+       {
+        "incoming": "Hallo Karim\nIch möchte endlich eine Weiterbildung machen, aber ich weiss nicht welche. Ein Kollege sagt, ich soll zuerst mein Deutsch verbessern. Mein Chef sagt, ich soll direkt den Staplerkurs machen. Was denkst du? Du hast ja auch Kurse gemacht.\nGruss\nTarek",
+        "leitpunkte": [
+         "Erzählen Sie von Ihrer Erfahrung mit Kursen.",
+         "Geben Sie Tarek einen Rat und begründen Sie ihn.",
+         "Schlagen Sie vor, wie Sie ihm helfen können."
+        ],
+        "model_answer": "Hallo Tarek\nSchön, dass du eine Weiterbildung machen willst! Ich habe letztes Jahr den Staplerkurs gemacht und vorher einen Deutschkurs am Abend. Beide Kurse haben mir sehr geholfen.\n\nIch würde dir raten, zuerst den Staplerkurs zu machen, weil dein Chef ihn vorschlägt. Wahrscheinlich bezahlt die Firma einen Teil, und mit dem Ausweis kannst du sofort mehr Verantwortung übernehmen. Den Deutschkurs kannst du danach am Abend besuchen. Das Deutsch ist natürlich auch wichtig, vor allem wenn du später eine Lehre machen möchtest.\n\nWenn du willst, zeige ich dir am Samstag meine Unterlagen vom Staplerkurs. Die Fachwörter sind am Anfang schwierig, aber zusammen schaffen wir das.\n\nBis bald\nKarim",
+        "id": "DE-M5-T12",
+        "task": "T12",
+        "model_answer_words": 107
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "DE-M6",
+   "route": "A2-B1",
+   "title": "Gemeinde und Gesundheit in Aarau",
+   "setting": "Spital, Verein, Steuern, Freiwilligenarbeit",
+   "oral": {
+    "speaking": {
+     "duration_min_approx": 15,
+     "tasks": [
+      {
+       "level": "A2",
+       "part": "A2-1",
+       "type": "picture_topic",
+       "topic": "Freizeit im Verein",
+       "image_brief_en": "A village fair run by local clubs: a stand selling cakes, a small brass band playing, children on a bouncy castle, volunteers in matching T-shirts.",
+       "instruction": "Thema Freizeit. Beschreiben Sie das Bild. Erzählen Sie dann: Was machen Sie in Ihrer Freizeit?",
+       "model_answer": "Auf dem Bild ist ein Dorffest. Viele Leute sind draussen und das Wetter ist schön. Es gibt einen Stand mit Kuchen, und Helferinnen in gleichen T-Shirts verkaufen etwas. Eine Musikgruppe spielt, ich glaube, das ist eine Blasmusik. Die Kinder springen auf einer Hüpfburg. In meiner Freizeit spiele ich Volleyball in einem Verein. Wir trainieren am Mittwochabend. Im Sommer helfe ich auch beim Fest vom Verein, ich backe dann Kuchen aus meinem Land.",
+       "id": "DE-M6-S1",
+       "model_answer_words": 72
+      },
+      {
+       "level": "A2",
+       "part": "A2-2",
+       "type": "phone_call",
+       "goal": "cancel",
+       "role_card": "Sie haben nächste Woche einen Termin bei der Physiotherapie. Ihre Schmerzen sind weg und Sie brauchen den Termin nicht mehr. Rufen Sie an und sagen Sie den Termin ab. Fragen Sie, ob die Absage etwas kostet.",
+       "turns": [
+        {
+         "examiner": "Physiotherapie Telli, grüezi, Sie sprechen mit Frau Hunziker.",
+         "model_answer": "Grüezi Frau Hunziker, hier ist Mira Petrović. Ich habe nächsten Dienstag um 17 Uhr einen Termin bei Herrn Bolliger.",
+         "model_answer_words": 19,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Genau, Dienstag um fünf. Was kann ich für Sie tun?",
+         "model_answer": "Ich möchte den Termin absagen. Mein Rücken tut nicht mehr weh, ich brauche keine Therapie mehr.",
+         "model_answer_words": 16,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Das freut mich! Dann streiche ich den Termin.",
+         "model_answer": "Danke. Muss ich für die Absage etwas bezahlen?",
+         "model_answer_words": 8,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Nein, wenn Sie mehr als 24 Stunden vorher absagen, kostet es nichts.",
+         "model_answer": "Sehr gut, vielen Dank. Auf Wiederhören.",
+         "model_answer_words": 6,
+         "examiner_voice": "de-CH-JanNeural"
+        }
+       ],
+       "id": "DE-M6-S2"
+      },
+      {
+       "level": "A2",
+       "part": "A2-3",
+       "type": "open_questions",
+       "topic": "Freizeit und Gesundheit",
+       "turns": [
+        {
+         "examiner": "Treiben Sie Sport? Was machen Sie?",
+         "model_answer": "Ja, ich spiele Volleyball und gehe im Sommer schwimmen. Im Winter gehe ich manchmal ins Fitnesscenter.",
+         "model_answer_words": 16,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Waren Sie schon einmal im Spital?",
+         "model_answer": "Ja, als mein Sohn geboren wurde. Ich war drei Tage im Kantonsspital. Die Pflegefachfrauen waren sehr nett.",
+         "model_answer_words": 17,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Was haben Sie letzten Sommer gemacht?",
+         "model_answer": "Letzten Sommer haben wir eine Velotour am Rhein gemacht. Wir haben in einer Jugendherberge geschlafen.",
+         "model_answer_words": 15,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Wie feiern Sie Ihren Geburtstag?",
+         "model_answer": "Meistens koche ich für meine Familie und meine Freundinnen. Wir essen zusammen und hören Musik.",
+         "model_answer_words": 15,
+         "examiner_voice": "de-CH-LeniNeural"
+        }
+       ],
+       "id": "DE-M6-S3"
+      },
+      {
+       "level": "B1",
+       "part": "B1",
+       "type": "discussion",
+       "topic": "Freiwilligenarbeit und Vereine",
+       "turns": [
+        {
+         "examiner": "In der Schweiz machen viele Menschen Freiwilligenarbeit. Haben Sie damit Erfahrungen?",
+         "model_answer": "Ja, seit zwei Jahren helfe ich einmal pro Woche bei der Hausaufgabenhilfe in unserem Quartier. Ich unterstütze Kinder, die Schwierigkeiten in Mathematik haben. Ich bekomme kein Geld, aber ich lerne viele Familien kennen und mein Deutsch wird besser. Das hat mir auch bei der Stellensuche geholfen.",
+         "model_answer_words": 46,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Was meinen Sie: Warum sind Vereine in der Schweiz so wichtig?",
+         "model_answer": "Ich glaube, Vereine verbinden die Menschen in einer Gemeinde. Man trifft Leute, die man sonst nie kennenlernen würde. Für neu zugezogene Personen ist ein Verein eine gute Möglichkeit, Kontakte zu finden. Allerdings muss man manchmal Geduld haben, bis man richtig dazugehört.",
+         "model_answer_words": 41,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Sollten Firmen ihren Angestellten Zeit für Freiwilligenarbeit geben?",
+         "model_answer": "Ich finde ja, zum Beispiel einen Tag pro Jahr. Die Firma profitiert auch davon, denn die Leute kommen motiviert zurück und lernen neue Fähigkeiten. Andererseits ist das für kleine Firmen schwierig, weil jede Person fehlt. Vielleicht könnte der Staat diese Firmen unterstützen.",
+         "model_answer_words": 42,
+         "examiner_voice": "de-CH-JanNeural"
+        },
+        {
+         "examiner": "Stellen Sie sich vor, Sie hätten jede Woche einen freien Tag mehr. Was würden Sie machen?",
+         "model_answer": "Mit einem freien Tag mehr würde ich einen Computerkurs besuchen und mehr Zeit mit meinen Kindern verbringen. Ich würde vielleicht auch im Altersheim vorlesen. Das wollte ich schon lange machen, aber bis jetzt fehlte mir die Zeit.",
+         "model_answer_words": 37,
+         "examiner_voice": "de-CH-JanNeural"
+        }
+       ],
+       "id": "DE-M6-S4"
+      },
+      {
+       "level": "B1",
+       "part": "B1",
+       "type": "discussion",
+       "topic": "Politik und Mitbestimmung in der Gemeinde",
+       "turns": [
+        {
+         "examiner": "Interessieren Sie sich für das, was in Ihrer Gemeinde passiert? Wie informieren Sie sich?",
+         "model_answer": "Ja, sehr. Ich lese das Gemeindeblatt, das jeden Monat in den Briefkasten kommt, und ich schaue manchmal auf die Website der Gemeinde. So habe ich zum Beispiel erfahren, dass ein neuer Spielplatz gebaut wird.",
+         "model_answer_words": 34,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "In vielen Gemeinden dürfen Ausländerinnen und Ausländer nicht abstimmen. Was halten Sie davon?",
+         "model_answer": "Ich verstehe, dass man das Stimmrecht mit der Einbürgerung verbindet. Trotzdem finde ich es schade, weil wir hier Steuern bezahlen und unsere Kinder hier zur Schule gehen. In einigen Kantonen dürfen Ausländer auf Gemeindeebene abstimmen; das finde ich einen guten Kompromiss.",
+         "model_answer_words": 41,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Gibt es andere Möglichkeiten, in der Gemeinde mitzumachen?",
+         "model_answer": "Ja, man kann zum Beispiel in einem Elternrat mitarbeiten oder an einer Informationsveranstaltung Fragen stellen. Man kann auch eine Petition unterschreiben; dafür muss man nicht Schweizer sein.",
+         "model_answer_words": 27,
+         "examiner_voice": "de-CH-LeniNeural"
+        },
+        {
+         "examiner": "Wenn Sie eingebürgert wären: Würden Sie bei jeder Abstimmung mitmachen? Warum?",
+         "model_answer": "Ich würde versuchen, bei jeder Abstimmung mitzumachen, weil das ein grosses Recht ist. In vielen Ländern können die Menschen nicht so direkt mitbestimmen. Natürlich würde ich mich vorher gut informieren, zum Beispiel mit dem Abstimmungsbüchlein.",
+         "model_answer_words": 35,
+         "examiner_voice": "de-CH-LeniNeural"
+        }
+       ],
+       "id": "DE-M6-S5"
+      }
+     ]
+    },
+    "listening": {
+     "duration_min_approx": 15,
+     "max_plays_per_text": 2,
+     "blocks": [
+      {
+       "level": "A2",
+       "situation": "Im Spital",
+       "items": [
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Pflegefachfrau",
+           "gender": "F",
+           "text": "Die Besuchszeit ist von 14 bis 20 Uhr. Kinder unter zwölf Jahren dürfen auf dieser Abteilung nur mit Erwachsenen kommen.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Bis wann darf man Patienten besuchen?",
+         "reason_en": "Visiting time ends at 20 Uhr.",
+         "evidence": "von 14 bis 20 Uhr",
+         "id": "DE-M6-L07",
+         "item_number_official_style": 7,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Uhr: 12.00"
+          },
+          {
+           "label": "B",
+           "text": "Uhr: 20.00"
+          },
+          {
+           "label": "C",
+           "text": "Uhr: 14.00"
+          }
+         ],
+         "key": "B"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Patient",
+           "gender": "M",
+           "text": "Wo kann ich hier einen Kaffee trinken?",
+           "voice": "de-CH-JanNeural"
+          },
+          {
+           "speaker": "Pflegefachfrau",
+           "gender": "F",
+           "text": "Die Cafeteria ist im Erdgeschoss, gleich neben dem Haupteingang.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Wo ist die Cafeteria?",
+         "reason_en": "It is on the ground floor next to the main entrance.",
+         "evidence": "gleich neben dem Haupteingang",
+         "id": "DE-M6-L08",
+         "item_number_official_style": 8,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Cafeteria im Garten"
+          },
+          {
+           "label": "B",
+           "text": "Cafeteria beim Haupteingang"
+          },
+          {
+           "label": "C",
+           "text": "Cafeteria im obersten Stock"
+          }
+         ],
+         "key": "B"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Ärztin",
+           "gender": "F",
+           "text": "Sie dürfen morgen nach Hause. Aber bitte zwei Wochen keinen Sport und nichts Schweres tragen.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Was darf der Patient zwei Wochen nicht machen?",
+         "reason_en": "No sport and no heavy lifting for two weeks.",
+         "evidence": "nichts Schweres tragen",
+         "id": "DE-M6-L09",
+         "item_number_official_style": 9,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Eine Person trägt eine schwere Kiste"
+          },
+          {
+           "label": "B",
+           "text": "Eine Person liest ein Buch"
+          },
+          {
+           "label": "C",
+           "text": "Eine Person geht spazieren"
+          }
+         ],
+         "key": "A"
+        }
+       ]
+      },
+      {
+       "level": "A2",
+       "situation": "Im Verein",
+       "items": [
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Trainer",
+           "gender": "M",
+           "text": "Das Training am Mittwoch fällt aus, weil die Turnhalle besetzt ist. Wir trainieren dafür am Freitag.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Wann ist das Training diese Woche?",
+         "reason_en": "Wednesday is cancelled; training moves to Friday.",
+         "evidence": "Wir trainieren dafür am Freitag",
+         "id": "DE-M6-L10",
+         "item_number_official_style": 10,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Kalender: Mittwoch"
+          },
+          {
+           "label": "B",
+           "text": "Kalender: Samstag"
+          },
+          {
+           "label": "C",
+           "text": "Kalender: Freitag"
+          }
+         ],
+         "key": "C"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Präsidentin",
+           "gender": "F",
+           "text": "Der Jahresbeitrag für Erwachsene ist 80 Franken, für Kinder 40 Franken.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Wie viel bezahlt ein Kind pro Jahr?",
+         "reason_en": "Children pay 40 francs a year.",
+         "evidence": "für Kinder 40 Franken",
+         "id": "DE-M6-L11",
+         "item_number_official_style": 11,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Fr. 40.–"
+          },
+          {
+           "label": "B",
+           "text": "Fr. 80.–"
+          },
+          {
+           "label": "C",
+           "text": "Fr. 120.–"
+          }
+         ],
+         "key": "A"
+        },
+        {
+         "format": "picture_mcq",
+         "transcript": [
+          {
+           "speaker": "Mann",
+           "gender": "M",
+           "text": "Für das Fest brauchen wir noch Helfer am Sonntag beim Abbauen. Kannst du um 16 Uhr kommen?",
+           "voice": "de-CH-JanNeural"
+          },
+          {
+           "speaker": "Frau",
+           "gender": "F",
+           "text": "Am Sonntag um vier? Ja, das geht.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Was macht die Frau am Sonntag?",
+         "reason_en": "She agrees to help take down after the fair.",
+         "evidence": "beim Abbauen",
+         "id": "DE-M6-L12",
+         "item_number_official_style": 12,
+         "max_plays": 2,
+         "options": [
+          {
+           "label": "A",
+           "text": "Leute verkaufen Kuchen"
+          },
+          {
+           "label": "B",
+           "text": "Leute bauen ein Festzelt ab"
+          },
+          {
+           "label": "C",
+           "text": "Leute bauen ein Festzelt auf"
+          }
+         ],
+         "key": "B"
+        }
+       ]
+      },
+      {
+       "level": "B1",
+       "situation": "Telefon mit dem Steueramt",
+       "items": [
+        {
+         "format": "open_spoken",
+         "transcript": [
+          {
+           "speaker": "Frau Petrović",
+           "gender": "F",
+           "text": "Grüezi, ich habe eine Frage zur Steuererklärung. Ich habe sie letztes Jahr zum ersten Mal ausgefüllt. Muss ich das wieder auf Papier machen?",
+           "voice": "de-CH-LeniNeural"
+          },
+          {
+           "speaker": "Steueramt",
+           "gender": "M",
+           "text": "Nein, Sie können die Steuererklärung online ausfüllen. Den Zugangscode finden Sie oben auf dem Brief, den wir Ihnen geschickt haben.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Wo findet Frau Petrović den Zugangscode?",
+         "key": "Oben auf dem Brief vom Steueramt.",
+         "reason_en": "The code is at the top of the letter.",
+         "evidence": "Den Zugangscode finden Sie oben auf dem Brief",
+         "id": "DE-M6-L13",
+         "item_number_official_style": 13,
+         "max_plays": 2
+        },
+        {
+         "format": "open_spoken",
+         "transcript": [
+          {
+           "speaker": "Frau Petrović",
+           "gender": "F",
+           "text": "Und kann ich die Kosten für die Kita abziehen?",
+           "voice": "de-CH-LeniNeural"
+          },
+          {
+           "speaker": "Steueramt",
+           "gender": "M",
+           "text": "Ja, Kosten für die Kinderbetreuung können Sie abziehen, wenn Sie in dieser Zeit arbeiten oder eine Ausbildung machen. Behalten Sie die Rechnungen der Kita; wir können sie verlangen.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Unter welcher Bedingung kann sie die Kita-Kosten abziehen?",
+         "key": "Wenn sie in dieser Zeit arbeitet oder eine Ausbildung macht.",
+         "reason_en": "Deduction requires work or training during childcare time.",
+         "evidence": "wenn Sie in dieser Zeit arbeiten oder eine Ausbildung machen",
+         "id": "DE-M6-L14",
+         "item_number_official_style": 14,
+         "max_plays": 2
+        },
+        {
+         "format": "open_spoken",
+         "transcript": [
+          {
+           "speaker": "Frau Petrović",
+           "gender": "F",
+           "text": "Und was passiert, wenn ich die Frist nicht einhalten kann?",
+           "voice": "de-CH-LeniNeural"
+          },
+          {
+           "speaker": "Steueramt",
+           "gender": "M",
+           "text": "Dann beantragen Sie online eine Fristverlängerung. Wenn Sie gar nichts machen, bekommen Sie eine Mahnung und vielleicht eine Busse.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Was passiert, wenn man gar nichts macht?",
+         "key": "Man bekommt eine Mahnung und vielleicht eine Busse.",
+         "reason_en": "Doing nothing leads to a reminder and maybe a fine.",
+         "evidence": "bekommen Sie eine Mahnung und vielleicht eine Busse",
+         "id": "DE-M6-L15",
+         "item_number_official_style": 15,
+         "max_plays": 2
+        }
+       ]
+      },
+      {
+       "level": "B1",
+       "situation": "Lokalradio: ein neues Angebot",
+       "items": [
+        {
+         "format": "open_spoken",
+         "transcript": [
+          {
+           "speaker": "Reporter",
+           "gender": "M",
+           "text": "In Aarau gibt es seit diesem Herbst ein Gesundheitscafé. Jeden Donnerstag beantworten Pflegefachleute im Quartierzentrum Fragen zu Ernährung, Bewegung und Medikamenten. Das Café ist von 15 bis 18 Uhr offen, damit auch Eltern nach der Schule vorbeikommen können.",
+           "voice": "de-CH-JanNeural"
+          }
+         ],
+         "question": "Wann findet das Gesundheitscafé statt?",
+         "key": "Jeden Donnerstag, von 15 bis 18 Uhr.",
+         "reason_en": "It runs every Thursday afternoon.",
+         "evidence": "Jeden Donnerstag beantworten Pflegefachleute im Quartierzentrum Fragen",
+         "id": "DE-M6-L16",
+         "item_number_official_style": 16,
+         "max_plays": 2
+        },
+        {
+         "format": "open_spoken",
+         "transcript": [
+          {
+           "speaker": "Reporter",
+           "gender": "M",
+           "text": "Frau Tesfay, warum haben Sie das Café gegründet?",
+           "voice": "de-CH-JanNeural"
+          },
+          {
+           "speaker": "Frau Tesfay",
+           "gender": "F",
+           "text": "Ich arbeite seit Jahren im Spital. Dort habe ich gemerkt, dass viele Familien nicht wissen, wann man zum Hausarzt und wann man auf den Notfall gehen soll. Das ist stressig für die Familien und für das Spital.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Welches Problem hat Frau Tesfay bemerkt?",
+         "key": "Viele Familien wissen nicht, wann man zum Hausarzt und wann man auf den Notfall gehen soll.",
+         "reason_en": "Families don't know when to see a GP vs. go to emergency.",
+         "evidence": "wann man zum Hausarzt und wann man auf den Notfall gehen soll",
+         "id": "DE-M6-L17",
+         "item_number_official_style": 17,
+         "max_plays": 2
+        },
+        {
+         "format": "open_spoken",
+         "transcript": [
+          {
+           "speaker": "Frau Tesfay",
+           "gender": "F",
+           "text": "Bei uns übersetzen Freiwillige in Tigrinya, Arabisch und Portugiesisch. Man braucht keinen Termin und bezahlt nichts. Wir wollen, dass die Schwelle möglichst tief ist.",
+           "voice": "de-CH-LeniNeural"
+          }
+         ],
+         "question": "Was hilft Personen, die wenig Deutsch sprechen?",
+         "key": "Freiwillige übersetzen in Tigrinya, Arabisch und Portugiesisch.",
+         "reason_en": "Volunteers translate into three languages.",
+         "evidence": "übersetzen Freiwillige in Tigrinya, Arabisch und Portugiesisch",
+         "id": "DE-M6-L18",
+         "item_number_official_style": 18,
+         "max_plays": 2
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "written": {
+    "duration_min": 60,
+    "modules": [
+     {
+      "module": "M4",
+      "level": "A2-B1",
+      "weight_pct": 32,
+      "tasks": [
+       {
+        "instruction": "Sie suchen einen Sportkurs für sich und Ihr Kind. Lesen Sie die zwei Inserate und ergänzen Sie die Liste.",
+        "ads": [
+         "Turnverein Aarau – Eltern-Kind-Turnen\nFür Kinder von 3 bis 5 Jahren mit Mutter oder Vater. Samstag, 9–10 Uhr, Turnhalle Gönhard. Kosten: Fr. 60.– pro Halbjahr. Schnupperlektion gratis.",
+         "Schwimmclub Aarefisch\nSchwimmkurse für Erwachsene, Anfänger. Montag, 19.15–20 Uhr, Hallenbad Telli. 10 Lektionen Fr. 180.–. Badekappe obligatorisch. Anmeldung online."
+        ],
+        "items": [
+         {
+          "prompt": "Eltern-Kind-Turnen: Alter der Kinder",
+          "key": "3 bis 5 Jahre",
+          "reason_en": "Age range.",
+          "evidence": "von 3 bis 5 Jahren",
+          "id": "DE-M6-T7-1"
+         },
+         {
+          "prompt": "Eltern-Kind-Turnen: Ort",
+          "key": "Turnhalle Gönhard",
+          "reason_en": "Venue.",
+          "evidence": "Turnhalle Gönhard",
+          "id": "DE-M6-T7-2"
+         },
+         {
+          "prompt": "Eltern-Kind-Turnen: Was ist gratis?",
+          "key": "Schnupperlektion",
+          "reason_en": "Trial lesson is free.",
+          "evidence": "Schnupperlektion gratis",
+          "id": "DE-M6-T7-3"
+         },
+         {
+          "prompt": "Schwimmclub: Preis",
+          "key": "Fr. 180.– für 10 Lektionen",
+          "reason_en": "Price for 10 lessons.",
+          "evidence": "10 Lektionen Fr. 180.–",
+          "also_accept": [
+           "180"
+          ],
+          "id": "DE-M6-T7-4"
+         },
+         {
+          "prompt": "Schwimmclub: Was muss man tragen?",
+          "key": "Badekappe",
+          "reason_en": "Swimming cap is required.",
+          "evidence": "Badekappe obligatorisch",
+          "id": "DE-M6-T7-5"
+         }
+        ],
+        "id": "DE-M6-T7",
+        "task": "T7"
+       },
+       {
+        "incoming": "Liebe Frau Petrović\nDer Volleyballclub organisiert am Samstag das Sommerfest. Könnten Sie von 11 bis 14 Uhr am Kuchenstand helfen? Bitte antworten Sie bis Mittwoch.\nHerzliche Grüsse\nBeatrice Frey, Präsidentin",
+        "leitpunkte": [
+         "Sagen Sie zu, aber nur für einen Teil der Zeit. Erklären Sie warum.",
+         "Bieten Sie zusätzlich etwas an (z. B. Kuchen backen).",
+         "Fragen Sie, wo und wann Sie sich melden sollen."
+        ],
+        "model_answer": "Liebe Frau Frey\nVielen Dank für Ihre Anfrage. Ich helfe gern am Kuchenstand, aber nur von 11 bis 13 Uhr, weil mein Sohn am Nachmittag ein Fussballspiel hat. Zusätzlich kann ich gern zwei Kuchen backen, zum Beispiel einen Apfelkuchen und eine Spezialität aus Serbien. Wo und um welche Zeit soll ich mich am Samstag melden?\nHerzliche Grüsse\nMira Petrović",
+        "id": "DE-M6-T8",
+        "task": "T8",
+        "model_answer_words": 59
+       }
+      ]
+     },
+     {
+      "module": "M5",
+      "level": "B1",
+      "weight_pct": 25.5,
+      "tasks": [
+       {
+        "text_title": "Ihr Aufenthalt im Kantonsspital – Informationen für Patientinnen und Patienten",
+        "parts": [
+         {
+          "text": "Teil A – Eintritt\nMelden Sie sich am Eintrittstag beim Empfang im Haupteingang. Bringen Sie Ihre Versichertenkarte, eine Liste Ihrer Medikamente und bequeme Kleidung mit. Wertsachen lassen Sie besser zu Hause; das Spital übernimmt keine Haftung. Wenn Sie eine Dolmetscherin brauchen, sagen Sie es bitte schon bei der Anmeldung.",
+          "item": {
+           "reason_en": "Valuables should stay at home; the hospital accepts no liability.",
+           "evidence": [
+            "eine Liste Ihrer Medikamente",
+            "sagen Sie es bitte schon bei der Anmeldung"
+           ],
+           "id": "DE-M6-T9-1",
+           "summaries": [
+            {
+             "label": "A",
+             "text": "Wertsachen kann man beim Empfang abgeben."
+            },
+            {
+             "label": "B",
+             "text": "Eine Dolmetscherin muss man früh anfragen."
+            },
+            {
+             "label": "C",
+             "text": "Man soll eine Liste der Medikamente mitbringen."
+            }
+           ],
+           "key": [
+            "B",
+            "C"
+           ],
+           "false_summary": "A"
+          }
+         },
+         {
+          "text": "Teil B – Austritt\nDer Austritt ist normalerweise am Vormittag bis 10 Uhr. Sie bekommen einen Bericht für Ihre Hausärztin und, wenn nötig, Rezepte. Organisieren Sie Ihren Heimweg selbst; nach einer Narkose dürfen Sie 24 Stunden nicht Auto fahren. Die Rechnung schickt das Spital direkt an Ihre Krankenkasse.",
+          "item": {
+           "reason_en": "Patients organise their own way home.",
+           "evidence": [
+            "24 Stunden nicht Auto fahren",
+            "Organisieren Sie Ihren Heimweg selbst"
+           ],
+           "id": "DE-M6-T9-2",
+           "summaries": [
+            {
+             "label": "A",
+             "text": "Nach einer Narkose darf man einen Tag lang nicht Auto fahren."
+            },
+            {
+             "label": "B",
+             "text": "Das Spital organisiert den Heimweg."
+            },
+            {
+             "label": "C",
+             "text": "Die Krankenkasse bekommt die Rechnung direkt."
+            }
+           ],
+           "key": [
+            "A",
+            "C"
+           ],
+           "false_summary": "B"
+          }
+         }
+        ],
+        "id": "DE-M6-T9",
+        "task": "T9"
+       },
+       {
+        "situation": "Sie möchten Ihren Hund in der Gemeinde anmelden, aber Sie haben die Rechnung für die Hundetaxe zweimal bekommen. Schreiben Sie der Gemeindeverwaltung.",
+        "leitpunkte": [
+         "Grund für Ihr Schreiben",
+         "Beschreiben Sie das Problem genau",
+         "Fragen Sie, was Sie jetzt tun müssen"
+        ],
+        "model_answer": "Mira Petrović\nRohrerstrasse 18\n5000 Aarau\n\nStadt Aarau\nEinwohnerdienste\n\nAarau, 8. April\n\nDoppelte Rechnung Hundetaxe\n\nSehr geehrte Damen und Herren\n\nIm März habe ich meinen Hund Bobby bei Ihnen angemeldet. Kurz danach habe ich die Rechnung für die Hundetaxe bekommen und sie sofort bezahlt. Gestern habe ich aber eine zweite Rechnung mit dem gleichen Betrag und einer anderen Nummer erhalten.\n\nIch habe nur einen Hund und denke deshalb, dass es sich um einen Fehler handelt. Eine Kopie der Zahlungsbestätigung lege ich bei. Könnten Sie mir bitte mitteilen, ob ich die zweite Rechnung ignorieren darf oder ob ich noch etwas tun muss?\n\nVielen Dank für Ihre Hilfe.\n\nFreundliche Grüsse\nMira Petrović\n\nBeilage: Zahlungsbestätigung",
+        "id": "DE-M6-T10",
+        "task": "T10",
+        "model_answer_words": 112
+       }
+      ]
+     },
+     {
+      "module": "M6",
+      "level": "B1",
+      "weight_pct": 42.5,
+      "tasks": [
+       {
+        "instruction": "Lesen Sie die Texte. Welche Aussage (a, b oder c) passt zum Text?",
+        "example": {
+         "text": "Bibliothek geschlossen: Wegen Inventur bleibt die Bibliothek vom 2. bis 6. Januar zu. Rückgaben sind im Briefkasten beim Eingang möglich.",
+         "statements": [
+          {
+           "label": "A",
+           "text": "Man kann keine Bücher zurückgeben."
+          },
+          {
+           "label": "B",
+           "text": "Die Bibliothek ist eine Woche im Januar geschlossen."
+          },
+          {
+           "label": "C",
+           "text": "Die Bibliothek macht im Januar Ferien in den Bergen."
+          }
+         ],
+         "answer": "B"
+        },
+        "texts": [
+         {
+          "text": "Blutspendeaktion\nAm Dienstag ist der Blutspendedienst im Saalbau, 16–19.30 Uhr. Bitte bringen Sie einen amtlichen Ausweis mit. Vor der Spende etwas essen und viel trinken.",
+          "reason_en": "Donors should eat and drink beforehand.",
+          "evidence": "Vor der Spende etwas essen und viel trinken",
+          "id": "DE-M6-T11-1",
+          "options": [
+           {
+            "label": "A",
+            "text": "Man darf vor der Spende nichts essen."
+           },
+           {
+            "label": "B",
+            "text": "Die Aktion dauert den ganzen Tag."
+           },
+           {
+            "label": "C",
+            "text": "Man soll vorher essen und trinken."
+           }
+          ],
+          "key": "C"
+         },
+         {
+          "text": "Neuzuzügeranlass\nDie Stadt lädt alle Personen, die neu in Aarau wohnen, zu einem Apéro mit Stadtrundgang ein. Der Anlass ist gratis. Bitte melden Sie sich bis Ende Monat an, damit wir genug Führerinnen haben.",
+          "reason_en": "Registration helps plan enough guides.",
+          "evidence": "damit wir genug Führerinnen haben",
+          "id": "DE-M6-T11-2",
+          "options": [
+           {
+            "label": "A",
+            "text": "Die Anmeldung ist für die Organisation wichtig."
+           },
+           {
+            "label": "B",
+            "text": "Der Rundgang kostet etwas."
+           },
+           {
+            "label": "C",
+            "text": "Nur Schweizer Bürgerinnen und Bürger sind eingeladen."
+           }
+          ],
+          "key": "A"
+         },
+         {
+          "text": "Hilfe gesucht\nPensionierte Frau sucht jemanden, der ihr einmal pro Woche beim Einkaufen hilft, am liebsten am Freitagmorgen. Entschädigung nach Absprache. Nichtraucherin bevorzugt.",
+          "reason_en": "Compensation will be agreed, so it is paid.",
+          "evidence": "Entschädigung nach Absprache",
+          "id": "DE-M6-T11-3",
+          "options": [
+           {
+            "label": "A",
+            "text": "Raucherinnen werden bevorzugt."
+           },
+           {
+            "label": "B",
+            "text": "Die Arbeit wird bezahlt."
+           },
+           {
+            "label": "C",
+            "text": "Die Hilfe wird jeden Tag gebraucht."
+           }
+          ],
+          "key": "B"
+         },
+         {
+          "text": "Information Wasserversorgung\nAm Donnerstag zwischen 8 und 11 Uhr gibt es in der Bahnhofstrasse kein Wasser. Danach kann das Wasser einige Minuten trüb sein. Lassen Sie es kurz laufen.",
+          "reason_en": "After the interruption the water may be cloudy for a few minutes.",
+          "evidence": "einige Minuten trüb sein",
+          "id": "DE-M6-T11-4",
+          "options": [
+           {
+            "label": "A",
+            "text": "Das trübe Wasser ist gefährlich."
+           },
+           {
+            "label": "B",
+            "text": "Das Wasser ist den ganzen Donnerstag abgestellt."
+           },
+           {
+            "label": "C",
+            "text": "Nach dem Unterbruch kann das Wasser kurz trüb sein."
+           }
+          ],
+          "key": "C"
+         }
+        ],
+        "id": "DE-M6-T11",
+        "task": "T11"
+       },
+       {
+        "incoming": "Liebe Mira\nIch wohne jetzt seit einem Jahr in der Schweiz, aber ich kenne fast niemanden. Bei der Arbeit sprechen alle Dialekt und am Wochenende bin ich oft allein. Was soll ich machen? Wie hast du Leute kennengelernt?\nLiebe Grüsse\nOksana",
+        "leitpunkte": [
+         "Zeigen Sie Verständnis und erzählen Sie von Ihren Erfahrungen.",
+         "Geben Sie Oksana konkrete Ratschläge und begründen Sie sie.",
+         "Machen Sie einen Vorschlag für ein Treffen."
+        ],
+        "model_answer": "Liebe Oksana\nDanke für deine ehrliche Nachricht. Ich verstehe dich sehr gut. Im ersten Jahr ging es mir genauso: Ich habe den Dialekt kaum verstanden und mich oft allein gefühlt.\n\nMir hat vor allem ein Verein geholfen. Ich spiele Volleyball, und nach dem Training trinken wir oft noch etwas zusammen. So habe ich Freundinnen gefunden. Ich würde dir raten, etwas zu suchen, was dir Spass macht, zum Beispiel einen Chor oder einen Sportverein. Dort lernt man Leute mit gleichen Interessen kennen, und das Gespräch kommt von selbst. Ausserdem gibt es in der Bibliothek ein Sprachcafé; dort sind viele Leute in der gleichen Situation wie du. Und hab keine Angst vor dem Dialekt: Wenn du freundlich fragst, sprechen die meisten Leute gern Hochdeutsch.\n\nHast du am Samstag Zeit? Dann könnten wir zusammen auf den Markt gehen und danach einen Kaffee trinken.\n\nLiebe Grüsse\nMira",
+        "id": "DE-M6-T12",
+        "task": "T12",
+        "model_answer_words": 143
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

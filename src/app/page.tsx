@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { TRACKS, examsByTrack } from "@/lib/ch/registry";
+import { HeroAccountLink } from "@/components/HeroAccountLink";
+import { FIDE_ENDS_LINE, LEVELS_LINE, TWO_LEVELS_LINE } from "@/lib/ch/cantons";
 import { TestimonialsSection } from "@/components/reviews/TestimonialsSection";
 
 // Re-render hourly so newly approved testimonials appear without a redeploy.
@@ -30,7 +32,7 @@ const PROMISES = [
   {
     title: "Honest readiness, not a fake score",
     detail:
-      "Reading and Listening are auto-marked to a clear per-skill band. Writing and Speaking get AI feedback labelled an estimate (speaking answers are typed and graded as text). We band each skill separately rather than averaging them, because the levels are not symmetrical — speaking is asked a full level above writing, and one blended number would hide exactly the gap that decides your case.",
+      "Reading and Listening are auto-marked. Writing and Speaking get AI feedback labelled an estimate (speaking answers are typed and graded as text). You see a band for each skill, so you know what to practise. Our full mock exams end with one oral and one written level, combined the way fide combines them.",
   },
   {
     title: "100% original material",
@@ -40,7 +42,7 @@ const PROMISES = [
   {
     title: "We tell you what we can't do",
     detail:
-      "fide is not a university admission test, so we don't sell it as one. There is no national Swiss civics test, so we don't invent one or show you a pass mark for it. And we can't tell you your canton's own bar — only your commune can.",
+      "fide is not a university admission test, so we don't sell it as one. There is no national Swiss civics test, so we don't invent one or show you a pass mark for it. And where we have not read a canton's official page, our canton checker says so instead of guessing.",
   },
 ] as const;
 
@@ -48,7 +50,7 @@ const PRICING_LINES = [
   "Unlimited AI feedback on Writing and Speaking across every track (speaking answers are typed and graded as text)",
   "Free, unlimited auto-marked Reading, Listening and local-knowledge practice sets",
   "AI analysis modelled on the real task formats and criteria — always an estimate, never an official result",
-  "Timed practice mock for your chosen test, with an estimated level per part and a model answer for every task",
+  "12 full fide-style mocks (6 German, 6 French) in the order, size and timing of the real test, with one oral and one written level, a model answer for every task and a reason for every answer",
   "Flat $12/month with one-click cancellation inside your account",
 ] as const;
 
@@ -59,7 +61,7 @@ const FAQ = [
   },
   {
     q: "What language level do I need for Swiss naturalisation?",
-    a: "The federal minimum is B1 spoken and A2 written in one national language. Read 'minimum' carefully: for an ordinary naturalisation your canton and commune decide, and some ask for more. If you are married to a Swiss citizen, the facilitated route is decided by SEM instead. Confirm what applies to you with your cantonal migration authority. We help you prepare fairly; we never claim to help anyone shortcut the process.",
+    a: "The federal minimum is B1 spoken and A2 written in one national language. Read 'minimum' carefully: for an ordinary naturalisation your canton and commune decide, and some ask for more. If you are married to a Swiss citizen, the facilitated route is decided by SEM instead. Solothurn, Schwyz and Thurgau ask for B2 spoken, which a fide passport cannot prove because fide ends at B1. Confirm what applies to you with your cantonal migration authority. We help you prepare fairly; we never claim to help anyone shortcut the process.",
   },
   {
     q: "Do I get to choose which language I'm tested in?",
@@ -67,7 +69,7 @@ const FAQ = [
   },
   {
     q: "Is there a Swiss civics test I need to pass?",
-    a: "There is no national one. Cantons and communes handle local knowledge themselves — some with a written test, some an interview, some neither — and each sets its own content. So there is no national pass mark, and anyone quoting you one has invented it. We offer practice on the areas these procedures tend to cover, and we call it practice, not a mock. Ask your commune what yours involves.",
+    a: "There is no national one. Cantons and communes handle local knowledge themselves — some with a written test, some an interview, some neither — and each sets its own content. So there is no national pass mark, and anyone quoting you one has invented it. Some cantons publish their own format; our canton checker lists those we have read. We offer practice on the areas these procedures tend to cover, and we call it practice, not a mock. Ask your commune what yours involves.",
   },
   {
     q: "Can I use fide to get into a Swiss university?",
@@ -98,11 +100,7 @@ const faqJsonLd = {
 };
 
 // Illustrative sample — clearly labelled, never a real user, never a real result.
-// Illustrative, and chosen to TEACH rather than to flatter: this learner is
-// comfortably past the A2 writing bar but short on speaking — which is the level
-// that actually decides naturalisation, and the five-year C permit with it. A
-// blended average would read as "on track" and hide precisely that. It is the
-// commonest real shape, and the reason we never show one number.
+// It shows bands per skill, which AlmiSwiss gives for study; the fide result itself is one oral and one written level.
 const SAMPLE = [
   { skill: "Reading", band: "Clear", pct: 82 },
   { skill: "Listening", band: "Clear", pct: 74 },
@@ -178,9 +176,7 @@ export default function Home() {
               >
                 Try free for 48 hours
               </Link>
-              <Link href="/login" className="text-sm font-medium text-almi-coral hover:underline">
-                Already have an account? Log in →
-              </Link>
+              <HeroAccountLink />
             </div>
             <p className="mt-4 text-sm text-almi-text-muted">
               Try free for 48 hours, no card. Then $12/month · Cancel anytime · Reading &amp; Listening free · Original material, never copied
@@ -203,16 +199,12 @@ export default function Home() {
             criteria.
           </p>
           <p className="mt-4 text-base text-almi-text">
-            We band <strong className="text-almi-ink">each skill separately, and never average them.</strong> That
-            is not a design preference — Switzerland asks a full CEFR level more of your speaking than your
-            writing, so a single blended number would read as &ldquo;on track&rdquo; for someone who is short on
-            the one skill that actually decides it. The same asymmetry catches people on the five-year C permit,
-            which asks B1 spoken too.
+            {TWO_LEVELS_LINE}
           </p>
           <p className="mt-4 text-base text-almi-text">
             One principle runs through it: <strong className="text-almi-ink">tell you the truth</strong> — including
-            when the truth is that we are not what you need. fide will not get you into a university, and no
-            website can tell you your own canton&apos;s bar. Confirm that with your cantonal migration authority.
+            when the truth is that we are not what you need. fide will not get you into a university, and it
+            cannot prove B2 for a canton that asks for it. Confirm your own case with your cantonal migration authority.
             We are not affiliated with SEM, with any canton, or with a fide test centre, and none of them endorse
             this site.
           </p>
@@ -229,21 +221,25 @@ export default function Home() {
           <p className="mt-4 text-base text-almi-text">
             The figure you find everywhere — <strong>B1 spoken, A2 written</strong> — is real, and it comes from{" "}
             <strong>SEM</strong>. It is also a <strong>federal minimum</strong>. For an ordinary naturalisation
-            your <strong>canton and commune</strong> decide, and some ask for more; the facilitated route for
+            your <strong>canton and commune</strong>{" "}decide, and some ask for more; the facilitated route for
             spouses of Swiss citizens is decided by SEM instead. Which of the three national languages applies is
             your canton&apos;s call as well, not yours — and a few cantons are officially bilingual, so it can come
             down to your commune.
           </p>
           <p className="mt-4 text-base text-almi-text">
-            Two things follow that catch people out. Your <strong>speaking</strong> is asked a full level above
-            your writing — and the <strong>five-year C permit asks B1 spoken too</strong>, so &ldquo;the permit
-            needs less&rdquo; is wrong on the deciding skill. And there is{" "}
-            <strong>no national civics test</strong> — cantons and communes each decide, so nobody can honestly
-            quote you a pass mark for one.{" "}
+            {LEVELS_LINE}
+          </p>
+          <p className="mt-4 text-base font-medium text-almi-ink">{FIDE_ENDS_LINE}</p>
+          <p className="mt-4 text-base text-almi-text">
+            There is also <strong>no national civics test</strong>: cantons and communes each decide.{" "}
+            <Link href="/swiss-language-levels-by-canton" className="font-semibold text-almi-coral-deep hover:underline">
+              Check your canton
+            </Link>{" "}
+            or{" "}
             <Link href="/swiss-naturalisation-language" className="font-semibold text-almi-coral-deep hover:underline">
-              See exactly what is and isn&apos;t published
+              see exactly what is and isn&apos;t published
             </Link>
-            , then practise against the real thing. We help you prepare fairly — never to shortcut the process.
+            , then practise. We help you prepare fairly — never to shortcut the process.
           </p>
           <div className="mt-8">
             <Link

@@ -30,6 +30,7 @@ import type {
 } from "./types";
 import { ALL_EXAMS } from "./registry";
 import type { ExamMeta } from "./registry";
+import { fideGradeItemById } from "./fide-mocks";
 
 /** A single authored item, matching the SwissItem content fields (no DB id). */
 export interface SwissItemSeed {
@@ -211,7 +212,8 @@ export function stableItemId(
  *  gradeable either, so a submission naming one fails loudly instead of quietly
  *  scoring against a task we have withdrawn. */
 export function getItemById(id: string): SwissItemSeed | undefined {
-  return allItems().find((it) => stableItemId(it) === id);
+  // RR-485: the AI-marked tasks of the full fide-style mocks live in their own file, under readable ids (DE-M1-S1)
+  return allItems().find((it) => stableItemId(it) === id) ?? fideGradeItemById(id);
 }
 
 /**

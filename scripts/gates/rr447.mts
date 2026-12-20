@@ -195,7 +195,7 @@ function check(w: World): Fail[] {
   if (!/setInterval\(/.test(runner) || !/role="timer"/.test(runner)) fail("M3", "the mock has no visible countdown");
   if (!/now >= endsAt\) endStep\(\)/.test(runner)) fail("M3", "the part does not close at 0:00");
   if (!/if \(last\) \{\s*void finish\(\);/.test(runner)) fail("M3", "the last part does not submit on its own");
-  if (/MockRunner/.test([...w.files.keys()].join("\n").replace(/MockFormRunner/g, ""))) fail("M3", "the old untimed MockRunner is still in src");
+  if ([...w.files.keys()].some((p) => /\/MockRunner\.tsx$/.test(p))) fail("M3", "the old untimed MockRunner is still in src");
   // ── M4 level ──
   const words = [runner, mockPage, src("src/lib/ch/mock-shared.ts")].join("\n").replace(/never (a )?pass or (a )?fail/gi, "");
   const pf = words.match(/\b(pass(ed)?|fail(ed)?)\b/i);

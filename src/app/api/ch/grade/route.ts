@@ -16,6 +16,7 @@ import { prisma } from "@/lib/prisma";
 import { getAnthropicClient, recordCost } from "@/lib/ai/anthropic-client";
 import { MODELS } from "@/lib/ai/models";
 import { getItemById } from "@/lib/ch/items";
+import { MIN_GRADE_CHARS, gradableLength } from "@/lib/ch/word-count";
 import { modelAnswerOf } from "@/lib/ch/client-item";
 // ONE prompt assembly, shared with scripts/items/productive-metered.mts. A harness
 // that rebuilt this would be proving a grader that does not ship.
@@ -66,7 +67,7 @@ export async function POST(req: Request): Promise<NextResponse> {
   }
 
   const response = (body.response ?? "").trim();
-  if (response.length < 20) {
+  if (gradableLength(response) < MIN_GRADE_CHARS) {
     return NextResponse.json(
       { ok: false, error: "Write a fuller answer before requesting feedback." },
       { status: 400 },

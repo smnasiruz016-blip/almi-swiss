@@ -24,7 +24,7 @@ export default async function sitemap({ id }: { id: Promise<string> }): Promise<
   void (await id); // Only shard 0 exists, but `id` must still be awaited (see above).
 
   // Shard 0 — core marketing + auth + exam hub/levels: the keep-set, all prerendered static pages.
-  const core = ["", "/pricing", "/signup", "/login", "/exams", "/study-in-switzerland", "/work-in-switzerland", "/swiss-naturalisation-language"]
+  const core = ["", "/pricing", "/signup", "/login", "/exams", "/study-in-switzerland", "/work-in-switzerland", "/swiss-naturalisation-language", "/swiss-language-levels-by-canton"]
     .map((p) => entry(p, p === "" ? 1 : 0.7));
   const levels = ALL_EXAMS.map((e) => entry(`/exams/${e.slug}`, 0.8));
   return [...core, ...levels];

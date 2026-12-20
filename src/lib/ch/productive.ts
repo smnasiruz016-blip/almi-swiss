@@ -21,6 +21,7 @@
 
 import type { CefrLevel, SwissTaskType } from "./types";
 import type { SwissItemSeed } from "./items";
+import { MIN_GRADE_CHARS, gradableLength } from "./word-count";
 
 export type Band = "CLEAR" | "BORDERLINE" | "BELOW";
 
@@ -96,7 +97,7 @@ export function evaluateDeterministic(
     : null;
   const estimated = isSpeaking && opts?.spokenSeconds === undefined;
 
-  if (chars < 20) {
+  if (gradableLength(text) < MIN_GRADE_CHARS) {
     vetoes.push({ code: "EMPTY", detail: `${chars} characters — nothing to grade`, caps: "BELOW" });
   }
 

@@ -14,6 +14,7 @@
 //   EXISTING AI grader (/api/ch/grade), with its existing limits. No self-rating.
 // - The review gives an ESTIMATED LEVEL per part against the chosen pair (lib/ch/mock-shared.ts): never pass or fail,
 //   never "official".
+import { MIN_GRADE_CHARS, countWords, gradableLength } from "@/lib/ch/word-count";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { MockClientItem, MockMark, MockReveal } from "@/lib/ch/mocks";
 import {
@@ -110,7 +111,7 @@ export function MockFormRunner({
           const id = it.id;
           const text = (textsRef.current[id] ?? "").trim();
           if (!text) { setAi((a) => ({ ...a, [id]: { status: "empty" } })); continue; }
-          if (text.length < 20) { setAi((a) => ({ ...a, [id]: { status: "short" } })); continue; }
+          if (gradableLength(text) < MIN_GRADE_CHARS) { setAi((a) => ({ ...a, [id]: { status: "short" } })); continue; }
           const r = await gradeProductive({ itemId: id, response: text });
           setAi((a) => ({ ...a, [id]: r.status === "graded" ? { status: "graded", feedback: r.feedback } : r }));
         }
@@ -193,7 +194,7 @@ export function MockFormRunner({
   const busy = Object.values(plays).some((s) => s === "reading" || s === "starting" || s === "playing");
   return (
     <div>
-      <div className="sticky top-0 z-10 mb-5 flex items-center justify-between gap-3 rounded-xl border border-almi-bg-peach bg-almi-paper/95 px-4 py-3 backdrop-blur">
+      <div className="sticky top-[7.25rem] z-10 mb-5 [:fullscreen_&]:top-0 flex items-center justify-between gap-3 rounded-xl border border-almi-bg-peach bg-almi-paper/95 px-4 py-3 backdrop-blur">
         <p className="text-xs font-bold uppercase tracking-wider text-almi-accent-deep">
           {examName} · {step.label}
         </p>
@@ -242,7 +243,7 @@ export function MockFormRunner({
   );
 }
 
-const words = (t: string) => t.trim().split(/\s+/).filter(Boolean).length;
+const words = countWords; // RR-485: a word has a letter or a digit in it
 
 function ProductiveTask({ it, text, disabled, onText }: { it: MockClientItem; text: string; disabled: boolean; onText: (t: string) => void }) {
   const p = (it.payload ?? {}) as ProductivePayload;

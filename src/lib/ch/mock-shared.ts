@@ -2,7 +2,7 @@
 // practice timing, and how a part's result becomes an ESTIMATED LEVEL. No fs, no item bank: safe in a client component.
 //
 // The real fide test is taken at a level pair: the candidate sits either the A1–A2 or the A2–B1 version, and the result
-// is a level per skill (A1, A2 or B1), never a mark out of 100 and never pass or fail. This mock follows that: the learner
+// is one oral and one written level (A1, A2 or B1), never a mark out of 100 and never pass or fail. This mock follows that: the learner
 // chooses the pair, and each part ends with "Estimated level: A2" (or "below A1"), worded as an AlmiSwiss practice
 // estimate, never as a result.
 export type MockLevel = "A1" | "A2" | "B1";
@@ -54,7 +54,8 @@ export interface TaskShare {
  *   gives the upper level, 50 % the lower one, otherwise "below" the lower one.
  * - No marked task (for example AI feedback was not available): no estimate.
  *
- * These lines are AlmiSwiss's practice rule, stated on the page. fide publishes no score-to-level table.
+ * These lines are AlmiSwiss's practice rule for this shorter mock, stated on the page. The fide Test Handbook (May 2026)
+ * publishes its own percentages for the real test; the full mocks use them (lib/ch/fide-shared.ts).
  */
 export function estimateLevel(pair: PairSlug, tasks: TaskShare[]): { level: string; below: boolean } | null {
   if (!tasks.length) return null;
@@ -83,4 +84,4 @@ export const BAND_SHARE: Record<string, number> = { CLEAR: 1, BORDERLINE: 0.5, B
 export const ESTIMATE_LABEL = "AlmiWorld estimate — not a fide result";
 
 export const ESTIMATE_RULE =
-  "How the estimate works: AlmiSwiss reads each part against the level pair you chose. Where a part has tasks at both levels, the upper level needs 60% on its own tasks and 60% overall, the lower level 60% on its own tasks; otherwise 70% overall gives the upper level and 50% the lower one. Writing and speaking count CLEAR as full marks and BORDERLINE as half. fide itself publishes no such table: this is a practice estimate, not a fide result.";
+  "How the estimate works: AlmiSwiss reads each part against the level pair you chose. Where a part has tasks at both levels, the upper level needs 60% on its own tasks and 60% overall, the lower level 60% on its own tasks; otherwise 70% overall gives the upper level and 50% the lower one. Writing and speaking count CLEAR as full marks and BORDERLINE as half. This is our own rule for the shorter mock; fide uses its own percentages for the real test, and our full mocks use those. A practice estimate, not a fide result.";

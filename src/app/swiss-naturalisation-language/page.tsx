@@ -6,6 +6,7 @@ import {
   C_PERMIT_PROVENANCE,
   C_PERMIT_SCOPE,
 } from "@/lib/ch/registry";
+import { LEVELS_LINE, TWO_LEVELS_LINE } from "@/lib/ch/cantons";
 import { KNOWN, UNKNOWN, FAQ } from "./facts";
 
 // Honest requirements explainer for the language side of Swiss naturalisation.
@@ -91,11 +92,12 @@ export default function Page() {
         </section>
 
         <section className="mt-10">
-          <h2 className="text-xl font-semibold text-almi-ink">What no website can tell you — and what we refuse to invent</h2>
+          <h2 className="text-xl font-semibold text-almi-ink">What only your commune can tell you</h2>
           <div className="mt-4 space-y-3">
             {UNKNOWN.map((f) => <Fact key={f.k} {...f} />)}
           </div>
           <p className="mt-4 text-xs text-almi-text-muted">
+            <Link href="/swiss-language-levels-by-canton" className="font-semibold text-almi-coral-deep underline">Check your canton</Link>.{" "}
             This is general information about the requirement, not advice about your naturalisation application.
           </p>
         </section>
@@ -106,8 +108,8 @@ export default function Page() {
             Nearly every country that asks this of applicants has a single national test with a published format and a
             pass mark. <strong>Switzerland does not.</strong> Local knowledge is handled by cantons and communes: some use
             a written test, some an interview, some neither — and each decides its own content. So there is{" "}
-            <strong>no national format and no national pass mark</strong>, and any site that quotes you one has invented
-            it.
+            <strong>no national format and no national pass mark</strong>. Some cantons publish their own;{" "}
+            <Link href="/swiss-language-levels-by-canton" className="font-semibold text-almi-coral-deep hover:underline">see the ones we have read</Link>.
           </p>
           <p className="mt-3 text-base text-almi-text">
             We offer <Link href="/exams/canton-civic-german" className="font-semibold text-almi-coral-deep hover:underline">local-knowledge practice</Link>{" "}
@@ -118,15 +120,9 @@ export default function Page() {
         </section>
 
         <section className="mt-10">
-          <h2 className="text-xl font-semibold text-almi-ink">Speaking is the level that decides it</h2>
+          <h2 className="text-xl font-semibold text-almi-ink">The spoken level is higher than the written one</h2>
           <p className="mt-3 text-base text-almi-text">
-            The requirement is <strong>not symmetrical</strong>: {NATURALISATION_MIN.spoken} spoken but only{" "}
-            {NATURALISATION_MIN.written} written — a full CEFR level apart. And the{" "}
-            <strong>{C_PERMIT_LEVELS.earlier.label.toLowerCase()}</strong> of the settlement permit asks{" "}
-            <strong>{C_PERMIT_LEVELS.earlier.spoken} spoken too</strong> — the same as citizenship. The idea that
-            &ldquo;the C permit needs less&rdquo; is true only on the ordinary route, where speaking drops to{" "}
-            {C_PERMIT_LEVELS.ordinary.spoken}. On the early route it is exactly as demanding on the skill that
-            matters most.
+            {LEVELS_LINE}
           </p>
           <p className="mt-3 text-xs text-almi-text-muted">
             {C_PERMIT_PROVENANCE} {C_PERMIT_SCOPE}
@@ -151,9 +147,10 @@ export default function Page() {
             Start by asking your commune what your procedure actually involves — that is free, it takes one email, and it
             is the only way to learn your real bar. Then practise against it. AlmiSwiss gives you original tasks built
             around the situations you will actually be in — the Gemeinde counter, the insurer, the landlord, the parents&apos;
-            evening — auto-marked so you can see where you stand. Because the levels are asymmetrical, we{" "}
-            <strong>band each skill separately</strong> rather than averaging them into a single number that would hide
-            the gap that decides your case.
+            evening — auto-marked so you can see where you stand. 
+          </p>
+          <p className="mt-3 text-base text-almi-text">
+            {TWO_LEVELS_LINE}
           </p>
           <p className="mt-3 text-base text-almi-text">
             We help you prepare fairly. We don&apos;t claim to shortcut the process, and we couldn&apos;t if we wanted to.

@@ -8,6 +8,7 @@
 // grading isn't available (key not provisioned yet, or a transient hiccup) it
 // falls back to a clearly-labelled self-rating.
 
+import { countWords } from "@/lib/ch/word-count";
 import { useMemo, useState } from "react";
 import type {
   SwissSkill,
@@ -163,7 +164,7 @@ export function ProductiveComposer({
   }
 
   const charCount = text.trim().length;
-  const wordCount = text.trim().split(/\s+/).filter(Boolean).length;
+  const wordCount = countWords(text);
   const inBand = d.charBand ? charCount >= d.charBand.min && charCount <= d.charBand.max : true;
 
   return (
