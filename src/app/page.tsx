@@ -221,7 +221,7 @@ export default function Home() {
           <p className="mt-4 text-base text-almi-text">
             The figure you find everywhere — <strong>B1 spoken, A2 written</strong> — is real, and it comes from{" "}
             <strong>SEM</strong>. It is also a <strong>federal minimum</strong>. For an ordinary naturalisation
-            your <strong>canton and commune</strong> decide, and some ask for more; the facilitated route for
+            your <strong>canton and commune</strong>{" "}decide, and some ask for more; the facilitated route for
             spouses of Swiss citizens is decided by SEM instead. Which of the three national languages applies is
             your canton&apos;s call as well, not yours — and a few cantons are officially bilingual, so it can come
             down to your commune.
