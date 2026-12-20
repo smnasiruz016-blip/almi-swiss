@@ -11,6 +11,7 @@ import { runSeed } from "@/lib/ch/items";
 import { mockFormOf, mockSitting, toMockClientItem } from "@/lib/ch/mocks";
 import { LEVEL_PAIRS, LISTEN_READ_SECONDS, isPairSlug } from "@/lib/ch/mock-shared";
 import { MockFormRunner } from "@/components/ch/MockFormRunner";
+import { FideMockList } from "@/components/ch/FideMockList";
 
 export default async function MockPage({
   params,
@@ -43,10 +44,10 @@ export default async function MockPage({
         </Link>{" "}
         · timed mock
       </p>
-      <h1 className="mt-1 text-3xl font-semibold text-almi-ink">{exam.name}: timed practice mock</h1>
+      <h1 className="mt-1 text-3xl font-semibold text-almi-ink">{exam.name}: {pair ? "short timed mock" : "mock exams"}</h1>
       <p className="mt-2 max-w-2xl text-sm text-almi-text">
-        Four parts in the order of the fide test: {form.parts.map((p) => p.name[language]).join(", ")}. {total}{" "}minutes of
-        practice timing, with a countdown per part (not the real test&apos;s minutes). Listening clips play once. Writing and
+        {pair ? "This short mock" : "The short mock"} has four parts: {form.parts.map((p) => p.name[language]).join(", ")}. {total}{" "}minutes of
+        practice timing, with a countdown per part (not the real test&apos;s order or minutes). Listening clips play once here; in the fide test you hear them at most twice. Writing and
         speaking are graded by AI (speaking answers are typed and graded as text). At the end you get an estimated level
         per part, never a pass or a fail: a practice estimate, not a fide result.
       </p>
@@ -57,8 +58,9 @@ export default async function MockPage({
     return (
       <div className="mx-auto max-w-3xl space-y-6">
         {header}
+        {exam.exam === "FIDE" ? <FideMockList language={exam.language} examSlug={exam.slug} /> : null}
         <div className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-6">
-          <p className="font-semibold text-almi-ink">Choose your level pair</p>
+          <h2 className="font-semibold text-almi-ink">Short timed mock: choose your level pair</h2>
           <p className="mt-1 text-sm text-almi-text">
             The fide test is taken at a level pair. Choose the one you are aiming for: the tasks come from its two levels.
           </p>

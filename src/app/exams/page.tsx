@@ -59,7 +59,7 @@ export default function SwissTestsHub() {
         </h1>
         <p className="mt-3 max-w-2xl text-base text-almi-text">
           fide is the Swiss test: a pass issues the <strong>fide language passport</strong>, which is what permit
-          and naturalisation procedures ask to see. SEM also recognises certificate alternatives — telc and Goethe
+          and naturalisation procedures ask to see. It shows two levels, one oral and one written, from A1 to B1. SEM also recognises certificate alternatives — telc and Goethe
           for German, DELF and TCF for French, CELI for Italian. Each assesses Reading, Listening, Writing and
           Speaking. Pick one for an honest readiness estimate — never a fabricated official result.
         </p>
@@ -71,7 +71,8 @@ export default function SwissTestsHub() {
             The federal minimum for naturalisation is <strong>{NATURALISATION_MIN.spoken} spoken</strong> and{" "}
             <strong>{NATURALISATION_MIN.written} written</strong> in one national language — a floor set by the
             Confederation, not the answer to your case: for an ordinary naturalisation your canton and commune
-            decide, and some ask for more. The settlement permit asks less, but route-dependently — the five-year
+            decide, and some ask for more:{" "}
+            <Link href="/swiss-language-levels-by-canton" className="font-semibold text-almi-coral-deep underline">check your canton</Link>. The settlement permit asks less, but route-dependently — the five-year
             route still wants B1 spoken. We currently ship {LANGS}; Italian follows once its content meets the same
             bar, and we would rather list it late than list it empty.
           </p>

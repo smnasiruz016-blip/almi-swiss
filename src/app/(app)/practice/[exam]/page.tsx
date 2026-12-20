@@ -12,6 +12,7 @@ import { aiBadge } from "@/lib/billing/ai-badge";
 import { countAiScored } from "@/lib/ch/free-ai-used";
 import { examBySlug, SKILL_LABELS, TRACKS } from "@/lib/ch/registry";
 import { mockFormOf } from "@/lib/ch/mocks";
+import { fideMocksFor } from "@/lib/ch/fide-mocks";
 import { isFreeSkill } from "@/lib/ch/types";
 import type { SwissSkill, SwissTrack } from "@/lib/ch/types";
 
@@ -29,6 +30,7 @@ export default async function ExamPage({
   const { exam: examSlug } = await params;
   const exam = examBySlug(examSlug);
   if (!exam) notFound();
+  const fullMocks = exam.exam === "FIDE" && exam.track !== "GETTING_STARTED" ? fideMocksFor(exam.language).length : 0;
 
   // RR-399 A5: the honest Writing/Speaking badge. The used count (the AI route's own ledger count) is read only inside the free 48 hours.
   const paid = hasPaidAccess(user);
@@ -114,18 +116,19 @@ export default async function ExamPage({
             <div>
               <div className="flex items-center gap-2">
                 <span aria-hidden className="text-xl">🏁</span>
-                <h2 className="text-lg font-semibold text-almi-ink">Timed practice mock</h2>
+                <h2 className="text-lg font-semibold text-almi-ink">{fullMocks ? `${fullMocks} full mock exams and a short one` : "Timed practice mock"}</h2>
                 <span className="rounded-full bg-almi-coral px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-almi-ink">
                   Pro
                 </span>
               </div>
               <p className="mt-2 max-w-xl text-sm text-almi-text">
-                Four parts in fide order, each on its own countdown ({mockFormOf(exam)?.parts.reduce((n, p) => n + p.minutes, 0)}{" "}minutes of
+                {fullMocks ? `${fullMocks} full mocks in the order, size and timing of the fide test, with one oral and one written level at the end. ` : ""}
+                {fullMocks ? "The short mock has four" : "Four"} parts, each on its own countdown ({mockFormOf(exam)?.parts.reduce((n, p) => n + p.minutes, 0)}{" "}minutes of
                 practice timing). Writing and speaking graded by AI, then an estimated level per part and a model
                 answer for each task — never an official result.
               </p>
             </div>
-            <span className="text-sm font-semibold text-almi-coral">Start the timed mock →</span>
+            <span className="text-sm font-semibold text-almi-coral">{fullMocks ? "Choose a mock" : "Start the timed mock"} →</span>
           </div>
         </Link>
       ) : null}

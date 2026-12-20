@@ -20,6 +20,7 @@ import {
   C_PERMIT_PROVENANCE,
   C_PERMIT_SCOPE,
 } from "@/lib/ch/registry";
+import { FIDE_ENDS_LINE, LEVELS_LINE, TWO_LEVELS_LINE } from "@/lib/ch/cantons";
 
 export interface Fact {
   k: string;
@@ -31,6 +32,10 @@ export const KNOWN: Fact[] = [
   {
     k: "The federal minimum",
     v: `${NATURALISATION_MIN.spoken} spoken and ${NATURALISATION_MIN.written} written in one national language — German, French or Italian. Published by SEM. A floor, not a guarantee.`,
+  },
+  {
+    k: "fide ends at B1",
+    v: FIDE_ENDS_LINE,
   },
   {
     k: "Who decides",
@@ -57,12 +62,12 @@ export const UNKNOWN: Fact[] = [
     v: "Does not exist. Cantons and communes each decide what, if anything, they ask. We do not invent one, and we do not invent a canton's questions.",
   },
   {
-    k: "Your canton's actual bar",
-    v: "Not something any website can tell you — including this one. Some cantons ask more than the federal minimum. Only your cantonal migration authority and your commune know your case.",
+    k: "Your own case",
+    v: "Some cantons publish their level, and our canton checker lists the ones we have read, with the official link and the date. For every other canton we show the federal minimum and say that we have not checked. Only your cantonal migration authority and your commune know your case.",
   },
   {
     k: "A national pass mark for local knowledge",
-    v: "There isn't one to publish, because there is no national test. Anyone quoting you a number has made it up.",
+    v: "There isn't one, because there is no national test. Some cantons publish the pass mark of their own test; that number is for that canton only.",
   },
 ];
 
@@ -72,8 +77,8 @@ export const FAQ: { q: string; a: string }[] = [
     a: `The federal minimum is ${NATURALISATION_MIN.spoken} spoken and ${NATURALISATION_MIN.written} written in one national language — German, French or Italian. Read "minimum" carefully: it is a floor set by the Confederation, not the answer to your case. For an ordinary naturalisation your canton and commune decide, and some ask for more than the federal floor. If you are married to a Swiss citizen, the facilitated route is decided by SEM instead. Confirm what applies to you with your cantonal migration authority.`,
   },
   {
-    q: "Why is speaking a higher level than writing?",
-    a: `Because the requirement is not symmetrical: speaking is asked at ${NATURALISATION_MIN.spoken} and writing only at ${NATURALISATION_MIN.written} — a full CEFR level lower. It catches people out in both directions. Someone with strong written German can be short on the deciding skill; someone who speaks comfortably but writes little may already be closer than they think. This is why we band each skill separately instead of averaging them into one number, which would hide exactly the gap that decides your case.`,
+    q: "Is the spoken level always higher than the written level?",
+    a: `${LEVELS_LINE} ${TWO_LEVELS_LINE}`,
   },
   {
     q: "Do I get to choose which language I'm tested in?",
@@ -81,7 +86,7 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "Is there a Swiss civics test I need to pass?",
-    a: "There is no national one. This is the question we are asked most and the one most often answered wrongly, because almost every comparable country has a single national test. Switzerland does not: cantons and communes handle local knowledge themselves — some with a written test, some with an interview, some with neither — and each sets its own content. So there is no national format and no national pass mark, and anyone quoting you one has invented it. Ask your commune what your procedure actually involves.",
+    a: "There is no national one. This is the question we are asked most and the one most often answered wrongly, because almost every comparable country has a single national test. Switzerland does not: cantons and communes handle local knowledge themselves — some with a written test, some with an interview, some with neither — and each sets its own content. So there is no national format and no national pass mark. Some cantons publish their own format, for example Aargau. Ask your commune what your procedure actually involves.",
   },
   {
     q: "Is the C permit easier than citizenship?",

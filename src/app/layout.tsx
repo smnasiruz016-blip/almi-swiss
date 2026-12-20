@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
   },
-  twitter: { card: "summary_large_image", title: "AlmiSwiss — fide practice for Swiss permits & naturalisation", description: "Honest fide practice — per-skill readiness bands, never one inflated number." },
+  twitter: { card: "summary_large_image", title: "AlmiSwiss — fide practice for Swiss permits & naturalisation", description: "Honest fide practice, with full mocks that end in one oral and one written level, as an estimate." },
   robots: ROBOTS_META,
 };
 

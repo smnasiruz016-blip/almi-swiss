@@ -28,6 +28,7 @@
 //     Check every proper noun against the country you are in.
 
 import { LANGUAGE_LABEL } from "@/lib/ch/types";
+import { FIDE_ENDS_LINE, LEVELS_LINE, TWO_LEVELS_LINE } from "@/lib/ch/cantons";
 import {
   ALL_EXAMS, examBySlug,
   CITIZENSHIP_HEDGE as CH_CITIZENSHIP_HEDGE, CANTON_HEDGE, CIVIC_HEDGE,
@@ -232,6 +233,7 @@ export function buildStudyPage(subject: SeoSubject, country: SeoCountry, uni: Se
       { href: `/exams/${FIDE_DE.slug}`, label: `${FIDE_DE.name} — for permits and citizenship` },
       { href: `/exams/${FIDE_FR.slug}`, label: `${FIDE_FR.name} — for permits and citizenship` },
       { href: `/swiss-naturalisation-language`, label: `The language levels Swiss naturalisation asks for` },
+      { href: `/swiss-language-levels-by-canton`, label: `The level your canton asks for` },
       ...relatedStudy(subject, country, seed),
     ],
     breadcrumbs: [
@@ -316,6 +318,7 @@ export function buildJobsPage(role: SeoRole, country: SeoCountry, hub: SeoHub, o
     related: [
       { href: `/exams/${hubExam.slug}`, label: `${hubExam.name} — the test used here` },
       { href: `/swiss-naturalisation-language`, label: `The language levels Swiss naturalisation asks for` },
+      { href: `/swiss-language-levels-by-canton`, label: `The level your canton asks for` },
       ...HUBS.filter((h) => h.slug !== hub.slug).map((h) => ({ href: jobsPath(role.slug, country.slug, h.slug), label: `${role.name} in ${h.name}` })),
     ],
     breadcrumbs: [
@@ -353,7 +356,7 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
 
   const skillsAssessed = isCivic
     ? " It is answered as multiple-choice questions; a strong result means you know the material well, and nothing more than that."
-    : " A strong result means being ready across all four skills — which matters, because the levels asked of you are not the same for each.";
+    : " A strong result means being ready across all four skills — which matters, because the spoken level you need is higher than the written one.";
 
   return {
     h1: isCivic
@@ -383,7 +386,8 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
         : [{
             heading: "Which level do you actually need?",
             body: [
-              `For naturalisation, the federal minimum is ${NATURALISATION_MIN.spoken} spoken and ${NATURALISATION_MIN.written} written in one national language. Read that carefully: it is a MINIMUM, and it is not symmetrical — speaking is asked at a full CEFR level above writing. ${CITIZENSHIP_HEDGE}`,
+              `For naturalisation, the federal minimum is ${NATURALISATION_MIN.spoken} spoken and ${NATURALISATION_MIN.written} written in one national language. ${LEVELS_LINE} ${CITIZENSHIP_HEDGE}`,
+              FIDE_ENDS_LINE,
               `For the settlement permit the levels are lower — but "lower" hides the thing that matters. ${C_PERMIT_LEVELS.earlier.label} asks ${C_PERMIT_LEVELS.earlier.spoken} spoken, exactly the same speaking level as citizenship; only ${C_PERMIT_LEVELS.ordinary.label} drops to ${C_PERMIT_LEVELS.ordinary.spoken}. Both ask ${C_PERMIT_LEVELS.ordinary.written} written. If you are on the five-year route and someone told you the permit needs less speaking than citizenship, they were wrong. ${C_PERMIT_PROVENANCE} ${C_PERMIT_SCOPE}`,
             ],
           }]),
@@ -395,7 +399,7 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
         body: [
           isCivic
             ? `Every question is auto-marked so you can see where you stand. Because no canton publishes a pass mark for this, we do not show one — we show what you got right and where the gaps are. ${READINESS_LINE}`
-            : `Reading and Listening are auto-marked to a clear per-skill band — Clear or Borderline — against the real criteria. Writing and Speaking get AI feedback, labelled as an estimate. Because the levels are asymmetrical, we band each skill separately rather than averaging them into one number that would hide exactly the gap that decides your case. ${READINESS_LINE}`,
+            : `Reading and Listening are auto-marked to a clear per-skill band — Clear or Borderline — against the real criteria. Writing and Speaking get AI feedback, labelled as an estimate. ${exam.exam === "FIDE" ? `${TWO_LEVELS_LINE} ` : ""}${READINESS_LINE}`,
           isCivic ? CTA_LINE_KNOWLEDGE : CTA_LINE,
         ],
       },
@@ -411,7 +415,7 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
         : { q: `Is my AlmiSwiss result official?`, a: `No — it's an honest practice estimate to guide your prep. Only a recognised test centre issues a real result, and only your canton and commune decide your case.` },
       ...(!isCivic
         ? [
-            { q: `Is ${NATURALISATION_MIN.spoken} spoken and ${NATURALISATION_MIN.written} written enough for citizenship?`, a: `It is the federal minimum, which is not the same as "enough". For an ordinary naturalisation your canton and commune decide, and some ask for more than the federal floor. The figure is a floor to clear, not a target that guarantees anything — confirm what applies to you with your cantonal migration authority before you plan around it.` },
+            { q: `Is ${NATURALISATION_MIN.spoken} spoken and ${NATURALISATION_MIN.written} written enough for citizenship?`, a: `It is the federal minimum, which is not the same as "enough". For an ordinary naturalisation your canton and commune decide, and some ask for more: Solothurn, Schwyz and Thurgau ask for B2 spoken, which fide cannot prove because it ends at B1. The figure is a floor to clear, not a target that guarantees anything — confirm what applies to you with your cantonal migration authority before you plan around it.` },
             { q: `Do I get to choose which national language I'm tested in?`, a: `No. ${LANGUAGE_CHOICE_HEDGE}` },
           ]
         : []),
