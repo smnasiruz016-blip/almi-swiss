@@ -192,7 +192,7 @@ function check(w: World): string[] {
     if (w.shared.fideResult(m.route, W, marks, { ...all("CLEAR"), [m.oral.speaking.tasks[0].id]: undefined }).oral) bad(`W8 LEVELS ${m.id}: a level appears while an AI mark is missing`);
   }
   const L = w.shared.levelFor;
-  for (const [r, s, p, want] of [["A1-A2", "oral", 25.9, "below A1"], ["A1-A2", "oral", 26, "A1"], ["A1-A2", "oral", 65, "A2"], ["A2-B1", "oral", 42.9, "below A2"], ["A2-B1", "oral", 43, "A2"], ["A2-B1", "oral", 79, "B1"], ["A1-A2", "written", 39, "A1"], ["A1-A2", "written", 76, "A2"], ["A2-B1", "written", 39, "A2"], ["A2-B1", "written", 73, "B1"], ["A2-B1", "written", 72.9, "A2"]] as const)
+  for (const [r, s, p, want] of [["A1-A2", "oral", 25.9, "below A1"], ["A1-A2", "oral", 26, "A1"], ["A1-A2", "oral", 65, "A2"], ["A2-B1", "oral", 42.9, "below A2"], ["A2-B1", "oral", 43, "A2"], ["A2-B1", "oral", 78.9, "A2"], ["A2-B1", "oral", 79, "B1"], ["A1-A2", "oral", 64.9, "A1"], ["A1-A2", "written", 38.9, "below A1"], ["A1-A2", "written", 75.9, "A1"], ["A2-B1", "written", 38.9, "below A2"], ["A1-A2", "written", 39, "A1"], ["A1-A2", "written", 76, "A2"], ["A2-B1", "written", 39, "A2"], ["A2-B1", "written", 73, "B1"], ["A2-B1", "written", 72.9, "A2"]] as const)
     if (L(r, s, p) !== want) bad(`W8 LEVELS ${r} ${s} ${p}% is ${L(r, s, p)}, the handbook says ${want}`);
   /* W10 */
   const C = w.clock, t0 = 1_000_000, d = C.newDeadline(t0, 15), st = C.parseStored(JSON.stringify({ deadline: d, answers: { a: "1" } }));
