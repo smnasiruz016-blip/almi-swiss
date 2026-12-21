@@ -171,7 +171,7 @@ export default function Page() {
         <section className="mt-10 rounded-2xl border border-almi-accent/40 bg-almi-accent/10 p-5">
           <p className="text-sm text-almi-ink">
             <strong>AlmiSwiss is not affiliated with SEM, with any canton, or with a fide test centre, and none of them
-            endorse this site.</strong> Our tasks are original practice, not any test centre&apos;s question bank, and no
+            endorse this site.</strong>{" "}Our tasks are original practice, not any test centre&apos;s question bank, and no
             score here is a result. Only a recognised test centre issues a real result, and only your canton and commune
             decide your case — confirm your own requirement with your cantonal migration authority.
           </p>

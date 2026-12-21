@@ -132,7 +132,7 @@ function MatchingTask({
               disabled={disabled}
               value={picks[li] ?? ""}
               onChange={(e) => set(li, Number(e.target.value))}
-              className="min-h-[40px] rounded-xl border border-almi-bg-peach bg-almi-paper px-3 py-2 text-sm text-almi-text"
+              className="min-h-[40px] max-w-full rounded-xl border border-almi-bg-peach bg-almi-paper px-3 py-2 text-sm text-almi-text"
             >
               <option value="" disabled>
                 Choose…
@@ -188,7 +188,7 @@ function ClozeTask({
               disabled={disabled}
               value={picks[id] ?? ""}
               onChange={(e) => set(id, Number(e.target.value))}
-              className="mx-1 min-h-[36px] rounded-lg border border-almi-bg-peach bg-almi-paper px-2 py-1 text-sm text-almi-text"
+              className="mx-1 min-h-[36px] max-w-full rounded-lg border border-almi-bg-peach bg-almi-paper px-2 py-1 text-sm text-almi-text"
             >
               <option value="" disabled>
                 …
