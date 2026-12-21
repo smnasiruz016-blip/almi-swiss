@@ -35,7 +35,10 @@ export default async function PricingPage({
     <div className="flex flex-1 flex-col bg-almi-bg">
       <main className="mx-auto w-full max-w-5xl flex-1 px-6 py-12">
         <div className="text-center">
-          <h1 className="text-4xl font-semibold text-almi-ink">Try free for 48 hours, no card. Then $12/month.</h1>
+          <h1 className="text-4xl font-semibold text-almi-ink">
+            {/* RR-495: a signed-in learner's 48 hours started at sign-up, so the offer is not theirs to take */}
+            {user ? "$12/month unlocks Writing, Speaking and the timed mocks." : "Try free for 48 hours, no card. Then $12/month."}
+          </h1>
           <p className="mt-3 text-base text-almi-text-muted">
             One subscription. Honest AI feedback and full timed mocks. Cancel anytime.
           </p>
@@ -68,7 +71,7 @@ export default async function PricingPage({
         </div>
 
         <p className="mt-10 text-center text-xs text-almi-text-muted">
-          No card for the free 48 hours. When you unlock, $12 is charged at checkout and then monthly; cancel anytime from your account.
+          {user ? "" : "No card for the free 48 hours. "}When you unlock, $12 is charged at checkout and then monthly; cancel anytime from your account.
         </p>
       </main>
     </div>

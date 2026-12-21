@@ -167,7 +167,7 @@ export default async function AccountPage({
           <select
             name="exam"
             defaultValue={currentSlug}
-            className="min-h-[40px] rounded-md border border-almi-bg-peach bg-almi-bg px-3 py-2 text-sm text-almi-ink"
+            className="min-h-[40px] w-full min-w-0 max-w-full rounded-md border border-almi-bg-peach bg-almi-bg px-3 py-2 text-sm text-almi-ink sm:w-auto"
           >
             <option value="">Not set</option>
             {TRACKS.map((t) => (
