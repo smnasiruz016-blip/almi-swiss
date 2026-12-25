@@ -19,7 +19,7 @@ export interface CantonFact {
 }
 
 const HANDBOOK: Source = { label: "fide Test Handbook, May 2026", url: "https://fide-info.ch/doc/3151/fide_Test_Handbuch_D.pdf" };
-export const FEDERAL_SOURCE: Source = { label: "SEM, questions and answers on proof of language skills (February 2021)", url: "https://www.eda.admin.ch/dam/countries/eda-all/en/faq-aufenthalt-und-niederlassung-sprachnachweis_EN.pdf" };
+export const FEDERAL_SOURCE: Source = { label: "fide, language skills in residence, settlement and citizenship law (checked 25 December 2026)", url: "https://fide-info.ch/doc/707/fideEN_LanguageSkills.pdf" };
 export const HANDBOOK_SOURCE = HANDBOOK;
 const NO_B2 = "No, not for the spoken level. fide stops at B1, so it cannot show B2. You need a recognised certificate at B2.";
 
