@@ -24,7 +24,7 @@ export async function POST(req: Request): Promise<NextResponse> {
   const user = await getCurrentUser();
   if (!user) return NextResponse.json({ ok: false, error: "Not authenticated" }, { status: 401 });
   if (!hasPaidAccess(user)) {
-    return NextResponse.json({ ok: false, error: "The timed mock is part of the $12/month plan.", upgradeUrl: "/pricing" }, { status: 402 });
+    return NextResponse.json({ ok: false, error: "The timed mock is part of the $15/month plan.", upgradeUrl: "/pricing" }, { status: 402 });
   }
 
   let body: { exam?: unknown; pair?: unknown; seed?: unknown; responses?: unknown };

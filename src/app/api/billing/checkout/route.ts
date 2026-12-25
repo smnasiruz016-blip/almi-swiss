@@ -4,7 +4,7 @@ import {
   isBillingEnabled,
   STRIPE_PRICE_MONTHLY,
   STRIPE_PRICE_YEARLY,
-  priceIdToPlanLabel,
+  isSellablePrice,
 } from "@/lib/billing/plans";
 import { createCheckoutSession } from "@/lib/billing/stripe";
 
@@ -45,7 +45,7 @@ export async function POST(req: Request): Promise<NextResponse> {
   else if (plan === "yearly") priceId = STRIPE_PRICE_YEARLY;
 
   // Server-side allowlist defense — never trust browser-supplied price IDs.
-  if (!priceIdToPlanLabel(priceId)) {
+  if (!isSellablePrice(priceId)) {
     return NextResponse.json({ ok: false, error: "Invalid plan" }, { status: 400 });
   }
 

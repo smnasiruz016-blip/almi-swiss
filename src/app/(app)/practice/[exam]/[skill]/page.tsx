@@ -33,7 +33,7 @@ export default async function SkillRunnerPage({
 
   // SKILL-SPLIT GUARD: objective skills (Reading/Listening/Knowledge) stay free for everyone, as before;
   // productive skills (Writing/Speaking) need paid access OR the free 48 hours (RR-397, no card; AI is limited in /api/ch/grade).
-  // When shut, the page says so honestly ("Your free 48 hours are over" + "Unlock for $12/month") instead of redirecting.
+  // When shut, the page says so honestly ("Your free 48 hours are over" + "Unlock for $15/month") instead of redirecting.
   if (!isFreeSkill(skill) && !hasPracticeAccess(user)) {
     return (
       <div className="mx-auto max-w-3xl space-y-6">

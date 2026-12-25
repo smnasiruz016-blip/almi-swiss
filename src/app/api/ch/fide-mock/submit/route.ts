@@ -19,7 +19,7 @@ export async function POST(req: Request): Promise<NextResponse> {
   const user = await getCurrentUser();
   if (!user) return NextResponse.json({ ok: false, error: "Not authenticated" }, { status: 401 });
   if (!hasPaidAccess(user)) {
-    return NextResponse.json({ ok: false, error: "The full mock exams are part of the $12/month plan.", upgradeUrl: "/pricing" }, { status: 402 });
+    return NextResponse.json({ ok: false, error: "The full mock exams are part of the $15/month plan.", upgradeUrl: "/pricing" }, { status: 402 });
   }
   const body = (await req.json().catch(() => null)) as { form?: unknown; answers?: unknown } | null;
   if (!body || typeof body !== "object") return NextResponse.json({ ok: false, error: "Invalid body" }, { status: 400 });
