@@ -57,7 +57,7 @@ export function FunnelPage({ page }: { page: SeoPage }) {
             signedOut={
               <>
                 <Link href="/signup" className={BAND_BTN}>Try free for 48 hours</Link>
-                <p className="mt-3 text-xs text-almi-text-muted">No card · then $12/month · cancel anytime · {MISSION_LINE}</p>
+                <p className="mt-3 text-xs text-almi-text-muted">No card · then $15/month · cancel anytime · {MISSION_LINE}</p>
               </>
             }
             signedIn={

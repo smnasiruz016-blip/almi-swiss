@@ -1,4 +1,5 @@
 import type { User } from "@prisma/client";
+import { OLD_PRICE_IDS } from "@/lib/billing/price-ids";
 import { isOwner } from "@/lib/auth/owner-check";
 
 // Price IDs are sourced from env — founder sets them in Vercel after creating
@@ -110,9 +111,14 @@ export function getUserPlan(
 export function priceIdToPlanLabel(
   priceId: string,
 ): "pro_monthly" | "pro_yearly" | null {
-  if (priceId && priceId === STRIPE_PRICE_MONTHLY) return "pro_monthly";
+  if (priceId && (priceId === STRIPE_PRICE_MONTHLY || OLD_PRICE_IDS.includes(priceId))) return "pro_monthly"; // an old price is still a known plan
   if (priceId && priceId === STRIPE_PRICE_YEARLY) return "pro_yearly";
   return null;
+}
+
+/** May a NEW checkout use this price? Never an old one, even if the environment still names it. */
+export function isSellablePrice(priceId: string): boolean {
+  return !OLD_PRICE_IDS.includes(priceId) && priceIdToPlanLabel(priceId) !== null;
 }
 
 /**
@@ -124,7 +130,7 @@ export function priceIdToPlanLabel(
  * the build-cache trap. Dropping it removes that footgun: set the Stripe env
  * vars and any redeploy turns billing on.)
  *
- * AlmiSwiss ships a single $12/month plan — there is no yearly price, so the
+ * AlmiSwiss ships a single $15/month plan — there is no yearly price, so the
  * yearly scaffolding stays dormant (STRIPE_PRICE_YEARLY === "" makes
  * priceIdToPlanLabel + the checkout allowlist reject any "yearly" request).
  */
