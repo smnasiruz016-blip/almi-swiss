@@ -1,0 +1,345 @@
+{
+ "s0068": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Heiße 2.6; H 9.1, Hallo 9.7, zu 6.8"
+ },
+ "s0027": {
+  "role": "F1",
+  "rate": "-35%",
+  "evidence": "E 2.1; A 3.6, I 4.5"
+ },
+ "s0028": {
+  "role": "F1",
+  "rate": "-20%",
+  "say": "Ö!",
+  "evidence": "Ü 2.1; U 3.1, E 3.4"
+ },
+ "s0069": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Sie 5.1; S 5.0, Z 6.0"
+ },
+ "s0075": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Den Namen 2.2; Hallo 9.0, Guten Tag 10.8, Deutsch 10.4"
+ },
+ "s0120": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "K 6.3; Hallo 8.1, zu 5.4, an 6.8"
+ },
+ "s0125": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "I 4.0; Ihnen 5.4, N 3.3, ihn 2.2"
+ },
+ "s0084": {
+  "role": "M3",
+  "rate": "-20%",
+  "say": "auch?",
+  "evidence": "Au 3.7; Sie 7.7, A 5.0, Hallo 9.1"
+ },
+ "s0129": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Slant 6.5; Hallo 10.8, Deutsch 10.1, Sie 10.9"
+ },
+ "s0023": {
+  "role": "M3",
+  "rate": "-35%",
+  "say": "W?",
+  "evidence": "Wehe 2.0; wie 2.0, Sie 6.5, V 3.2"
+ },
+ "s0201": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Dei 2.9; nein 4.7, dich 4.9, Hallo 8.1"
+ },
+ "s0202": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Ihre 3.1; I 3.7, Sie 5.6, Ihnen 5.9"
+ },
+ "s0200": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Mai 4.0; nein 4.5, M 3.0, Hallo 7.8"
+ },
+ "s0260": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Verstehe 2.4; Sie 11.3, Auf Wiedersehen 11.4, Hallo 11.4"
+ },
+ "s0146": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Siebe 4.5; Sie 7.6, Sehr gut 10.9, zu 7.0"
+ },
+ "s0269": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Ei 4.3; A 4.5, I 5.0, an 5.3"
+ },
+ "s0273": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "nichts 4.0; N 5.3, Hallo 9.1"
+ },
+ "s0316": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Hütt 6.5; Hallo 6.7, Guten Tag 7.8, Sie 9.7"
+ },
+ "s0319": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "War 6.1; W 4.1, an 6.4, immer 6.8"
+ },
+ "s0321": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "U 4.0; M 3.0, und 4.3"
+ },
+ "s0322": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "A 4.1; N 3.7, ihn 4.4"
+ },
+ "s0398": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Zahle 3.2; Sie 10.8, Guten Tag 11.3, Hallo 10.4"
+ },
+ "s0402": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Nütz 4.6; N 6.5, null 4.5, Hallo 9.5"
+ },
+ "s0446": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Tuir 2.4; Hallo 8.1, Tschüss 7.7, an 6.0"
+ },
+ "s0449": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Der Franke 2.3; Sehr gut 12.8, Hallo 12.3, Tschüss 13.4"
+ },
+ "s0450": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Therape 7.2; Sehr gut 13.6, Hallo 13.4, Tschüss 14.1"
+ },
+ "s0465": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Welcher, welch, welches 2.5; W 9.5, was 11.6, Sehr gut 15.5"
+ },
+ "s0518": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Tmöbel 4.0; Sie 10.5, Hallo 11.0, lesen 10.0"
+ },
+ "s0523": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "KLEI 5.0; K 5.3, nein 4.5, C 4.6"
+ },
+ "s0528": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "K 6.5; G 4.2, Sie 7.4, gehen 4.2"
+ },
+ "s0534": {
+  "rate": "-10%",
+  "say": "Gibt es, ein Bad?",
+  "evidence": "Gizzebad 10.9; Guten Tag 12.8, singen 12.1, Hallo 13.8"
+ },
+ "s0573": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "e-Kaufen 4.9; kaufen 6.6, an 11.3, singen 11.6"
+ },
+ "s0579": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Da 4.8; D 4.2, an 4.5, dein 4.2"
+ },
+ "s0630": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "K 6.7; geben 4.2, Sie 7.0, G 4.6"
+ },
+ "s0755": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Der Bau 4.8; Hallo 11.6, Sehr gut 12.4, Sie 12.5"
+ },
+ "s0467": {
+  "role": "M3",
+  "rate": "-35%",
+  "say": "viel!",
+  "evidence": "FILL 2.1; zu 4.9, F 7.1, Sie 7.0"
+ },
+ "s0758": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Wehtue 10.1; Sehr gut 11.5, Guten Tag 13.1, Tschüss 11.7"
+ },
+ "s0763": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "TÜRFE 6.3; D 7.1, Sehr gut 12.3, Hallo 9.7"
+ },
+ "s0767": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Unser Unseri 4.9; U 9.9, Ihr 13.7, Sehr gut 13.7"
+ },
+ "s0768": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Oire, oire 3.8; Ihr 13.3, Hallo 15.3, Sie 15.5"
+ },
+ "s0828": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Danke 2.1; danke 2.3, Danke sehr 8.2, Guten Tag 10.9"
+ },
+ "s0821": {
+  "role": "M3",
+  "rate": "-20%",
+  "say": "geboren!",
+  "evidence": "Gebohre 4.5; geben 8.4, Hallo 11.7, an 10.1"
+ },
+ "s0829": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "hören 3.9; gehen 7.6, an 10.4"
+ },
+ "s0833": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "I 4.0; Ihnen 3.8, Ihr 4.4, Sie 6.0"
+ },
+ "s0873": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "4 9.3; Tschüss 10.2, Sehr gut 12.8, Hallo 9.7"
+ },
+ "s0879": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Den Glückwunsch 3.4; Guten Tag 11.9, Hallo 12.2, Auf Wiedersehen 13.3"
+ },
+ "s0934": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Gehstere 6.2; K 10.3, Sie 10.9, C 9.4"
+ },
+ "s0870": {
+  "role": "F1",
+  "rate": "-10%",
+  "evidence": "Regne 2.0; Guten Tag 10.8, Hallo 12.1, richtig 9.5"
+ },
+ "s1000": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Zahme 5.3; Sie 9.1, Hallo 10.5, Tschüss 11.7"
+ },
+ "s1005": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Der ältere Abend 7.1; Hallo 17.9, haben 15.9, Guten Morgen 18.2"
+ },
+ "s0138": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "Ihre 3.7; I 3.8, Sie 6.0, Ihnen 5.7"
+ },
+ "s0137": {
+  "role": "M3",
+  "rate": "-20%",
+  "evidence": "mir 2.7; wie 2.3, W 3.2, Ihr 5.8"
+ },
+ "s0173": {
+  "rate": "-10%",
+  "say": "Urdu. Punjabi und Englisch. Und jetzt Deutsch!",
+  "evidence": "medium: Urdu, Punjabi und Englisch. Und jetzt Deutsch."
+ },
+ "s0241": {
+  "rate": "+0%",
+  "evidence": "medium: Wohnen Ihre Kinder in Bern?"
+ },
+ "s0288": {
+  "rate": "-15%",
+  "evidence": "medium: Ich wiederhole, lesen Sie bitte Satz 1."
+ },
+ "s0780": {
+  "rate": "-15%",
+  "say": "Hina, und ihr Mann, wohnen in Bern.",
+  "evidence": "medium: Hina und ihr Mann wohnen in Bern."
+ },
+ "s1060": {
+  "rate": "-15%",
+  "say": "Guten Abend. Wie heissen Sie? Und woher kommen Sie?",
+  "evidence": "medium: Guten Abend. Wie heissen Sie? Und woher kommen Sie?"
+ },
+ "s0042": {
+  "rate": "-15%",
+  "say": "Hallo! Y! O! U! S! S! E! F!",
+  "evidence": "large-v3: Hallo. Y. O. U. S. S. E. F."
+ },
+ "s0719": {
+  "role": "M3",
+  "rate": "-10%",
+  "evidence": "Leni drops the last n; Jan says it"
+ },
+ "s1040": {
+  "rate": "-15%",
+  "say": "Guten Tag, Frau Brunner! Möchten Sie Tee? Oder Kaffee?",
+  "evidence": "medium: Guten Tag, Frau Brunner. Möchten Sie Tee oder Kaffee?"
+ },
+ "s0483": {
+  "rate": "-15%",
+  "say": "Zehn Eier, kosten vier Franken neunzig.",
+  "evidence": "medium: 10 Eier kosten 4.90 Fr."
+ },
+ "s0307": {
+  "rate": "-15%",
+  "say": "Entschuldigung. Ich verstehe, das, nicht.",
+  "evidence": "medium: Entschuldigung. Ich verstehe das nicht."
+ },
+ "s0835": {
+  "rate": "-15%",
+  "say": "Der Pass! Ich habe ihn hier.",
+  "evidence": "large-v3: Der Pass? Ich habe ihn hier."
+ },
+ "s0092": {
+  "role": "M3",
+  "rate": "-10%",
+  "evidence": "Leni drops the last n; Jan says it"
+ },
+ "s0117": {
+  "role": "M3",
+  "rate": "-10%",
+  "evidence": "Leni drops the last n; Jan says it"
+ },
+ "s0474": {
+  "role": "M3",
+  "rate": "-10%",
+  "evidence": "Leni drops the last n; Jan says it"
+ },
+ "s0475": {
+  "role": "M3",
+  "rate": "-10%",
+  "evidence": "Leni drops the last n; Jan says it"
+ },
+ "s0839": {
+  "role": "M3",
+  "rate": "-10%",
+  "evidence": "Leni drops the last n; Jan says it"
+ }
+}

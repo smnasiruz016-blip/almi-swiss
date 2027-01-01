@@ -1,0 +1,59 @@
+{
+ "what": "May two roles that are ONE Edge voice at two pitches speak in the same dialogue? Which German voices are really different? Asked by the pack (FINAL_CHECK, first step).",
+ "measuredOn": "2027-01-01",
+ "with": "The same 10 sentences in every role, compared with Resemblyzer 0.1.4 (local): how often two clips of one role are more alike than a clip of each role. 0.5 is a guess, 1.0 is always. No person has listened.",
+ "limit": "A pair that speaks in one dialogue must be told apart in at least 0.90 of the comparisons (the limit of the earlier courses).",
+ "aliasTest": {
+  "listedVoices": [
+   "de-CH-LeniNeural",
+   "de-CH-JanNeural",
+   "de-DE-TanjaNeural",
+   "de-DE-ChristophNeural",
+   "de-AT-IngridNeural",
+   "de-AT-JonasNeural"
+  ],
+  "stillAnswering": "de-DE-AmalaNeural, de-DE-ConradNeural and de-DE-KillianNeural are no longer in the list but still answer (1 Jan 2027).",
+  "oneVoice": [
+   [
+    "Katja",
+    "Amala",
+    "Tanja",
+    "SeraphinaMultilingual"
+   ],
+   [
+    "Conrad",
+    "Killian",
+    "Christoph",
+    "FlorianMultilingual"
+   ]
+  ],
+  "decision": "Imran (Conrad) and Youssef (Killian) are ONE voice: Youssef gets a pitch of his own (+16Hz, +4%). The Swiss roles have Swiss voices: Plan A."
+ },
+ "pairs": {
+  "M1 + M2 as the pack gives them": {
+   "toldApart": 0.5,
+   "decision": "REFUSED: one and the same voice"
+  },
+  "M1 + M2 (+16Hz, +4%)": {
+   "toldApart": 0.93,
+   "decision": "used; they share dialogues in units 4, 9, 11 and 17"
+  },
+  "M1 + M3": {
+   "toldApart": 0.97
+  },
+  "M2 + M3": {
+   "toldApart": 0.99
+  },
+  "F1 + F2": {
+   "toldApart": 0.99
+  },
+  "F2 + F3": {
+   "toldApart": 1.0
+  },
+  "F1 + F3": {
+   "toldApart": 0.85,
+   "decision": "the pack's setting, kept: these two never speak in one dialogue"
+  }
+ },
+ "refused": []
+}

@@ -58,3 +58,8 @@ body {
     color: var(--color-almi-accent-text);
   }
 }
+
+/* ── The taught language (src/lib/teach/product.ts, TARGET_STYLE) ── a German word or sentence */
+.de {
+  overflow-wrap: anywhere;
+}
