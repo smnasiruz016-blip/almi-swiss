@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { COURSE_IN, COURSE_LINE, ONLY_A1, TALK_LINE } from "@/lib/teach/inside";
 import type { Metadata } from "next";
 import { getCurrentUser } from "@/lib/auth";
 import { isBillingEnabled } from "@/lib/billing/plans";
@@ -19,6 +20,7 @@ const FEATURES = [
   // Listed from the registry so the plan can never advertise an exam we do not ship.
   `Every track — ${ALL_EXAMS.map((e) => e.name).join(", ")}`,
   "100% original material — never copied from official exam papers",
+  ...(COURSE_IN ? [COURSE_LINE, TALK_LINE] : []),
   "Cancel anytime from your account",
 ];
 
@@ -72,6 +74,7 @@ export default async function PricingPage({
 
         <p className="mt-10 text-center text-xs text-almi-text-muted">
           {user ? "" : "No card for the free 48 hours. "}When you unlock, $15 is charged at checkout and then monthly; cancel anytime from your account.
+          {COURSE_IN && ` ${ONLY_A1}`}
         </p>
       </main>
     </div>

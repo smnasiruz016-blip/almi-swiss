@@ -19,6 +19,7 @@ type Item = { key: string; href: string; icon: string; label: string; match: str
 function buildItems(isAdmin: boolean): Item[] {
   const items: Item[] = [
     { key: "home", href: "/", icon: "🏠", label: "Home", match: "/" },
+    { key: "teach", href: "/learn", icon: "📖", label: "Learn German", match: "/learn" },
     { key: "practice", href: "/practice", icon: "✏️", label: "Choose a Test", match: "/practice" },
     { key: "exams", href: "/exams", icon: "🎓", label: "Choose a Test", match: "/exams" },
     { key: "progress", href: "/account", icon: "📊", label: "My Progress", match: "/account" },

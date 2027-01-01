@@ -3,7 +3,8 @@
 // drawer) plus the email-verify banner.
 
 import { redirect } from "next/navigation";
-import { destroySession, requireUser } from "@/lib/auth";
+import { destroySession } from "@/lib/auth";
+import { requireTeachUser } from "@/lib/teach/guest";
 import { EmailVerifyBanner } from "@/components/EmailVerifyBanner";
 import { Sidebar } from "@/components/Sidebar";
 import { isAdmin } from "@/lib/founder";
@@ -17,7 +18,8 @@ async function logoutAction() {
 export default async function AppLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
-  const user = await requireUser();
+  // The same as requireUser(), except on a Vercel preview, where the teacher may be tried as a guest. Every page still asks for itself.
+  const user = await requireTeachUser();
   const admin = isAdmin(user.email);
 
   return (

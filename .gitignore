@@ -29,3 +29,10 @@ dist/
 #   python scripts/items/synth-listening.py
 #   python scripts/items/verify-listening-audio.py
 public/audio/ch/*.wav
+
+# Per-sentence audio pieces for the ear check (scripts/audio/render-teach.py). Regenerable; the clips in public/teach/audio are committed
+.audio-pieces/
+__pycache__/
+# working notes of a running ear check
+scripts/teach/audio/*.heard*.jsonl
+scripts/teach/audio/*.part*

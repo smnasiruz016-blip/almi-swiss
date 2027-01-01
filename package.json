@@ -8,7 +8,10 @@
     "gate:health": "node scripts/seo/health-gate.mjs",
     "gate:rr447": "tsx scripts/gates/rr447.mts",
     "gate:webhook-product": "tsx scripts/gates/webhook-product.test.mts",
-    "build": "node scripts/seo/health-gate.mjs && node scripts/gates/rr495-signed-in-offer.mjs && node scripts/gates/rr495-signed-in-offer.mjs --red && node scripts/gates/rr454-header.mjs && node scripts/seo/countries-axis-gate.mjs && node scripts/seo/fork-hygiene-gate.mjs && node scripts/seo/real-entity-gate.mjs && node scripts/seo/uniqueness-gate.mjs && tsx scripts/items/verify-items.mts && tsx scripts/items/conformance-gate.mts && tsx scripts/items/ceiling-gate.mts && tsx scripts/items/item-id-collision-gate.mts && tsx scripts/items/answer-distribution-gate.mts && tsx scripts/items/apply-rr447-content.mts --check && tsx scripts/gates/rr447.mts && tsx scripts/gates/rr447-render.tsx && tsx scripts/gates/rr485-world-class.mts && prisma generate && tsx scripts/gates/webhook-product.test.mts && tsx scripts/gates/price-15.mts && prisma migrate deploy && next build",
+    "build": "node scripts/seo/health-gate.mjs && node scripts/gates/rr495-signed-in-offer.mjs && node scripts/gates/rr495-signed-in-offer.mjs --red && node scripts/gates/rr454-header.mjs && node scripts/seo/countries-axis-gate.mjs && node scripts/seo/fork-hygiene-gate.mjs && node scripts/seo/real-entity-gate.mjs && node scripts/seo/uniqueness-gate.mjs && tsx scripts/items/verify-items.mts && tsx scripts/items/conformance-gate.mts && tsx scripts/items/ceiling-gate.mts && tsx scripts/items/item-id-collision-gate.mts && tsx scripts/items/answer-distribution-gate.mts && tsx scripts/items/apply-rr447-content.mts --check && tsx scripts/gates/rr447.mts && tsx scripts/gates/rr447-render.tsx && tsx scripts/gates/rr485-world-class.mts && prisma generate && tsx scripts/gates/webhook-product.test.mts && tsx scripts/gates/price-15.mts && node scripts/gates/teach-all.mjs && prisma migrate deploy && next build",
+    "gate:teach": "node scripts/gates/teach-all.mjs",
+    "teach:local-db": "tsx scripts/teach/local-db.test.mts",
+    "teach:import": "tsx scripts/teach/import-lessons.mts",
     "start": "next start",
     "postinstall": "prisma generate",
     "gate:hygiene": "node scripts/seo/fork-hygiene-gate.mjs",
@@ -41,12 +44,16 @@
     "zod": "^4.3.6"
   },
   "devDependencies": {
+    "@neondatabase/serverless": "^1.2.2",
+    "@prisma/adapter-neon": "^6.19.3",
     "@tailwindcss/postcss": "^4",
     "@types/bcryptjs": "^2.4.6",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/ws": "^8.18.2",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "ws": "^8.23.1"
   }
 }

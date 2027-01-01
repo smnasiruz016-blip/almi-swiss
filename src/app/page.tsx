@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { COURSE_ABOUT, COURSE_IN, COURSE_LINE, COURSE_TITLE, ONLY_A1 } from "@/lib/teach/inside";
 import { TRACKS, examsByTrack } from "@/lib/ch/registry";
 import { HeroAccountLink } from "@/components/HeroAccountLink";
 import { BySignIn } from "@/components/BySignIn";
@@ -197,6 +198,21 @@ export default function Home() {
           <ReadinessMockup />
         </div>
       </section>
+
+      {COURSE_IN && (
+        <section className="border-t border-almi-bg-peach px-6 py-12" data-testid="course">
+          <div className="mx-auto max-w-3xl rounded-3xl border border-almi-bg-peach bg-almi-paper p-6 sm:p-8">
+            <h2 className="text-2xl font-semibold text-almi-ink">{COURSE_TITLE}</h2>
+            <p className="mt-3 text-base text-almi-text">{COURSE_ABOUT}</p>
+            <h3 className="mt-6 text-lg font-semibold text-almi-ink">New to German? Start from the beginning.</h3>
+            <p className="mt-3 text-base text-almi-text">{COURSE_LINE}. A short placement test shows you where to start.</p>
+            <p className="mt-2 text-sm text-almi-text-muted">{ONLY_A1}</p>
+            <Link href="/learn" className="mt-5 inline-flex min-h-[44px] items-center justify-center rounded-full border border-almi-coral/60 px-6 py-2.5 text-sm font-semibold text-almi-ink hover:bg-almi-coral/10">
+              Open the course
+            </Link>
+          </div>
+        </section>
+      )}
 
       {/* Honest hook */}
       <section className="border-t border-almi-bg-peach bg-almi-paper px-6 py-16">

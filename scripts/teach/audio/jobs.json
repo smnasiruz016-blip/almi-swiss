@@ -1,0 +1,10411 @@
+{
+ "packVersion": "2026-12-31.2",
+ "jobs": [
+  {
+   "id": "s0001",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "A",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0002",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "B",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0003",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "C",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0004",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "D",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0005",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "E",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0006",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "F",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0007",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "G",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0008",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "H",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0009",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "I",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0010",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "J",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0011",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "K",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0012",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "L",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0013",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "M",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0014",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "N",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0015",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "O",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0016",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "P",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0017",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Q",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0018",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "R",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0019",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "S",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0020",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "T",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0021",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "U",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0022",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "V",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0023",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "W",
+     "rate": "-35%",
+     "say": "W?"
+    }
+   ]
+  },
+  {
+   "id": "s0024",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "X",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0025",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Y",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0026",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Z",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0027",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ä",
+     "rate": "-35%"
+    }
+   ]
+  },
+  {
+   "id": "s0028",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ö",
+     "rate": "-20%",
+     "say": "Ö!"
+    }
+   ]
+  },
+  {
+   "id": "s0029",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ü",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0030",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "ß",
+     "say": "Eszett",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0031",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "hallo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0032",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "tschüss",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0033",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "ja",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0034",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "nein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0035",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "danke",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0036",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "bitte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0037",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "M, A, N, S, O, U, R."
+    }
+   ]
+  },
+  {
+   "id": "s0038",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Nein, danke."
+    }
+   ]
+  },
+  {
+   "id": "s0039",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ja, bitte."
+    }
+   ]
+  },
+  {
+   "id": "s0040",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Tschüss!"
+    }
+   ]
+  },
+  {
+   "id": "s0041",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Hallo!",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0042",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Hallo! Y, O, U, S, S, E, F.",
+     "pitch": "+16Hz",
+     "rate": "-15%",
+     "say": "Hallo! Y! O! U! S! S! E! F!"
+    }
+   ]
+  },
+  {
+   "id": "s0043",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Y, O, U, S, S, E, F?",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0044",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ja. M, A, N, S, O, U, R.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0045",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "M, A, N, S, O, U, R. Danke!",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0046",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Bitte! Tschüss!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0047",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Tschüss!",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0048",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "W, V, F.",
+     "say": "W ... V ... F."
+    }
+   ]
+  },
+  {
+   "id": "s0049",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "J, I, Y.",
+     "say": "J ... I ... Y."
+    }
+   ]
+  },
+  {
+   "id": "s0050",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ä, Ö, Ü.",
+     "say": "Ä! Ö! Ü!",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "s0051",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Z, C, X.",
+     "say": "Z ... C ... X."
+    }
+   ]
+  },
+  {
+   "id": "s0052",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "P, T, Q.",
+     "say": "P ... T ... Q."
+    }
+   ]
+  },
+  {
+   "id": "s0053",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "M, A, N, S, O, U, R."
+    }
+   ]
+  },
+  {
+   "id": "s0054",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Nein, danke."
+    }
+   ]
+  },
+  {
+   "id": "s0055",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ü, U.",
+     "say": "Ü! U!",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "s0056",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Hallo!"
+    }
+   ]
+  },
+  {
+   "id": "s0057",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "H, I, N, A."
+    }
+   ]
+  },
+  {
+   "id": "s0058",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ja, danke!"
+    }
+   ]
+  },
+  {
+   "id": "s0059",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Tschüss!"
+    }
+   ]
+  },
+  {
+   "id": "s0060",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Hallo! A, B, C, D, E, F, G.",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0061",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Tag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0062",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "gut",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0063",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Morgen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0064",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Abend",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0065",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Nacht",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0066",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Wiedersehen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0067",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "auf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0068",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "heissen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0069",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "sein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0070",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "ich",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0071",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "du",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0072",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Sie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0073",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "wie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0074",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "was",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0075",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "der Name",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0076",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Vorname",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0077",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Familienname",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0078",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "buchstabieren",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0079",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Herr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0080",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Frau",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0081",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Entschuldigung",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0082",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "und",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0083",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "sehr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0084",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "auch",
+     "rate": "-20%",
+     "say": "auch?"
+    }
+   ]
+  },
+  {
+   "id": "s0085",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Grüezi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0086",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "merci",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0087",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich bin Hina."
+    }
+   ]
+  },
+  {
+   "id": "s0088",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wie heissen Sie? — Ich heisse Youssef Mansour."
+    }
+   ]
+  },
+  {
+   "id": "s0089",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Und du? Wie heisst du?"
+    }
+   ]
+  },
+  {
+   "id": "s0090",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Abend, Frau Brunner!"
+    }
+   ]
+  },
+  {
+   "id": "s0091",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Hallo! Ich bin Hina. Wie heisst du?"
+    }
+   ]
+  },
+  {
+   "id": "s0092",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Entschuldigung, wie heissen Sie?",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "s0093",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Abend! Ich bin Frau Brunner.",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0094",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Guten Abend, Frau Brunner. Ich heisse Youssef Mansour.",
+     "pitch": "+16Hz",
+     "rate": "+4%",
+     "say": "Guten Abend, Frau Brunner. Ich heisse Youssef Mansur."
+    }
+   ]
+  },
+  {
+   "id": "s0095",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wie bitte? Buchstabieren Sie bitte.",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0096",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "M, A, N, S, O, U, R.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0097",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Danke, Herr Mansour. Und wie heissen Sie?",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0098",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ich heisse Hina Qureshi.",
+     "say": "Ich heisse Hina Kureschi."
+    }
+   ]
+  },
+  {
+   "id": "s0099",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Sehr gut! Herr Mansour und Frau Qureshi.",
+     "pitch": "-12Hz",
+     "rate": "-5%",
+     "say": "Sehr gut! Herr Mansour und Frau Kureschi."
+    }
+   ]
+  },
+  {
+   "id": "s0100",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Guten Abend, Frau Qureshi!",
+     "pitch": "+16Hz",
+     "rate": "+4%",
+     "say": "Guten Abend, Frau Kureschi!"
+    }
+   ]
+  },
+  {
+   "id": "s0101",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Guten Abend, Herr Mansour!",
+     "say": "Guten Abend, Herr Mansur!"
+    }
+   ]
+  },
+  {
+   "id": "s0102",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Auf Wiedersehen! Gute Nacht!",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0103",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Auf Wiedersehen, Frau Brunner!"
+    }
+   ]
+  },
+  {
+   "id": "s0104",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Grüezi!"
+    }
+   ]
+  },
+  {
+   "id": "s0105",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Guten Tag! Ich heisse Hina Qureshi.",
+     "say": "Guten Tag! Ich heisse Hina Kureschi."
+    }
+   ]
+  },
+  {
+   "id": "s0106",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Grüezi, Frau Qureshi. Ich bin Herr Gerber.",
+     "say": "Grüezi, Frau Kureschi. Ich bin Herr Gerber."
+    }
+   ]
+  },
+  {
+   "id": "s0107",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Entschuldigung, wie ist Ihr Name, bitte?"
+    }
+   ]
+  },
+  {
+   "id": "s0108",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Gerber. Ich buchstabiere: G, E, R, B, E, R."
+    }
+   ]
+  },
+  {
+   "id": "s0109",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Danke, Herr Gerber!"
+    }
+   ]
+  },
+  {
+   "id": "s0110",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Bitte! Auf Wiedersehen, Frau Qureshi.",
+     "say": "Bitte! Auf Wiedersehen, Frau Kureschi."
+    }
+   ]
+  },
+  {
+   "id": "s0111",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Auf Wiedersehen!"
+    }
+   ]
+  },
+  {
+   "id": "s0112",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Morgen!"
+    }
+   ]
+  },
+  {
+   "id": "s0113",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich buchstabiere: Q, U, R, E, S, H, I.",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0114",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Auf Wiedersehen, Herr Mansour!",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0115",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Abend! Ich heisse Hina Qureshi.",
+     "say": "Guten Abend! Ich heisse Hina Kureschi."
+    }
+   ]
+  },
+  {
+   "id": "s0116",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich buchstabiere: Q, U, R, E, S, H, I."
+    }
+   ]
+  },
+  {
+   "id": "s0117",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Entschuldigung, wie heissen Sie?",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "s0118",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Auf Wiedersehen, Frau Brunner!"
+    }
+   ]
+  },
+  {
+   "id": "s0119",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Abend! Ich bin Frau Brunner. Wie heissen Sie?",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0120",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "kommen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0121",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "wohnen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0122",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "sprechen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0123",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "machen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0124",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "aus",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0125",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "in",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0126",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "woher",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0127",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "wo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0128",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "wer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0129",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "das Land",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0130",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Stadt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0131",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Sprache",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0132",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Deutsch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0133",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Französisch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0134",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Italienisch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0135",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "er",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0136",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "sie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0137",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "wir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0138",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "ihr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0139",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "null",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0140",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "eins",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0141",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "zwei",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0142",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "drei",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0143",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "vier",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0144",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "fünf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0145",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "sechs",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0146",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "sieben",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0147",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "acht",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0148",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "neun",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0149",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "zehn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0150",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich wohne in Bern. Wir wohnen in Bern."
+    }
+   ]
+  },
+  {
+   "id": "s0151",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Er kommt aus Kairo."
+    }
+   ]
+  },
+  {
+   "id": "s0152",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ihr kommt aus Ägypten."
+    }
+   ]
+  },
+  {
+   "id": "s0153",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Woher kommen Sie? — Aus Ägypten."
+    }
+   ]
+  },
+  {
+   "id": "s0154",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wo wohnt Youssef? — In Bern."
+    }
+   ]
+  },
+  {
+   "id": "s0155",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wer kommt aus der Schweiz? — Frau Brunner."
+    }
+   ]
+  },
+  {
+   "id": "s0156",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich komme aus Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "s0157",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Youssef wohnt in Bern, in der Schweiz."
+    }
+   ]
+  },
+  {
+   "id": "s0158",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Woher kommen Sie?"
+    }
+   ]
+  },
+  {
+   "id": "s0159",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Aus Ägypten, aus Kairo. Und Sie?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0160",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Aus Pakistan. Ich wohne jetzt in Bern."
+    }
+   ]
+  },
+  {
+   "id": "s0161",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ich wohne auch in Bern.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0162",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Sprechen Sie Englisch?"
+    }
+   ]
+  },
+  {
+   "id": "s0163",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ja. Ich spreche Arabisch und Englisch.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0164",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Und wer kommt aus der Schweiz?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0165",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Frau Brunner! Sie kommt aus der Schweiz."
+    }
+   ]
+  },
+  {
+   "id": "s0166",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Und sie spricht Deutsch!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0167",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, und wir sprechen auch Deutsch!"
+    }
+   ]
+  },
+  {
+   "id": "s0168",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Abend, Frau Qureshi! Woher kommen Sie?",
+     "pitch": "-12Hz",
+     "rate": "-5%",
+     "say": "Guten Abend, Frau Kureschi! Woher kommen Sie?"
+    }
+   ]
+  },
+  {
+   "id": "s0169",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ich komme aus Pakistan, aus Rawalpindi."
+    }
+   ]
+  },
+  {
+   "id": "s0170",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Und wo wohnen Sie?",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0171",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ich wohne in Bern."
+    }
+   ]
+  },
+  {
+   "id": "s0172",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Welche Sprachen sprechen Sie?",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0173",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Urdu, Punjabi und Englisch. Und jetzt Deutsch!",
+     "rate": "-10%",
+     "say": "Urdu. Punjabi und Englisch. Und jetzt Deutsch!"
+    }
+   ]
+  },
+  {
+   "id": "s0174",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Sehr gut! Und Herr Mansour spricht Arabisch.",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0175",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Und Sie, Frau Brunner? Sprechen Sie Französisch?"
+    }
+   ]
+  },
+  {
+   "id": "s0176",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ja, ich spreche Deutsch und Französisch.",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0177",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Sehr gut!"
+    }
+   ]
+  },
+  {
+   "id": "s0178",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Hina kommt aus Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "s0179",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ich komme aus Ägypten, aus Kairo.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0180",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Null, eins, sechs, neun."
+    }
+   ]
+  },
+  {
+   "id": "s0181",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Sieben, zehn, zwei."
+    }
+   ]
+  },
+  {
+   "id": "s0182",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich komme aus Pakistan, aus Rawalpindi."
+    }
+   ]
+  },
+  {
+   "id": "s0183",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich wohne in Bern."
+    }
+   ]
+  },
+  {
+   "id": "s0184",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich spreche Urdu und Englisch."
+    }
+   ]
+  },
+  {
+   "id": "s0185",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Woher kommen Sie?"
+    }
+   ]
+  },
+  {
+   "id": "s0186",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Guten Abend! Ich komme aus Ägypten. Und Sie? Woher kommen Sie?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0187",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Familie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0188",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Mutter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0189",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Vater",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0190",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Eltern",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0191",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Bruder",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0192",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Schwester",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0193",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Sohn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0194",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Tochter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0195",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Kind",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0196",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Mann",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0197",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Ehefrau",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0198",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Ehemann",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0199",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "haben",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0200",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "mein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0201",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "dein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0202",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Ihr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0203",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Jahr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0204",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "alt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0205",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "elf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0206",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "zwölf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0207",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "dreizehn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0208",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "vierzehn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0209",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "fünfzehn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0210",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "sechzehn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0211",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "siebzehn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0212",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "achtzehn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0213",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "neunzehn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0214",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "zwanzig",
+     "rate": "-20%",
+     "say": "zwanzick"
+    }
+   ]
+  },
+  {
+   "id": "s0215",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Frau Brunner hat zwei Kinder."
+    }
+   ]
+  },
+  {
+   "id": "s0216",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wie alt ist Ayaan? — Er ist fünf Jahre alt."
+    }
+   ]
+  },
+  {
+   "id": "s0217",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Das ist mein Vater, und das ist meine Mutter."
+    }
+   ]
+  },
+  {
+   "id": "s0218",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Imran, ist das deine Schwester?"
+    }
+   ]
+  },
+  {
+   "id": "s0219",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Frau Brunner, wo wohnen Ihre Kinder?"
+    }
+   ]
+  },
+  {
+   "id": "s0220",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Haben Sie Kinder? — Ja, eine Tochter."
+    }
+   ]
+  },
+  {
+   "id": "s0221",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wohnt Ihre Familie in Bern? — Ja."
+    }
+   ]
+  },
+  {
+   "id": "s0222",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Frau Qureshi, ist das Ihre Familie?",
+     "pitch": "+16Hz",
+     "rate": "+4%",
+     "say": "Frau Kureschi, ist das Ihre Familie?"
+    }
+   ]
+  },
+  {
+   "id": "s0223",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja. Das ist mein Mann, Imran."
+    }
+   ]
+  },
+  {
+   "id": "s0224",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Und das ist mein Sohn, Ayaan. Er ist fünf."
+    }
+   ]
+  },
+  {
+   "id": "s0225",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Fünf! Meine Tochter ist auch fünf.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0226",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Wie heisst Ihre Tochter?"
+    }
+   ]
+  },
+  {
+   "id": "s0227",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Sie heisst Nour.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0228",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Und wer ist das?"
+    }
+   ]
+  },
+  {
+   "id": "s0229",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Das ist meine Frau, Mariam.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0230",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Wohnt Ihre Familie in Bern?"
+    }
+   ]
+  },
+  {
+   "id": "s0231",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ja, wir wohnen in Bern.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0232",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Meine Eltern wohnen in Rawalpindi."
+    }
+   ]
+  },
+  {
+   "id": "s0233",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Herr Mansour, haben Sie Kinder?",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0234",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ja, eine Tochter. Sie heisst Nour.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0235",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wie alt ist Nour?",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0236",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Sie ist fünf Jahre alt.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0237",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Und Frau Qureshi? Hat sie Kinder?",
+     "pitch": "-12Hz",
+     "rate": "-5%",
+     "say": "Und Frau Kureschi? Hat sie Kinder?"
+    }
+   ]
+  },
+  {
+   "id": "s0238",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ja, Ayaan. Er ist auch fünf.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0239",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Und Sie, Frau Brunner? Haben Sie Kinder?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0240",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ja, zwei. Meine Tochter ist neunzehn, und mein Sohn ist siebzehn.",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0241",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Wohnen Ihre Kinder in Bern?",
+     "pitch": "+16Hz",
+     "rate": "+0%"
+    }
+   ]
+  },
+  {
+   "id": "s0242",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ja. Und meine Eltern wohnen auch in Bern.",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0243",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Das ist meine Mutter."
+    }
+   ]
+  },
+  {
+   "id": "s0244",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Mein Sohn ist fünf."
+    }
+   ]
+  },
+  {
+   "id": "s0245",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Elf, zwölf, fünfzehn."
+    }
+   ]
+  },
+  {
+   "id": "s0246",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Dreizehn, siebzehn, neunzehn."
+    }
+   ]
+  },
+  {
+   "id": "s0247",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Das ist meine Familie."
+    }
+   ]
+  },
+  {
+   "id": "s0248",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Mein Sohn ist fünf Jahre alt."
+    }
+   ]
+  },
+  {
+   "id": "s0249",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Meine Eltern wohnen in Rawalpindi."
+    }
+   ]
+  },
+  {
+   "id": "s0250",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Haben Sie Kinder?"
+    }
+   ]
+  },
+  {
+   "id": "s0251",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ist das Ihre Familie? Wer ist das?",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0252",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Kurs",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0253",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Lehrer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0254",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Lehrerin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0255",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Student",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0256",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "lernen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0257",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "schreiben",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0258",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "lesen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0259",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "hören",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0260",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "verstehen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0261",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "wiederholen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0262",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Frage",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0263",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Antwort",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0264",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Wort",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0265",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Satz",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0266",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Buch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0267",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Handy",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0268",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der, die, das",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0269",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "ein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0270",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "kein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0271",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "richtig",
+     "rate": "-20%",
+     "say": "richtick"
+    }
+   ]
+  },
+  {
+   "id": "s0272",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "falsch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0273",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "nicht",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0274",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wie ist der Kurs? — Er ist sehr gut."
+    }
+   ]
+  },
+  {
+   "id": "s0275",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ist das Wort richtig? — Ja, es ist richtig.",
+     "say": "Ist das Wort richtick? — Ja, es ist richtick."
+    }
+   ]
+  },
+  {
+   "id": "s0276",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Die Antwort ist falsch."
+    }
+   ]
+  },
+  {
+   "id": "s0277",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Das ist ein Buch, und das ist eine Frage."
+    }
+   ]
+  },
+  {
+   "id": "s0278",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Frau Brunner ist Lehrerin. Hina ist auch Lehrerin."
+    }
+   ]
+  },
+  {
+   "id": "s0279",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Das ist kein Handy. Das ist ein Buch."
+    }
+   ]
+  },
+  {
+   "id": "s0280",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich habe keine Kinder."
+    }
+   ]
+  },
+  {
+   "id": "s0281",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Das Buch, die Bücher."
+    }
+   ]
+  },
+  {
+   "id": "s0282",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wir lernen zehn Wörter."
+    }
+   ]
+  },
+  {
+   "id": "s0283",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Entschuldigung, Frau Brunner! Wie heisst das auf Deutsch?"
+    }
+   ]
+  },
+  {
+   "id": "s0284",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Das ist ein Handy. Das Handy.",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0285",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Das Handy. Danke! Und das?"
+    }
+   ]
+  },
+  {
+   "id": "s0286",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Das ist ein Buch. Herr Mansour, lesen Sie bitte Satz eins!",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0287",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Entschuldigung, ich verstehe das nicht.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0288",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich wiederhole: Lesen Sie bitte Satz eins!",
+     "pitch": "-12Hz",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "s0289",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Satz eins ist eine Frage: Woher kommen Sie?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0290",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Richtig! Und die Antwort, Frau Qureshi?",
+     "pitch": "-12Hz",
+     "rate": "-5%",
+     "say": "Richtick! Und die Antwort, Frau Kureschi?"
+    }
+   ]
+  },
+  {
+   "id": "s0291",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ich komme aus Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "s0292",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Sehr gut! Die Antwort ist richtig.",
+     "pitch": "-12Hz",
+     "rate": "-5%",
+     "say": "Sehr gut! Die Antwort ist richtick."
+    }
+   ]
+  },
+  {
+   "id": "s0293",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Guten Abend! Ich bin Imran Qureshi.",
+     "say": "Guten Abend! Ich bin Imran Kureschi."
+    }
+   ]
+  },
+  {
+   "id": "s0294",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Guten Abend, Herr Qureshi! Ich heisse Youssef Mansour.",
+     "pitch": "+16Hz",
+     "rate": "+4%",
+     "say": "Guten Abend, Herr Kureschi! Ich heisse Youssef Mansur."
+    }
+   ]
+  },
+  {
+   "id": "s0295",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Lernen Sie auch Deutsch?"
+    }
+   ]
+  },
+  {
+   "id": "s0296",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ja! Der Kurs ist sehr gut, und die Lehrerin ist sehr gut.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0297",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Und was lernen Sie?"
+    }
+   ]
+  },
+  {
+   "id": "s0298",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Wir hören, wir lesen und wir schreiben.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0299",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Und ich lerne zehn Wörter."
+    }
+   ]
+  },
+  {
+   "id": "s0300",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Zehn Wörter? Sehr gut!"
+    }
+   ]
+  },
+  {
+   "id": "s0301",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Frau Qureshi schreibt sehr gut.",
+     "pitch": "+16Hz",
+     "rate": "+4%",
+     "say": "Frau Kureschi schreibt sehr gut."
+    }
+   ]
+  },
+  {
+   "id": "s0302",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Danke, Herr Mansour! Auf Wiedersehen!",
+     "say": "Danke, Herr Mansur! Auf Wiedersehen!"
+    }
+   ]
+  },
+  {
+   "id": "s0303",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Das ist ein Buch."
+    }
+   ]
+  },
+  {
+   "id": "s0304",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich verstehe das nicht."
+    }
+   ]
+  },
+  {
+   "id": "s0305",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Schreiben Sie bitte das Wort!",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0306",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wie heisst das auf Deutsch?"
+    }
+   ]
+  },
+  {
+   "id": "s0307",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Entschuldigung, ich verstehe das nicht.",
+     "rate": "-15%",
+     "say": "Entschuldigung. Ich verstehe, das, nicht."
+    }
+   ]
+  },
+  {
+   "id": "s0308",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wiederholen Sie bitte!"
+    }
+   ]
+  },
+  {
+   "id": "s0309",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Das ist kein Handy. Das ist ein Buch."
+    }
+   ]
+  },
+  {
+   "id": "s0310",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Abend! Wie heisst das auf Deutsch?",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0311",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Uhr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0312",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Stunde",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0313",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Minute",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0314",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "halb",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0315",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Viertel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0316",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "heute",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0317",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "morgen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0318",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "jetzt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0319",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "wann",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0320",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "beginnen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0321",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "um",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0322",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "an",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0323",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "ab",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0324",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "von",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0325",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "bis",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0326",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Termin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0327",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Zeit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0328",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "dreissig",
+     "rate": "-20%",
+     "say": "dreissick"
+    }
+   ]
+  },
+  {
+   "id": "s0329",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "vierzig",
+     "rate": "-20%",
+     "say": "vierzick"
+    }
+   ]
+  },
+  {
+   "id": "s0330",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "fünfzig",
+     "rate": "-20%",
+     "say": "fünfzick"
+    }
+   ]
+  },
+  {
+   "id": "s0331",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "sechzig",
+     "rate": "-20%",
+     "say": "sechzick"
+    }
+   ]
+  },
+  {
+   "id": "s0332",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "siebzig",
+     "rate": "-20%",
+     "say": "siebzick"
+    }
+   ]
+  },
+  {
+   "id": "s0333",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "achtzig",
+     "rate": "-20%",
+     "say": "achtzick"
+    }
+   ]
+  },
+  {
+   "id": "s0334",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "neunzig",
+     "rate": "-20%",
+     "say": "neunzick"
+    }
+   ]
+  },
+  {
+   "id": "s0335",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "hundert",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0336",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "tausend",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0337",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Montag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0338",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Dienstag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0339",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Mittwoch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0340",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Donnerstag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0341",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Freitag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0342",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Samstag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0343",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Sonntag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0344",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Einundzwanzig, fünfundvierzig, hundert.",
+     "say": "Einundzwanzick, fünfundvierzick, hundert."
+    }
+   ]
+  },
+  {
+   "id": "s0345",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Dreissig, sechzig, siebzig, tausend.",
+     "say": "Dreissick, sechzick, siebzick, tausend."
+    }
+   ]
+  },
+  {
+   "id": "s0346",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wie viel Uhr ist es? — Es ist halb drei."
+    }
+   ]
+  },
+  {
+   "id": "s0347",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Es ist vierzehn Uhr dreissig.",
+     "say": "Es ist vierzehn Uhr dreissick."
+    }
+   ]
+  },
+  {
+   "id": "s0348",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Es ist Viertel nach sieben."
+    }
+   ]
+  },
+  {
+   "id": "s0349",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wann beginnt der Kurs? — Um sieben Uhr."
+    }
+   ]
+  },
+  {
+   "id": "s0350",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Der Kurs ist von neunzehn Uhr bis einundzwanzig Uhr.",
+     "say": "Der Kurs ist von neunzehn Uhr bis einundzwanzick Uhr."
+    }
+   ]
+  },
+  {
+   "id": "s0351",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Am Dienstag habe ich Kurs."
+    }
+   ]
+  },
+  {
+   "id": "s0352",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Frau Brunner, wann beginnt der Kurs?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0353",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Um sieben Uhr.",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0354",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ist der Kurs auch am Montag?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0355",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Nein. Der Kurs ist am Dienstag und am Donnerstag.",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0356",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Von sieben bis neun Uhr?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0357",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ja, von neunzehn Uhr bis einundzwanzig Uhr.",
+     "pitch": "-12Hz",
+     "rate": "-5%",
+     "say": "Ja, von neunzehn Uhr bis einundzwanzick Uhr."
+    }
+   ]
+  },
+  {
+   "id": "s0358",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Und am Samstag?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0359",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Am Samstag ist kein Kurs.",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0360",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Wie viel Uhr ist es jetzt?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0361",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Es ist Viertel vor sieben. Wir haben fünfzehn Minuten Zeit.",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0362",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Tag!"
+    }
+   ]
+  },
+  {
+   "id": "s0363",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Guten Tag! Mein Name ist Hina Qureshi.",
+     "say": "Guten Tag! Mein Name ist Hina Kureschi."
+    }
+   ]
+  },
+  {
+   "id": "s0364",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Haben Sie am Montag einen Termin?"
+    }
+   ]
+  },
+  {
+   "id": "s0365",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Am Montag um halb zehn."
+    }
+   ]
+  },
+  {
+   "id": "s0366",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Um halb zehn habe ich Zeit."
+    }
+   ]
+  },
+  {
+   "id": "s0367",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Gut. Der Termin ist am Montag um halb zehn."
+    }
+   ]
+  },
+  {
+   "id": "s0368",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Danke! Auf Wiedersehen!"
+    }
+   ]
+  },
+  {
+   "id": "s0369",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Auf Wiedersehen, Frau Qureshi!",
+     "say": "Auf Wiedersehen, Frau Kureschi!"
+    }
+   ]
+  },
+  {
+   "id": "s0370",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Es ist halb drei."
+    }
+   ]
+  },
+  {
+   "id": "s0371",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Der Termin ist am Dienstag um zehn Uhr."
+    }
+   ]
+  },
+  {
+   "id": "s0372",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Dreissig, fünfzig, siebzig.",
+     "say": "Dreissick, fünfzick, siebzick."
+    }
+   ]
+  },
+  {
+   "id": "s0373",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Vierzig, sechzig, achtzig, neunzig.",
+     "say": "Vierzick, sechzick, achtzick, neunzick."
+    }
+   ]
+  },
+  {
+   "id": "s0374",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Es ist halb drei."
+    }
+   ]
+  },
+  {
+   "id": "s0375",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Der Kurs beginnt am Dienstag um sieben Uhr."
+    }
+   ]
+  },
+  {
+   "id": "s0376",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Haben Sie morgen Zeit?"
+    }
+   ]
+  },
+  {
+   "id": "s0377",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Fünfundvierzig, hundert, tausend.",
+     "say": "Fünfundvierzick, hundert, tausend."
+    }
+   ]
+  },
+  {
+   "id": "s0378",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Tag! Wann haben Sie Zeit?"
+    }
+   ]
+  },
+  {
+   "id": "s0379",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "essen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0380",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "trinken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0381",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "möchten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0382",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "mögen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0383",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "gern",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0384",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "lieber",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0385",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Wasser",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0386",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Kaffee",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0387",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Tee",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0388",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Fleisch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0389",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Poulet",
+     "rate": "-20%",
+     "say": "das Puhlä"
+    }
+   ]
+  },
+  {
+   "id": "s0390",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Fisch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0391",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Reis",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0392",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Gemüse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0393",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Salat",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0394",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Schinken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0395",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Speisekarte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0396",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "bestellen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0397",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Rechnung",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0398",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "zahlen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0399",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Restaurant",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0400",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Hunger",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0401",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "ohne",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0402",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "nichts",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0403",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "alles",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0404",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "halal",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0405",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich möchte einen Tee, bitte."
+    }
+   ]
+  },
+  {
+   "id": "s0406",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Was möchten Sie trinken?"
+    }
+   ]
+  },
+  {
+   "id": "s0407",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wir möchten zahlen."
+    }
+   ]
+  },
+  {
+   "id": "s0408",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich möchte einen Kaffee und ein Wasser."
+    }
+   ]
+  },
+  {
+   "id": "s0409",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich möchte den Salat, bitte."
+    }
+   ]
+  },
+  {
+   "id": "s0410",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich habe keinen Hunger."
+    }
+   ]
+  },
+  {
+   "id": "s0411",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich mag Fisch."
+    }
+   ]
+  },
+  {
+   "id": "s0412",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich trinke gern Kaffee."
+    }
+   ]
+  },
+  {
+   "id": "s0413",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Hina trinkt lieber Tee."
+    }
+   ]
+  },
+  {
+   "id": "s0414",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Grüezi! Hier ist die Speisekarte."
+    }
+   ]
+  },
+  {
+   "id": "s0415",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Guten Tag! Danke. Entschuldigung, ist der Salat mit Schinken?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0416",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Nein, das ist mit Poulet.",
+     "say": "Nein, das ist mit Puhlä."
+    }
+   ]
+  },
+  {
+   "id": "s0417",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ist das Poulet halal?",
+     "pitch": "+16Hz",
+     "rate": "+4%",
+     "say": "Ist das Puhlä halal?"
+    }
+   ]
+  },
+  {
+   "id": "s0418",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Ja, hier ist alles halal."
+    }
+   ]
+  },
+  {
+   "id": "s0419",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Gut! Wir möchten den Salat und Reis mit Gemüse.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0420",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Gern. Was möchten Sie trinken?"
+    }
+   ]
+  },
+  {
+   "id": "s0421",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Einen Tee und ein Wasser, bitte.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0422",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Möchten Sie auch einen Kaffee?"
+    }
+   ]
+  },
+  {
+   "id": "s0423",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Nein, danke. Und die Rechnung, bitte!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0424",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Hina, hast du Hunger?"
+    }
+   ]
+  },
+  {
+   "id": "s0425",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, sehr!"
+    }
+   ]
+  },
+  {
+   "id": "s0426",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Was möchtest du essen?"
+    }
+   ]
+  },
+  {
+   "id": "s0427",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Reis mit Gemüse, bitte. Und du?"
+    }
+   ]
+  },
+  {
+   "id": "s0428",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Ich esse gern Fisch. Magst du Fisch?"
+    }
+   ]
+  },
+  {
+   "id": "s0429",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Nein, ich esse nicht gern Fisch. Ich esse lieber Poulet.",
+     "say": "Nein, ich esse nicht gern Fisch. Ich esse lieber Puhlä."
+    }
+   ]
+  },
+  {
+   "id": "s0430",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Gut. Und Ayaan? Er isst gern Reis."
+    }
+   ]
+  },
+  {
+   "id": "s0431",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, und er trinkt Wasser."
+    }
+   ]
+  },
+  {
+   "id": "s0432",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Möchtest du auch einen Kaffee?"
+    }
+   ]
+  },
+  {
+   "id": "s0433",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Nein, danke. Ich trinke lieber Tee."
+    }
+   ]
+  },
+  {
+   "id": "s0434",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich möchte einen Tee, bitte."
+    }
+   ]
+  },
+  {
+   "id": "s0435",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Ich möchte den Fisch mit Reis, bitte."
+    }
+   ]
+  },
+  {
+   "id": "s0436",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Die Rechnung, bitte!"
+    }
+   ]
+  },
+  {
+   "id": "s0437",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Das Restaurant ist gut, und das Fleisch ist halal."
+    }
+   ]
+  },
+  {
+   "id": "s0438",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich möchte einen Tee, bitte."
+    }
+   ]
+  },
+  {
+   "id": "s0439",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ist das Fleisch halal?"
+    }
+   ]
+  },
+  {
+   "id": "s0440",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich esse gern Reis mit Gemüse."
+    }
+   ]
+  },
+  {
+   "id": "s0441",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Die Rechnung, bitte!"
+    }
+   ]
+  },
+  {
+   "id": "s0442",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Guten Tag! Was möchten Sie trinken?"
+    }
+   ]
+  },
+  {
+   "id": "s0443",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "kaufen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0444",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "kosten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0445",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Preis",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0446",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "teuer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0447",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "billig",
+     "rate": "-20%",
+     "say": "billick"
+    }
+   ]
+  },
+  {
+   "id": "s0448",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Geld",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0449",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "der Franken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0450",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "der Rappen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0451",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Supermarkt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0452",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Kilo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0453",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Milch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0454",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Ei",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0455",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Apfel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0456",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Jacke",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0457",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Schuh",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0458",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Grösse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0459",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Farbe",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0460",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "schwarz",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0461",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "weiss",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0462",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "rot",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0463",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "blau",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0464",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "dieser, diese, dieses",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0465",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "welcher, welche, welches",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0466",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "für",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0467",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "viel",
+     "rate": "-35%",
+     "say": "viel!"
+    }
+   ]
+  },
+  {
+   "id": "s0468",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "mehr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0469",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "besser",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0470",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Was kostet die Milch?"
+    }
+   ]
+  },
+  {
+   "id": "s0471",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wie viel kosten die Eier?"
+    }
+   ]
+  },
+  {
+   "id": "s0472",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ein Kilo Äpfel kostet drei Franken zwanzig.",
+     "say": "Ein Kilo Äpfel kostet drei Franken zwanzick."
+    }
+   ]
+  },
+  {
+   "id": "s0473",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Diese Jacke kostet sechzig Franken.",
+     "say": "Diese Jacke kostet sechzick Franken."
+    }
+   ]
+  },
+  {
+   "id": "s0474",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Ich kaufe diesen Schuh.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "s0475",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Die Jacke ist teuer. Diese Jacke ist billiger.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "s0476",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Der Apfel hier ist besser."
+    }
+   ]
+  },
+  {
+   "id": "s0477",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich habe kein Geld."
+    }
+   ]
+  },
+  {
+   "id": "s0478",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Die Jacke ist nicht teuer."
+    }
+   ]
+  },
+  {
+   "id": "s0479",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich kaufe die Jacke nicht."
+    }
+   ]
+  },
+  {
+   "id": "s0480",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Entschuldigung, was kostet das Kilo Äpfel?"
+    }
+   ]
+  },
+  {
+   "id": "s0481",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Drei Franken zwanzig.",
+     "say": "Drei Franken zwanzick."
+    }
+   ]
+  },
+  {
+   "id": "s0482",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Und wie viel kosten die Eier?"
+    }
+   ]
+  },
+  {
+   "id": "s0483",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Zehn Eier kosten vier Franken neunzig.",
+     "rate": "-15%",
+     "say": "Zehn Eier, kosten vier Franken neunzick."
+    }
+   ]
+  },
+  {
+   "id": "s0484",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Und die Milch?"
+    }
+   ]
+  },
+  {
+   "id": "s0485",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Die Milch kostet einen Franken sechzig. Sie ist billig.",
+     "say": "Die Milch kostet einen Franken sechzick. Sie ist billick."
+    }
+   ]
+  },
+  {
+   "id": "s0486",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Gut. Ein Kilo Äpfel, zehn Eier und die Milch, bitte."
+    }
+   ]
+  },
+  {
+   "id": "s0487",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Das sind neun Franken siebzig.",
+     "say": "Das sind neun Franken siebzick."
+    }
+   ]
+  },
+  {
+   "id": "s0488",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Hier sind zehn Franken."
+    }
+   ]
+  },
+  {
+   "id": "s0489",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Merci! Und hier sind dreissig Rappen für Sie.",
+     "say": "Merci! Und hier sind dreissick Rappen für Sie."
+    }
+   ]
+  },
+  {
+   "id": "s0490",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Tag! Was möchten Sie?"
+    }
+   ]
+  },
+  {
+   "id": "s0491",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Guten Tag! Ich möchte eine Jacke kaufen.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0492",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Welche Grösse haben Sie?"
+    }
+   ]
+  },
+  {
+   "id": "s0493",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "M.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0494",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Und welche Farbe möchten Sie?"
+    }
+   ]
+  },
+  {
+   "id": "s0495",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Schwarz, bitte. Was kostet diese Jacke?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0496",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Die Jacke in Schwarz kostet neunundachtzig Franken.",
+     "say": "Die Jacke in Schwarz kostet neunundachtzick Franken."
+    }
+   ]
+  },
+  {
+   "id": "s0497",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Neunundachtzig Franken? Das ist viel Geld. Haben Sie auch eine Jacke für sechzig Franken?",
+     "pitch": "+16Hz",
+     "rate": "+4%",
+     "say": "Neunundachtzick Franken? Das ist viel Geld. Haben Sie auch eine Jacke für sechzick Franken?"
+    }
+   ]
+  },
+  {
+   "id": "s0498",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ja, diese hier. Sie ist billiger, und sie ist auch schwarz."
+    }
+   ]
+  },
+  {
+   "id": "s0499",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Sehr gut! Ich kaufe diese Jacke. Danke!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0500",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ein Kilo Äpfel kostet drei Franken zwanzig.",
+     "say": "Ein Kilo Äpfel kostet drei Franken zwanzick."
+    }
+   ]
+  },
+  {
+   "id": "s0501",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Die Jacke kostet sechzig Franken.",
+     "say": "Die Jacke kostet sechzick Franken."
+    }
+   ]
+  },
+  {
+   "id": "s0502",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Die Schuhe sind schwarz, und die Jacke ist blau."
+    }
+   ]
+  },
+  {
+   "id": "s0503",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Das kostet zwei Franken und fünfzig Rappen.",
+     "say": "Das kostet zwei Franken und fünfzick Rappen."
+    }
+   ]
+  },
+  {
+   "id": "s0504",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Was kostet die Jacke?"
+    }
+   ]
+  },
+  {
+   "id": "s0505",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ein Kilo Äpfel, bitte."
+    }
+   ]
+  },
+  {
+   "id": "s0506",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Das kostet drei Franken zwanzig.",
+     "say": "Das kostet drei Franken zwanzick."
+    }
+   ]
+  },
+  {
+   "id": "s0507",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Diese Jacke ist billiger."
+    }
+   ]
+  },
+  {
+   "id": "s0508",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Tag! Was möchten Sie?"
+    }
+   ]
+  },
+  {
+   "id": "s0509",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Wohnung",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0510",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Haus",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0511",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Zimmer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0512",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Küche",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0513",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Bad",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0514",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Bett",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0515",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Tisch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0516",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Schrank",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0517",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Kühlschrank",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0518",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "die Möbel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0519",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Miete",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0520",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "mieten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0521",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Vermieter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0522",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "gross",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0523",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "klein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0524",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "hell",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0525",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "ruhig",
+     "rate": "-20%",
+     "say": "ruhick"
+    }
+   ]
+  },
+  {
+   "id": "s0526",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "neu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0527",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "es",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0528",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "geben",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0529",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "unter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0530",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "zwischen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0531",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Hauswart",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0532",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Waschküche",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0533",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Es gibt einen Kühlschrank und einen Tisch."
+    }
+   ]
+  },
+  {
+   "id": "s0534",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Gibt es ein Bad?",
+     "rate": "-10%",
+     "say": "Gibt es, ein Bad?"
+    }
+   ]
+  },
+  {
+   "id": "s0535",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Im Zimmer gibt es ein Bett."
+    }
+   ]
+  },
+  {
+   "id": "s0536",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Der Tisch ist in der Küche."
+    }
+   ]
+  },
+  {
+   "id": "s0537",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Das Handy ist auf dem Tisch."
+    }
+   ]
+  },
+  {
+   "id": "s0538",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Der Kühlschrank ist zwischen dem Tisch und dem Schrank."
+    }
+   ]
+  },
+  {
+   "id": "s0539",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Der Kühlschrank ist neu."
+    }
+   ]
+  },
+  {
+   "id": "s0540",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Die Waschküche ist im Keller."
+    }
+   ]
+  },
+  {
+   "id": "s0541",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Grüezi, Frau Qureshi! Wie ist die Wohnung?",
+     "say": "Grüezi, Frau Kureschi! Wie ist die Wohnung?"
+    }
+   ]
+  },
+  {
+   "id": "s0542",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Guten Tag, Herr Gerber! Die Wohnung ist sehr gut. Sie ist hell und ruhig.",
+     "say": "Guten Tag, Herr Gerber! Die Wohnung ist sehr gut. Sie ist hell und ruhick."
+    }
+   ]
+  },
+  {
+   "id": "s0543",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Und sie ist gross. Es gibt drei Zimmer, eine Küche und ein Bad."
+    }
+   ]
+  },
+  {
+   "id": "s0544",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, und die Küche ist neu. Wo ist die Waschküche?"
+    }
+   ]
+  },
+  {
+   "id": "s0545",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Die Waschküche ist im Keller."
+    }
+   ]
+  },
+  {
+   "id": "s0546",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Im Keller? Ist die Waschküche gross?"
+    }
+   ]
+  },
+  {
+   "id": "s0547",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Nein, sie ist klein, und sie ist neu."
+    }
+   ]
+  },
+  {
+   "id": "s0548",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Danke! Sind Sie der Hauswart?"
+    }
+   ]
+  },
+  {
+   "id": "s0549",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Ja, ich bin der Hauswart. Ich wohne auch hier im Haus."
+    }
+   ]
+  },
+  {
+   "id": "s0550",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Sehr gut! Danke, Herr Gerber!"
+    }
+   ]
+  },
+  {
+   "id": "s0551",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Hina, die Möbel sind hier! Wo ist der Tisch?"
+    }
+   ]
+  },
+  {
+   "id": "s0552",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Der Tisch ist in der Küche, zwischen dem Kühlschrank und dem Schrank."
+    }
+   ]
+  },
+  {
+   "id": "s0553",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Und das Bett? Ist es im Zimmer?"
+    }
+   ]
+  },
+  {
+   "id": "s0554",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, das Bett ist im Zimmer. Es ist gross und neu!"
+    }
+   ]
+  },
+  {
+   "id": "s0555",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Sehr gut. Und wo ist mein Handy?"
+    }
+   ]
+  },
+  {
+   "id": "s0556",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Dein Handy? Es ist unter dem Bett!"
+    }
+   ]
+  },
+  {
+   "id": "s0557",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Unter dem Bett? Danke!"
+    }
+   ]
+  },
+  {
+   "id": "s0558",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Das Haus ist ruhig, und die Wohnung ist hell.",
+     "say": "Das Haus ist ruhick, und die Wohnung ist hell."
+    }
+   ]
+  },
+  {
+   "id": "s0559",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Ja. Die Wohnung ist nicht klein, und sie ist sehr gut."
+    }
+   ]
+  },
+  {
+   "id": "s0560",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Die Wohnung hat drei Zimmer, eine Küche und ein Bad."
+    }
+   ]
+  },
+  {
+   "id": "s0561",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Das Handy ist unter dem Bett."
+    }
+   ]
+  },
+  {
+   "id": "s0562",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Es gibt keinen Kühlschrank."
+    }
+   ]
+  },
+  {
+   "id": "s0563",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Die Wohnung hat drei Zimmer."
+    }
+   ]
+  },
+  {
+   "id": "s0564",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Gibt es einen Kühlschrank?"
+    }
+   ]
+  },
+  {
+   "id": "s0565",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Der Tisch ist in der Küche."
+    }
+   ]
+  },
+  {
+   "id": "s0566",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wo ist die Waschküche?"
+    }
+   ]
+  },
+  {
+   "id": "s0567",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Grüezi! Das ist die Wohnung. Gibt es Fragen?"
+    }
+   ]
+  },
+  {
+   "id": "s0568",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "aufstehen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0569",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "frühstücken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0570",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Frühstück",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0571",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Brot",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0572",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "anfangen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0573",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "einkaufen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0574",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "kochen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0575",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "fernsehen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0576",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "schlafen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0577",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "sehen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0578",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "nehmen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0579",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "dann",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0580",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "immer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0581",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "oft",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0582",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "nie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0583",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Nachmittag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0584",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Freizeit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0585",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Hobby",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0586",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "spielen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0587",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Fussball",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0588",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Zeitung",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0589",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Internet",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0590",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Film",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0591",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich stehe um sieben Uhr auf."
+    }
+   ]
+  },
+  {
+   "id": "s0592",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Der Kurs fängt um sieben Uhr an."
+    }
+   ]
+  },
+  {
+   "id": "s0593",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wir sehen am Abend fern."
+    }
+   ]
+  },
+  {
+   "id": "s0594",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Imran isst gern Brot."
+    }
+   ]
+  },
+  {
+   "id": "s0595",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Youssef sieht oft einen Film."
+    }
+   ]
+  },
+  {
+   "id": "s0596",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Schläfst du gut?"
+    }
+   ]
+  },
+  {
+   "id": "s0597",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Um sieben Uhr frühstücke ich."
+    }
+   ]
+  },
+  {
+   "id": "s0598",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Am Nachmittag kaufe ich ein. Dann koche ich."
+    }
+   ]
+  },
+  {
+   "id": "s0599",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Youssef frühstückt nie."
+    }
+   ]
+  },
+  {
+   "id": "s0600",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Frau Qureshi, wann stehen Sie auf?",
+     "pitch": "+16Hz",
+     "rate": "+4%",
+     "say": "Frau Kureschi, wann stehen Sie auf?"
+    }
+   ]
+  },
+  {
+   "id": "s0601",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ich stehe um sechs Uhr auf. Dann frühstücke ich: Brot und Tee."
+    }
+   ]
+  },
+  {
+   "id": "s0602",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ich stehe immer um fünf Uhr auf. Ich frühstücke nie, ich trinke nur Tee.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0603",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Am Nachmittag kaufe ich ein, und dann koche ich."
+    }
+   ]
+  },
+  {
+   "id": "s0604",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ich arbeite von sieben bis vier Uhr. Frau Qureshi, wollen wir du sagen?",
+     "pitch": "+16Hz",
+     "rate": "+4%",
+     "say": "Ich arbeite von sieben bis vier Uhr. Frau Kureschi, wollen wir du sagen?"
+    }
+   ]
+  },
+  {
+   "id": "s0605",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Gern! Ich bin Hina."
+    }
+   ]
+  },
+  {
+   "id": "s0606",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Und ich bin Youssef. Hina, siehst du am Abend fern?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0607",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Nein, ich sehe nicht oft fern. Ich lese oft die Zeitung im Internet."
+    }
+   ]
+  },
+  {
+   "id": "s0608",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ich sehe gern Filme. Am Sonntag sehe ich oft einen Film.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0609",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Und wann bist du im Bett?"
+    }
+   ]
+  },
+  {
+   "id": "s0610",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Um zehn Uhr. Ich schlafe immer gut!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0611",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Herr Mansour, was machen Sie in der Freizeit?",
+     "say": "Herr Mansur, was machen Sie in der Freizeit?"
+    }
+   ]
+  },
+  {
+   "id": "s0612",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ich sehe gern Filme. Und Sie?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0613",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Mein Hobby ist Cricket. Am Sonntag spiele ich immer Cricket, um neun Uhr."
+    }
+   ]
+  },
+  {
+   "id": "s0614",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Cricket! Ich spiele auch gern Cricket.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0615",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Gut! Herr Mansour, wollen wir du sagen? Ich bin Imran.",
+     "say": "Gut! Herr Mansur, wollen wir du sagen? Ich bin Imran."
+    }
+   ]
+  },
+  {
+   "id": "s0616",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Gern! Ich bin Youssef.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0617",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Youssef, spielst du am Sonntag auch?"
+    }
+   ]
+  },
+  {
+   "id": "s0618",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ja, gern! Und am Abend sehen wir einen Film.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0619",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Sehr gut! Hina kocht dann Reis mit Poulet.",
+     "say": "Sehr gut! Hina kocht dann Reis mit Puhlä."
+    }
+   ]
+  },
+  {
+   "id": "s0620",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Sehr gut! Bis Sonntag, Imran!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0621",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich stehe um sechs Uhr auf."
+    }
+   ]
+  },
+  {
+   "id": "s0622",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Das Frühstück fängt um sieben Uhr an."
+    }
+   ]
+  },
+  {
+   "id": "s0623",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Am Nachmittag kauft Hina ein, und dann kocht sie."
+    }
+   ]
+  },
+  {
+   "id": "s0624",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Am Abend sehe ich einen Film."
+    }
+   ]
+  },
+  {
+   "id": "s0625",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich stehe um sieben Uhr auf."
+    }
+   ]
+  },
+  {
+   "id": "s0626",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Am Nachmittag kaufe ich ein."
+    }
+   ]
+  },
+  {
+   "id": "s0627",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Mein Hobby ist Fussball."
+    }
+   ]
+  },
+  {
+   "id": "s0628",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich lese die Zeitung im Internet."
+    }
+   ]
+  },
+  {
+   "id": "s0629",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Abend! Wann stehen Sie auf?",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0630",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "gehen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0631",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "fahren",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0632",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Bus",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0633",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Zug",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0634",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Tram",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0635",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Bahnhof",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0636",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Haltestelle",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0637",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Gleis",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0638",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Billett",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0639",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Auto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0640",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Fuss",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0641",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "mit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0642",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "zu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0643",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "nach",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0644",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "wohin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0645",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "links",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0646",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "rechts",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0647",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "geradeaus",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0648",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Strasse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0649",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "abfahren",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0650",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "ankommen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0651",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "aussteigen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0652",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Velo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0653",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "parkieren",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0654",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Gehen Sie geradeaus und dann links!"
+    }
+   ]
+  },
+  {
+   "id": "s0655",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Steigen Sie am Bahnhof aus!"
+    }
+   ]
+  },
+  {
+   "id": "s0656",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich fahre mit dem Tram."
+    }
+   ]
+  },
+  {
+   "id": "s0657",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wie komme ich zum Bahnhof?"
+    }
+   ]
+  },
+  {
+   "id": "s0658",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich gehe zu Fuss zur Haltestelle."
+    }
+   ]
+  },
+  {
+   "id": "s0659",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wo bist du? — In der Stadt."
+    }
+   ]
+  },
+  {
+   "id": "s0660",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wohin fährst du? — Nach Thun."
+    }
+   ]
+  },
+  {
+   "id": "s0661",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich gehe jetzt nach Hause."
+    }
+   ]
+  },
+  {
+   "id": "s0662",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Guten Tag! Ein Billett nach Thun, bitte."
+    }
+   ]
+  },
+  {
+   "id": "s0663",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Einfach oder retour?"
+    }
+   ]
+  },
+  {
+   "id": "s0664",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Retour, bitte."
+    }
+   ]
+  },
+  {
+   "id": "s0665",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Für heute?"
+    }
+   ]
+  },
+  {
+   "id": "s0666",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, für heute. Wann fährt der Zug ab?"
+    }
+   ]
+  },
+  {
+   "id": "s0667",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Der Zug fährt um zehn Uhr ab. Er kommt um halb elf in Thun an."
+    }
+   ]
+  },
+  {
+   "id": "s0668",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Und welches Gleis?"
+    }
+   ]
+  },
+  {
+   "id": "s0669",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Gleis fünf. Gehen Sie hier geradeaus und dann links."
+    }
+   ]
+  },
+  {
+   "id": "s0670",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Danke sehr! Auf Wiedersehen!"
+    }
+   ]
+  },
+  {
+   "id": "s0671",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Auf Wiedersehen!"
+    }
+   ]
+  },
+  {
+   "id": "s0672",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Entschuldigung! Wie komme ich zum Bahnhof?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0673",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Zu Fuss? Gehen Sie hier geradeaus und dann rechts."
+    }
+   ]
+  },
+  {
+   "id": "s0674",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Geradeaus und dann rechts. Gibt es auch ein Tram?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0675",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Ja. Die Haltestelle ist hier links. Nehmen Sie das Tram hier."
+    }
+   ]
+  },
+  {
+   "id": "s0676",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Wohin fährt das Tram?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0677",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Zum Bahnhof. Steigen Sie am Bahnhof aus!"
+    }
+   ]
+  },
+  {
+   "id": "s0678",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Und wann fährt das Tram ab?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0679",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Um Viertel nach zehn."
+    }
+   ]
+  },
+  {
+   "id": "s0680",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Danke sehr!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0681",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Bitte! Auf Wiedersehen!"
+    }
+   ]
+  },
+  {
+   "id": "s0682",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Gleis fünf: Der Zug nach Thun fährt ab."
+    }
+   ]
+  },
+  {
+   "id": "s0683",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Gehen Sie geradeaus und dann links."
+    }
+   ]
+  },
+  {
+   "id": "s0684",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Der Bus kommt um halb neun an."
+    }
+   ]
+  },
+  {
+   "id": "s0685",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Entschuldigung! Wie komme ich zum Bahnhof?"
+    }
+   ]
+  },
+  {
+   "id": "s0686",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ein Billett nach Thun, bitte."
+    }
+   ]
+  },
+  {
+   "id": "s0687",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich fahre mit dem Tram."
+    }
+   ]
+  },
+  {
+   "id": "s0688",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wann fährt der Zug ab?"
+    }
+   ]
+  },
+  {
+   "id": "s0689",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Guten Tag! Wohin möchten Sie fahren?"
+    }
+   ]
+  },
+  {
+   "id": "s0690",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "arbeiten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0691",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Arbeit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0692",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Beruf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0693",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Firma",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0694",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Büro",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0695",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Chef",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0696",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Kollege",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0697",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Kollegin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0698",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "verdienen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0699",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Praktikum",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0700",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Pause",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0701",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Verkäufer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0702",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Verkäuferin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0703",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "studieren",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0704",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "bei",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0705",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "können",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0706",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "müssen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0707",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "oder",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0708",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "aber",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0709",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "denn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0710",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Stelle",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0711",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Anzeige",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0712",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich kann gut kochen."
+    }
+   ]
+  },
+  {
+   "id": "s0713",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Kannst du heute arbeiten?"
+    }
+   ]
+  },
+  {
+   "id": "s0714",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich muss heute arbeiten."
+    }
+   ]
+  },
+  {
+   "id": "s0715",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Am Montag muss ich arbeiten."
+    }
+   ]
+  },
+  {
+   "id": "s0716",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Was sind Sie von Beruf? — Ich bin Lehrerin."
+    }
+   ]
+  },
+  {
+   "id": "s0717",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Imran arbeitet bei einer Firma."
+    }
+   ]
+  },
+  {
+   "id": "s0718",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich arbeite viel, aber ich verdiene nicht viel."
+    }
+   ]
+  },
+  {
+   "id": "s0719",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Ich mache ein Praktikum, denn ich möchte in Bern arbeiten.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "s0720",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Möchtest du Tee oder Kaffee?"
+    }
+   ]
+  },
+  {
+   "id": "s0721",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Frau Qureshi, was sind Sie von Beruf?",
+     "pitch": "-12Hz",
+     "rate": "-5%",
+     "say": "Frau Kureschi, was sind Sie von Beruf?"
+    }
+   ]
+  },
+  {
+   "id": "s0722",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ich bin Lehrerin. Ich suche eine Stelle in Bern."
+    }
+   ]
+  },
+  {
+   "id": "s0723",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Lesen Sie die Anzeigen in der Zeitung?",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0724",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, in der Zeitung und im Internet."
+    }
+   ]
+  },
+  {
+   "id": "s0725",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Sehr gut. Möchten Sie auch ein Praktikum machen?",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0726",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, gern, denn ich lerne dann viel Deutsch."
+    }
+   ]
+  },
+  {
+   "id": "s0727",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Sie können gut lesen und schreiben.",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0728",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Danke! Aber ich muss viel lernen."
+    }
+   ]
+  },
+  {
+   "id": "s0729",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Hier ist eine Anzeige für ein Praktikum im Büro.",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0730",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Sehr gut! Danke, Frau Brunner!"
+    }
+   ]
+  },
+  {
+   "id": "s0731",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Youssef, wann arbeitest du?"
+    }
+   ]
+  },
+  {
+   "id": "s0732",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ich arbeite von sieben bis vier Uhr, an der Rezeption im Hotel. Und du?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0733",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Ich arbeite von halb acht bis halb fünf."
+    }
+   ]
+  },
+  {
+   "id": "s0734",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Was bist du von Beruf, Imran?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0735",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Ich bin Mechaniker. Ich arbeite bei einer Firma."
+    }
+   ]
+  },
+  {
+   "id": "s0736",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Und wann ist die Pause?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0737",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Von zwölf bis halb eins. Musst du am Samstag arbeiten?"
+    }
+   ]
+  },
+  {
+   "id": "s0738",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Nein, am Samstag arbeite ich nicht.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0739",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Ich auch nicht. Und am Sonntag spielen wir Cricket!"
+    }
+   ]
+  },
+  {
+   "id": "s0740",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ja, gern!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0741",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Imran arbeitet bei einer Firma in Bern."
+    }
+   ]
+  },
+  {
+   "id": "s0742",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich muss heute bis achtzehn Uhr arbeiten."
+    }
+   ]
+  },
+  {
+   "id": "s0743",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Die Pause ist von zwölf bis halb eins."
+    }
+   ]
+  },
+  {
+   "id": "s0744",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Was sind Sie von Beruf?"
+    }
+   ]
+  },
+  {
+   "id": "s0745",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich suche eine Stelle in Bern."
+    }
+   ]
+  },
+  {
+   "id": "s0746",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich muss heute arbeiten."
+    }
+   ]
+  },
+  {
+   "id": "s0747",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich möchte ein Praktikum machen."
+    }
+   ]
+  },
+  {
+   "id": "s0748",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Abend! Was sind Sie von Beruf?",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0749",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Arzt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0750",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Ärztin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0751",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Praxis",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0752",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "krank",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0753",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Fieber",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0754",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Kopf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0755",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "der Bauch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0756",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Bein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0757",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Hand",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0758",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "weh tun",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0759",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Medikament",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0760",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Apotheke",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0761",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "rauchen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0762",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "man",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0763",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "dürfen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0764",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "sollen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0765",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "sein, seine",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0766",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "ihr, ihre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0767",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "unser, unsere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0768",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "euer, eure",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0769",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "mir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0770",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "dir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0771",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ihnen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0772",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Spital",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0773",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Krankenkasse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0774",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Notfall",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0775",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Trink viel Wasser!"
+    }
+   ]
+  },
+  {
+   "id": "s0776",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Kinder, trinkt viel Wasser!"
+    }
+   ]
+  },
+  {
+   "id": "s0777",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Hier darf man nicht rauchen."
+    }
+   ]
+  },
+  {
+   "id": "s0778",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Sie sollen viel Wasser trinken."
+    }
+   ]
+  },
+  {
+   "id": "s0779",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Das ist Imran, und das ist seine Frau Hina."
+    }
+   ]
+  },
+  {
+   "id": "s0780",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Hina und ihr Mann wohnen in Bern.",
+     "rate": "-15%",
+     "say": "Hina, und ihr Mann, wohnen in Bern."
+    }
+   ]
+  },
+  {
+   "id": "s0781",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wie geht es Ihnen? — Mir geht es gut, danke."
+    }
+   ]
+  },
+  {
+   "id": "s0782",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Mir tut der Kopf weh."
+    }
+   ]
+  },
+  {
+   "id": "s0783",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Guten Tag, Herr Mansour! Wie geht es Ihnen?",
+     "say": "Guten Tag, Herr Mansur! Wie geht es Ihnen?"
+    }
+   ]
+  },
+  {
+   "id": "s0784",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Nicht gut. Mir tut der Kopf weh, und ich habe Fieber.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0785",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Tut Ihnen auch der Bauch weh?"
+    }
+   ]
+  },
+  {
+   "id": "s0786",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Nein, der Bauch tut nicht weh.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0787",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Rauchen Sie?"
+    }
+   ]
+  },
+  {
+   "id": "s0788",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Nein, ich rauche nicht.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0789",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Sie haben Fieber. Sie dürfen zwei Tage nicht arbeiten."
+    }
+   ]
+  },
+  {
+   "id": "s0790",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Zwei Tage? Was soll ich machen?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0791",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Sie sollen viel schlafen und viel Wasser trinken. Und nehmen Sie dieses Medikament."
+    }
+   ]
+  },
+  {
+   "id": "s0792",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Wo kaufe ich das Medikament?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0793",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "In der Apotheke. Die Apotheke ist hier links."
+    }
+   ]
+  },
+  {
+   "id": "s0794",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Danke! Auf Wiedersehen!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0795",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Morgen! Hier ist die Praxis."
+    }
+   ]
+  },
+  {
+   "id": "s0796",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Guten Morgen! Hier ist Hina Qureshi. Mein Sohn hat Fieber.",
+     "say": "Guten Morgen! Hier ist Hina Kureschi. Mein Sohn hat Fieber."
+    }
+   ]
+  },
+  {
+   "id": "s0797",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wie alt ist Ihr Sohn?"
+    }
+   ]
+  },
+  {
+   "id": "s0798",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Er ist fünf. Hat der Arzt heute Zeit?"
+    }
+   ]
+  },
+  {
+   "id": "s0799",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ja. Kommen Sie heute um halb elf."
+    }
+   ]
+  },
+  {
+   "id": "s0800",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Um halb elf, gut. Soll mein Sohn viel trinken?"
+    }
+   ]
+  },
+  {
+   "id": "s0801",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ja, er soll viel Wasser trinken."
+    }
+   ]
+  },
+  {
+   "id": "s0802",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Danke! Auf Wiedersehen!"
+    }
+   ]
+  },
+  {
+   "id": "s0803",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wie geht es dir? — Mir tut der Kopf weh."
+    }
+   ]
+  },
+  {
+   "id": "s0804",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich habe Fieber, und mir tut der Bauch weh."
+    }
+   ]
+  },
+  {
+   "id": "s0805",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Hier ist die Praxis. Ihr Termin ist morgen um halb neun."
+    }
+   ]
+  },
+  {
+   "id": "s0806",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Mir tut der Kopf weh."
+    }
+   ]
+  },
+  {
+   "id": "s0807",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich habe Fieber."
+    }
+   ]
+  },
+  {
+   "id": "s0808",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich möchte einen Termin, bitte."
+    }
+   ]
+  },
+  {
+   "id": "s0809",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wo ist die Apotheke?"
+    }
+   ]
+  },
+  {
+   "id": "s0810",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Guten Tag! Wie geht es Ihnen?"
+    }
+   ]
+  },
+  {
+   "id": "s0811",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Gemeinde",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0812",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Formular",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0813",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "ausfüllen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0814",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "unterschreiben",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0815",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Unterschrift",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0816",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Ausweis",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0817",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Pass",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0818",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "sich anmelden",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0819",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Anmeldung",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0820",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Adresse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0821",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "geboren",
+     "rate": "-20%",
+     "say": "geboren!"
+    }
+   ]
+  },
+  {
+   "id": "s0822",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "verheiratet",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0823",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "ledig",
+     "rate": "-20%",
+     "say": "ledick"
+    }
+   ]
+  },
+  {
+   "id": "s0824",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Bank",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0825",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Konto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0826",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Post",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0827",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "helfen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0828",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "danken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0829",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "gehören",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0830",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "wollen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0831",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "mich",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0832",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "dich",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0833",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "ihn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0834",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Verstehen Sie mich?"
+    }
+   ]
+  },
+  {
+   "id": "s0835",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Der Pass? Ich habe ihn hier.",
+     "rate": "-15%",
+     "say": "Der Pass! Ich habe ihn hier."
+    }
+   ]
+  },
+  {
+   "id": "s0836",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Können Sie mir helfen?"
+    }
+   ]
+  },
+  {
+   "id": "s0837",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wem gehört der Pass? — Er gehört Imran."
+    }
+   ]
+  },
+  {
+   "id": "s0838",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich will in Bern arbeiten."
+    }
+   ]
+  },
+  {
+   "id": "s0839",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Ich würde gern ein Konto haben.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "s0840",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Grüezi! Was kann ich für Sie tun?"
+    }
+   ]
+  },
+  {
+   "id": "s0841",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Guten Tag! Das Paket hier ist für Thun. Wie viel kostet das?"
+    }
+   ]
+  },
+  {
+   "id": "s0842",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Das macht acht Franken fünfzig.",
+     "say": "Das macht acht Franken fünfzick."
+    }
+   ]
+  },
+  {
+   "id": "s0843",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Hier sind zehn Franken."
+    }
+   ]
+  },
+  {
+   "id": "s0844",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Danke. Ein Franken fünfzig für Sie.",
+     "say": "Danke. Ein Franken fünfzick für Sie."
+    }
+   ]
+  },
+  {
+   "id": "s0845",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Danke! Und wo ist die Bank, bitte?"
+    }
+   ]
+  },
+  {
+   "id": "s0846",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Die Bank ist hier rechts."
+    }
+   ]
+  },
+  {
+   "id": "s0847",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Danke! Auf Wiedersehen!"
+    }
+   ]
+  },
+  {
+   "id": "s0848",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Guten Tag! Wie kann ich Ihnen helfen?"
+    }
+   ]
+  },
+  {
+   "id": "s0849",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Guten Tag! Ich möchte mich in der Bibliothek anmelden."
+    }
+   ]
+  },
+  {
+   "id": "s0850",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Gern. Füllen Sie bitte das Formular aus."
+    }
+   ]
+  },
+  {
+   "id": "s0851",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Entschuldigung, ich verstehe das Wort hier nicht. Können Sie mir helfen?"
+    }
+   ]
+  },
+  {
+   "id": "s0852",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Ja, gern. Hier schreiben Sie Ihren Namen und Ihren Vornamen."
+    }
+   ]
+  },
+  {
+   "id": "s0853",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Und hier steht geboren in. Was schreibe ich hier?"
+    }
+   ]
+  },
+  {
+   "id": "s0854",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Wo sind Sie geboren?"
+    }
+   ]
+  },
+  {
+   "id": "s0855",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "In Rawalpindi, in Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "s0856",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Gut. Und unterschreiben Sie hier, bitte."
+    }
+   ]
+  },
+  {
+   "id": "s0857",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Hier ist meine Unterschrift."
+    }
+   ]
+  },
+  {
+   "id": "s0858",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Danke, Frau Qureshi. Hier ist Ihre Karte.",
+     "say": "Danke, Frau Kureschi. Hier ist Ihre Karte."
+    }
+   ]
+  },
+  {
+   "id": "s0859",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ich danke Ihnen! Auf Wiedersehen!"
+    }
+   ]
+  },
+  {
+   "id": "s0860",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Können Sie mir helfen? Ich verstehe das Formular nicht."
+    }
+   ]
+  },
+  {
+   "id": "s0861",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ihr Termin bei der Bank ist am Montag um neun Uhr."
+    }
+   ]
+  },
+  {
+   "id": "s0862",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich muss zur Post und dann zur Bank."
+    }
+   ]
+  },
+  {
+   "id": "s0863",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Können Sie mir helfen?"
+    }
+   ]
+  },
+  {
+   "id": "s0864",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich verstehe das Wort nicht."
+    }
+   ]
+  },
+  {
+   "id": "s0865",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wo muss ich unterschreiben?"
+    }
+   ]
+  },
+  {
+   "id": "s0866",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich möchte mich anmelden."
+    }
+   ]
+  },
+  {
+   "id": "s0867",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Guten Tag! Wie kann ich Ihnen helfen?"
+    }
+   ]
+  },
+  {
+   "id": "s0868",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Wetter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0869",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Sonne",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0870",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "regnen",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "s0871",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "kalt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0872",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Geburtstag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0873",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "feiern",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0874",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Einladung",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0875",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Geschenk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0876",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Kuchen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0877",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Hochzeit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0878",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "herzlich",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0879",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "der Glückwunsch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0880",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Januar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0881",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Februar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0882",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der März",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0883",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der April",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0884",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Mai",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0885",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Juni",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0886",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Juli",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0887",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der August",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0888",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der September",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0889",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Oktober",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0890",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der November",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0891",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Dezember",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0892",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Frühling",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0893",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Sommer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0894",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Herbst",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0895",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Winter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0896",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der erste",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0897",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der zweite",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0898",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der dritte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0899",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der vierte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0900",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Heute ist der erste Mai."
+    }
+   ]
+  },
+  {
+   "id": "s0901",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Der Geburtstag von Hina ist am vierzehnten April."
+    }
+   ]
+  },
+  {
+   "id": "s0902",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Im Winter ist es kalt."
+    }
+   ]
+  },
+  {
+   "id": "s0903",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wie ist das Wetter? — Es regnet."
+    }
+   ]
+  },
+  {
+   "id": "s0904",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Heute ist es kalt, aber die Sonne scheint."
+    }
+   ]
+  },
+  {
+   "id": "s0905",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Hallo Youssef! Ich habe eine Einladung für dich und deine Familie."
+    }
+   ]
+  },
+  {
+   "id": "s0906",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Eine Einladung? Danke! Was feierst du?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0907",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Am vierzehnten April habe ich Geburtstag."
+    }
+   ]
+  },
+  {
+   "id": "s0908",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Am vierzehnten April? Das ist ein Mittwoch.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0909",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja. Wir feiern am Samstag, am siebzehnten April, bei uns zu Hause."
+    }
+   ]
+  },
+  {
+   "id": "s0910",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Um wie viel Uhr?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0911",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Um ein Uhr. Kommt ihr?"
+    }
+   ]
+  },
+  {
+   "id": "s0912",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ja, gern! Möchtest du ein Geschenk?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0913",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Nein, kein Geschenk! Aber Ayaan mag Kuchen."
+    }
+   ]
+  },
+  {
+   "id": "s0914",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Gut! Mariam macht einen Kuchen. Bis Samstag!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0915",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Grüezi, Herr Qureshi! Heute regnet es, und es ist kalt.",
+     "say": "Grüezi, Herr Kureschi! Heute regnet es, und es ist kalt."
+    }
+   ]
+  },
+  {
+   "id": "s0916",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Guten Abend, Herr Gerber! Ja, das Wetter ist heute nicht gut."
+    }
+   ]
+  },
+  {
+   "id": "s0917",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Mögen Sie den Winter?"
+    }
+   ]
+  },
+  {
+   "id": "s0918",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Nein, ich mag den Sommer. Und Sie?"
+    }
+   ]
+  },
+  {
+   "id": "s0919",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Ich mag den Frühling. Im Frühling scheint die Sonne, und es ist nicht kalt."
+    }
+   ]
+  },
+  {
+   "id": "s0920",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Am Samstag feiern wir zu Hause. Meine Frau ist jetzt dreissig!",
+     "say": "Am Samstag feiern wir zu Hause. Meine Frau ist jetzt dreissick!"
+    }
+   ]
+  },
+  {
+   "id": "s0921",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Sehr gut! Wann ist ihr Geburtstag?"
+    }
+   ]
+  },
+  {
+   "id": "s0922",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Am vierzehnten April, am Mittwoch."
+    }
+   ]
+  },
+  {
+   "id": "s0923",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Herzlichen Glückwunsch an Ihre Frau!"
+    }
+   ]
+  },
+  {
+   "id": "s0924",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Danke, Herr Gerber! Auf Wiedersehen!"
+    }
+   ]
+  },
+  {
+   "id": "s0925",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Heute regnet es, und es ist kalt."
+    }
+   ]
+  },
+  {
+   "id": "s0926",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wie ist das Wetter? — Die Sonne scheint."
+    }
+   ]
+  },
+  {
+   "id": "s0927",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Hina hat am vierzehnten April Geburtstag."
+    }
+   ]
+  },
+  {
+   "id": "s0928",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Die Hochzeit ist am vierten Juli."
+    }
+   ]
+  },
+  {
+   "id": "s0929",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wie ist das Wetter heute?"
+    }
+   ]
+  },
+  {
+   "id": "s0930",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Im Sommer scheint die Sonne."
+    }
+   ]
+  },
+  {
+   "id": "s0931",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Am Samstag feiern wir."
+    }
+   ]
+  },
+  {
+   "id": "s0932",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Danke für die Einladung!"
+    }
+   ]
+  },
+  {
+   "id": "s0933",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Abend! Wie ist das Wetter heute?",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0934",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "gestern",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0935",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "letzte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0936",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Wochenende",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0937",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Reise",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0938",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Urlaub",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0939",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "besuchen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0940",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "fliegen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0941",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Flughafen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0942",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Flugzeug",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0943",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Grosseltern",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0944",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Oma",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0945",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Opa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0946",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Foto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0947",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Hotel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0948",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "bleiben",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0949",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "schön",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0950",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "zurück",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0951",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der See",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0952",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Gestern war ich krank."
+    }
+   ]
+  },
+  {
+   "id": "s0953",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Letzte Woche hatte ich keine Zeit."
+    }
+   ]
+  },
+  {
+   "id": "s0954",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich habe am Wochenende Fussball gespielt."
+    }
+   ]
+  },
+  {
+   "id": "s0955",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wir haben unsere Grosseltern besucht."
+    }
+   ]
+  },
+  {
+   "id": "s0956",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wir sind am Samstag nach Thun gefahren."
+    }
+   ]
+  },
+  {
+   "id": "s0957",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Youssef ist nach Kairo geflogen."
+    }
+   ]
+  },
+  {
+   "id": "s0958",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Abend! Was haben Sie am Wochenende gemacht?",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0959",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Am Samstag sind wir nach Thun gefahren. Wir haben den See gesehen.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0960",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Nach Thun! Wie war es?",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0961",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Sehr schön! Wir sind mit dem Zug gefahren.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s0962",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Und Sie, Frau Qureshi? Waren Sie auch in Thun?",
+     "pitch": "-12Hz",
+     "rate": "-5%",
+     "say": "Und Sie, Frau Kureschi? Waren Sie auch in Thun?"
+    }
+   ]
+  },
+  {
+   "id": "s0963",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, wir waren zusammen: meine Familie und die Familie von Youssef."
+    }
+   ]
+  },
+  {
+   "id": "s0964",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Schön! Was haben Sie in Thun gemacht?",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0965",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Wir haben viele Fotos gemacht, und die Kinder haben gespielt."
+    }
+   ]
+  },
+  {
+   "id": "s0966",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Und am Sonntag?",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0967",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Am Sonntag hat Imran Cricket gespielt, und ich habe gelernt."
+    }
+   ]
+  },
+  {
+   "id": "s0968",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Sehr gut! Jetzt lernen wir zusammen.",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0969",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Grüezi, Frau Qureshi! Wie war Ihr Wochenende?",
+     "say": "Grüezi, Frau Kureschi! Wie war Ihr Wochenende?"
+    }
+   ]
+  },
+  {
+   "id": "s0970",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Guten Tag, Herr Gerber! Sehr schön, danke."
+    }
+   ]
+  },
+  {
+   "id": "s0971",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Waren Sie in Bern?"
+    }
+   ]
+  },
+  {
+   "id": "s0972",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Nein, wir sind am Samstag mit dem Zug nach Thun gefahren."
+    }
+   ]
+  },
+  {
+   "id": "s0973",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Thun ist schön! Haben Sie den See gesehen?"
+    }
+   ]
+  },
+  {
+   "id": "s0974",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, und wir haben Fotos gemacht. Ayaan hat viel gespielt."
+    }
+   ]
+  },
+  {
+   "id": "s0975",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Und am Abend?"
+    }
+   ]
+  },
+  {
+   "id": "s0976",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Am Abend sind wir zurück nach Bern gefahren."
+    }
+   ]
+  },
+  {
+   "id": "s0977",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "Schön! Auf Wiedersehen, Frau Qureshi!",
+     "say": "Schön! Auf Wiedersehen, Frau Kureschi!"
+    }
+   ]
+  },
+  {
+   "id": "s0978",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Auf Wiedersehen, Herr Gerber!"
+    }
+   ]
+  },
+  {
+   "id": "s0979",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Gestern war ich krank."
+    }
+   ]
+  },
+  {
+   "id": "s0980",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Letztes Wochenende bin ich nach Thun gefahren."
+    }
+   ]
+  },
+  {
+   "id": "s0981",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wir sind mit dem Flugzeug nach Lahore geflogen."
+    }
+   ]
+  },
+  {
+   "id": "s0982",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Am Wochenende bin ich nach Thun gefahren."
+    }
+   ]
+  },
+  {
+   "id": "s0983",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich habe viele Fotos gemacht."
+    }
+   ]
+  },
+  {
+   "id": "s0984",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Die Reise war sehr schön."
+    }
+   ]
+  },
+  {
+   "id": "s0985",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Gestern war ich zu Hause."
+    }
+   ]
+  },
+  {
+   "id": "s0986",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Abend! Was haben Sie am Wochenende gemacht?",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s0987",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Kindergarten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0988",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Schule",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0989",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Klasse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0990",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Hausaufgabe",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0991",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "abholen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0992",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "bringen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0993",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Junge",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0994",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Mädchen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0995",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Brief",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0996",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Tasche",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0997",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "malen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0998",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "singen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s0999",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "gesund",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s1000",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "zusammen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s1001",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "allein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s1002",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "die Ferien",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s1003",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Spielplatz",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s1004",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "das Heft",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s1005",
+   "lines": [
+    {
+     "voice": "de-CH-JanNeural",
+     "text": "der Elternabend",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s1006",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "der Wald",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "s1007",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Was hat Ayaan heute gemacht? — Er hat viel gemalt."
+    }
+   ]
+  },
+  {
+   "id": "s1008",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Die Kinder haben zusammen gesungen."
+    }
+   ]
+  },
+  {
+   "id": "s1009",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich spiele mit meinem Sohn."
+    }
+   ]
+  },
+  {
+   "id": "s1010",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Nour spielt mit den Kindern."
+    }
+   ]
+  },
+  {
+   "id": "s1011",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Tag, Frau Qureshi! Ayaan hat heute viel gemalt.",
+     "say": "Guten Tag, Frau Kureschi! Ayaan hat heute viel gemalt."
+    }
+   ]
+  },
+  {
+   "id": "s1012",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Guten Tag, Frau Zbinden! Schön! Was hat er gemalt?"
+    }
+   ]
+  },
+  {
+   "id": "s1013",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Einen Zug und einen See. Und wir haben zusammen gesungen."
+    }
+   ]
+  },
+  {
+   "id": "s1014",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Sehr schön! Was bringen die Kinder morgen?"
+    }
+   ]
+  },
+  {
+   "id": "s1015",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Eine Tasche und Wasser. Am Freitag gehen wir in den Wald."
+    }
+   ]
+  },
+  {
+   "id": "s1016",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "In den Wald? Soll Ayaan gute Schuhe haben?"
+    }
+   ]
+  },
+  {
+   "id": "s1017",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ja, bitte. Und am Montag um acht Uhr ist Elternabend."
+    }
+   ]
+  },
+  {
+   "id": "s1018",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Gut, wir kommen. Danke, Frau Zbinden!"
+    }
+   ]
+  },
+  {
+   "id": "s1019",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Bitte! Auf Wiedersehen!"
+    }
+   ]
+  },
+  {
+   "id": "s1020",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Hallo Youssef! Kann Nour am Mittwoch mit Ayaan spielen?"
+    }
+   ]
+  },
+  {
+   "id": "s1021",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Am Mittwoch? Ja, gern! Nour spielt sehr gern mit Ayaan.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s1022",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Schön! Am Nachmittag gehen wir auf den Spielplatz."
+    }
+   ]
+  },
+  {
+   "id": "s1023",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Sehr gut! Mariam bringt Nour um zwei Uhr.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s1024",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Gut. Und wann holst du Nour ab?"
+    }
+   ]
+  },
+  {
+   "id": "s1025",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Um fünf Uhr. Ist das gut?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s1026",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, um fünf Uhr ist gut."
+    }
+   ]
+  },
+  {
+   "id": "s1027",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Danke, Hina! Bis Mittwoch!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s1028",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Die Kinder gehen um zwölf Uhr nach Hause."
+    }
+   ]
+  },
+  {
+   "id": "s1029",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ayaan hat heute in der Klasse gesungen und gemalt."
+    }
+   ]
+  },
+  {
+   "id": "s1030",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ayaan hat Fieber. Er kommt heute nicht in den Kindergarten."
+    }
+   ]
+  },
+  {
+   "id": "s1031",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ich hole Nour um fünf Uhr ab.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s1032",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Mein Sohn geht in den Kindergarten."
+    }
+   ]
+  },
+  {
+   "id": "s1033",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Meine Tochter hat Fieber. Sie kommt heute nicht."
+    }
+   ]
+  },
+  {
+   "id": "s1034",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Kann mein Sohn mit Nour spielen?"
+    }
+   ]
+  },
+  {
+   "id": "s1035",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich hole meinen Sohn um zwölf Uhr ab."
+    }
+   ]
+  },
+  {
+   "id": "s1036",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Tag! Die Kinder haben heute viel gesungen."
+    }
+   ]
+  },
+  {
+   "id": "s1037",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Guten Tag, Frau Brunner! Bitte, kommen Sie!"
+    }
+   ]
+  },
+  {
+   "id": "s1038",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Tag, Frau Qureshi! Alles Gute zum Geburtstag!",
+     "pitch": "-12Hz",
+     "rate": "-5%",
+     "say": "Guten Tag, Frau Kureschi! Alles Gute zum Geburtstag!"
+    }
+   ]
+  },
+  {
+   "id": "s1039",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Danke! Das ist mein Mann, Imran."
+    }
+   ]
+  },
+  {
+   "id": "s1040",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Guten Tag, Frau Brunner! Möchten Sie Tee oder Kaffee?",
+     "rate": "-15%",
+     "say": "Guten Tag, Frau Brunner! Möchten Sie Tee? Oder Kaffee?"
+    }
+   ]
+  },
+  {
+   "id": "s1041",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Einen Tee, bitte. Danke!",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s1042",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Hina, das ist ein Geschenk von Mariam und mir.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s1043",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ein Geschenk! Danke, Youssef! Es ist sehr schön."
+    }
+   ]
+  },
+  {
+   "id": "s1044",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Frau Qureshi, wie alt sind Sie jetzt?",
+     "pitch": "-12Hz",
+     "rate": "-5%",
+     "say": "Frau Kureschi, wie alt sind Sie jetzt?"
+    }
+   ]
+  },
+  {
+   "id": "s1045",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ich bin jetzt dreissig!",
+     "say": "Ich bin jetzt dreissick!"
+    }
+   ]
+  },
+  {
+   "id": "s1046",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Hier ist das Essen. Das Fleisch ist halal."
+    }
+   ]
+  },
+  {
+   "id": "s1047",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Sehr gut! Ich habe Hunger.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "s1048",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich auch! Und der Kuchen ist sehr schön.",
+     "pitch": "-12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "s1049",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Der Termin ist am Montag um halb drei."
+    }
+   ]
+  },
+  {
+   "id": "s1050",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Der Kühlschrank ist in der Küche."
+    }
+   ]
+  },
+  {
+   "id": "s1051",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich fahre mit dem Tram zum Bahnhof."
+    }
+   ]
+  },
+  {
+   "id": "s1052",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Heute regnet es nicht. Die Sonne scheint."
+    }
+   ]
+  },
+  {
+   "id": "s1053",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Nour hat heute im Kindergarten gesungen."
+    }
+   ]
+  },
+  {
+   "id": "s1054",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Tag! Ich heisse Hina Qureshi. Ich komme aus Pakistan.",
+     "say": "Guten Tag! Ich heisse Hina Kureschi. Ich komme aus Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "s1055",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ich wohne in Bern. Ich lerne Deutsch."
+    }
+   ]
+  },
+  {
+   "id": "s1056",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Am Morgen bringt die Mutter das Kind in den Kindergarten."
+    }
+   ]
+  },
+  {
+   "id": "s1057",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Am Nachmittag spielen die Kinder auf dem Spielplatz."
+    }
+   ]
+  },
+  {
+   "id": "s1058",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Ja, gern! Um wie viel Uhr?"
+    }
+   ]
+  },
+  {
+   "id": "s1059",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Entschuldigung, können Sie das bitte wiederholen?"
+    }
+   ]
+  },
+  {
+   "id": "s1060",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Guten Abend! Wie heissen Sie, und woher kommen Sie?",
+     "pitch": "-12Hz",
+     "rate": "-15%",
+     "say": "Guten Abend. Wie heissen Sie? Und woher kommen Sie?"
+    }
+   ]
+  },
+  {
+   "id": "s1061",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Der Zug fährt um halb acht ab."
+    }
+   ]
+  },
+  {
+   "id": "s1062",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Wenn es morgen regnet, fahren wir nicht nach Thun."
+    }
+   ]
+  },
+  {
+   "id": "s1063",
+   "lines": [
+    {
+     "voice": "de-CH-LeniNeural",
+     "text": "Als sie am Bahnhof ankamen, war der Zug gerade abgefahren."
+    }
+   ]
+  }
+ ]
+}

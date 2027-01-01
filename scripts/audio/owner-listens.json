@@ -1,0 +1,89 @@
+{
+ "what": "No software check could confirm these clips. Nobody has listened to them yet: they wait for the owner's ear. A new recording needs a new line.",
+ "clips": {
+  "s0028": {
+   "text": "Ö",
+   "sha": "ca53f66d76ced540",
+   "heardBySoftware": "2.",
+   "evidence": "tried first; against Ü: clip +0.4, its own recording -1.1 TOO NEAR"
+  },
+  "s0067": {
+   "text": "auf",
+   "sha": "25199017504f3fd5",
+   "heardBySoftware": "Uff!",
+   "evidence": "tried first; against Uff: clip -0.6, its own recording -1.3 TOO NEAR"
+  },
+  "s0135": {
+   "text": "er",
+   "sha": "2718f1bcc16b0ebf",
+   "heardBySoftware": "R",
+   "evidence": "tried first; against R: clip -2.5, its own recording -2.4 TOO NEAR"
+  },
+  "s0145": {
+   "text": "sechs",
+   "sha": "aa0f84055f709803",
+   "heardBySoftware": "Sex",
+   "evidence": "tried first; against Sex: clip -3.9, its own recording -3.8 TOO NEAR"
+  },
+  "s0241": {
+   "text": "Wohnen Ihre Kinder in Bern?",
+   "sha": "8a5dbb51359dbf94",
+   "heardBySoftware": "Wohnen Ihre Kinder intern?",
+   "evidence": ""
+  },
+  "s0465": {
+   "text": "welcher, welche, welches",
+   "sha": "ae1086ae27ef579c",
+   "heardBySoftware": "Welche, welche, welches?",
+   "evidence": "tried first; against Welche, welche, welches: clip -3.5, its own recording -4.5 TOO NEAR"
+  },
+  "s0704": {
+   "text": "bei",
+   "sha": "773db333a917d96c",
+   "heardBySoftware": "b.",
+   "evidence": "tried first; against b: clip +0.3, its own recording +0.8 TOO NEAR"
+  },
+  "s0706": {
+   "text": "müssen",
+   "sha": "8d43dde55ffe1811",
+   "heardBySoftware": "Müße",
+   "evidence": "tried first; against Müße: clip +3.4, its own recording +2.7 TOO NEAR"
+  },
+  "s0723": {
+   "text": "Lesen Sie die Anzeigen in der Zeitung?",
+   "sha": "1ac8ae584050a2e6",
+   "heardBySoftware": "Lassen Sie die Anzeige in der Zeitung.",
+   "evidence": ""
+  },
+  "s0762": {
+   "text": "man",
+   "sha": "3d88b7dc7ef5f0c7",
+   "heardBySoftware": "Ma.",
+   "evidence": "tried first; against Ma: clip -2.7, its own recording -3.1 TOO NEAR"
+  },
+  "s0870": {
+   "text": "regnen",
+   "sha": "2d7af285f67eb4f8",
+   "heardBySoftware": "Regne.",
+   "evidence": "tried first; against Regne: clip -0.8, its own recording -2.5 TOO NEAR"
+  },
+  "s0971": {
+   "text": "Waren Sie in Bern?",
+   "sha": "f0312338ca754cfe",
+   "heardBySoftware": "Valency in Bern.",
+   "evidence": "tried first; against Valency in Bern: clip +4.3, its own recording +5.3 TOO NEAR"
+  },
+  "s0997": {
+   "text": "malen",
+   "sha": "5b6ff354d6d72445",
+   "heardBySoftware": "male",
+   "evidence": "tried first; against male: clip +0.8, its own recording +0.7 TOO NEAR"
+  },
+  "s1013": {
+   "text": "Einen Zug und einen See. Und wir haben zusammen gesungen.",
+   "sha": "9b027c666b61bd45",
+   "heardBySoftware": "Ein Zug und ein See. Und wir haben zusammen gesungen.",
+   "evidence": ""
+  }
+ }
+}
