@@ -6,6 +6,7 @@ import { HeroAccountLink } from "@/components/HeroAccountLink";
 import { BySignIn } from "@/components/BySignIn";
 import { FIDE_ENDS_LINE, LEVELS_LINE, TWO_LEVELS_LINE } from "@/lib/ch/cantons";
 import { TestimonialsSection } from "@/components/reviews/TestimonialsSection";
+import { CourseLink } from "@/components/CourseLink";
 
 // Re-render hourly so newly approved testimonials appear without a redeploy.
 // HOLDING 2026-08-09 — was `3600`. Recurring regeneration is off under holding; content that used to
@@ -13,6 +14,7 @@ import { TestimonialsSection } from "@/components/reviews/TestimonialsSection";
 export const revalidate = false;
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/" },
   title: {
     absolute: "AlmiSwiss | fide Practice for Swiss Permits & Naturalisation, with Honest Readiness",
   },
@@ -73,7 +75,7 @@ const FAQ = [
   },
   {
     q: "What language level do I need for Swiss naturalisation?",
-    a: "The federal minimum is B1 spoken and A2 written in one national language. Read 'minimum' carefully: for an ordinary naturalisation your canton and commune decide, and some ask for more. If you are married to a Swiss citizen, the facilitated route is decided by SEM instead. Solothurn, Schwyz and Thurgau ask for B2 spoken, which a fide passport cannot prove because fide ends at B1. Confirm what applies to you with your cantonal migration authority. We help you prepare fairly; we never claim to help anyone shortcut the process.",
+    a: "The federal minimum is B1 spoken and A2 written in one national language. Read 'minimum' carefully: for an ordinary naturalisation your canton and commune decide, and some ask for more. If you are married to a Swiss citizen, the facilitated route is decided by SEM instead. Nidwalden, Schwyz, Solothurn, Thurgau and Zug ask for B2 spoken, which a fide passport cannot prove because fide ends at B1. Confirm what applies to you with your cantonal migration authority. We help you prepare fairly; we never claim to help anyone shortcut the process.",
   },
   {
     q: "Do I get to choose which language I'm tested in?",
@@ -85,7 +87,7 @@ const FAQ = [
   },
   {
     q: "Can I use fide to get into a Swiss university?",
-    a: "No. fide runs A1–B1 and exists for permits and naturalisation — no university accepts it for admission. Degree programmes typically want around C1 in whichever language that university teaches in (Goethe C1/C2, TestDaF, DALF), or English via IELTS or TOEFL. We'd rather tell you that than sell you practice that cannot get you in.",
+    a: "No. fide runs A1–B1 and exists for permits and naturalisation, not for university admission. Each university sets its own language level and names the certificates it accepts, so ask it first. We'd rather tell you that than sell you practice that cannot get you in.",
   },
   {
     q: "Is my AlmiSwiss estimate my real result?",
@@ -164,6 +166,9 @@ export default function Home() {
     <div className="flex flex-1 flex-col bg-almi-bg text-almi-text">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
+      <div className="mx-auto max-w-6xl px-6 pt-4">
+        <CourseLink />
+      </div>
       {/* Hero */}
       <section className="relative isolate overflow-hidden bg-gradient-to-br from-almi-bg via-almi-bg to-almi-bg-peach px-6 pt-16 pb-20 sm:pt-20">
         <div aria-hidden className="pointer-events-none absolute -right-16 -top-16 z-0 h-96 w-96 rounded-full bg-almi-accent/20 blur-3xl" />
@@ -250,7 +255,7 @@ export default function Home() {
             The figure you find everywhere — <strong>B1 spoken, A2 written</strong> — is real, and it comes from{" "}
             <strong>SEM</strong>. It is also a <strong>federal minimum</strong>. For an ordinary naturalisation
             your <strong>canton and commune</strong>{" "}decide, and some ask for more; the facilitated route for
-            spouses of Swiss citizens is decided by SEM instead. Which of the three national languages applies is
+            spouses of Swiss citizens is decided by SEM instead. Which national language applies is
             your canton&apos;s call as well, not yours — and a few cantons are officially bilingual, so it can come
             down to your commune.
           </p>

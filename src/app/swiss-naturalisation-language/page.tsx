@@ -120,7 +120,7 @@ export default function Page() {
         </section>
 
         <section className="mt-10">
-          <h2 className="text-xl font-semibold text-almi-ink">The spoken level is higher than the written one</h2>
+          <h2 className="text-xl font-semibold text-almi-ink">The federal rules ask for more in speaking than in writing</h2>
           <p className="mt-3 text-base text-almi-text">
             {LEVELS_LINE}
           </p>

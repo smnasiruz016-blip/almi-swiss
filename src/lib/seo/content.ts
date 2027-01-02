@@ -223,7 +223,7 @@ export function buildStudyPage(subject: SeoSubject, country: SeoCountry, uni: Se
     ],
     faq: [
       { q: `Do I need German to study ${subject.name} in Switzerland?`, a: `Only if you study somewhere that teaches in German. Zurich and Basel do; Geneva and Lausanne teach in French; Lugano teaches in Italian; and many master's programmes across all of them are taught in English and ask for IELTS or TOEFL instead. There is no single national answer — the university and programme decide, so confirm it with them.` },
-      { q: `Can I use fide to get into a Swiss university?`, a: `No. fide runs from A1 to B1 and exists for settlement permits and naturalisation — no university accepts it for admission. Degree programmes typically want around C1 in their language of instruction, through a certificate such as Goethe C1/C2, TestDaF or DALF, or English through IELTS or TOEFL. We would rather tell you that than sell you practice that cannot get you in.` },
+      { q: `Can I use fide to get into a Swiss university?`, a: `No. fide runs from A1 to B1 and exists for settlement permits and naturalisation, not for university admission. Each university sets its own language level and names the certificates it accepts, so ask it first. We would rather tell you that than sell you practice that cannot get you in.` },
       { q: `Will a Swiss degree be recognised in ${country.name}?`, a: origin.localized
         ? `Recognition of a foreign degree in ${country.name} goes through ${origin.recognitionBody}. ${origin.equivalenceNote} Confirm the current process on the official site${origin.recognitionUrl ? ` (${origin.recognitionUrl})` : ""}.`
         : origin.equivalenceNote },
@@ -356,7 +356,7 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
 
   const skillsAssessed = isCivic
     ? " It is answered as multiple-choice questions; a strong result means you know the material well, and nothing more than that."
-    : " A strong result means being ready across all four skills — which matters, because the spoken level you need is higher than the written one.";
+    : " A strong result means being ready across all four skills — which matters, because the federal rules ask for more in speaking than in writing.";
 
   return {
     h1: isCivic
@@ -415,7 +415,7 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
         : { q: `Is my AlmiSwiss result official?`, a: `No — it's an honest practice estimate to guide your prep. Only a recognised test centre issues a real result, and only your canton and commune decide your case.` },
       ...(!isCivic
         ? [
-            { q: `Is ${NATURALISATION_MIN.spoken} spoken and ${NATURALISATION_MIN.written} written enough for citizenship?`, a: `It is the federal minimum, which is not the same as "enough". For an ordinary naturalisation your canton and commune decide, and some ask for more: Solothurn, Schwyz and Thurgau ask for B2 spoken, which fide cannot prove because it ends at B1. The figure is a floor to clear, not a target that guarantees anything — confirm what applies to you with your cantonal migration authority before you plan around it.` },
+            { q: `Is ${NATURALISATION_MIN.spoken} spoken and ${NATURALISATION_MIN.written} written enough for citizenship?`, a: `It is the federal minimum, which is not the same as "enough". For an ordinary naturalisation your canton and commune decide, and some ask for more: Nidwalden, Schwyz, Solothurn, Thurgau and Zug ask for B2 spoken, which fide cannot prove because it ends at B1. The figure is a floor to clear, not a target that guarantees anything — confirm what applies to you with your cantonal migration authority before you plan around it.` },
             { q: `Do I get to choose which national language I'm tested in?`, a: `No. ${LANGUAGE_CHOICE_HEDGE}` },
           ]
         : []),

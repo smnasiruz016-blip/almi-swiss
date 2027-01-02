@@ -201,7 +201,7 @@ export const C_PERMIT_SCOPE =
 // The sentence that governs EVERY claim about a citizenship language level on this
 // site. Every surface that renders a level must render this too.
 export const CITIZENSHIP_HEDGE =
-  "Switzerland's federal minimum for naturalisation is B1 spoken and A2 written in one national language — German, French or Italian, depending on where you live. Which language applies, and whether more is asked of you, depends on your canton and commune: for an ordinary naturalisation they decide, and some set a higher bar than the federal minimum. If you are married to a Swiss citizen, the facilitated route is decided by SEM instead. Confirm the requirement for your own canton and commune with the cantonal migration authority before you plan.";
+  "Switzerland's federal minimum for naturalisation is B1 spoken and A2 written in one national language: German, French, Italian or Romansh, depending on where you live. Which language applies, and whether more is asked of you, depends on your canton and commune: for an ordinary naturalisation they decide, and some set a higher bar than the federal minimum. If you are married to a Swiss citizen, the facilitated route is decided by SEM instead. Confirm the requirement for your own canton and commune with the cantonal migration authority before you plan.";
 
 // Rendered wherever a canton-dependent fact appears. SEM's own hedge, in our words.
 export const CANTON_HEDGE =

@@ -214,12 +214,13 @@ function check(w: World): string[] {
   if (/Log in/.test(w.files.get("src/app/page.tsx") ?? "") || !/<HeroAccountLink \/>/.test(w.files.get("src/app/page.tsx") ?? "")) bad("W15 LOGIN the home page has a fixed Log in link");
   /* W12 */
   for (const c of w.cantons.CANTONS) {
-    if (!c.sources.length || c.sources.some((s) => !/^https:\/\/([a-z.]+\.)?(ag|bs|konolfingen|bern|sz|so|tg|vd|zh|fide-info)\.ch\//.test(s.url))) bad(`W12 CANTONS ${c.name} has no official link`);
+    if (!c.sources.length || c.sources.some((s) => !/^https:\/\/([a-z.]+\.)?(ag|bs|konolfingen|bern|nw|sz|so|sem\.admin|vd|zg|zh|fide-info)\.ch\//.test(s.url))) bad(`W12 CANTONS ${c.name} has no official link`);
     if (c.oral === "B2" && c.fideEnough !== false) bad(`W12 CANTONS ${c.name} asks B2 but fide is not ruled out`);
     if (!c.oral && !/states no language level/.test(c.levelNote ?? "")) bad(`W12 CANTONS ${c.name} shows no level and does not say so`);
+    if (c.code === "TG" && !/data of 2023/.test(c.levelNote ?? "")) bad("W12 CANTONS Thurgau does not say that its levels come from a study of 2023");
     if (/unconfirmed/i.test(JSON.stringify(c))) bad(`W12 CANTONS ${c.name} shows an unconfirmed note`);
   }
-  if (w.cantons.CANTONS.filter((c) => c.oral === "B2").map((c) => c.name).sort().join() !== "Schwyz,Solothurn,Thurgau") bad("W12 CANTONS the B2 cantons are not Solothurn, Schwyz and Thurgau");
+  if (w.cantons.CANTONS.filter((c) => c.oral === "B2").map((c) => c.name).sort().join() !== "Nidwalden,Schwyz,Solothurn,Thurgau,Zug") bad("W12 CANTONS the B2 cantons are not Nidwalden, Schwyz, Solothurn, Thurgau and Zug");
   if (w.cantons.CANTONS.length + cantons.UNREAD_CANTONS.length !== 26) bad("W12 CANTONS the list does not cover the 26 cantons");
   if (!/Checked on \{CHECKED_ON\}/.test(w.files.get("src/components/ch/CantonChecker.tsx") ?? "") || !/^\d+ \w+ 20\d\d$/.test(w.cantons.CHECKED_ON)) bad("W12 CANTONS the date of the check is not shown");
   /* W14 */

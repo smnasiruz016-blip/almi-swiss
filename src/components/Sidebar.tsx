@@ -21,7 +21,6 @@ function buildItems(isAdmin: boolean): Item[] {
     { key: "home", href: "/", icon: "🏠", label: "Home", match: "/" },
     { key: "teach", href: "/learn", icon: "📖", label: "Learn German", match: "/learn" },
     { key: "practice", href: "/practice", icon: "✏️", label: "Choose a Test", match: "/practice" },
-    { key: "exams", href: "/exams", icon: "🎓", label: "Choose a Test", match: "/exams" },
     { key: "progress", href: "/account", icon: "📊", label: "My Progress", match: "/account" },
     { key: "account", href: "/account", icon: "👤", label: "Account", match: "/account" },
   ];
