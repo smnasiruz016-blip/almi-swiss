@@ -17,7 +17,7 @@ export default function StudyHub() {
           There is no single Swiss language requirement for study, because there is no single
           language of instruction. Zurich teaches in German, Geneva in French, Lugano in
           Italian, and many master&apos;s programmes in English — each university sets its own
-          bar, typically around C1 in the language it teaches in. Choose a field to see what
+          language level, so ask it first. Choose a field to see what
           applies and how a Swiss degree is recognised back home. To be direct: we do not
           prepare you for admission — fide is a permit and naturalisation test, not an
           admission exam. What we do prepare you for is the language you need to stay.

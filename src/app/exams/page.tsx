@@ -89,8 +89,8 @@ export default function SwissTestsHub() {
           <ExamList exams={CIVIC_MODULES} />
           <p className="mt-4 text-sm text-almi-text-muted">
             One more thing we are not: <strong>fide is not a university admission test</strong>. It runs A1–B1 and
-            no university accepts it for admission — degree programmes typically want around C1 in whichever
-            language that university teaches in, or English via IELTS or TOEFL. If that is what you need, you need a
+            is made for permits and naturalisation. Each university sets its own language level and names the
+            certificates it accepts. If that is what you need, you need a
             different exam than anything on this page.
           </p>
         </section>

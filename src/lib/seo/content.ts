@@ -223,7 +223,7 @@ export function buildStudyPage(subject: SeoSubject, country: SeoCountry, uni: Se
     ],
     faq: [
       { q: `Do I need German to study ${subject.name} in Switzerland?`, a: `Only if you study somewhere that teaches in German. Zurich and Basel do; Geneva and Lausanne teach in French; Lugano teaches in Italian; and many master's programmes across all of them are taught in English and ask for IELTS or TOEFL instead. There is no single national answer — the university and programme decide, so confirm it with them.` },
-      { q: `Can I use fide to get into a Swiss university?`, a: `No. fide runs from A1 to B1 and exists for settlement permits and naturalisation — no university accepts it for admission. Degree programmes typically want around C1 in their language of instruction, through a certificate such as Goethe C1/C2, TestDaF or DALF, or English through IELTS or TOEFL. We would rather tell you that than sell you practice that cannot get you in.` },
+      { q: `Can I use fide to get into a Swiss university?`, a: `No. fide runs from A1 to B1 and exists for settlement permits and naturalisation, not for university admission. Each university sets its own language level and names the certificates it accepts, so ask it first. We would rather tell you that than sell you practice that cannot get you in.` },
       { q: `Will a Swiss degree be recognised in ${country.name}?`, a: origin.localized
         ? `Recognition of a foreign degree in ${country.name} goes through ${origin.recognitionBody}. ${origin.equivalenceNote} Confirm the current process on the official site${origin.recognitionUrl ? ` (${origin.recognitionUrl})` : ""}.`
         : origin.equivalenceNote },

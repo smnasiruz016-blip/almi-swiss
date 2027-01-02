@@ -87,7 +87,7 @@ const FAQ = [
   },
   {
     q: "Can I use fide to get into a Swiss university?",
-    a: "No. fide runs A1–B1 and exists for permits and naturalisation — no university accepts it for admission. Degree programmes typically want around C1 in whichever language that university teaches in (Goethe C1/C2, TestDaF, DALF), or English via IELTS or TOEFL. We'd rather tell you that than sell you practice that cannot get you in.",
+    a: "No. fide runs A1–B1 and exists for permits and naturalisation, not for university admission. Each university sets its own language level and names the certificates it accepts, so ask it first. We'd rather tell you that than sell you practice that cannot get you in.",
   },
   {
     q: "Is my AlmiSwiss estimate my real result?",
