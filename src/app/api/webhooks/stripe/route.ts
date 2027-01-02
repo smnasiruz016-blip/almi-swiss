@@ -233,15 +233,16 @@ export async function POST(request: Request): Promise<NextResponse> {
   if (verifyRouterSignature(rawBody, request.headers.get("x-almi-router-signature"))) {
     event = JSON.parse(rawBody) as Stripe.Event; // trusted via the router's per-product HMAC
   } else {
-    const webhookSecret = process.env.STRIPE_WEBHOOK_SECRET;
-    if (!webhookSecret || webhookSecret.length < 10) {
-      console.error(`${logPrefix()} STRIPE_WEBHOOK_SECRET not configured`);
-      return new NextResponse("Webhook secret not configured", { status: 500 });
-    }
+    // No signature at all is the sender's mistake (400), also where Stripe never calls this address directly (the router does).
     const sig = request.headers.get("stripe-signature");
     if (!sig) {
       console.error(`${logPrefix()} missing stripe-signature header`);
       return new NextResponse("Missing signature", { status: 400 });
+    }
+    const webhookSecret = process.env.STRIPE_WEBHOOK_SECRET;
+    if (!webhookSecret || webhookSecret.length < 10) {
+      console.error(`${logPrefix()} STRIPE_WEBHOOK_SECRET not configured`);
+      return new NextResponse("Webhook secret not configured", { status: 500 });
     }
     const stripe = getStripeClient();
     try {

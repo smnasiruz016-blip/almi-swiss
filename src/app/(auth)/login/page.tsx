@@ -1,7 +1,14 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { prisma } from "@/lib/prisma";
 import { createSession, getCurrentUser, verifyPassword } from "@/lib/auth";
+
+export const metadata: Metadata = {
+  title: "Log in",
+  description: "Log in to AlmiSwiss to go on with your practice, your course and your results.",
+  alternates: { canonical: "/login" },
+};
 
 async function loginAction(formData: FormData) {
   "use server";

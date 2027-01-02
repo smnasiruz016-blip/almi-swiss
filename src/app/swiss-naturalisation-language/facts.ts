@@ -31,7 +31,7 @@ export interface Fact {
 export const KNOWN: Fact[] = [
   {
     k: "The federal minimum",
-    v: `${NATURALISATION_MIN.spoken} spoken and ${NATURALISATION_MIN.written} written in one national language — German, French or Italian. Published by SEM. A floor, not a guarantee.`,
+    v: `${NATURALISATION_MIN.spoken} spoken and ${NATURALISATION_MIN.written} written in one national language: German, French, Italian or Romansh. Published by SEM. A floor, not a guarantee.`,
   },
   {
     k: "fide ends at B1",
@@ -74,7 +74,7 @@ export const UNKNOWN: Fact[] = [
 export const FAQ: { q: string; a: string }[] = [
   {
     q: "What language level do I need for Swiss naturalisation?",
-    a: `The federal minimum is ${NATURALISATION_MIN.spoken} spoken and ${NATURALISATION_MIN.written} written in one national language — German, French or Italian. Read "minimum" carefully: it is a floor set by the Confederation, not the answer to your case. For an ordinary naturalisation your canton and commune decide, and some ask for more than the federal floor. If you are married to a Swiss citizen, the facilitated route is decided by SEM instead. Confirm what applies to you with your cantonal migration authority.`,
+    a: `The federal minimum is ${NATURALISATION_MIN.spoken} spoken and ${NATURALISATION_MIN.written} written in one national language: German, French, Italian or Romansh. Read "minimum" carefully: it is a floor set by the Confederation, not the answer to your case. For an ordinary naturalisation your canton and commune decide, and some ask for more than the federal floor. If you are married to a Swiss citizen, the facilitated route is decided by SEM instead. Confirm what applies to you with your cantonal migration authority.`,
   },
   {
     q: "Is the spoken level always higher than the written level?",

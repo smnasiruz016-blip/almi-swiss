@@ -10,6 +10,7 @@ import {
   type ExamMeta,
 } from "@/lib/ch/registry";
 import { LANGUAGE_LABEL, SHIPPING_LANGUAGES } from "@/lib/ch/types";
+import { CourseLink } from "@/components/CourseLink";
 
 // Exam names come from the registry so this page can never drift from the tree.
 const EXAM_NAMES = ALL_EXAMS.map((e) => e.name).join(", ");
@@ -63,6 +64,9 @@ export default function SwissTestsHub() {
           for German, DELF and TCF for French, CELI for Italian. Each assesses Reading, Listening, Writing and
           Speaking. Pick one for an honest readiness estimate — never a fabricated official result.
         </p>
+        <div className="mt-5">
+          <CourseLink />
+        </div>
         <p className="mt-3 max-w-2xl text-sm text-almi-text-muted">{LANGUAGE_CHOICE_HEDGE}</p>
 
         <section className="mt-10">

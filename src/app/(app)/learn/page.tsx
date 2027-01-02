@@ -10,6 +10,7 @@ import { Say } from "@/teach/ui/parts";
 import { TARGET_STYLE } from "@/lib/teach/product";
 import COURSE_INTRO from "@/data/teach/course-intro.json";
 import ABOUT_CREDIT from "@/data/teach/about-credit.json";
+import { LanguageChoice } from "./LanguageChoice";
 
 export const metadata: Metadata = { title: "Learn German", robots: { index: false } };
 
@@ -22,7 +23,8 @@ export default async function LearnPage() {
   const taught = new Set(all.flatMap((l) => l.words.map((w) => w.id)));
   const locked = LESSONS_IN && !hasPracticeAccess(user) ? lockedCopy(user) : null;
   return (
-    <div className="space-y-6">
+    <div className="lang-choice space-y-6">
+      <LanguageChoice ui={p.ui} first={!p.start && p.placed === null} />
       {locked ? <p className="rounded-2xl border border-almi-accent/40 bg-almi-accent/10 px-4 py-4 text-almi-ink">{locked.title}. {locked.line} <a href={locked.href} className="font-semibold text-almi-teal-text underline">{locked.cta}</a></p> : null}
       <TeachHome
         ui={p.ui} start={p.start} home="/learn" ready={LESSONS_IN} hasPlacement={LESSONS.placement.length > 0}

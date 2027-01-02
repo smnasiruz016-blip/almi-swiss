@@ -8,6 +8,7 @@ import { PricingCheckoutButton } from "./PricingCheckoutButton";
 import { ALL_EXAMS } from "@/lib/ch/registry";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/pricing" },
   title: "Pricing — try free for 48 hours, no card",
   description:
     "AlmiSwiss Pro — try free for 48 hours, no card. Then $15/month. Cancel anytime. Honest AI feedback on writing and on typed speaking answers, full timed mocks and readiness bands for fide in German or French. Reading, Listening and local-knowledge practice stay free.",
@@ -109,11 +110,6 @@ function PlanCard({
         (featured ? "border-almi-coral/40 ring-2 ring-almi-coral/20" : "border-almi-bg-peach")
       }
     >
-      {featured && (
-        <p className="mb-3 inline-block rounded-md bg-almi-coral px-2 py-0.5 text-xs font-bold uppercase tracking-wide text-almi-ink">
-          Best value
-        </p>
-      )}
       <h2 className="text-xl font-semibold text-almi-ink">{name}</h2>
       <p className="mt-2">
         <span className="text-4xl font-bold text-almi-ink">{price}</span>

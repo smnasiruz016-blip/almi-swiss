@@ -63,3 +63,8 @@ body {
 .de {
   overflow-wrap: anywhere;
 }
+
+/* The course page has the big language choice (LanguageChoice.tsx); the shared engine's small menu with the same choice is not shown twice. */
+.lang-choice header > div:has(> #teach-ui) {
+  display: none;
+}
